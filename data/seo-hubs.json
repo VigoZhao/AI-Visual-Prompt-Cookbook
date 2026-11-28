@@ -1,0 +1,198 @@
+{
+  "_note": "Copy for the crawlable hub pages built by scripts/seo_pages.py. 'categories' keys match style.json category; 'tags' keys match QUICK_TAGS labels in scripts/search_terms.py. Each hub lists its styles automatically.",
+  "categories": {
+    "Type Posters": {
+      "slug": "type-posters",
+      "title": "Typography Poster AI Prompts (JSON) for Nano Banana Pro & GPT Image",
+      "h1": "Typography poster prompts",
+      "intro": "Poster styles where the type does the heavy lifting: giant condensed headlines, bubble letters, megatype that crosses the photo, hand-drawn lettering and print-shop textures. Each style is a complete style.json that fixes layout, palette, type behaviour and print finish, so every poster you generate looks like part of the same series. Swap the headline, subject and aspect ratio; the visual system stays put. Most of these styles render readable short headlines in Nano Banana Pro and GPT Image, and many include Chinese or Japanese display type.",
+      "faqs": [
+        ["Can AI image models render readable poster text?", "Nano Banana Pro and GPT Image handle short headlines well. Keep the headline to a few words, put the exact text in the style's headline or title variable, and let the style.json handle placement and type treatment."],
+        ["How do I make a poster series that looks consistent?", "Use the same style.json for every poster and only change the variables (subject, headline, colour accent where allowed). The fixed fields lock composition, palette and texture."]
+      ]
+    },
+    "Editorial + Minimal": {
+      "slug": "editorial-minimal",
+      "title": "Editorial & Magazine Layout AI Prompts (JSON) — Minimal Poster Styles",
+      "h1": "Editorial and minimal poster prompts",
+      "intro": "Magazine covers, fashion editorials and quiet minimal posters: Didone mastheads, Swiss grids, duotone photography, generous white space and restrained colour. These styles are built for images that need to feel art-directed rather than generated. Each style.json defines the grid, type scale, photo treatment and paper finish, so you can produce a full editorial spread or cover series from one prompt system.",
+      "faqs": [
+        ["How do I prompt an AI magazine cover?", "Pick an editorial style, set the masthead and cover lines in the text variables, and describe your cover subject. The style.json already fixes masthead placement, type hierarchy and photo treatment."],
+        ["Do these work for fashion photography?", "Yes. Several styles are fashion editorials with fixed lighting, pose language and type layout; replace the model, garment and location variables."]
+      ]
+    },
+    "Product + Campaign": {
+      "slug": "product-campaign",
+      "title": "Product Ad & Campaign AI Prompts (JSON) — Launch Poster Styles",
+      "h1": "Product ad and campaign prompts",
+      "intro": "Ad and launch visuals for real products: sneaker tech-spec boards, beverage splash ads, food-card promos, liquid-chrome sale posters, 3D toy renders and moody sports brand campaigns. Each style.json separates the product from the visual system, so you can drop in your own product and keep a campaign look across a whole set of formats. Useful for social ads, e-commerce banners and pitch mock-ups.",
+      "faqs": [
+        ["Can I use my own product photo?", "Yes. Attach your product image as a reference in Nano Banana Pro or GPT Image, paste the style.json, and set the product variable. The style controls background, type and layout around it."],
+        ["Which style suits a product launch?", "Start with the launch and tech-spec styles for hardware and footwear, the splash and food styles for consumables, and the 3D toy styles for playful brands."]
+      ]
+    },
+    "Zine + Collage": {
+      "slug": "zine-collage",
+      "title": "Zine & Collage AI Prompts (JSON) — Ransom, Xerox and Y2K Styles",
+      "h1": "Zine and collage prompts",
+      "intro": "Cut-and-paste aesthetics: ransom-note type, photocopy grit, halftone cutouts, sticker bombs, scrapbook pages and Y2K street collages. These are hard to get from a one-line prompt because the look depends on layering rules. Each style.json spells out the layers, scraps, textures and type fragments, so the collage stays coherent instead of turning into noise.",
+      "faqs": [
+        ["How do I get a real collage look from AI?", "Describe the layers, not just the vibe. These style.json files define the base paper, photo cutouts, type scraps and texture order, which is what makes a collage read as hand-made."],
+        ["Are these good for album covers or gig flyers?", "Yes. The zine and Y2K styles are built for covers, flyers and social posts; set the title and subject variables and generate square or 4:5."]
+      ]
+    },
+    "Photo + Doodle": {
+      "slug": "photo-doodle",
+      "title": "Photo Doodle & Hand-Drawn Overlay AI Prompts (JSON)",
+      "h1": "Photo and doodle prompts",
+      "intro": "Real photos covered in hand-drawn life: marker doodles, cartoon companions, neon diary scribbles, crayon catalog pages and naive mascot posters. The trick is keeping the photo believable while the drawings stay loose. Each style.json fixes line weight, colour, how doodles interact with the subject and how much of the photo stays clean.",
+      "faqs": [
+        ["Can I add doodles to my own photo?", "Yes. Upload the photo as a reference, paste the style.json and describe what the doodles should do. The style keeps line weight and colour consistent across a set."],
+        ["Which tools render these best?", "Both Nano Banana Pro and GPT Image work. For editing your own photo, use the model's image-edit mode with the photo attached; for fully generated scenes, describe the scene in the subject variable."]
+      ]
+    },
+    "Travel + City": {
+      "slug": "travel-city",
+      "title": "Travel & City Poster AI Prompts (JSON) — Vlog Thumbnails and Scenic Posters",
+      "h1": "Travel and city prompts",
+      "intro": "Travel posters, city collages and vlog thumbnails: sun-faded scenic layouts, Tokyo kawaii collages, subway doodle diaries, roadside editorials and manga city illustrations. Swap in your destination and the style.json keeps type, palette and framing consistent, so a whole trip can become one visual series.",
+      "faqs": [
+        ["How do I make a travel vlog thumbnail with AI?", "Use the thumbnail styles, set the location and title text, and generate 16:9. The style fixes panel layout and type so every episode matches."],
+        ["Can I use my own travel photos?", "Yes. Most of these styles accept a reference photo and add the poster layout, doodles or type around it."]
+      ]
+    }
+  },
+  "tags": {
+    "Halftone & Print": {
+      "slug": "halftone-print",
+      "title": "Halftone, Risograph & Screenprint AI Prompts (JSON)",
+      "h1": "Halftone and print-texture prompts",
+      "intro": "Styles that look printed, not rendered: coarse halftone dots, risograph misregistration, xerox grit, screenprint ink and newsprint fibre. Getting AI to fake print convincingly needs specific rules about dot size, ink count and registration error. These style.json files encode those rules so the texture stays consistent from image to image.",
+      "faqs": [
+        ["How do I get a risograph look in AI images?", "Limit the palette to two or three inks, ask for visible misregistration and grain, and keep shapes flat. The riso styles here already fix all three."],
+        ["What is the difference between halftone and riso styles?", "Halftone styles focus on dot patterns in photos; riso styles focus on limited spot inks, overprint and slight misalignment."]
+      ]
+    },
+    "Hand-drawn": {
+      "slug": "hand-drawn",
+      "title": "Hand-Drawn, Marker & Doodle AI Prompts (JSON)",
+      "h1": "Hand-drawn and doodle prompts",
+      "intro": "Marker outlines, crayon fills, scribbles, brush lettering and loose sketches. AI tends to over-polish drawings; these style.json files keep lines wobbly, fills uneven and lettering human, while staying consistent across a series.",
+      "faqs": [
+        ["How do I stop AI drawings looking too clean?", "Specify line tool, wobble and imperfection explicitly. These styles define marker weight, uneven fills and hand-lettered type so the result stays rough on purpose."],
+        ["Can I mix hand-drawn elements with photos?", "Yes. See the photo-and-doodle styles, which combine a clean photo with a drawn layer."]
+      ]
+    },
+    "Manga & Comic": {
+      "slug": "manga-comic",
+      "title": "Manga, Anime & Comic Poster AI Prompts (JSON)",
+      "h1": "Manga, anime and comic prompts",
+      "intro": "Anime key art, manga dossiers, comic flyers, cel-shaded racing posters and reaction thumbnails. Every character here is original; the styles capture ink line, screentone, panel layout and poster typography without copying any existing series. Swap the character, action and title text and keep the look.",
+      "faqs": [
+        ["Can I make an anime poster without copying a real series?", "Yes. These styles describe line, colour and layout, not specific characters. Describe your own original character in the variables."],
+        ["Which model is best for manga styles?", "Both Nano Banana Pro and GPT Image handle cel shading and ink line well. Keep any Japanese or Chinese title text short and put it in the title variable."]
+      ]
+    },
+    "Portrait": {
+      "slug": "portrait",
+      "title": "Portrait Poster & Editorial Portrait AI Prompts (JSON)",
+      "h1": "Portrait prompts",
+      "intro": "Portrait-led posters and editorials: halftone faces, torn-paper reveals, fisheye close-ups, type helixes and noir magazine covers. Each style.json fixes framing, lighting and the graphic layer around the face, so you can run a consistent portrait series for a team, a cast or a campaign.",
+      "faqs": [
+        ["Can I use a real person's photo?", "Use photos you have the rights to. Upload the photo as a reference and the style applies its framing and graphic treatment."],
+        ["How do I keep faces consistent across a series?", "Reuse the same reference image and the same style.json; only change pose, outfit or text variables."]
+      ]
+    },
+    "Neon": {
+      "slug": "neon",
+      "title": "Neon & Acid Colour AI Image Prompts (JSON)",
+      "h1": "Neon and acid-colour prompts",
+      "intro": "Fluorescent greens, acid lime, hot pink and electric blue: posters and collages built around one loud colour. These styles control exactly where the neon goes, so it reads as a deliberate accent instead of a colour cast over everything.",
+      "faqs": [
+        ["Why do my neon AI images look muddy?", "Too many saturated colours compete. These styles pair one fluorescent accent with neutrals or a dark field, which keeps it vivid."],
+        ["Do these print well?", "Fluorescent colours fall outside normal print gamuts; for print, treat these as screen designs or use a spot fluorescent ink."]
+      ]
+    },
+    "Sport": {
+      "slug": "sport",
+      "title": "Sports Poster AI Prompts (JSON) — Athlete, Racing and Action Styles",
+      "h1": "Sports poster prompts",
+      "intro": "Action posters for every sport: extreme-perspective athletes, motorsport editorials, basketball court posters, skate covers and xerox sports zines. Each style.json fixes camera angle, motion treatment and type, so a full season of matchday graphics can share one look. Several styles come in multi-part sets covering different sports.",
+      "faqs": [
+        ["How do I make a matchday poster with AI?", "Pick a sports style, set the team, date and headline variables, and describe the athlete's action. Generate one per fixture with the same style.json."],
+        ["Can I use real athletes?", "Use original athletes or photos you have rights to. The styles work with generic figures or your own reference images."]
+      ]
+    },
+    "Monochrome": {
+      "slug": "monochrome",
+      "title": "Black & White and Duotone AI Image Prompts (JSON)",
+      "h1": "Monochrome and duotone prompts",
+      "intro": "Black-and-white photography, duotone grids, noir portraits and one-ink posters. Restricting colour makes composition and type do the work; these style.json files define contrast, grain and the single accent colour where there is one.",
+      "faqs": [
+        ["How do I get true black and white from AI models?", "State the palette explicitly and ban colour in the negative prompt. These styles do both and add grain and contrast rules."],
+        ["What is a duotone prompt?", "A duotone maps the image to two inks, usually black plus one colour. Several styles here use red or blue duotone."]
+      ]
+    },
+    "Product": {
+      "slug": "product",
+      "title": "Product Photography & Packaging AI Prompts (JSON)",
+      "h1": "Product prompts",
+      "intro": "Product-first images: sneakers, gadgets, beverages, produce and packaging, shot as ads, spec sheets or editorials. Each style.json keeps the product as the hero and defines the set, light and graphic layer around it.",
+      "faqs": [
+        ["Can AI keep my product accurate?", "Upload a clear product photo as a reference. Nano Banana Pro is particularly good at preserving product shape and labels."],
+        ["What aspect ratios work for ads?", "Most styles support 4:5 and 9:16 for social and 16:9 for banners; set ASPECT_RATIO in the variables."]
+      ]
+    },
+    "Retro": {
+      "slug": "retro",
+      "title": "Retro, Vintage & Y2K AI Image Prompts (JSON)",
+      "h1": "Retro and vintage prompts",
+      "intro": "Vintage newspaper ads, retro PSA posters, Y2K collages, retro-futurist dossiers and sun-faded travel posters. Each style.json pins down the era's type, palette and print wear, so the result feels period-specific rather than generic 'vintage filter'.",
+      "faqs": [
+        ["How do I avoid a generic vintage look?", "Name the era-specific details: typefaces, print method, paper and colour fade. These styles specify each one."],
+        ["Which styles are Y2K?", "Look for the Y2K collage styles with chrome, mirror UI panels, sticker props and acid type."]
+      ]
+    },
+    "Food": {
+      "slug": "food",
+      "title": "Food & Drink Ad AI Prompts (JSON) — Menu, Snack and Beverage Styles",
+      "h1": "Food and drink prompts",
+      "intro": "Food posters and drink ads: street-snack cards, manga food zines, farmers-market produce, fast-food billboards and beverage splash systems. Swap the dish or drink; the style.json keeps the appetite appeal, layout and type consistent across a menu or campaign.",
+      "faqs": [
+        ["Can I make menu or promo graphics with these?", "Yes. Set the dish, price or headline variables and generate one image per item with the same style."],
+        ["How do I make food look appetising in AI images?", "Specify gloss, steam, close crop and warm light. The food styles here define those for you."]
+      ]
+    },
+    "Mascot": {
+      "slug": "mascot",
+      "title": "Mascot & Character Poster AI Prompts (JSON)",
+      "h1": "Mascot and character prompts",
+      "intro": "Original mascots and creatures: blob animals, plush toys, 3D vinyl giants, scribble monsters and doodle companions. Each style.json fixes the character's construction rules, so you can design a mascot once and keep it on-model across posters, stickers and social posts.",
+      "faqs": [
+        ["How do I keep a mascot consistent across images?", "Describe the mascot in the character variable once and reuse it, together with the same style.json. A reference image of your first result helps further."],
+        ["Are these for kids' brands only?", "No. Many are used for events, cafés, tech launches and personal brands."]
+      ]
+    },
+    "Fashion": {
+      "slug": "fashion",
+      "title": "Fashion Editorial & Streetwear AI Prompts (JSON)",
+      "h1": "Fashion and streetwear prompts",
+      "intro": "Fashion editorials, streetwear campaigns, luxury covers and sticker-bombed street collages. Each style.json defines lighting, pose language, set and type, so a lookbook or drop campaign stays coherent across every image.",
+      "faqs": [
+        ["Can I put my own garments in these styles?", "Yes. Upload the garment or model photo as a reference and set the outfit variable; the style handles set, light and type."],
+        ["Which styles suit streetwear drops?", "Try the 3D streetwear type poster and the Y2K streetwear collage styles."]
+      ]
+    },
+    "3D": {
+      "slug": "3d",
+      "title": "3D Render, Toy & Clay AI Image Prompts (JSON)",
+      "h1": "3D render prompts",
+      "intro": "3D looks without a 3D app: glossy C4D type, plush and vinyl toys, liquid chrome, stadium heroes and avatar campaigns. Each style.json fixes material, lighting and scale so renders stay consistent across a set.",
+      "faqs": [
+        ["Can AI image models make convincing 3D renders?", "Yes, when material and light are specified precisely. These styles define surface finish, light setup and camera."],
+        ["Do I need Blender or C4D?", "No. These are image prompts; the 3D look is generated directly by Nano Banana Pro or GPT Image."]
+      ]
+    }
+  },
+  "shared_faq": ["What is a style.json prompt?", "A style.json is a structured prompt that separates the fixed visual system (layout, palette, type, texture) from the variables you change (subject, text, aspect ratio). Paste the whole JSON into ChatGPT, Gemini, Claude or an image workflow, edit the variables, and generate. The same file gives you the same look every time."]
+}

@@ -20,6 +20,55 @@ REPO_URL = "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook"
 AUTHOR = "Vigo Zhao"
 AUTHOR_URL = "https://x.com/VigoCreativeAI"
 MODELS = "Nano Banana Pro, GPT Image, Midjourney"
+DATA_DIR = Path(__file__).resolve().parents[1] / "data"
+
+
+def _load(name: str) -> dict[str, Any]:
+    return json.loads((DATA_DIR / name).read_text(encoding="utf-8"))
+
+
+# Search phrase per style (data/seo-phrases.json) and hub page copy (data/seo-hubs.json).
+PHRASES: dict[str, str] = {k: v for k, v in _load("seo-phrases.json").items() if not k.startswith("_")}
+HUBS: dict[str, Any] = _load("seo-hubs.json")
+
+
+def phrase_for(style: dict[str, Any]) -> str:
+    phrase = PHRASES.get(style["slug"])
+    if not phrase:
+        raise ValueError(f"{style['slug']}: add a search phrase to data/seo-phrases.json")
+    return phrase
+
+
+def title_case(text: str) -> str:
+    small = {"and", "or", "of", "on", "with", "to", "a", "the", "in"}
+    out = []
+    for i, word in enumerate(text.split()):
+        if word in {"3d", "2d", "y2k", "psa", "hud", "cjk", "k-pop"}:
+            out.append(word.upper() if word != "k-pop" else "K-Pop")
+        elif i and word in small:
+            out.append(word)
+        else:
+            out.append("-".join(part[:1].upper() + part[1:] for part in word.split("-")))
+    return " ".join(out)
+
+
+def category_hub_url(category: str) -> str:
+    return f"{BASE_URL}/site/category/{HUBS['categories'][category]['slug']}/"
+
+
+def tag_hub_url(tag: str) -> str:
+    return f"{BASE_URL}/site/tag/{HUBS['tags'][tag]['slug']}/"
+
+
+def style_title(style: dict[str, Any]) -> str:
+    """Search phrase first, invented style name last."""
+    phrase = title_case(phrase_for(style))
+    name = re.sub(r"\s+Style$", "", style["name"])
+    if set(phrase_for(style).split()) <= set(name.lower().replace("-", " ").split()) | {"-"}:
+        return f"{name} AI Prompt (JSON)"
+    full = f"{phrase} AI Prompt — {name}"
+    # Keep titles inside Google's ~65-character display; the style name stays in the H1.
+    return full if len(full) <= 65 else f"{phrase} AI Prompt (JSON)"
 
 # Cloudflare Web Analytics beacon for prompts.vigocreativeai.com (the token is public by design).
 ANALYTICS = (
@@ -63,7 +112,7 @@ def json_ld(style: dict[str, Any]) -> str:
                 f"{BASE_URL}/styles/{style['slug']}/preview-9x16.jpg",
             ],
             "genre": style["category"],
-            "keywords": f"{style['name']}, {style['category']}, AI image prompt, style.json, {MODELS}",
+            "keywords": f"{phrase_for(style)} prompt, {style['name']}, {style['category']}, AI image prompt, style.json, {MODELS}",
             "encodingFormat": "application/json",
             "author": {"@type": "Person", "name": AUTHOR, "url": AUTHOR_URL},
             "isPartOf": {"@type": "Collection", "name": "AI Visual Prompt Cookbook", "url": f"{BASE_URL}/site/"},
@@ -74,7 +123,7 @@ def json_ld(style: dict[str, Any]) -> str:
             "@type": "BreadcrumbList",
             "itemListElement": [
                 {"@type": "ListItem", "position": 1, "name": "AI Visual Prompt Cookbook", "item": f"{BASE_URL}/site/"},
-                {"@type": "ListItem", "position": 2, "name": style["category"], "item": f"{BASE_URL}/site/?category={style['category'].replace(' ', '+')}"},
+                {"@type": "ListItem", "position": 2, "name": style["category"], "item": category_hub_url(style["category"])},
                 {"@type": "ListItem", "position": 3, "name": style["name"], "item": url},
             ],
         },
@@ -127,11 +176,12 @@ def samples_block(style: dict[str, Any]) -> str:
 def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
     slug = style["slug"]
     name = style["name"]
-    title = f"{name} — AI Image Style Prompt for Nano Banana Pro & GPT Image"
+    title = style_title(style)
+    phrase = title_case(phrase_for(style))
+    hub = HUBS["categories"][style["category"]]["slug"]
     description = clip(f"{style['description']} Free style.json for {MODELS}.")
     url = page_url(slug)
     og_image = f"{BASE_URL}/styles/{slug}/preview-16x9.jpg"
-    category_q = style["category"].replace(" ", "+")
 
     anchors = "\n".join(f"          <li>{esc(ANCHOR_TAG.sub('', a))}</li>" for a in style["anchors"])
     variables = "".join(f"<li><code>{esc(v)}</code> <span>{esc(label_for(v))}</span></li>" for v in style["variables"])
@@ -171,7 +221,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=2">
+    <link rel="stylesheet" href="../../style-page.css?v=3">
     <script type="application/ld+json">
 {json_ld(style)}
     </script>
@@ -181,14 +231,14 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
       <nav class="sp-crumbs" aria-label="Breadcrumb">
         <a href="../../">AI Visual Prompt Cookbook</a>
         <span aria-hidden="true">/</span>
-        <a href="../../?category={esc(category_q)}">{esc(style['category'])}</a>
+        <a href="../../category/{esc(hub)}/">{esc(style['category'])}</a>
         <span aria-hidden="true">/</span>
         <span aria-current="page">{esc(name)}</span>
       </nav>
 
       <header class="sp-hero">
-        <p class="sp-eyebrow">{esc(style['category'])} · AI image style prompt</p>
-        <h1>{esc(name)}</h1>
+        <p class="sp-eyebrow"><a href="../../category/{esc(hub)}/">{esc(style['category'])}</a> · AI image style prompt</p>
+        <h1>{esc(name)}<span class="sp-h1-sub">{esc(phrase)} prompt</span></h1>
         <p class="sp-lede">{esc(style['description'])}</p>
         <div class="sp-actions">
           <button class="sp-button primary" type="button" data-copy-json>Copy style.json</button>
@@ -218,6 +268,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
           <ul class="sp-anchors">
 {anchors}
           </ul>
+{tag_links(style)}
         </section>
         <aside>
           <h2>How to use</h2>
@@ -272,6 +323,188 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
 """
 
 
+def tag_links(style: dict[str, Any]) -> str:
+    tags = [t for t in style.get("tags", []) if t in HUBS["tags"]]
+    if not tags:
+        return ""
+    links = " ".join(
+        f'<a href="../../tag/{esc(HUBS["tags"][t]["slug"])}/">{esc(t)}</a>' for t in tags
+    )
+    return f'          <p class="sp-tags">More like this: {links}</p>'
+
+
+def hub_members(styles: list[dict[str, Any]], kind: str, key: str) -> list[dict[str, Any]]:
+    if kind == "category":
+        return [s for s in styles if s["category"] == key]
+    return [s for s in styles if key in s.get("tags", [])]
+
+
+def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, Any]]) -> str:
+    members = hub_members(styles, kind, key)
+    url = f"{BASE_URL}/site/{kind}/{hub['slug']}/"
+    title = hub["title"]
+    description = clip(f"{len(members)} {hub['h1'].lower()}: {hub['intro']}")
+    og_image = f"{BASE_URL}/styles/{members[0]['slug']}/preview-16x9.jpg"
+    faqs = hub["faqs"] + [HUBS["shared_faq"]]
+    cards = "\n".join(
+        f"""        <a class="related-card" href="../../styles/{esc(s['slug'])}/">
+          <img src="../../../assets/thumbs/{esc(s['slug'])}-16x9.jpg" alt="{esc(title_case(phrase_for(s)))} — {esc(s['name'])}" loading="lazy" width="640" height="360">
+          <span>{esc(s['name'])}<small>{esc(phrase_for(s))}</small></span>
+        </a>"""
+        for s in members
+    )
+    others_cat = " ".join(
+        f'<a href="../../category/{esc(h["slug"])}/">{esc(k)}</a>'
+        for k, h in HUBS["categories"].items()
+        if not (kind == "category" and k == key)
+    )
+    others_tag = " ".join(
+        f'<a href="../../tag/{esc(h["slug"])}/">{esc(k)}</a>'
+        for k, h in HUBS["tags"].items()
+        if not (kind == "tag" and k == key)
+    )
+    faq_html = "\n".join(
+        f"""        <details>
+          <summary>{esc(q)}</summary>
+          <p>{esc(a)}</p>
+        </details>"""
+        for q, a in faqs
+    )
+    ld = [
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": title,
+            "description": hub["intro"],
+            "url": url,
+            "isPartOf": {"@type": "WebSite", "name": "AI Visual Prompt Cookbook", "url": f"{BASE_URL}/site/"},
+            "mainEntity": {
+                "@type": "ItemList",
+                "numberOfItems": len(members),
+                "itemListElement": [
+                    {"@type": "ListItem", "position": i + 1, "url": page_url(s["slug"]), "name": s["name"]}
+                    for i, s in enumerate(members)
+                ],
+            },
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "AI Visual Prompt Cookbook", "item": f"{BASE_URL}/site/"},
+                {"@type": "ListItem", "position": 2, "name": key, "item": url},
+            ],
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs
+            ],
+        },
+    ]
+    ld_text = json.dumps(ld, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return f"""<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{esc(title)}</title>
+    <meta name="description" content="{esc(description)}">
+    <link rel="canonical" href="{url}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AI Visual Prompt Cookbook">
+    <meta property="og:title" content="{esc(title)}">
+    <meta property="og:description" content="{esc(description)}">
+    <meta property="og:url" content="{url}">
+    <meta property="og:image" content="{og_image}">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{esc(title)}">
+    <meta name="twitter:description" content="{esc(description)}">
+    <meta name="twitter:image" content="{og_image}">
+    <meta name="twitter:site" content="@VigoCreativeAI">
+    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="../../favicon-180.png">
+    <script>
+      try {{
+        document.documentElement.dataset.theme = localStorage.getItem("cookbook-theme") || "dark";
+      }} catch {{
+        document.documentElement.dataset.theme = "dark";
+      }}
+    </script>
+    <link rel="stylesheet" href="../../style-page.css?v=3">
+    <script type="application/ld+json">
+{ld_text}
+    </script>
+  </head>
+  <body>
+    <main class="sp-shell">
+      <nav class="sp-crumbs" aria-label="Breadcrumb">
+        <a href="../../">AI Visual Prompt Cookbook</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{esc(key)}</span>
+      </nav>
+
+      <header class="sp-hero">
+        <p class="sp-eyebrow">{len(members)} styles · copy-paste style.json</p>
+        <h1>{esc(hub['h1'])}</h1>
+        <p class="sp-lede">{esc(hub['intro'])}</p>
+        <div class="sp-actions">
+          <a class="sp-button primary" href="../../">Browse all {len(styles)} styles</a>
+          <a class="sp-button" href="{REPO_URL}" title="Star the repo to get new style drops">★ Star on GitHub</a>
+        </div>
+      </header>
+
+      <section class="sp-related">
+        <h2>{esc(key)} styles</h2>
+        <div class="related-grid hub-grid">
+{cards}
+        </div>
+      </section>
+
+      <section class="sp-faq">
+        <h2>FAQ</h2>
+{faq_html}
+      </section>
+
+      <section class="sp-hub-links">
+        <h2>More collections</h2>
+        <p>{others_cat}</p>
+        <p>{others_tag}</p>
+      </section>
+
+      <footer class="sp-footer">
+        Curated by <a href="{AUTHOR_URL}">{AUTHOR} (@VigoCreativeAI)</a> ·
+        <a href="{REPO_URL}">AI Visual Prompt Cookbook on GitHub</a>
+      </footer>
+    </main>
+    {ANALYTICS}
+  </body>
+</html>
+"""
+
+
+def hub_list(styles: list[dict[str, Any]]) -> list[tuple[str, str, dict[str, Any]]]:
+    """(kind, key, hub) for every hub that has at least one style."""
+    out = []
+    for kind, group in (("category", HUBS["categories"]), ("tag", HUBS["tags"])):
+        for key, hub in group.items():
+            if hub_members(styles, kind, key):
+                out.append((kind, key, hub))
+    return out
+
+
+def write_hub_pages(site_dir: Path, styles: list[dict[str, Any]]) -> None:
+    for kind in ("category", "tag"):
+        kind_dir = site_dir / kind
+        if kind_dir.exists():
+            shutil.rmtree(kind_dir)
+    for kind, key, hub in hub_list(styles):
+        out = site_dir / kind / hub["slug"] / "index.html"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(hub_page(kind, key, hub, styles), encoding="utf-8")
+
+
 def write_style_pages(site_dir: Path, styles: list[dict[str, Any]]) -> None:
     pages_dir = site_dir / "styles"
     pages_dir.mkdir(exist_ok=True)
@@ -286,7 +519,8 @@ def write_style_pages(site_dir: Path, styles: list[dict[str, Any]]) -> None:
 
 
 def write_sitemap(root: Path, styles: list[dict[str, Any]]) -> None:
-    urls = [f"{BASE_URL}/site/"] + [page_url(s["slug"]) for s in styles]
+    hubs = [f"{BASE_URL}/site/{kind}/{hub['slug']}/" for kind, _, hub in hub_list(styles)]
+    urls = [f"{BASE_URL}/site/"] + hubs + [page_url(s["slug"]) for s in styles]
     body = "\n".join(f"  <url><loc>{esc(u)}</loc></url>" for u in urls)
     (root / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -314,7 +548,12 @@ def write_llms_txt(root: Path, styles: list[dict[str, Any]], categories: list[st
         f"- [Online gallery]({BASE_URL}/site/): searchable previews of every style",
         f"- [Catalog]({REPO_URL}/blob/main/docs/CATALOG.md): full list with categories",
         "",
+        "## Collections",
+        "",
     ]
+    for kind, key, hub in hub_list(styles):
+        lines.append(f"- [{hub['h1']}]({BASE_URL}/site/{kind}/{hub['slug']}/): {key}")
+    lines.append("")
     for category in categories:
         lines += [f"## {category}", ""]
         for s in styles:
@@ -346,6 +585,10 @@ def inject_index(index_html: Path, styles: list[dict[str, Any]], categories: lis
           </ul>
         </div>"""
         )
+    hub_links = " ".join(
+        f'<a href="{kind}/{esc(hub["slug"])}/">{esc(key)}</a>' for kind, key, hub in hub_list(styles)
+    )
+    groups.insert(0, f'        <p class="index-hubs">Collections: {hub_links}</p>')
     block = f"{INDEX_START}\n" + "\n".join(groups) + f"\n        {INDEX_END}"
     pattern = re.escape(INDEX_START) + r".*?" + re.escape(INDEX_END)
     index_html.write_text(re.sub(pattern, lambda _: block, text, flags=re.DOTALL), encoding="utf-8")
@@ -353,6 +596,7 @@ def inject_index(index_html: Path, styles: list[dict[str, Any]], categories: lis
 
 def build_all(root: Path, site_dir: Path, styles: list[dict[str, Any]], categories: list[str]) -> None:
     write_style_pages(site_dir, styles)
+    write_hub_pages(site_dir, styles)
     write_sitemap(root, styles)
     write_llms_txt(root, styles, categories)
     inject_index(site_dir / "index.html", styles, categories)

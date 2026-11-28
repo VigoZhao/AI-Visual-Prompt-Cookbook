@@ -354,3 +354,81 @@ h2 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* SEO additions: H1 search-phrase subtitle, tag links, hub pages. */
+.sp-h1-sub {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.42em;
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: capitalize;
+}
+
+.sp-eyebrow a {
+  color: inherit;
+}
+
+.sp-tags {
+  margin-top: 16px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.sp-tags a,
+.sp-hub-links a {
+  display: inline-block;
+  margin: 0 6px 6px 0;
+  padding: 2px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.sp-tags a:hover,
+.sp-hub-links a:hover {
+  border-color: var(--accent);
+}
+
+.hub-grid {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+}
+
+.related-card small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+.sp-faq {
+  margin-top: 48px;
+  max-width: 760px;
+}
+
+.sp-faq details {
+  border-top: 1px solid var(--line);
+  padding: 14px 0;
+}
+
+.sp-faq summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sp-faq details p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.sp-hub-links {
+  margin-top: 40px;
+}
+
+@media (max-width: 760px) {
+  .hub-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

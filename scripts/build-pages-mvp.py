@@ -22,6 +22,8 @@ SAMPLES_DIR = ROOT / "assets" / "samples"
 
 SWITCHABLE_ASPECT_RATIOS = ("16:9", "9:16", "4:5", "5:4")
 RATIO_RE = re.compile(r"\b(\d+:\d+)\b")
+# Whole word plus common endings, so "print" matches "printed" but "tea" does not match "teaser".
+TAG_SUFFIX = r"(?:s|es|ed|ing|able|ables|e)?\b"
 VARIANT_RE = re.compile(r"^(?P<base>.+)-(?:set|part)-\d+$")
 
 GALLERY_CATEGORIES = (
@@ -92,7 +94,7 @@ def tags_for(slug: str, name: str, summary: str) -> list[str]:
     return [
         label
         for label, terms in QUICK_TAGS
-        if any(re.search(r"\b" + re.escape(term), haystack) for term in terms)
+        if any(re.search(r"\b" + re.escape(term) + TAG_SUFFIX, haystack) for term in terms)
     ]
 
 

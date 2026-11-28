@@ -14,6 +14,28 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 - [Online gallery](https://prompts.vigocreativeai.com/site/): searchable previews of every style
 - [Catalog](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/docs/CATALOG.md): full list with categories
 
+## Collections
+
+- [Typography poster prompts](https://prompts.vigocreativeai.com/site/category/type-posters/): Type Posters
+- [Editorial and minimal poster prompts](https://prompts.vigocreativeai.com/site/category/editorial-minimal/): Editorial + Minimal
+- [Product ad and campaign prompts](https://prompts.vigocreativeai.com/site/category/product-campaign/): Product + Campaign
+- [Zine and collage prompts](https://prompts.vigocreativeai.com/site/category/zine-collage/): Zine + Collage
+- [Photo and doodle prompts](https://prompts.vigocreativeai.com/site/category/photo-doodle/): Photo + Doodle
+- [Travel and city prompts](https://prompts.vigocreativeai.com/site/category/travel-city/): Travel + City
+- [Halftone and print-texture prompts](https://prompts.vigocreativeai.com/site/tag/halftone-print/): Halftone & Print
+- [Hand-drawn and doodle prompts](https://prompts.vigocreativeai.com/site/tag/hand-drawn/): Hand-drawn
+- [Manga, anime and comic prompts](https://prompts.vigocreativeai.com/site/tag/manga-comic/): Manga & Comic
+- [Portrait prompts](https://prompts.vigocreativeai.com/site/tag/portrait/): Portrait
+- [Neon and acid-colour prompts](https://prompts.vigocreativeai.com/site/tag/neon/): Neon
+- [Sports poster prompts](https://prompts.vigocreativeai.com/site/tag/sport/): Sport
+- [Monochrome and duotone prompts](https://prompts.vigocreativeai.com/site/tag/monochrome/): Monochrome
+- [Product prompts](https://prompts.vigocreativeai.com/site/tag/product/): Product
+- [Retro and vintage prompts](https://prompts.vigocreativeai.com/site/tag/retro/): Retro
+- [Food and drink prompts](https://prompts.vigocreativeai.com/site/tag/food/): Food
+- [Mascot and character prompts](https://prompts.vigocreativeai.com/site/tag/mascot/): Mascot
+- [Fashion and streetwear prompts](https://prompts.vigocreativeai.com/site/tag/fashion/): Fashion
+- [3D render prompts](https://prompts.vigocreativeai.com/site/tag/3d/): 3D
+
 ## Photo + Doodle
 
 - [Sky Blue Lucky Tag Doodle Poster Style](https://prompts.vigocreativeai.com/site/styles/sky-blue-lucky-tag-doodle-poster-style/): Sky-blue doodle posters with chunky white type, a hanging lucky-tag plaque, thick black outlines, and one big playful mascot. Raw JSON: https://prompts.vigocreativeai.com/styles/sky-blue-lucky-tag-doodle-poster-style/style.json
