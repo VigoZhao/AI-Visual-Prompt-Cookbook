@@ -293,6 +293,8 @@ h2 {
 .related-card img {
   display: block;
   width: 100%;
+  /* height: auto so the width/height attributes don't pin a fixed pixel height */
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   border: 1px solid var(--line);
@@ -393,7 +395,11 @@ h2 {
 }
 
 .hub-grid {
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+}
+
+.hub-grid .related-card img {
+  aspect-ratio: 9 / 16;
 }
 
 .related-card small {

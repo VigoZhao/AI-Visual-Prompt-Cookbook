@@ -28,6 +28,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STYLES_DIR = ROOT / "styles"
 THUMBS_DIR = ROOT / "assets" / "thumbs"
+CARDS_DIR = ROOT / "assets" / "cards"
 SAMPLES_DIR = ROOT / "assets" / "samples"
 
 PREVIEWS = ("preview-16x9.jpg", "preview-9x16.jpg")
@@ -39,6 +40,8 @@ START_QUALITY = 85
 MIN_QUALITY = 70
 THUMB_MAX_KB = 200
 THUMB_MAX_WIDTH = 640
+CARD_MAX_KB = 150
+CARD_MAX_WIDTH = 360
 SAMPLE_MAX_KB = 200
 
 # Previews that were already over PREVIEW_MAX_KB when the check was added
@@ -125,6 +128,11 @@ def check() -> int:
             errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {THUMB_MAX_KB} KB)")
         if jpeg_size(path)[0] > THUMB_MAX_WIDTH:
             errors.append(f"{path.relative_to(ROOT)} is wider than {THUMB_MAX_WIDTH}px")
+    for path in sorted(CARDS_DIR.glob("*.jpg")):
+        if kb(path) > CARD_MAX_KB:
+            errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {CARD_MAX_KB} KB)")
+        if jpeg_size(path)[0] > CARD_MAX_WIDTH:
+            errors.append(f"{path.relative_to(ROOT)} is wider than {CARD_MAX_WIDTH}px")
     for path in sorted(SAMPLES_DIR.glob("*/*.webp")):
         if kb(path) > SAMPLE_MAX_KB:
             errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {SAMPLE_MAX_KB} KB)")

@@ -221,7 +221,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=3">
+    <link rel="stylesheet" href="../../style-page.css?v=4">
     <script type="application/ld+json">
 {json_ld(style)}
     </script>
@@ -348,7 +348,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
     faqs = hub["faqs"] + [HUBS["shared_faq"]]
     cards = "\n".join(
         f"""        <a class="related-card" href="../../styles/{esc(s['slug'])}/">
-          <img src="../../../assets/thumbs/{esc(s['slug'])}-16x9.jpg" alt="{esc(title_case(phrase_for(s)))} — {esc(s['name'])}" loading="lazy" width="640" height="360">
+          <img src="../../../assets/cards/{esc(s['slug'])}.jpg" alt="{esc(title_case(phrase_for(s)))} — {esc(s['name'])}" loading="lazy" width="360" height="640">
           <span>{esc(s['name'])}<small>{esc(phrase_for(s))}</small></span>
         </a>"""
         for s in members
@@ -432,7 +432,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=3">
+    <link rel="stylesheet" href="../../style-page.css?v=4">
     <script type="application/ld+json">
 {ld_text}
     </script>

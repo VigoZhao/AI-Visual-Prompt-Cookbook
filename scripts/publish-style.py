@@ -69,6 +69,8 @@ def check_style_folder(slug: str) -> None:
         fail(f"styles/{slug}/ must contain exactly {STYLE_FILES}, found {files}")
     if not (THUMBS_DIR / f"{slug}-16x9.jpg").exists():
         fail(f"missing assets/thumbs/{slug}-16x9.jpg (run scripts/generate-thumbnails.py)")
+    if not (ROOT / "assets" / "cards" / f"{slug}.jpg").exists():
+        fail(f"missing assets/cards/{slug}.jpg (run scripts/generate-thumbnails.py)")
 
 
 def update_catalog(data: dict, additions: list[tuple[str, str]], featured: list[str]) -> list[str]:

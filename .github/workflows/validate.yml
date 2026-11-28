@@ -37,6 +37,10 @@ jobs:
               echo "::error::missing assets/thumbs/$slug-16x9.jpg (run scripts/generate-thumbnails.py)"
               fail=1
             fi
+            if [ ! -f "assets/cards/$slug.jpg" ]; then
+              echo "::error::missing assets/cards/$slug.jpg (run scripts/generate-thumbnails.py)"
+              fail=1
+            fi
           done
           exit $fail
 
