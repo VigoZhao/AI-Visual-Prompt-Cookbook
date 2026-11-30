@@ -89,11 +89,13 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Lime Loop Megatype Action Poster | [Copy Prompt](lime-loop-megatype-action-poster-style.md) | [style.json](../../styles/lime-loop-megatype-action-poster-style/style.json) |
 | Liquid Chrome Clearance Poster Style | [Copy Prompt](liquid-chrome-clearance-poster-style.md) | [style.json](../../styles/liquid-chrome-clearance-poster-style/style.json) |
 | Loose Scribble Riso Print Style | [Copy Prompt](loose-scribble-riso-print-style.md) | [style.json](../../styles/loose-scribble-riso-print-style/style.json) |
+| Loudmouth Gig Ink H3 | [Copy Prompt](loudmouth-gig-ink-h3.md) | [style.json](../../styles/loudmouth-gig-ink-h3/style.json) |
 | Luxury Perspective Checkerboard Editorial | [Copy Prompt](luxury-perspective-checkerboard-editorial.md) | [style.json](../../styles/luxury-perspective-checkerboard-editorial/style.json) |
 | Manga Dossier Blueprint Poster | [Copy Prompt](manga-dossier-blueprint-poster.md) | [style.json](../../styles/manga-dossier-blueprint-poster/style.json) |
 | Market Brush Produce Poster Style | [Copy Prompt](market-brush-produce-poster-style.md) | [style.json](../../styles/market-brush-produce-poster-style/style.json) |
 | Memory Fragment Portrait | [Copy Prompt](memory-fragment-portrait.md) | [style.json](../../styles/memory-fragment-portrait/style.json) |
 | Metro Doodle Snapshot Diary | [Copy Prompt](metro-doodle-snapshot-diary-style.md) | [style.json](../../styles/metro-doodle-snapshot-diary-style/style.json) |
+| Modular Current Print | [Copy Prompt](modular-current-print.md) | [style.json](../../styles/modular-current-print/style.json) |
 | Mono Noir Type Portrait Poster Style | [Copy Prompt](mono-noir-type-portrait-poster-style.md) | [style.json](../../styles/mono-noir-type-portrait-poster-style/style.json) |
 | Monochrome Grid Sneaker Tech Spec | [Copy Prompt](monochrome-grid-sneaker-tech-spec.md) | [style.json](../../styles/monochrome-grid-sneaker-tech-spec/style.json) |
 | Monochrome Tech-Grid Editorial | [Copy Prompt](monochrome-tech-grid-editorial.md) | [style.json](../../styles/monochrome-tech-grid-editorial/style.json) |
@@ -143,9 +145,11 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Rough Animation Pet Sketch Storyboard Style | [Copy Prompt](rough-animation-pet-sketch-storyboard-style.md) | [style.json](../../styles/rough-animation-pet-sketch-storyboard-style/style.json) |
 | Rough Ink Music Doodle Poster Style | [Copy Prompt](rough-ink-music-doodle-poster-style.md) | [style.json](../../styles/rough-ink-music-doodle-poster-style/style.json) |
 | Rough Marker Monster Poster Style | [Copy Prompt](rough-marker-monster-poster-style.md) | [style.json](../../styles/rough-marker-monster-poster-style/style.json) |
+| Roughhouse Pop H3 | [Copy Prompt](roughhouse-pop-h3.md) | [style.json](../../styles/roughhouse-pop-h3/style.json) |
 | Salvage Body Editorial | [Copy Prompt](salvage-body-editorial.md) | [style.json](../../styles/salvage-body-editorial/style.json) |
 | Scarlet Block Cutout Doodle Book Cover Style | [Copy Prompt](scarlet-block-cutout-doodle-book-cover-style.md) | [style.json](../../styles/scarlet-block-cutout-doodle-book-cover-style/style.json) |
 | Scarlet Court Photo Type Poster | [Copy Prompt](scarlet-court-photo-type-poster-style.md) | [style.json](../../styles/scarlet-court-photo-type-poster-style/style.json) |
+| Scarlet Ink Operative Dossiers | [Copy Prompt](scarlet-ink-operative-dossiers.md) | [style.json](../../styles/scarlet-ink-operative-dossiers/style.json) |
 | Scarlet Megatype Action Collage Style | [Copy Prompt](scarlet-megatype-action-collage-style.md) | [style.json](../../styles/scarlet-megatype-action-collage-style/style.json) |
 | Scarlet Outline Monument | [Copy Prompt](scarlet-outline-monument.md) | [style.json](../../styles/scarlet-outline-monument/style.json) |
 | School Grid Paper Cutout Poster | [Copy Prompt](school-grid-paper-cutout-poster.md) | [style.json](../../styles/school-grid-paper-cutout-poster/style.json) |
@@ -173,8 +177,10 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Surreal Megatype Dossier Collage | [Copy Prompt](surreal-megatype-dossier-collage.md) | [style.json](../../styles/surreal-megatype-dossier-collage/style.json) |
 | Sculptural Type Helix — Refined | [Copy Prompt](tangerine-type-helix-fisheye.md) | [style.json](../../styles/tangerine-type-helix-fisheye/style.json) |
 | Teenage Skate Scribble Screenprint Poster Style | [Copy Prompt](teenage-skate-scribble-screenprint-poster-style.md) | [style.json](../../styles/teenage-skate-scribble-screenprint-poster-style/style.json) |
+| Thread Bloom | [Copy Prompt](thread-bloom.md) | [style.json](../../styles/thread-bloom/style.json) |
 | Tokyo Kawaii Travel Collage Poster | [Copy Prompt](tokyo-kawaii-travel-collage-poster-style.md) | [style.json](../../styles/tokyo-kawaii-travel-collage-poster-style/style.json) |
 | Toner Riot | [Copy Prompt](toner-riot.md) | [style.json](../../styles/toner-riot/style.json) |
+| Tourney Cover | [Copy Prompt](tourney-cover.md) | [style.json](../../styles/tourney-cover/style.json) |
 | Tri Color Hardcut Portrait Poster Style | [Copy Prompt](tri-color-hardcut-portrait-poster-style.md) | [style.json](../../styles/tri-color-hardcut-portrait-poster-style/style.json) |
 | Turquoise Red Techno Manga Poster Style | [Copy Prompt](turquoise-red-techno-manga-poster-style.md) | [style.json](../../styles/turquoise-red-techno-manga-poster-style/style.json) |
 | Urban Photo Ink Beast Collage Style | [Copy Prompt](urban-photo-ink-beast-collage-style.md) | [style.json](../../styles/urban-photo-ink-beast-collage-style/style.json) |

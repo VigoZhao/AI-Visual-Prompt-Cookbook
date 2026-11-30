@@ -1,25 +1,49 @@
 {
   "featured": [
     {
-      "slug": "cover-unit"
+      "slug": "tourney-cover"
     },
     {
-      "slug": "paper-premiere"
+      "slug": "thread-bloom"
     },
     {
-      "slug": "cobalt-pals"
+      "slug": "loudmouth-gig-ink-h3"
     },
     {
-      "slug": "paddock-pop"
+      "slug": "roughhouse-pop-h3"
     },
     {
-      "slug": "soft-giants"
+      "slug": "modular-current-print"
     },
     {
-      "slug": "acid-parallax"
+      "slug": "scarlet-ink-operative-dossiers"
     }
   ],
   "styles": [
+    {
+      "slug": "tourney-cover",
+      "summary": "Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines."
+    },
+    {
+      "slug": "thread-bloom",
+      "summary": "Arthouse film key art: black-and-white portrait photos hand-embroidered with scribbly multicolour thread flowers on a flat cobalt field with a vermilion condensed-serif title."
+    },
+    {
+      "slug": "loudmouth-gig-ink-h3",
+      "summary": "Hand-drawn underground gig posters: one giant shouting ink cartoon hero in hot pink, lemon and cyan spot colours, with wobbly marker lettering drawn into the picture."
+    },
+    {
+      "slug": "roughhouse-pop-h3",
+      "summary": "Loud adult movement campaign mixing colour-band type, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles."
+    },
+    {
+      "slug": "modular-current-print",
+      "summary": "Bold two- or three-ink geometric exhibition posters: a dense, flowing modular motif zone fills half the sheet while open ivory paper supplies the silence."
+    },
+    {
+      "slug": "scarlet-ink-operative-dossiers",
+      "summary": "Segmented scarlet character dossiers: graphite 3D operatives with cream-on-black archive tabs, Swiss rails and local acid-yellow ink evidence marks."
+    },
     {
       "slug": "cover-unit",
       "summary": "Fictional mecha anime film key art laid out like an animation monthly cover: ink-line cel-shaded work-frame robots on white paper, violet brush swashes, vermilion and amber blocks, masthead titles and a full cover info layer."

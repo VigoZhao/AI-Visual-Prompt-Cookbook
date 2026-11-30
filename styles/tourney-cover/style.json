@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Tourney Cover",
+  "style_slug": "tourney-cover",
+  "style_summary": "Fake vintage sports-magazine covers for invented medieval extreme sports: a painterly-realistic adult athlete in polished plate armour painted with heraldic enamel racing livery, overlapping a huge navy blackletter masthead on off-white paper, with crimson blackletter cover lines, a 1500s issue date and a barcode block.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "4:5 or 5:4",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Source exclusions",
+    "MAIN_TEXT": "Exact masthead, issue line and one cover line",
+    "SUBJECT": "Original adult athlete, the invented armoured sport, pose and livery details",
+    "DESIGN_DIRECTION": "Masthead placement, cover-line placement and the 5:4 adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Genre: the front cover of a fictional sports magazine from an alternate 1500s where extreme sports are played in full plate armour; every case is a different invented armoured sport and the masthead is that sport's name.",
+    "[CORE] Hero: one original adult athlete rendered as a hyper-detailed painterly-realistic digital illustration (concept-art realism, real face, real skin), cut out against the paper with no scenery except a little sport-specific spray, dust or track under them.",
+    "[CORE] Armour: polished, slightly worn steel plate with leather straps, buckles and rivets, mixed with modern sports gear for that sport (skis, a bicycle, a skateboard, an oar).",
+    "[CORE] Signature (transformed from the real-brand sponsor decals in all four references): the armour is painted like a racing livery, but with heraldry instead of brands: enamel quartered fields, chevrons, chequers and stripes in navy, crimson and white, invented heraldic beasts in small shields, a big white team-number roundel, and tiny unreadable guild marks. No real logos and no readable sponsor words anywhere.",
+    "[CORE] Masthead: the sport's name in a huge heavy navy (#1F2A6B) blackletter Fraktur with sharp swashes, taking about a quarter of the cover; the hero overlaps part of it, but every letter stays readable.",
+    "[CORE] Paper: warm off-white (#EFEBE1) with a very faint pale beige heraldic crest watermark behind the hero; thin navy hairline rules.",
+    "[CORE] Cover furniture: a small issue line in a serif (issue number plus a date in the 1500s), one cover line with a crimson (#B3202A) blackletter headline and a tiny serif standfirst, and a small barcode block with ISSN in a white box near a bottom corner.",
+    "[FLEX] Move the masthead between cases: top behind the head, bottom band, across the middle behind the body, vertical along an edge.",
+    "[FLEX] Change the crop and camera: full figure in action, three-quarter rear, inverted mid-air, tight helmet profile."
+  ],
+  "source_content_to_avoid": [
+    "Any words from the references: Roller Jousting, Merry Christmas, TIME, CHAMPION OF THE YEAR, Trial of the Bears, Bear Down, Bear Down Studios, Championships, Times Exclusive News, KI Exclusive News, Health Report, Bubonic Plague, Free sample inside, Eastern Ammunition Company, Chateau de Saint Germain, the names Irena Wojtek, Guinevere Beaumont, Eleanor Hawthorne, Freya Schmitt, Johnson Ting, instagram handles.",
+    "Every real brand: adidas, BMW, Ferrari, Porsche, Li-Ning, Ford, VISA, PayPal, Allianz, SIG Sauer, Qatar, General Dynamics, MAC, lululemon, Brooks, Smith, any three-stripe or trefoil mark.",
+    "A woman with mechanical robot arms holding a shield, a long red sash and a skull-shaped robot head at her feet.",
+    "A blonde braided woman on inline roller skates with a rifle on her shoulder and a helmet under her arm.",
+    "A side-profile helmet with a brown leather nose strap and a red TIME border.",
+    "A seated woman with glasses and a rifle while pit crew in number 9 helmets weld her armour; rifles and firearms of any kind."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "R1": "Crimson blackletter cover-line headlines, warm cream paper, small crest-badge block, a sport accessory held across the body (about 20 percent)",
+      "R2": "Full-figure painterly-realistic armoured athlete standing over a navy blackletter masthead, faint heraldic crest watermark, issue line top right, navy hairline rules (about 30 percent)",
+      "R3": "Tight bust crop of a helmeted profile, livery stripes running over curved armour (about 20 percent)",
+      "R4": "Dynamic action pose, white team-number roundel on the pauldron, barcode block bottom left, navy and crimson cover-line hierarchy (about 30 percent)"
+    },
+    "energy": {
+      "density": "About 55 percent hero, 25 percent masthead, 20 percent calm paper with small cover lines",
+      "layering": "Watermark behind, masthead in the middle, hero in front overlapping the masthead, cover lines and barcode on top",
+      "disorder": "Only in the armour wear, the livery and a little sport spray; the paper and type stay clean",
+      "tension": "Medieval steel against modern sport speed; huge gothic masthead against tiny serif cover lines"
+    },
+    "signature": {
+      "all": "Real-brand sponsor decals on armour become an invented heraldic enamel livery: quartered fields, chevrons, chequers, beasts in shields, team numbers, no words",
+      "R2_R4": "Roller jousting with skates and rifles becomes a different invented armoured sport in every case: downhill skiing, track cycling, halfpipe skateboarding, rowing",
+      "R3": "A real-magazine red border and masthead becomes an invented blackletter sport masthead on bare paper"
+    },
+    "series_constants": "Off-white paper, faint crest watermark, navy blackletter sport masthead overlapped by the hero, polished plate armour with heraldic enamel livery and team-number roundel, crimson blackletter cover line, 1500s issue date, barcode block."
+  },
+  "composition": {
+    "ratios": "Native 4:5 first, then native 5:4; recompose, never crop. 4:5 because a magazine cover is near-square portrait and the hero is a centred mass.",
+    "structure": "Hero is the centred mass and overlaps the masthead; cover lines sit in the paper left over on the sides; barcode in a bottom corner."
+  },
+  "typography": {
+    "families": "Heavy navy blackletter Fraktur masthead; crimson blackletter cover-line headline; small classic serif for issue line and standfirst",
+    "rules": "Masthead, issue line and cover line spelled exactly and once each; standfirst is one short line; no other readable words."
+  },
+  "color_palette": {
+    "paper": "#EFEBE1",
+    "navy": "#1F2A6B",
+    "crimson": "#B3202A",
+    "steel": "#9EA4AB",
+    "leather": "#6B4A2E",
+    "white_enamel": "#F7F6F2"
+  },
+  "image_treatment": "Clean high-end digital painting with photoreal skin and metal reflections; soft studio light; slight paper grain on the cover; no grunge.",
+  "design_rules": [
+    "Every case has the paper, the watermark, the navy blackletter masthead overlapped by the hero, livery armour, a crimson cover line, the issue line and a barcode.",
+    "The masthead position changes between cases.",
+    "Adults only, original faces, no celebrities, no firearms.",
+    "Livery uses heraldry only, never brand logos or readable sponsor words."
+  ],
+  "do": [
+    "Let the hero overlap the masthead but keep it readable.",
+    "Give each sport its own real modern equipment.",
+    "Check masthead and cover-line spelling letter by letter at full resolution."
+  ],
+  "avoid": [
+    "Brand logos, three stripes, trefoils.",
+    "Rifles, guns, roller skates.",
+    "Scenery backgrounds."
+  ],
+  "prompt_template": "Finished {ASPECT_RATIO} front cover of a fictional sports magazine from an alternate 1500s where extreme sports are played in full plate armour, original design. Hero: {SUBJECT} The athlete is a hyper-detailed painterly-realistic digital illustration with a real adult face and skin, cut out on warm off-white paper (#EFEBE1) with no scenery, only a little sport spray under them. The armour is polished, slightly worn steel plate with leather straps and rivets, painted like a racing livery with heraldry instead of brands: enamel quartered fields, chevrons, chequers and stripes in navy, crimson and white, small invented heraldic beasts in shields, a big white team-number roundel, tiny unreadable guild marks; no real logos and no readable sponsor words. A very faint pale beige heraldic crest watermark sits behind the hero; thin navy hairline rules. Layout: {DESIGN_DIRECTION} Text, spelled exactly, each appearing once: {MAIN_TEXT} The masthead is a huge heavy navy (#1F2A6B) blackletter Fraktur with sharp swashes, overlapped by the hero but every letter readable; the cover-line headline is crimson (#B3202A) blackletter with a one-line small serif standfirst under it; the issue line is a small serif; a small barcode block with ISSN in a white box near a bottom corner. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID} Adults only. No guns. No other readable words, no logos, no signature, no watermark text.",
+  "negative_prompt": "brand logos, adidas stripes, trefoil, BMW roundel, readable sponsor words, rifle, gun, roller skates, robot arms, skull, TIME masthead, red border, source names, scenery background, anime, cartoon, child, misspelled masthead, duplicated masthead",
+  "examples": [
+    {
+      "case_name": "downhill",
+      "values": {
+        "MAIN_TEXT": "masthead Downhill; issue line Issue No.172  9th February 1528; cover-line headline Fastest Steel in Europe; standfirst Inside the winter of the iron skiers",
+        "SUBJECT": "An original woman in her late twenties, a downhill ski racer in full plate armour, crouched low in an aggressive ski tuck racing straight toward the camera, poles tucked under her arms, a sallet helmet with the visor raised showing focused eyes, long modern racing skis pointing at the viewer, a burst of powder snow spraying behind and around her boots. Livery: navy and white chequered pauldrons, crimson chevrons on the breastplate, team number 4 in a white roundel on the left pauldron.",
+        "DESIGN_DIRECTION": "In 4:5: the masthead Downhill spans the full width at the top, her helmet overlaps the middle letters; issue line small at the top right above the masthead; cover line on the right side at mid height; barcode block at the bottom left. In 5:4: the masthead spans the top, she is centred, the cover line in the left paper margin, barcode bottom right."
+      }
+    },
+    {
+      "case_name": "velodrome",
+      "values": {
+        "MAIN_TEXT": "masthead Velodrome; issue line Issue No.88  3rd June 1531; cover-line headline Forty Laps in Full Plate; standfirst The night sprint that broke three wheels",
+        "SUBJECT": "An original man in his thirties, a track cyclist in full plate armour on a modern carbon fixed-gear track bicycle, seen from a three-quarter rear view leaning hard into a banked curve, his helmeted head turned back over his shoulder toward the viewer, a strip of pale wooden track boards under the wheels with a navy line painted on them. Livery: crimson and white vertical stripes down the backplate, a navy quartered field with a small gold stag in a shield, team number 11 in a white roundel on the right pauldron.",
+        "DESIGN_DIRECTION": "In 4:5: the masthead Velodrome sits in a band across the bottom of the cover, the front wheel overlaps its first letters; issue line small at the top left; cover line at the top right; barcode block in the bottom right corner below the masthead band. In 5:4: the rider crosses from left to right, masthead along the bottom, cover line at the top left."
+      }
+    },
+    {
+      "case_name": "halfpipe",
+      "values": {
+        "MAIN_TEXT": "masthead Halfpipe; issue line Issue No.205  21st August 1533; cover-line headline Gravity Is a Rumour; standfirst Twelve feet of air in sixty pounds of steel",
+        "SUBJECT": "An original woman in her early thirties, a skateboarder in full plate armour, caught completely upside down at the top of a handplant, one gauntlet planted on the top edge of the masthead as if it were the halfpipe coping, her body and legs straight up in the air, the skateboard gripped to her feet, her face visible upside down under an open-face helmet, a braid hanging down. Livery: navy and crimson quartered breastplate, white chequers on the cuisses, a small crimson boar in a shield, team number 7 in a white roundel on the left pauldron.",
+        "DESIGN_DIRECTION": "In 4:5: the masthead Halfpipe runs across the middle of the cover, her planted hand presses on top of its letters and her inverted body rises above it into the upper half; issue line small at the top right; cover line in the lower left below the masthead; barcode block bottom right. In 5:4: the masthead across the lower middle, she is inverted above it, the cover line in the right margin."
+      }
+    },
+    {
+      "case_name": "rowing",
+      "values": {
+        "MAIN_TEXT": "masthead Rowing (six letters R-o-w-i-n-g); issue line Issue No.61  12th May 1529; cover-line headline Row Like the Tide Owes You; standfirst The armoured eights are back on the river",
+        "SUBJECT": "An original man in his forties, a rower in plate armour, a tight bust crop in strict side profile facing right, a closed armet helmet with a narrow eye slit, his gauntlet holding a long modern rowing oar diagonally across the frame with a navy and white striped blade, a few water droplets in the air. Livery: crimson and white diagonal stripes running over the helmet and gorget, a navy chequered collar, a small white swan in a shield, team number 2 in a white roundel on the pauldron.",
+        "DESIGN_DIRECTION": "In 4:5: the masthead Rowing runs vertically up the left edge, rotated 90 degrees, the helmet's crest overlaps it; issue line small at the top right; cover line on the lower right; barcode block at the bottom right corner. In 5:4: the masthead runs vertically up the left edge, the profile fills the centre, the oar crosses to the right, the cover line on the right."
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Roughhouse Pop H3",
+  "style_slug": "roughhouse-pop-h3",
+  "style_summary": "A loud adult movement campaign fusing colour-band typography, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles.",
+  "category": "Photo + Doodle",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Source exclusions",
+    "MAIN_TEXT": "Exact English campaign title",
+    "SUBJECT": "Original adult and action",
+    "DESIGN_DIRECTION": "Composition and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Original adult movement photography is invaded by structural oversized lettering and dense interacting doodles, never a photo with a caption.",
+    "[CORE] Every image visibly uses pale blue #B7E6F5, off-white #F4F0E8, acid green #73FF00, bubblegum pink #FF97DA and black #080808; white highlights and natural skin are allowed.",
+    "[CORE] R1 contributes stacked flat colour bands with cropped repeated black condensed type and a flat rounded bubble-letter substitution outlined in black.",
+    "[CORE] R2 contributes hue-matched clothing and studio ground plus dense flat cartoon creatures, blobs, a single 2 and sparks outlined heavily in black, clustered asymmetrically along the action.",
+    "[CORE] R3 contributes white sticker-edge photographic cutouts, torn printed paper, body-attached doodles and a glossy inflated lettering moment with white highlights overlapped by the person.",
+    "[CORE] R4 contributes grainy low-angle wide-lens photography, large high-contrast white serif letters with an acid-green hand-scribbled replacement letter and one clay-like sculpted object.",
+    "[CORE] Neutral hard flash, photographic grain local to photo and paper, clean flat doodle fills, no gradients in drawn creatures, maintain severe overlap and aggressive edge crop.",
+    "[FLEX] Vary dominant ground colour, headline hierarchy among condensed/bubble/serif, hero scale and camera while all components remain visible.",
+    "[FLEX] Move title and doodle clusters with the case action; leave about 15 percent breathing space without weakening the structural design."
+  ],
+  "source_content_to_avoid": [
+    "All real brand names, logos, swooshes and swoosh-like ticks; all clothing and footwear unbranded.",
+    "Reference people or any real person likeness; existing fictional characters; children.",
+    "PLAYLIST, NONONO, NO, NEVER DONE PLAYING, OH, 99, 5; no signature tags.",
+    "Twin-tail hair plus orange zip jacket plus U-shaped doodle necklace.",
+    "Sunglasses plus velvet jumpsuit plus band-aid cross plus red inflated title.",
+    "Jumping child in printed leggings plus green clay swoosh plus three-line reference serif lockup."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "R1": "Stacked bands and repeated cropped condensed/bubble hybrid, 25 percent",
+      "R2": "Monochrome studio with asymmetric body-bound flat doodle cluster, 25 percent",
+      "R3": "Sticker cutouts, torn printed paper, inflated letter occlusion, 25 percent",
+      "R4": "Ground-level perspective, serif/scribble substitutions, clay prop, 25 percent"
+    },
+    "energy": {
+      "density": "85 percent active; about 15 percent breathing space",
+      "layering": "At least four interlocking planes: paper, type, photograph, doodles; photo both covers and is covered",
+      "disorder": "Paper tear and photo grain local, irregular cluster rhythm, flat graphics crisp",
+      "tension": "Essential: oversized foreshortening, cropped type and dense asymmetric clusters"
+    },
+    "signature": {
+      "R1": "Wordmark-only striped wall becomes photo-interrupted ramps; new letters and no emblem",
+      "R2": "Orange twin-tail portrait necklace becomes blue/pink/green/off-white athletic actions with linear or radial clusters",
+      "R3": "Static fashion pose and red title become active sports cutouts with pink or blue letter objects; no bandage/sunglasses",
+      "R4": "Outdoor child jump and clay logo become adult studio floor actions and geometric clay toys; type layouts changed"
+    },
+    "series_constants": "Five-colour palette, neutral hard flash, original adult photo hero, band/paper ground, flat black-outlined doodles, bubble and scribble lettering; title hierarchy intentionally varies per user."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "At least 35 percent structural design, hero interwoven through giant type and doodles"
+  },
+  "typography": {
+    "families": "Heavy black condensed sans, high-contrast white serif, rounded bubble forms",
+    "rules": "Main title exact. Repetition only for band motif. ECHO or LOOP only where specified. One 2 as doodle numeral. Small paper text horizontal, unique short texture fragments, no forbidden source words."
+  },
+  "color_palette": {
+    "pale_blue": "#B7E6F5",
+    "off_white": "#F4F0E8",
+    "acid_green": "#73FF00",
+    "bubblegum_pink": "#FF97DA",
+    "black": "#080808"
+  },
+  "image_treatment": "Neutral hard-flash grainy photography; monochrome clothing/background. Fine grain only in photo; torn edge local to paper. Flat doodle fills have clean black contours; only inflated letters and single clay object have volume.",
+  "design_rules": [
+    "Every palette colour clearly visible in every image.",
+    "Every source contributes structurally to every case.",
+    "All samples use original adults and no branding.",
+    "Typography and drawings alternate in front of and behind bodies.",
+    "Every text element once except explicitly repeated bands."
+  ],
+  "do": [
+    "Push perspective and cropping.",
+    "Keep dense doodles in purposeful action clusters.",
+    "Compare all four source signatures independently."
+  ],
+  "avoid": [
+    "Tidy caption posters.",
+    "Small corner stickers.",
+    "Global grunge or softly shaded cartoon drawings."
+  ],
+  "prompt_template": "Finished fictional movement-campaign poster, native {ASPECT_RATIO}, original design. Main title: {MAIN_TEXT}. Hero photograph: {SUBJECT} Layout: {DESIGN_DIRECTION} Photography: grainy hard-flash studio action photo shot from the floor with a 14mm wide-angle lens, extreme foreshortening so the nearest hand, foot or prop is huge and cropped by the frame, body caught mid-motion, mouth open, big energy, never a calm standing or kneeling pose; the hero is a photo cutout with a thick white sticker edge. Doodles: one dense cluster of at least fifteen newly invented cartoon creatures and shapes drawn with thick black outlines and flat fills in pale blue, bubblegum pink, acid green, off-white and black only: springs with eyes, a grinning cone, tongue-out clouds, lightning zigzags, toothy stars, bouncing eyeballs, squiggle worms, drips, arrows and one numeral 2; the cluster is large, covering about a quarter of the picture, and it grabs, wraps and hides parts of the body and of the letters; no words inside the doodles. Lettering kit, all present: stacked flat colour bands carrying heavy black condensed capitals with one letter swapped for a fat flat bubble letter; a giant glossy inflated balloon letter or word with white highlights that the body overlaps; an elegant high-contrast white serif word with one letter replaced by a hand scribble, plus loose acid-green scribble marks around it; one torn scrap of off-white printed paper; one matte clay sculpture on the floor. Palette, every colour clearly visible: pale blue #B7E6F5, off-white #F4F0E8, vivid acid green #73FF00, bubblegum pink #FF97DA, black; natural skin; no other colours, no orange, no yellow, no red, no dark blue. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID} Plain unbranded clothing and shoes with no logo and no tick mark anywhere. Adult, fully clothed. Spell every word exactly, no other words, no signature, no watermark, no lens vignette, no black corners.",
+  "negative_prompt": "brand logos, swoosh, tick emblem, source text, signature, reference likeness, minor, tidy grid, tiny corner sticker, generic photo caption, extra limbs, malformed glyphs, shaded vector doodles",
+  "examples": [
+    {
+      "case_name": "swerve",
+      "values": {
+        "MAIN_TEXT": "SWERVE",
+        "SUBJECT": "An original adult Black woman with a shaved head in pale-blue unbranded athletic shirt and shorts, quad roller skates, carving fiercely toward the viewer, one enormous foreshortened skate cutting across the lower-left frame.",
+        "DESIGN_DIRECTION": "Pale-blue studio floor and wall matching the clothes. Camera on the floor at wheel level: one roller skate with pink wheels thrusts at the lens and fills the lower left third, the body twists away above it, one arm flung wide, fierce shout. White serif SWERVE huge across the top, cropped by both edges, its first E replaced by an acid-green scribbled E; her shoulder covers part of it. A giant glossy pink balloon letter S hugs the near skate. At the lower right two stacked bands, bubblegum pink over off-white, each carry black condensed SWERVE with a fat bubble S, cropped by the right edge. An acid-green band slices behind her waist. The doodle cluster streams from her hip and the wheels like a wake. A pink clay ribbed ball under the back wheel. Torn printed paper behind the knee. In 16:9: skate huge at the left, body leaning to the right, serif title across the top, bands at the lower right."
+      }
+    },
+    {
+      "case_name": "boing",
+      "values": {
+        "MAIN_TEXT": "BOING",
+        "SUBJECT": "An original adult East Asian man with short curly hair and a broad laugh, in a plain bubblegum-pink sleeveless top and shorts with no logo, belly-flopping onto an oversized pale-blue exercise ball.",
+        "DESIGN_DIRECTION": "Bubblegum-pink studio matching his clothes. Camera on the floor: he is mid-air, belly-flopping onto a huge pale-blue exercise ball that squashes flat under him, arms and legs flung out, one hand reaching at the lens very large, laughing. A giant glossy pale-blue balloon word BOING arcs behind him, every letter B-O-I-N-G readable. Across the top two stacked bands, pale blue over acid green, repeat black condensed BOING with a fat pink bubble B, cropped by the edges. White serif word ECHO at mid right with the C replaced by an acid-green scribbled C. The doodle cluster bursts sideways out from under the squashed ball. An off-white clay knot on the floor. Torn off-white printed paper at the lower left. In 16:9: ball and reaching hand huge at the left, body across the centre, balloon BOING sweeping to the right, bands along the top."
+      }
+    },
+    {
+      "case_name": "zip",
+      "values": {
+        "MAIN_TEXT": "ZIP",
+        "SUBJECT": "An original adult South Asian woman with a short bob in a plain acid-green t-shirt and loose shorts, jumping a skipping rope with knees tucked high, laughing.",
+        "DESIGN_DIRECTION": "Vivid bright acid-green studio, never dark green, matching her clothes. Camera on the floor looking up: she jumps high with knees tucked, the skipping rope whipping under her feet and looping right over the lens, the soles of her plain sneakers huge in the foreground, laughing. Two stacked bands, pale blue over bubblegum pink, slice the top carrying black condensed ZIP repeated, with the P as a fat off-white bubble letter. White serif word LOOP huge across the lower half, its second O replaced by a black hand-scribbled loop with bubblegum-pink scribble echoes. A glossy pink balloon word ZIP floats behind her elbows. The doodles ride along the rope like beads and cling to her legs. A pale-blue clay star on the floor. Torn off-white printed paper behind her shoulder. In 16:9: soles and rope loop huge at the left, body upper centre, serif LOOP across the right, bands at the upper right."
+      }
+    },
+    {
+      "case_name": "tumble",
+      "values": {
+        "MAIN_TEXT": "TUMBLE",
+        "SUBJECT": "An original adult white nonbinary athlete with short auburn hair wearing unbranded off-white oversized athletic shirt and loose off-white trousers, executing a playful sideways floor roll, knees tucked and one open palm thrust extremely close to camera.",
+        "DESIGN_DIRECTION": "Off-white studio matching the clothes. Camera on the floor: the athlete is mid sideways roll, body horizontal and upside-down across the upper middle, legs kicking up out of the frame, one open palm thrust at the lens, huge at the right, laughing. A tilted black torn-paper slab crosses the lower third carrying white serif TUMBLE, the U replaced by an acid-green scribbled U. Behind the torso two stacked bands, pale blue over bubblegum pink, repeat black condensed TUMBLE, spelled T-U-M-B-L-E, with a fat acid-green bubble B. A giant glossy pink balloon letter T at the left hooks over the shoulder. The doodle cluster tumbles diagonally from the upper left across the torso. A pale-blue clay ring on the floor. In 16:9: palm huge in the centre foreground, body across the top, black slab across the bottom."
+      }
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.2.0",
+  "style_name": "Modular Current Print",
+  "style_slug": "modular-current-print",
+  "style_summary": "Bold two- or three-ink geometric exhibition posters: a densely packed, flowing motif zone occupies roughly half the poster; open ivory paper outside it supplies the silence.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Injected prioritized CORE and FLEX anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Injected source identity and layout exclusions",
+    "MAIN_TEXT": "Exact Italian exhibition title in uppercase",
+    "SECONDARY_TEXT": "Exact Italian descriptive subtitle",
+    "MOTIF": "Abstract hero topology and geometric interaction",
+    "DESIGN_DIRECTION": "Case-specific portrait and landscape composition intentions",
+    "INKS": "Exact per-image ink subset excluding ivory paper"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Balance roughly half a poster of densely packed monumental geometry with roughly half open ivory paper outside the motif; bands, discs, lettering and narrow incision gaps are active.",
+    "[CORE] Use only the case ink subset: navy typography plus one or two graphic inks on warm ivory paper; never the entire package palette.",
+    "[CORE] Pack the defined motif zone with broad heavy returning bands and sweeping curves, full to its edges like R1; containment must preserve movement and mass, never a small emblem.",
+    "[CORE] Cut a LOCAL fine ivory line bundle inside one thick bend, keeping the same number of separate paths from entering to exiting end, continuous curves, even spacing and clean blunt endpoints (R2).",
+    "[CORE] Integrate a recognizable half-disc into the main geometry as a gate, beat, junction or occluder; inherit R3 modular mass and quiet intervals, not a recurring corner badge.",
+    "[CORE] Build asymmetric nested rounded right-angle elbows with aligned editorial typography, never mirrored pipe banks (R4).",
+    "[CORE] Set exact title and subtitle in solid navy upright neo-grotesk, with scale contrast and varied title placements.",
+    "[CORE] Keep clean flat matte spot-color edges and uniform ivory, without gradients, grain, modeled light or paper damage.",
+    "[FLEX] Change half-disc position, scale, orientation and structural role with the theme; its ink may match the tracks.",
+    "[FLEX] Recompose title and bounded motif zone for each ratio, keeping broad uninterrupted empty fields outside the motif."
+  ],
+  "source_content_to_avoid": [
+    "Ufficio masthead and enclosed square wave layout",
+    "ALVAR AALTO title, exhibition details and branching tree silhouette",
+    "Swiss wording, orange bowl grid and giant orange bottom word",
+    "SULZER logo, German technical copy and mirrored red pipe banks",
+    "Source names, creator credits, logos, watermarks and exact compositions"
+  ],
+  "visual_deconstruction": {
+    "genre": "Abstract geometric cultural exhibition / editorial programme posters; front-facing flat shapes as hero.",
+    "grammar": "Swiss editorial alignment, scale-separated neo-grotesk type, half-disc modules, optical tracks, large quiet fields and spot-color printing.",
+    "signature": {
+      "R1": "Square two-color wave tile becomes an asymmetric basin current or exchange field, with thick flowing bands packed across its defined zone.",
+      "R2": "Branching green tree with blue masthead becomes local incised paths on a bounded geometric module, with title placement changing.",
+      "R3": "Orange bowl grid plus huge orange bottom word becomes a theme-driven integrated half-disc with navy typography; no corner garnish.",
+      "R4": "Mirrored red pipe banks become asymmetric monumental elbows confined to one dense zone, with open paper outside and changing title placement."
+    },
+    "fusion": {
+      "genre_and_hero": "All four: abstract designed poster, never photographic scene.",
+      "palette": "R1 green/lemon and R3 vermilion form a package library, not a mandatory inventory; R2 navy title is constant. Each image uses navy plus one or two chosen graphic inks.",
+      "finish": "Clean flat geometry from R3 and the printed form language of the others; no scan aging or added texture.",
+      "type": "R2 navy neo-grotesk + R4 column discipline; R3 scale separation with varied placement.",
+      "layout": "R1 contained motif zone + R3 large empty intervals + R4 aligned text; preserve empty exterior, not only holes within tracks.",
+      "secondary_elements": "R2 local ivory incisions, R3 half-disc structure and R4 rounded elbow are integrated into R1 broad-band rhythm in every case, without requiring source colors.",
+      "energy": "Strong directional flow and concentrated weight in a full motif zone; low disorder; roughly half open paper, never accumulated all-over density or a shrunken emblem.",
+      "balance": "Every source visibly owns one structural form in every case; no source supplies more than half the perceived CORE."
+    },
+    "energy": {
+      "reference_estimates": {
+        "R1": {
+          "empty_percent": 32,
+          "inks": "green + lemon graphic inks; black masthead is a third ink"
+        },
+        "R2": {
+          "empty_percent": 50,
+          "inks": "green + blue (2)"
+        },
+        "R3": {
+          "empty_percent": 55,
+          "inks": "vermilion (1)"
+        },
+        "R4": {
+          "empty_percent": 45,
+          "inks": "red + black (2)"
+        }
+      },
+      "derivation": "Visual estimates, not segmentation. Reference median 47.5% empty paper informs roughly half open paper and half dense motif zone. Judge zone fullness and broad exterior quiet together and consistently for all cases; do not count incisions, discs or bands as quiet. Keep stricter 3-total-ink ceiling including navy.",
+      "density": "Roughly half dense motif zone and half genuinely open ivory, visually around 45-55% quiet with modest compositional latitude. Inside the zone broad bands are full, heavy and closely packed; quiet comes primarily from the exterior. A small logo-like mark fails even if a numeric quiet estimate appears plausible.",
+      "layering": "One flat graphic plane plus typography, at most two graphic overlaps.",
+      "disorder": "Low: clean flat print, no gradient or artificial aging.",
+      "tension": "Strong flowing motion and monumental band thickness inside a defined zone, contrasted with broad exterior silence; bold case uses a massive asymmetric aperture rather than a letter or numeral silhouette."
+    },
+    "series_constants": {
+      "palette_roles": "Ivory paper and navy type constant; optional green carrier, lemon inner lane, vermilion structural module. A module can use the carrier ink. Use the specified subset only.",
+      "light": "Flat matte print, no directional light or cast shadow.",
+      "layout_kit": "Bounded motif zone, broad open arc, rounded elbow, local incisions, integrated half-disc, broad empty ivory, aligned exact title/subtitle.",
+      "title": "Solid upright navy neo-grotesk, bold large with lowercase small subtitle; at least three distinct placements."
+    }
+  },
+  "composition": {
+    "grid": "Asymmetric modular grid; useful margins but variable blocks.",
+    "quiet_space": "Approximately half open ivory outside a dense motif zone; judge the same quiet-share and weight standard for every case. Small apertures support the motif but do not replace broad exterior quiet.",
+    "ratio_adaptation": "Recompose topology and type for each ratio; never crop a portrait into landscape."
+  },
+  "typography": {
+    "class": "Upright neo-grotesk sans, normal or slightly wide, solid letters.",
+    "hierarchy": "Large navy uppercase title, smaller lowercase navy subtitle, optional tiny editorial texture in aligned columns.",
+    "primary": "MAIN_TEXT and SECONDARY_TEXT exact; crop magnification and letter-by-letter review.",
+    "texture_text": "Optional invented Italian curatorial microcopy in one or two short aligned blocks; no source copy or brands."
+  },
+  "color_palette": {
+    "ivory": "#F5F0DF",
+    "green": "#17613C",
+    "lemon": "#DDEB34",
+    "vermilion": "#E94F31",
+    "navy": "#143A59",
+    "roles": "Palette library, not a per-image inventory. Navy type always; graphic subset varies. MAREA green+navy (2); INTERVALLI vermilion+navy (2); SCAMBIO green+lemon+navy (3); ECLISSE green+navy (2). Ivory is paper, not ink."
+  },
+  "image_treatment": {
+    "medium": "Flat matte spot-color print.",
+    "texture": "Clean flat color and uniform ivory; no imposed grain, distress, gradients or shading.",
+    "edges": "Precise curves with softly printed edges; no grunge, stains, cracks, blur or artificial sharpening.",
+    "lighting": "No modeled light, depth, reflections or shadows."
+  },
+  "design_rules": [
+    "Show each reference through visible geometry, not all source colors.",
+    "Fill a defined roughly half-page zone with heavy flowing geometry; leave the remaining paper open. Never obtain silence by shrinking or thinning the motif.",
+    "Count flat bands and discs as active; do not count narrow line gaps as quiet.",
+    "Use only the named two- or three-ink subset, including navy typography.",
+    "Vary title placement, motif topology and half-disc role across cases.",
+    "Inspect every fine path enlarged: same entry and exit count, continuous one-to-one correspondence, no merges, dangling tails, accidental border joins or smears; exact count may vary."
+  ],
+  "do": [
+    "Use interrupted tracks to express the subject.",
+    "Show thin and broad rhythm in one integrated motif.",
+    "Check title and subtitle letter by letter.",
+    "Recompose landscape with equal energy."
+  ],
+  "avoid": [
+    "Copying source silhouettes or wording.",
+    "Photographic or three-dimensional heroes.",
+    "All-over aged paper or decorative distress.",
+    "Repeating one fixed layout across cases.",
+    "Four separate source panels.",
+    "Four inks in one image.",
+    "Edge-to-edge motif sprawl and repeated corner half-discs.",
+    "Counting flat graphic bands or narrow incisions as quiet surface.",
+    "Small emblem-like motifs, stadium logos, numeral-like ECLISSE, thin tracks surrounded by excessive empty paper."
+  ],
+  "prompt_template": "Create a finished {ASPECT_RATIO} abstract cultural exhibition poster. A monumental DENSE MOTIF ZONE occupies roughly half the poster, packed with broad heavy flowing bands almost edge to edge within that zone; the other roughly half is open warm ivory paper. The silence comes from OUTSIDE the motif zone. Preserve the bold mass and directional flow of the references. Fuse broad optical bands, local fine incised paths, an integrated half-disc and rounded elbows. Apply: {STYLE_FIDELITY_ANCHORS}\nInk subset, including text: {INKS}\nHero: {MOTIF}\nDirection: {DESIGN_DIRECTION}\nExact title \"{MAIN_TEXT}\" and subtitle \"{SECONDARY_TEXT}\" in navy upright neo-grotesk. These two lines carry the editorial hierarchy; optional curatorial microcopy must remain very short. Clean flat print. Do not reproduce: {SOURCE_CONTENT_TO_AVOID}. No shadows, gradients, source logos, grain or ornamental corner badges. No small isolated icon, thin-track logo or numeral silhouette.",
+  "negative_prompt": "photography, 3D, gradients, shadows, grain, distressed paper, copied layouts, logos, serif or italic title, four inks, all-over tracks, corner badges, narrow gaps counted as quiet, broken or merged fine lines, small emblem, stadium logo, thin motif, numeral silhouette, excessive empty paper",
+  "examples": [
+    {
+      "case_name": "tidal-basin",
+      "values": {
+        "MAIN_TEXT": "MAREA",
+        "SECONDARY_TEXT": "studi sul ritmo",
+        "MOTIF": "A tidal basin expressed as asymmetric sweeping green returns and broad closely packed currents, enclosing a modest ivory inner pool with an open inlet. A substantial green half-disc forms the interior mouth gate; local fine ivory incisions turn through one thick return. Dynamic basin field, not a closed running-track emblem.",
+        "DESIGN_DIRECTION": "Portrait: broad nearly full-width dense basin zone across the upper half, sweeping bands fill the zone with little internal empty space; lower half stays open paper with a large low-left title and subtitle. Landscape: dense basin field fills the left roughly half, open right paper holds title. Half-disc belongs inside the inlet; preserve asymmetric tidal motion.",
+        "INKS": "green and navy only; ivory paper, no lemon or vermilion"
+      }
+    },
+    {
+      "case_name": "interval-score",
+      "values": {
+        "MAIN_TEXT": "INTERVALLI",
+        "SECONDARY_TEXT": "forme in ascolto",
+        "MOTIF": "An interrupted interval score of a few COLOSSAL vermilion rest-bars, physically DISCONNECTED by clear ivory pauses. One solid broad rounded elbow is an independent beat; another straight slab carries a substantial half-disc beat on its side. Stagger lengths, axes and blunt ends. No continuous piping network, shared flow, nested broad bends or common bend centre. A SHORT ivory incision bundle is fully enclosed within the isolated elbow, with both ends buffered by ample red. For case 02, these independent separated masses expressly supersede the shared nested-elbow recipe. Preserve monumental weight inside the zone, not little musical symbols.",
+        "DESIGN_DIRECTION": "Portrait: dense score fills the RIGHT roughly half. An upper independent elbow mass and a lower straight beat mass are separated completely by a broad middle ivory pause. Horizontal navy title enters this pause from the open LEFT, subtitle beneath; both words and pause cut across the bar direction. Left exterior paper stays broadly open. Landscape: dense disconnected long horizontal score masses fill the UPPER roughly half; offset terminals and a single independent elbow create rhythm. Title sits centre-left in a deep open pause along the lower boundary; broad lower paper stays open. One integrated half-disc punctuates the straight mass, not an eclipse hero. Roughly half exterior quiet. No title header over lower pipes, concentric stack, wave tile, branching tree, bowl grid, exchange junction or microcopy.",
+        "INKS": "vermilion and navy only; ivory paper, no green or lemon"
+      }
+    },
+    {
+      "case_name": "exchange-junction",
+      "values": {
+        "MAIN_TEXT": "SCAMBIO",
+        "SECONDARY_TEXT": "percorsi e pause",
+        "MOTIF": "Two massive offset rounded routes exchange around a narrow notch, with thick green carriers and a broad lemon lane packed together. A substantial green half-disc forms the central joint. Local ivory incisions turn through one thick elbow, with isolated blunt ends and clear green separation from any border.",
+        "DESIGN_DIRECTION": "Portrait: full heavy exchange zone occupies left and middle across roughly half the page, elongated flowing elbows; vertical navy title on open right paper, open upper/lower margins. Landscape: dense elongated exchange zone across the middle/lower area, title in the upper open corridor; broad exterior paper. Offset asymmetric routes, no mirror banks.",
+        "INKS": "green, lemon and navy only; ivory paper, no vermilion"
+      }
+    },
+    {
+      "case_name": "eclipse-aperture",
+      "values": {
+        "MAIN_TEXT": "ECLISSE",
+        "SECONDARY_TEXT": "atlante delle curve",
+        "MOTIF": "A monumental lemon disc eclipsed by one offset navy half-disc with a clearly exposed straight diameter: the large circular masses are the unmistakable hero. Secondary broad lemon and navy returning bands occupy the lower edge of the same dense zone, with two locally nested rounded elbows on a separate centre; they pass behind the disc and finish at staggered positions in different directions. A short local ivory incision bundle sits entirely inside one secondary navy bend. No concentric pipe chamber, C-bank, single shared centre or common flush terminal edge.",
+        "DESIGN_DIRECTION": "Portrait: giant overlapping disc and half-disc fill nearly the full width of an upper motif zone; short heavy secondary bends pack its lower edge, together occupying roughly the upper half. Leave broad open ivory below; navy title and subtitle sit lower right. Landscape: recompose a huge disc cut by an offset half-disc across the left half, with short secondary elbows at the lower-left perimeter and staggered ends; open right paper carries title and subtitle at lower right. In both, the disc dominates the bands by area and hierarchy, with about half open exterior paper. No upper-left title, bowl grid, giant bottom word, branching tree, diagonal ribbon, mirrored banks or repeated C-pipes. No microcopy.",
+        "INKS": "lemon yellow #DDEB34 and navy #143A59 only; ivory paper. Navy serves title, eclipse occluder and secondary bend. No green or red. This current case subset supersedes the historical ECLISSE green listing in the unchanged shared palette summary."
+      }
+    }
+  ]
+}

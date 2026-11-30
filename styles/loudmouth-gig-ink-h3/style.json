@@ -1,0 +1,125 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Loudmouth Gig Ink H3",
+  "style_slug": "loudmouth-gig-ink-h3",
+  "style_summary": "Hand-drawn underground gig posters: one giant shouting ink cartoon hero, flat hot pink, lemon yellow and cyan spot colours on cream paper, wobbly marker and brush lettering with the event info drawn into the picture.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Source exclusions",
+    "MAIN_TEXT": "Exact English event title",
+    "SUBJECT": "Original adult character and action",
+    "DESIGN_DIRECTION": "Composition, lettering placement and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Hand-drawn underground gig poster: one giant ink-drawn cartoon hero or scene pushed to the frame edges, with the event lettering drawn into the picture, never an illustration with a caption underneath.",
+    "[CORE] Every image visibly uses hot pink #FF4FA8, lemon yellow #FFE135, cyan blue #2CC8F0, cream paper #FFF4DC and black ink #111111, as flat unshaded spot-colour fills; no gradients, no 3D rendering, no photography.",
+    "[CORE] Line: thick confident black brush-and-pen contours with fine parallel ink hatching on hair, shadows and textures, slight wobble, screen-print flatness and small misregistration.",
+    "[CORE] R1 contributes packed ensemble energy bursting toward the viewer, a fat bubbly marker title with a flat offset drop shadow in a second colour, and a flat colour info panel with four-point sparkle stars.",
+    "[CORE] R2 contributes unnatural flat skin colours, densely hatched hair, a huge mouth full of square teeth, scrappy black brush capitals and tiny scattered edge doodles (bolts, stars, skulls, small objects).",
+    "[CORE] R3 contributes a single saturated flat background colour, an outlined two-colour hand-lettered type stack, a jagged energy aura behind the hero and naive floating side objects.",
+    "[CORE] R4 contributes a monumental close-up where event information is lettered inside an open mouth or a body shape, a bold striped garment and raw dry-brush black lettering.",
+    "[FLEX] Vary background colour dominance, hero, camera distance and which lettering style leads; keep sparkle confetti and at least one hatched texture in every case.",
+    "[FLEX] Event info stays short (a day, a date, a time and one fictional place) and is lettered horizontally."
+  ],
+  "source_content_to_avoid": [
+    "Real band, venue, city, brand or person names; existing characters; children; obscene gestures; alcohol; cigarettes; signatures or artist tags.",
+    "Words from the references: TRASHFUTURE, RACK OFF TOUR, RCK-OFF, FIDLAR, IL MOTORE, THE ORWELLS, CHEAP BEER, BOOM BOOM KID, SHOW ACUSTICO, LLEGA TEMPRANO, HENSLEY, KARAOKE NIGHT, AU CIBO, BRISBANE, SYDNEY, CANBERRA, MELBOURNE, MONTREAL, BARRANCO.",
+    "A jeep packed with glasses-wearing people plus a giant cane toad, snake, magpie and spiders.",
+    "A blue face with orange curls, a middle finger and a beer can.",
+    "A bean-shaped guitarist lunging inside a yellow flame aura beside a UFO with a light beam.",
+    "A bald pink screaming head in green-and-white stripes with text inside a red mouth."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "R1": "Packed ensemble burst, offset-shadow bubble marker title, flat info panel with sparkles, 25 percent",
+      "R2": "Unnatural flat skin, hatched hair, giant teeth, scrappy brush capitals, tiny edge doodles, 25 percent",
+      "R3": "Single flat background colour, outlined two-colour type stack, jagged aura, naive floating objects, 25 percent",
+      "R4": "Monumental close-up with info inside the mouth, striped garment, dry-brush lettering, 25 percent"
+    },
+    "energy": {
+      "density": "About 80 percent active, 20 percent flat colour breathing space",
+      "layering": "Background colour, hero, lettering and confetti interlock; hero overlaps the title",
+      "disorder": "Wobbly line and slight misregistration, crisp flat fills",
+      "tension": "Giant hero cropped by the edges, mid-shout or mid-crash"
+    },
+    "signature": {
+      "R1": "Jeep, Australian animals and tour title become a runaway shopping trolley of musicians with new stops",
+      "R2": "Blue face, orange curls, middle finger and beer can become a cyan singer with pink hatched hair and a microphone",
+      "R3": "Bean guitarist, yellow flame and UFO become a leaping drummer, yellow explosion and planet/paper plane on pink",
+      "R4": "Bald pink head in green stripes with text in a red mouth becomes a yellow-skinned screamer on cyan with info in a pink mouth"
+    },
+    "series_constants": "Five-colour flat palette, thick black ink line plus hatching, one giant cartoon hero, hand-lettered title plus short event info, sparkle confetti."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "Hero fills at least half the frame and touches two edges; the title is drawn into the scene"
+  },
+  "typography": {
+    "families": "Fat bubbly marker capitals with offset shadow, scrappy dry-brush capitals, outlined two-colour hand lettering",
+    "rules": "Main title exact; info short and horizontal; each text element once; no source words."
+  },
+  "color_palette": {
+    "hot_pink": "#FF4FA8",
+    "lemon_yellow": "#FFE135",
+    "cyan_blue": "#2CC8F0",
+    "cream_paper": "#FFF4DC",
+    "black_ink": "#111111"
+  },
+  "image_treatment": "Flat screen-print spot colours with thick black ink line, fine hatching for hair and shadow, slight wobble and misregistration; no gradients, no photographic texture.",
+  "design_rules": [
+    "Every palette colour clearly visible in every image.",
+    "Every source contributes structurally to every case.",
+    "Original adults only, no real names or brands.",
+    "Correct limb count and limb connection on every figure.",
+    "Every text element once."
+  ],
+  "do": [
+    "Push the hero to the edges.",
+    "Letter the info into the drawing.",
+    "Check anatomy and spelling at full resolution."
+  ],
+  "avoid": [
+    "Small mascot in empty space.",
+    "Caption under an illustration.",
+    "Gradients, 3D or photographic rendering."
+  ],
+  "prompt_template": "Finished hand-drawn underground gig poster, native {ASPECT_RATIO}, original illustration and lettering. Main title: {MAIN_TEXT}. Hero: {SUBJECT} Layout: {DESIGN_DIRECTION} Drawing: thick confident black brush-and-pen ink outlines, fine parallel hatching on hair and shadows, exaggerated cartoon faces with huge open mouths, bulging eyes and square teeth, the hero is huge and pushed against the frame edges, loud mid-action energy. Colour: flat unshaded screen-print fills in hot pink #FF4FA8, lemon yellow #FFE135, cyan blue #2CC8F0, cream paper #FFF4DC and black ink only, every one of the five clearly visible; natural skin is not used, skin is a flat palette colour; no red, no orange, no green, no purple, no gradients, no 3D shading, no photography. Lettering: every word hand-lettered with a marker or a brush, wobbly and bold, set horizontally; scatter four-point sparkle stars and tiny ink doodles (lightning bolts, stars, small skulls, dots) around the edges. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID} Anatomy is correct: every character has one head, two arms, two hands with five fingers, two legs and two shoes, and every hand joins through a wrist and arm to a shoulder. Adults only, fully clothed. Spell every word exactly as given, each text element appears exactly once, no other words, no signature, no watermark.",
+  "negative_prompt": "photography, 3D render, gradient shading, source text, real names, brand logos, middle finger, alcohol, cigarette, signature, extra limbs, extra fingers, hand without arm, malformed letters, misspelled words, tiny centred mascot",
+  "examples": [
+    {
+      "case_name": "yell",
+      "values": {
+        "MAIN_TEXT": "YELL CLUB",
+        "SUBJECT": "A monumental close-up of an original adult singer's head seen from low below the jaw in three-quarter view, flat lemon-yellow skin, short spiky black hair under a cream-and-hot-pink striped knitted beanie, a tiny cyan earring, eyes squeezed shut, head thrown back and turned to the right, screaming upward with the mouth stretched open.",
+        "DESIGN_DIRECTION": "Flat cyan-blue background. The tilted head is cropped by the right and bottom edges, the jaw and neck rising from the lower left; no shirt or collar visible. The open mouth is a huge hot-pink cave lined with big cream square teeth, and the event info is hand-lettered in black inside the mouth on three lines: THU 3 JULY / CELLAR 22 / 7PM. The title YELL CLUB appears exactly once, raw black dry-brush capitals, YELL above CLUB, at the upper left, the beanie bumping into the letters. Hot-pink and lemon-yellow sound-wave zigzags and sparkle stars burst out of the mouth toward the upper right. Dense black hatching on the hair and neck shadow. In 16:9: the head at the right in profile shouting to the upper left, title YELL CLUB once at the upper left, info inside the mouth."
+      }
+    },
+    {
+      "case_name": "junk-ride",
+      "values": {
+        "MAIN_TEXT": "JUNK RIDE",
+        "SUBJECT": "Four original adult musicians crammed into a giant runaway shopping trolley that rattles straight at the viewer: a drummer clutching sticks, a bassist hugging a bass, a shrieking singer with a megaphone and a laughing keyboard player, all wearing plain shirts.",
+        "DESIGN_DIRECTION": "Cream paper background. Camera low in front: the trolley's front wheels huge in the foreground, lemon-yellow dust puffs and speed lines bursting behind. Title JUNK RIDE in fat bubbly hot-pink marker letters with a flat lemon-yellow offset drop shadow and black outline, filling the top. A flat cyan-blue rounded panel at the right lists three tour stops in black hand lettering: AUG 2 PIER NINE / AUG 4 OLD MILL / AUG 6 DOCK HALL, with hot-pink four-point sparkle stars between the lines. A trolley tag on the front reads JNK-01. Every musician is clearly separate: each one's hands have his own skin colour and join his own arms; no stray hands. The bassist holds a short bass diagonally across his own chest, both of his arms visible from shoulder to hand, his fretting hand on the neck close to his own shoulder; nobody else touches the bass. In 9:16: exactly three hands are visible in the whole image, the drummer's two hands raising sticks and the singer's one hand holding the megaphone; the bassist and the keyboard player show only head and shoulders above the trolley's front grille, the bass neck and one end of the keyboard poke up out of the basket, and their hands stay hidden inside the basket. In 16:9: trolley rushing from the left toward the lens, title across the top, info panel at the right."
+      }
+    },
+    {
+      "case_name": "crash-sunday",
+      "values": {
+        "MAIN_TEXT": "CRASH SUNDAY",
+        "SUBJECT": "An original adult drummer drawn very large and close, filling at least two thirds of the frame height, with a tall lemon-yellow quiff and flat cyan skin, wearing a cyan-and-cream striped tank top with no other stripe colours and black jeans, leaping off a drum stool and smashing one enormous cymbal with both sticks raised high, legs split in the air.",
+        "DESIGN_DIRECTION": "Flat hot-pink background. A jagged lemon-yellow explosion aura with black outline spikes out behind the drummer. Title CRASH SUNDAY as an outlined two-colour hand-lettered stack: lemon-yellow letters with thick cyan-blue outlines, CRASH on one line and SUNDAY below, wedged at the top. Floating naive side objects: a ringed cyan planet, a paper plane and a grinning lemon-yellow lightning bolt, plus four-point sparkle stars. Info in cream hand lettering along the bottom: SUN 14 SEPT / THE BOILER / 8PM. The drum stool tips over below his shoes. In 16:9: drummer in the centre leaping to the right, title stacked at the left, side objects at the right, info along the bottom."
+      }
+    },
+    {
+      "case_name": "big-teeth",
+      "values": {
+        "MAIN_TEXT": "BIG TEETH",
+        "SUBJECT": "An original adult singer seen from the chest up, flat cyan-blue skin, a dense tower of hot-pink hair drawn with fine ink hatching, a gigantic grin with two rows of cream square teeth and hot-pink gums, holding a black microphone close to the chin in one hand, wearing a black-and-lemon-yellow striped t-shirt.",
+        "DESIGN_DIRECTION": "Flat lemon-yellow background with a cream paper border. Title BIG TEETH in scrappy black brush capitals across the top, slightly uneven. At the left, a vertical stack of small hand-lettered black and hot-pink words, each word on its own horizontal line: WITH / THE / LOW / TIDES. At the right, the info in black brush letters on horizontal lines: SAT 9 MAY / BASEMENT 4 / 9PM. Tiny ink doodles around the edges: lightning bolts, little skulls, a cassette tape, a paper plane, stars and dots in hot pink and cyan. Only one hand is visible, the one holding the microphone. In 16:9: the singer centred and larger, cropped at the chest, title across the top, side text at the left, info at the right."
+      }
+    }
+  ]
+}

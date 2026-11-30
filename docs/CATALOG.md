@@ -1,8 +1,68 @@
 # Style Catalog — Full Details
 
-Complete descriptions and all file links for each of the 191 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
+Complete descriptions and all file links for each of the 197 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
 
 [← Back to README](../README.md)
+
+### Tourney Cover
+
+<a href="../styles/tourney-cover"><img src="../assets/thumbs/tourney-cover-16x9.jpg" width="720" alt="Tourney Cover preview"></a>
+
+Fake vintage sports-magazine covers for invented medieval extreme sports: a painterly-realistic adult athlete in polished plate armour painted with heraldic enamel racing livery, overlapping a huge navy blackletter masthead on off-white paper, with crimson blackletter cover lines, a 1500s issue date and a barcode block.
+
+Files: [style.json](../styles/tourney-cover/style.json) · [Copy Prompt](copy-prompts/tourney-cover.md) · [16:9 preview](../styles/tourney-cover/preview-16x9.jpg) · [9:16 preview](../styles/tourney-cover/preview-9x16.jpg) · [Folder](../styles/tourney-cover)
+
+---
+
+### Thread Bloom
+
+<a href="../styles/thread-bloom"><img src="../assets/thumbs/thread-bloom-16x9.jpg" width="720" alt="Thread Bloom preview"></a>
+
+Arthouse film key art where a tight black-and-white photographic portrait is hand-embroidered with loose, scribbly thread flowers in vermilion, lemon, cobalt, sage and lavender, set on a flat cobalt field with a white paper border and a vermilion condensed-serif title.
+
+Files: [style.json](../styles/thread-bloom/style.json) · [Copy Prompt](copy-prompts/thread-bloom.md) · [16:9 preview](../styles/thread-bloom/preview-16x9.jpg) · [9:16 preview](../styles/thread-bloom/preview-9x16.jpg) · [Folder](../styles/thread-bloom)
+
+---
+
+### Loudmouth Gig Ink H3
+
+<a href="../styles/loudmouth-gig-ink-h3"><img src="../assets/thumbs/loudmouth-gig-ink-h3-16x9.jpg" width="720" alt="Loudmouth Gig Ink H3 preview"></a>
+
+Hand-drawn underground gig posters: one giant shouting ink cartoon hero, flat hot pink, lemon yellow and cyan spot colours on cream paper, wobbly marker and brush lettering with the event info drawn into the picture.
+
+Files: [style.json](../styles/loudmouth-gig-ink-h3/style.json) · [Copy Prompt](copy-prompts/loudmouth-gig-ink-h3.md) · [16:9 preview](../styles/loudmouth-gig-ink-h3/preview-16x9.jpg) · [9:16 preview](../styles/loudmouth-gig-ink-h3/preview-9x16.jpg) · [Folder](../styles/loudmouth-gig-ink-h3)
+
+---
+
+### Roughhouse Pop H3
+
+<a href="../styles/roughhouse-pop-h3"><img src="../assets/thumbs/roughhouse-pop-h3-16x9.jpg" width="720" alt="Roughhouse Pop H3 preview"></a>
+
+A loud adult movement campaign fusing colour-band typography, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles.
+
+Files: [style.json](../styles/roughhouse-pop-h3/style.json) · [Copy Prompt](copy-prompts/roughhouse-pop-h3.md) · [16:9 preview](../styles/roughhouse-pop-h3/preview-16x9.jpg) · [9:16 preview](../styles/roughhouse-pop-h3/preview-9x16.jpg) · [Folder](../styles/roughhouse-pop-h3)
+
+---
+
+### Modular Current Print
+
+<a href="../styles/modular-current-print"><img src="../assets/thumbs/modular-current-print-16x9.jpg" width="720" alt="Modular Current Print preview"></a>
+
+Bold two- or three-ink geometric exhibition posters: a densely packed, flowing motif zone occupies roughly half the poster; open ivory paper outside it supplies the silence.
+
+Files: [style.json](../styles/modular-current-print/style.json) · [Copy Prompt](copy-prompts/modular-current-print.md) · [16:9 preview](../styles/modular-current-print/preview-16x9.jpg) · [9:16 preview](../styles/modular-current-print/preview-9x16.jpg) · [Folder](../styles/modular-current-print)
+
+---
+
+### Scarlet Ink Operative Dossiers
+
+<a href="../styles/scarlet-ink-operative-dossiers"><img src="../assets/thumbs/scarlet-ink-operative-dossiers-16x9.jpg" width="720" alt="Scarlet Ink Operative Dossiers preview"></a>
+
+Segmented scarlet character dossiers with compact cream-on-black archive tabs, Swiss rails, local acid-yellow ink evidence and cold cinematic graphite 3D heroes.
+
+Files: [style.json](../styles/scarlet-ink-operative-dossiers/style.json) · [Copy Prompt](copy-prompts/scarlet-ink-operative-dossiers.md) · [16:9 preview](../styles/scarlet-ink-operative-dossiers/preview-16x9.jpg) · [9:16 preview](../styles/scarlet-ink-operative-dossiers/preview-9x16.jpg) · [Folder](../styles/scarlet-ink-operative-dossiers)
+
+---
 
 ### Cover Unit
 

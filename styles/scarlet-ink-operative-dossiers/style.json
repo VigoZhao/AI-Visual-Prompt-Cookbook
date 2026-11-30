@@ -1,0 +1,157 @@
+{
+  "schema_version": "2.2",
+  "style_name": "Scarlet Ink Operative Dossiers",
+  "style_slug": "scarlet-ink-operative-dossiers",
+  "style_summary": "Segmented scarlet character dossiers with compact cream-on-black archive tabs, Swiss rails, local acid-yellow ink evidence and cold cinematic graphite 3D heroes.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined CORE and FLEX anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Joined source exclusions",
+    "SUBJECT": "Original adult or humanoid character and action",
+    "MAIN_TEXT": "Exact character name",
+    "SECONDARY_TEXT": "Exact factual role",
+    "DESIGN_DIRECTION": "Theme hierarchy and ratio plans"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Keep original adult human or humanoid sci-fi character key art, with a single cinematic 3D hero and cold industrial depth (R4).",
+    "[CORE] Use segmented scarlet flat fields, black archive modules, cream title letters, cool graphite heroes and substantial acid-yellow evidence (R1 + R3).",
+    "[CORE] Build a visible Swiss dossier kit of ruled rails, offset image apertures, diagnostic cells and bounded black name tabs; their positions vary (R2 + transformed R1).",
+    "[CORE] Set cream uppercase upright condensed names compactly inside black archive tabs, with small neutral grotesk roles; never giant letters filling a side (transformed R1 + R3).",
+    "[CORE] Confine black hand-ink hatching, coarse dots and broken print edges to the acid-yellow panel occupying 15–22% of the poster (R3).",
+    "[CORE] Render skin, ceramic, cloth and machinery with cool soft key light, hard scarlet rim light and tangible depth; keep main fields clean (R4).",
+    "[CORE] Preserve 28–35% quiet designed fields, 35–45% graphic structure, three overlapping planes and strong hero-to-evidence scale tension (R2 + R1).",
+    "[FLEX] Recompose each ratio and vary title orientation, hero mass and evidence position; title tab may intersect a figure or bridge a scene aperture.",
+    "[FLEX] Vary acid evidence between a tall window, a wide frieze and a square insert; small serials may be clipped texture text."
+  ],
+  "source_content_to_avoid": [
+    "Magik, blonde horned figure, winged headpiece, spiked costume, sword and bat emblem",
+    "Gundam, Unicorn, RX-0, V-fin, red chin and blueprint twins",
+    "Pragmata, Hugh, Diana, child-armored-man duo, CAPCOM and source Japanese title",
+    "Escalator heroine, pink rifle, corset, station, Hunting and logo stack",
+    "All source identities, creator marks, brands, watermarks, exact poses and layouts"
+  ],
+  "visual_deconstruction": {
+    "genre": "Original sci-fi adult human/humanoid character key art in operational dossiers",
+    "grammar": "Technical graphic posters, Swiss archive rails, compressed grotesk names, cinematic characters, local two-color ink evidence.",
+    "signature": {
+      "R1_original_pair": "Full-bleed scarlet field plus giant cream condensed name filling one side.",
+      "R1_transformation": "Retain palette roles but change title scale and carrier: compact cream condensed name on bounded black archive tab, never a side-filling word. Segment scarlet into structural fields around image apertures. Name block occupies about 5–9% of poster; name letters 6–10% of short-edge height before rotation.",
+      "R2_transformation": "Ruled dossier remains; frontal horned mecha plus top-left Swiss masthead becomes off-axis original heroes and movable black archive tabs, with asymmetric evidence rather than paired blueprints.",
+      "R3_transformation": "Acid-yellow full-frame duo drawing plus heavy perimeter title bars becomes one local 15–22% ink evidence panel with no drawn secondary character hero.",
+      "R4_transformation": "Front-facing escalator fashion heroine plus stacked display logos becomes varied service-shaft actions and a single factual archive identity system.",
+      "same_author_test": "Compare each output to all four references. Palette and genre may relate; no source signature pair, identity, costume, pose or whole composition is retained."
+    },
+    "fusion": {
+      "genre_hero": "R1/R2/R3 character key art + R4 dimensional adult/humanoid rendering",
+      "palette": "R1 scarlet structural fields/black modules/cream type, R3 substantial acid evidence, R2/R4 graphite figure and environment",
+      "finish": "R4 clean dimensional render; R3 rough ink confined to 15–22% panel",
+      "type": "R1/R3 condensed sans class transformed to compact cream name tab; R2 factual neutral captions",
+      "layout_layering": "R2 movable dossier rails and apertures; transformed R1 cream-on-black name tabs replacing side-filling name slabs",
+      "secondary_elements": "R2 diagnostic logic rendered as R3 expressive ink evidence",
+      "energy": "R1 tension + R2 quiet fields + R3 localized disorder + R4 depth, not additive maximum",
+      "visible_balance": "Approx R1 30%, R2 25%, R3 20%, R4 25%; every source visible in every case"
+    },
+    "energy": {
+      "density": "65–72% active; 28–35% quiet designed flat fields",
+      "layering": "Three to four planes: field, title/evidence, hero, diagnostics; deliberate occlusion",
+      "disorder": "Moderate ink breaks confined to acid evidence panel, 15–22% surface; main render and fields clean",
+      "tension": "Strong hero-to-evidence scale contrast and diagonal cables, turbine arcs or inverted anatomy against archive rails; compact name carrier intersects layout without giant type."
+    },
+    "series_constants": {
+      "palette_roles": "scarlet structural field / cream names / black archive modules / acid ink evidence / graphite hero and scene",
+      "light": "Cold soft key and hard scarlet rim, industrial interior",
+      "layout_skeleton": "Movable ruled rails, offset scene apertures, compact black archive name tabs, diagnostic cells, one local acid ink panel; a kit of parts, not fixed coordinates.",
+      "title_logic": "Compact cream uppercase upright condensed solid sans on bounded black tab; factual role beneath. Same treatment, different position/orientation."
+    },
+    "placement_plans": {
+      "LIO": "Full-body oblique swing, hero mass LEFT, cable ascending toward center. Portrait: compact name/role in BOTTOM horizontal black rail; tall acid cable-grip drawing at UPPER RIGHT (30% width x 55% height). Landscape: left-to-center swing, bottom name crossbar; acid tall window far right (30% width x 60% height).",
+      "MOTH": "Extreme three-quarter ceramic head close-up at LEFT, cheek cropped. Portrait: name and role rotated together 90 degrees in RIGHT black vertical tab; wide acid profile cross-section frieze across TOP (85% width x 22% height). Landscape: head left, vertical name tab at far right; acid horizontal frieze upper center-right (60% width x 30% height).",
+      "NERA": "Small crouched figure at CENTER, about one third image height, vast turbine aperture around her. Portrait: compact name and role TOP CENTER on black lintel; broad acid glove-study panel across BOTTOM (85% width x 22% height). Landscape: turbine/figure central, top-centered name tab; broad acid bottom frieze (65% width x 28% height).",
+      "VEGA": "Bold head-down body on RIGHT diagonal, boots high and near camera, pale-haired head lower center-right. Portrait: compact name and role on CENTRAL black diagonal tab; square acid trajectory/cylinder insert UPPER LEFT (45% width x 40% height). Landscape: right-side inverted foreshortening, central diagonal name bridge; acid square upper left (32% width x 55% height). Coherent anatomy; push angle, not clutter."
+    }
+  },
+  "composition": {
+    "structure": "Asymmetric technical dossier with segmented scarlet fields and visibly bounded black name tabs. Title occupies about 5–9% of poster, not half a side.",
+    "portrait": "Four distinct plans: bottom crossbar; right vertical tab; top-centered lintel; center diagonal tab.",
+    "landscape": "Recompose independently while preserving each case placement family. Hero mass is left in two cases, center in one, right in one."
+  },
+  "typography": {
+    "primary": "Cream uppercase upright condensed solid sans, compact name on bounded black archive tab, exact smaller neutral grotesk role; no enormous side-filling letters.",
+    "secondary": "Small archival texture captions may fragment."
+  },
+  "color_palette": {
+    "scarlet": "#B53728 segmented structural flat fields and rim",
+    "ink": "#111818 modules and hatching",
+    "cream": "#F0E8CE primary type",
+    "acid": "#D1D62B evidence",
+    "graphite": "#566474 hero and scene"
+  },
+  "image_treatment": {
+    "render": "Cinematic stylized 3D, tactile skin/cloth/ceramic/metal, cold depth and hard red rim.",
+    "texture": "Medium black dry-ink hatching, coarse halftone and flecks only in acid-yellow evidence area (15–22%); local tiny registration offsets. Main render and fields clean, no global distress."
+  },
+  "design_rules": [
+    "Show all four references through assigned dimensions in every image.",
+    "Maintain palette roles and cold/red light throughout.",
+    "Keep 28–35% calm fields and 35–45% structural design.",
+    "Primary names and roles exact; texture text may fragment.",
+    "Original character/action/story and separately composed ratios.",
+    "At least three title positions/orientations across four cases; hero on one side at most twice; acid panel varies both location and shape.",
+    "Break R1 signature pair with compact black name tabs and interrupted scarlet fields; preserve the approved color roles."
+  ],
+  "do": [
+    "Keep humanoid narrative focus.",
+    "Create scale tension through character, architecture and ink evidence, with compact name tabs interlocking the design.",
+    "Vary camera, scale and evidence shape within coherent rails."
+  ],
+  "avoid": [
+    "All-over grit or yellow monochrome.",
+    "Movie still with tiny caption and faint hairlines.",
+    "Source costumes, logos, poses and recognizable mecha.",
+    "Interchangeable centered heroes and slogan advertising.",
+    "Full-bleed red plus giant cream side-filling name.",
+    "Repeated name-left, hero-right, yellow-lower-left template."
+  ],
+  "prompt_template": "Create a finished {ASPECT_RATIO} sci-fi character dossier poster. Fuse dimensional key art and severe archival graphics: segmented scarlet fields, compact cream names on black archive tabs, cool graphite hero, and a substantial acid-yellow ink evidence window. One focal character; dramatic scale and layered apertures balanced by quiet designed fields.\n{STYLE_FIDELITY_ANCHORS}\nCharacter: {SUBJECT}\nPlacement and art direction: {DESIGN_DIRECTION}\nPrimary text exactly: \"{MAIN_TEXT}\" and \"{SECONDARY_TEXT}\". The name is a compact archival identifier, never a gigantic side-filling word. Decorative technical serials may act as texture text. Evidence must be expressive ink drawing, not a clean UI icon.\nExclude: {SOURCE_CONTENT_TO_AVOID}\nAvoid copied layouts, all-over dirt, extra logos and movie-still-with-caption design.",
+  "negative_prompt": "copied identity or brand, horns or V-fin, pink gun, escalator, child duo, flat vector hero, global grunge, invisible design layer, malformed primary text, generic slogan, evenly spaced template, giant side-filling name, full-bleed red and giant cream lettering, repeated placement",
+  "examples": [
+    {
+      "case_name": "cable-pilot",
+      "values": {
+        "SUBJECT": "An adult male cable pilot with shaved hair, graphite padded work suit and asymmetric harness, swinging sideways on a taut cable above an industrial service shaft.",
+        "MAIN_TEXT": "LIO",
+        "SECONDARY_TEXT": "CABLE PILOT",
+        "DESIGN_DIRECTION": "Full-body oblique swing, hero mass LEFT, cable ascending toward center. Portrait: compact name/role in BOTTOM horizontal black rail; tall acid cable-grip drawing at UPPER RIGHT (30% width x 55% height). Landscape: left-to-center swing, bottom name crossbar; acid tall window far right (30% width x 60% height)."
+      }
+    },
+    {
+      "case_name": "ceramic-sentinel",
+      "values": {
+        "SUBJECT": "An original sexless ceramic humanoid sentinel with smooth divided oval face, one narrow optical slit and exposed neck bellows, looking over its shoulder in a cold maintenance chamber.",
+        "MAIN_TEXT": "MOTH",
+        "SECONDARY_TEXT": "SIGNAL UNIT",
+        "DESIGN_DIRECTION": "Extreme three-quarter ceramic head close-up at LEFT, cheek cropped. Portrait: name and role rotated together 90 degrees in RIGHT black vertical tab; wide acid profile cross-section frieze across TOP (85% width x 22% height). Landscape: head left, vertical name tab at far right; acid horizontal frieze upper center-right (60% width x 30% height)."
+      }
+    },
+    {
+      "case_name": "pressure-diver",
+      "values": {
+        "SUBJECT": "An adult female pressure diver in a compact graphite pressure suit and round clear face visor, crouched in profile on the rim of an enormous stationary turbine in a cold service chamber.",
+        "MAIN_TEXT": "NERA",
+        "SECONDARY_TEXT": "PRESSURE DIVER",
+        "DESIGN_DIRECTION": "Small crouched figure at CENTER, about one third image height, vast turbine aperture around her. Portrait: compact name and role TOP CENTER on black lintel; broad acid glove-study panel across BOTTOM (85% width x 22% height). Landscape: turbine/figure central, top-centered name tab; broad acid bottom frieze (65% width x 28% height)."
+      }
+    },
+    {
+      "case_name": "orbital-courier",
+      "values": {
+        "SUBJECT": "An adult androgynous orbital courier with short pale hair and a graphite flight suit, tumbling head-down through a circular maintenance airlock with a sealed dispatch cylinder clipped to the hip.",
+        "MAIN_TEXT": "VEGA",
+        "SECONDARY_TEXT": "ORBITAL COURIER",
+        "DESIGN_DIRECTION": "Bold head-down body on RIGHT diagonal, boots high and near camera, pale-haired head lower center-right. Portrait: compact name and role on CENTRAL black diagonal tab; square acid trajectory/cylinder insert UPPER LEFT (45% width x 40% height). Landscape: right-side inverted foreshortening, central diagonal name bridge; acid square upper left (32% width x 55% height). Coherent anatomy; push angle, not clutter."
+      }
+    }
+  ],
+  "style_version": "2.0.0"
+}

@@ -1,6 +1,6 @@
 # AI Visual Prompt Cookbook
 
-> 191 plug-and-play visual style packs for AI image generation (Nano Banana Pro, GPT Image, Midjourney, ChatGPT, Gemini, Claude).
+> 197 plug-and-play visual style packs for AI image generation (Nano Banana Pro, GPT Image, Midjourney, ChatGPT, Gemini, Claude).
 > Each style is one structured style.json: paste it into an LLM image workflow, replace the variables, keep the look.
 
 Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook
@@ -38,6 +38,8 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Photo + Doodle
 
+- [Thread Bloom](https://prompts.vigocreativeai.com/site/styles/thread-bloom/): Arthouse film key art: black-and-white portrait photos hand-embroidered with scribbly multicolour thread flowers on a flat cobalt field with a vermilion condensed-serif title. Raw JSON: https://prompts.vigocreativeai.com/styles/thread-bloom/style.json
+- [Roughhouse Pop H3](https://prompts.vigocreativeai.com/site/styles/roughhouse-pop-h3/): Loud adult movement campaign mixing colour-band type, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles. Raw JSON: https://prompts.vigocreativeai.com/styles/roughhouse-pop-h3/style.json
 - [Sky Blue Lucky Tag Doodle Poster Style](https://prompts.vigocreativeai.com/site/styles/sky-blue-lucky-tag-doodle-poster-style/): Sky-blue doodle posters with chunky white type, a hanging lucky-tag plaque, thick black outlines, and one big playful mascot. Raw JSON: https://prompts.vigocreativeai.com/styles/sky-blue-lucky-tag-doodle-poster-style/style.json
 - [Loose Scribble Riso Print Style](https://prompts.vigocreativeai.com/site/styles/loose-scribble-riso-print-style/): Sparse riso posters with wavering contours, overprint accents, handwritten margins, and visible paper grain. Raw JSON: https://prompts.vigocreativeai.com/styles/loose-scribble-riso-print-style/style.json
 - [Scarlet Block Cutout Doodle Book Cover Style](https://prompts.vigocreativeai.com/site/styles/scarlet-block-cutout-doodle-book-cover-style/): Literary white-paper covers with scarlet letterforms, central cutout objects, marker contours, and asymmetrical space. Raw JSON: https://prompts.vigocreativeai.com/styles/scarlet-block-cutout-doodle-book-cover-style/style.json
@@ -84,6 +86,8 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Type Posters
 
+- [Loudmouth Gig Ink H3](https://prompts.vigocreativeai.com/site/styles/loudmouth-gig-ink-h3/): Hand-drawn underground gig posters: one giant shouting ink cartoon hero in hot pink, lemon and cyan spot colours, with wobbly marker lettering drawn into the picture. Raw JSON: https://prompts.vigocreativeai.com/styles/loudmouth-gig-ink-h3/style.json
+- [Scarlet Ink Operative Dossiers](https://prompts.vigocreativeai.com/site/styles/scarlet-ink-operative-dossiers/): Segmented scarlet character dossiers: graphite 3D operatives with cream-on-black archive tabs, Swiss rails and local acid-yellow ink evidence marks. Raw JSON: https://prompts.vigocreativeai.com/styles/scarlet-ink-operative-dossiers/style.json
 - [Cover Unit](https://prompts.vigocreativeai.com/site/styles/cover-unit/): Fictional mecha anime film key art laid out like an animation monthly cover: ink-line cel-shaded work-frame robots on white paper, violet brush swashes, vermilion and amber blocks, masthead titles and a full cover info… Raw JSON: https://prompts.vigocreativeai.com/styles/cover-unit/style.json
 - [Paper Premiere](https://prompts.vigocreativeai.com/site/styles/paper-premiere/): Fictional animated-film posters with cut-paper adult characters in oversized streetwear, a fixed paper-indigo-red-yolk palette, distressed display titles and a full movie-poster credit layer. Raw JSON: https://prompts.vigocreativeai.com/styles/paper-premiere/style.json
 - [Cobalt Pals](https://prompts.vigocreativeai.com/site/styles/cobalt-pals/): Original white blob-animal mascot event posters on solid cobalt blue: thick black marker outlines, flat fills, yolk yellow props, bubblegum pink accents and a different hand-drawn title lettering per case. Raw JSON: https://prompts.vigocreativeai.com/styles/cobalt-pals/style.json
@@ -180,6 +184,8 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Editorial + Minimal
 
+- [Tourney Cover](https://prompts.vigocreativeai.com/site/styles/tourney-cover/): Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines. Raw JSON: https://prompts.vigocreativeai.com/styles/tourney-cover/style.json
+- [Modular Current Print](https://prompts.vigocreativeai.com/site/styles/modular-current-print/): Bold two- or three-ink geometric exhibition posters: a dense, flowing modular motif zone fills half the sheet while open ivory paper supplies the silence. Raw JSON: https://prompts.vigocreativeai.com/styles/modular-current-print/style.json
 - [Salvage Body Editorial](https://prompts.vigocreativeai.com/site/styles/salvage-body-editorial/): Speculative industrial fashion editorials: altered human silhouettes fused with oversized worn mechanical body interfaces, painterly abrasion, black clothing and signal-orange hardware isolated on white. Raw JSON: https://prompts.vigocreativeai.com/styles/salvage-body-editorial/style.json
 - [Pixel Weave Editorial](https://prompts.vigocreativeai.com/site/styles/pixel-weave-editorial/): Analog editorial photography with local square pixel displacement, restless ivory cut-out lettering and a fine woven print grid across vinyl, motion, citrus and architecture. Raw JSON: https://prompts.vigocreativeai.com/styles/pixel-weave-editorial/style.json
 - [Obsidian Signal Motion](https://prompts.vigocreativeai.com/site/styles/obsidian-signal-motion/): Near-black photographic forms on cool white silence, one ember-orange translucent signal and stretched optical afterimages, set in restrained futuristic editorial type. Raw JSON: https://prompts.vigocreativeai.com/styles/obsidian-signal-motion/style.json

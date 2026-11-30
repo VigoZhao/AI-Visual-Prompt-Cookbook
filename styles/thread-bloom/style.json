@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Thread Bloom",
+  "style_slug": "thread-bloom",
+  "style_summary": "Arthouse film key art where a tight black-and-white photographic portrait is hand-embroidered with loose, scribbly thread flowers in vermilion, lemon, cobalt, sage and lavender, set on a flat cobalt field with a white paper border and a vermilion condensed-serif title.",
+  "category": "Photo + Doodle",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Source exclusions",
+    "MAIN_TEXT": "Exact English film title plus one exact date line",
+    "SUBJECT": "Original adult hero, crop, pose and the embroidered flowers on them",
+    "DESIGN_DIRECTION": "Placement of the cobalt field, title, tagline and credits, with the 16:9 adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Genre: key-art poster for a fictional arthouse film; the hero is always a real adult person in a tight photographic close-up, cropped hard by the frame.",
+    "[CORE] Image layer: a black-and-white photograph with fine film grain and soft natural window light, real skin texture, printed on matte paper; the only colour on the person comes from the embroidery.",
+    "[CORE] Signature (transformed from R1 crayon scribbles and R3 cross-stitch): flowers are hand-embroidered straight into the printed photo with thick cotton floss in loose, fast, scribbly long satin stitches and running stitches, like crayon strokes made of raised thread, with visible needle holes, tiny shadows and a few loose thread tails; never a neat pixel cross-stitch grid, never digital brush strokes.",
+    "[CORE] The embroidery is dense inside its zone and crosses the face, overlaps an eye, mouth or hair, and pierces past the photo edge and over the border.",
+    "[CORE] Design layer: one flat deep cobalt blue field (#1E3F9A) covering about a third of the poster with a straight edge against the photo, plus a thin warm white paper border (#F4F0E6) around the whole poster.",
+    "[CORE] Title in vermilion red (#E2301C) tall condensed high-contrast display serif capitals, huge; tagline in tiny widely spaced white typewriter monospace capitals; credits as a row of tiny white condensed capitals (texture text, may be unreadable).",
+    "[CORE] Thread palette only: vermilion red, lemon yellow (#F2DF6B), cobalt blue, sage green (#7E8F45) and lavender pink (#D99BC8), plus white thread highlights.",
+    "[FLEX] Move the cobalt field, title and credits between cases: top band, vertical edge strip, behind the hero, bottom band; the hero side changes too.",
+    "[FLEX] Choose flower species, stitch density and how the embroidery interacts with the face to carry each film's theme."
+  ],
+  "source_content_to_avoid": [
+    "Any words from the references: Cyrillic text, ЦВЕТУ ВНУТРИ, VERDE, REWILDING THE FUTURE, LUMEN STUDIO, ECHO NORTH, AURORA WAVES, VERDE FILMS, TODAY, TEAM HERETICS, LEC SPRING SPLIT, G2 LEAGUE, player names, sponsor logos, ANNECY, IMAX, websites.",
+    "A dark-fringed young woman with a beaded necklace and dappled floral light projected onto her face.",
+    "A child in an astronaut helmet with a backpack and a bird, red torii gates, Japanese characters.",
+    "An extreme close-up of a single eye with a diagonal cross-stitch flower wreath, a pixel butterfly, thorny twigs, esports team logos.",
+    "Festival laurels, rating boxes, barcodes, signatures, watermarks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "R1": "Loose scribbly flower forms and their red/yellow/blue/pink colours, cobalt blue field, white paper border, monospace tagline (about 35 percent)",
+      "R2": "Film key-art information system: top tagline, title, release-date line, bottom credits row; sage green and vermilion (about 30 percent)",
+      "R3": "Black-and-white close-up photograph, thread as a physical material on the photo, deep blue calm area, vermilion condensed display serif title (about 35 percent)"
+    },
+    "energy": {
+      "density": "About 65 percent active (face + embroidery), about 30 percent calm flat cobalt field, white border",
+      "layering": "Photo, embroidery on top, title partly overlapped by thread or hero; stems cross the border",
+      "disorder": "Loose scribbly stitches and thread tails only; photo and fields stay clean",
+      "tension": "Hard crops of the face, dense flowers against a calm flat field, huge title"
+    },
+    "signature": {
+      "R1": "Digital crayon scribble flowers over a colour portrait become physical scribbly floss stitched into a black-and-white print",
+      "R3": "A neat pixel cross-stitch wreath across an eye becomes loose long-stitch embroidery placed differently in each case",
+      "R2": "Painted anime child astronaut becomes real adult photographic portraits; dry-brush title becomes a condensed serif"
+    },
+    "series_constants": "B&W photo, scribbly floss flowers in five thread colours, flat cobalt field, white paper border, vermilion condensed serif title, monospace tagline, tiny credits row."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose, never crop",
+    "structure": "Face fills most of the photo area and is cropped by at least one edge; cobalt field about a third; title huge"
+  },
+  "typography": {
+    "families": "Vermilion tall condensed high-contrast display serif; white typewriter monospace; tiny white condensed sans credits",
+    "rules": "Title and date line spelled exactly and once each; tagline exact; credits are texture text."
+  },
+  "color_palette": {
+    "cobalt_field": "#1E3F9A",
+    "vermilion": "#E2301C",
+    "lemon": "#F2DF6B",
+    "sage": "#7E8F45",
+    "lavender_pink": "#D99BC8",
+    "paper_white": "#F4F0E6"
+  },
+  "image_treatment": "Clean black-and-white photograph with fine grain; tactile raised cotton embroidery with needle holes and tiny cast shadows; flat clean cobalt field; no other grime or distress.",
+  "design_rules": [
+    "Every case has the B&W photo, the embroidery, the cobalt field, the border and the vermilion title.",
+    "The title position changes between cases.",
+    "Adults only, original faces, no celebrities.",
+    "Embroidery must look physically stitched, not painted."
+  ],
+  "do": [
+    "Crop the face hard.",
+    "Let thread cross the face and the border.",
+    "Check title and date spelling at full resolution."
+  ],
+  "avoid": [
+    "Colour photographs.",
+    "Neat pixel cross-stitch grids.",
+    "A small face floating in empty space."
+  ],
+  "prompt_template": "Finished {ASPECT_RATIO} key-art poster for a fictional arthouse film, original design. Image layer: a black-and-white photograph with fine film grain and soft natural window light, real skin texture, printed on matte paper. Hero: {SUBJECT} Embroidery: flowers hand-embroidered straight into the printed photograph with thick cotton floss, loose fast scribbly long satin stitches and running stitches like crayon strokes made of raised thread, tactile with needle holes, tiny shadows and a few loose thread tails, in vermilion red, lemon yellow, cobalt blue, sage green and lavender pink only; never a neat pixel cross-stitch grid, never painted strokes. Design layer: {DESIGN_DIRECTION} A thin warm white paper border runs around the whole poster and some stitched stems cross it. Title and date, spelled exactly, each appearing once: {MAIN_TEXT} The title is set in huge vermilion red tall condensed high-contrast display serif capitals. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID} Adults only. No other readable words, no logos, no signature, no watermark.",
+  "negative_prompt": "colour photograph, painted flowers, digital brush strokes, pixel cross-stitch grid, anime, cartoon face, child, source words, Cyrillic, logos, laurels, gradients on the cobalt field, misspelled title, duplicated title",
+  "examples": [
+    {
+      "case_name": "late-bloom",
+      "values": {
+        "MAIN_TEXT": "title LATE BLOOM; date line IN CINEMAS 12 MARCH; tagline WHAT GROWS SLOWLY STAYS",
+        "SUBJECT": "An original woman in her late sixties lying on her back, photographed from directly above, her face upside down in the frame with the chin toward the top, eyes closed, calm, short silver hair spreading toward the bottom edge. A stitched meadow grows up from the bottom edge through her hair: vermilion poppies, cobalt cornflowers, lemon buttercups and sage grass blades in long scribbly stitches, and one vermilion poppy stitched over her closed eyelid.",
+        "DESIGN_DIRECTION": "In 9:16: the top third is the flat cobalt field with a straight lower edge; the title LATE BLOOM sits in it on two lines, huge; the date line in small white monospace capitals under the title; the tagline in tiny spaced white monospace capitals at the very top; a row of tiny white credits along the bottom border. In 16:9: the face lies horizontally across the right two thirds, the cobalt field fills the left third with the title stacked on two lines, the date under it, tagline at its top."
+      }
+    },
+    {
+      "case_name": "gardener",
+      "values": {
+        "MAIN_TEXT": "title THE GARDENER; date line OPENS 4 APRIL; tagline HE NEVER LEFT THE GROUND",
+        "SUBJECT": "An original man in his forties in strict side profile facing left, tight crop from the eyebrow to the chin, short stubble, lips slightly parted. One long vine of lavender-pink sprigs, sage leaves and tiny lemon buds is stitched starting behind his ear, running along his jaw and out from between his lips into the cobalt field like a breath, ending in loose thread tails.",
+        "DESIGN_DIRECTION": "In 9:16: the photo fills the right side and the cobalt field is a vertical strip on the left about a third wide; the title THE GARDENER runs vertically up that strip, rotated 90 degrees, huge; the date line horizontal in small white monospace at the bottom of the strip; tagline tiny at the top of the strip; credits row tiny along the bottom border. In 16:9: the profile at the right, a wide cobalt field on the left with the title horizontal on two lines and the stitched vine crossing over the title."
+      }
+    },
+    {
+      "case_name": "two-summers",
+      "values": {
+        "MAIN_TEXT": "title TWO SUMMERS; date line SUMMER 2027; tagline WE GREW IN THE SAME LIGHT",
+        "SUBJECT": "Two original adults in their thirties, a woman and a man, in close side profile facing each other with foreheads touching and eyes closed, tight crop of both faces. The narrow gap between their faces and noses is filled with a dense tangle of stitched flowers in vermilion, lemon, lavender pink and cobalt that spills down onto both cheeks and out past the bottom of the photo.",
+        "DESIGN_DIRECTION": "In 9:16: the photo fills the upper two thirds, the cobalt field is the bottom third; the title TWO SUMMERS is set huge across the middle of the poster on one or two lines, partly hidden behind the two heads so the letters disappear behind the faces yet stay readable; date line in white monospace in the cobalt field; tagline tiny at the very top; credits row along the bottom border. In 16:9: the two profiles meet at the centre, the cobalt field is a band along the bottom, the title spans the width behind the heads."
+      }
+    },
+    {
+      "case_name": "lemon-month",
+      "values": {
+        "MAIN_TEXT": "title LEMON MONTH; date line IN CINEMAS 9 JULY; tagline THE SUMMER HE STARTED LAUGHING",
+        "SUBJECT": "An original man in his seventies wearing a wide straw hat, laughing with his eyes creased and mouth open, his face seen from the front and cropped by the left edge so only the right half of the face and the hat brim show. Bursts of lemon-yellow chrysanthemums and small white lemon blossoms with sage leaves are stitched over the hat brim and scattered across the frame like slow fireworks, a few in vermilion and cobalt.",
+        "DESIGN_DIRECTION": "In 9:16: the photo fills the upper part with the face at the upper left; the bottom third is the flat cobalt field; the title LEMON MONTH sits in it on two lines, and two stitched flower stems from the photo are sewn across the letters, passing over them; date line in small white monospace under the title; tagline tiny at the top right; credits row tiny along the bottom border. In 16:9: the face at the left edge, the cobalt field fills the right third with the title stacked and stitched stems crossing it."
+      }
+    }
+  ]
+}
