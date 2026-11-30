@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Velocity Type Sport — Part 9",
+  "style_slug": "velocity-type-sport-part-09",
+  "style_summary": "Part 9 of Velocity Type Sport: continues the giant white slanted type, near-far scale-leap sports photography and dark monochrome light haze. Field hockey ball control, rowing, judo grip and jump rope show four force and space relations: curved stick head, long oar on water, contested fabric and continuous rope loops.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime ordered CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime source identities and content to replace",
+    "SUBJECT": "Concrete athlete, sport, action and unmarked clothing",
+    "FOCAL_DETAIL": "Physically connected near-camera contact point or equipment",
+    "DESIGN_DIRECTION": "Case design contribution and independent portrait/landscape composition",
+    "PALETTE": "Dominant hue and dark-to-light atmospheric relationship",
+    "MAIN_TEXT": "Exact large headline",
+    "SERIES_TEXT": "Exact small series label",
+    "SUPPORT_TEXT": "Exact short supporting line"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Photographic athletic action uses an extreme near-to-far scale jump: one physically connected piece of equipment or body part dominates the foreground while the athlete recedes into depth.",
+    "[CORE] Monumental white heavyweight oblique sans-serif typography cuts through the composition; the athlete occludes selected letter areas without destroying the exact headline.",
+    "[CORE] A near-black edge field opens into a luminous single-hue atmospheric band behind the action, producing sharp white-type contrast and dark sculptural human form.",
+    "[CORE] Directional photographic motion softness and colored atmospheric streaks carry the force vector while the critical contact point or equipment retains selective detail.",
+    "[FLEX] Let the sport determine the force geometry: a hooked field-hockey stick controlling a small ball on turf, an enlarged rowing-oar blade connected across water to a seated rower, a gripping hand pulling an opponent's woven judo lapel, or a continuous jump-rope loop framing an airborne athlete. Explore materially and spatially distinct actions within one recognizable series.",
+    "[FLEX] Place, rotate, stagger or stretch the type around the movement; protect complete headline comprehension while allowing scale, selected edge cropping, and controlled overlap.",
+    "[FLEX] Choose one dominant hue per case, with dark and pale related tones; hues may vary across the family.",
+    "[FLEX] Recompose subject, title and negative space independently for portrait and landscape, preserving the same case concept rather than cropping the other ratio."
+  ],
+  "source_content_to_avoid": [
+    "The source Nike swoosh, Nike wordmark, JUST DO IT slogan and any recognizable sportswear brand logo.",
+    "The PEGASUS42 or PEGASUS 42 model wording and the reference advertising paragraph.",
+    "The white running shoe with a teal swoosh as a giant foreground product.",
+    "The exact front-facing male runner, lifted knee, grey long-sleeve top and black shorts combination.",
+    "The source arrangement of fragmented PEG, S42 and giant brand letters; do not trace its composition.",
+    "Part 1 content: track bicycle wheel, chalked climbing hand on rock, freestyle swimming hand, fencing blade, and the headlines BREAK AWAY, HOLD FAST, CUT THROUGH and STRIKE FIRST.",
+    "Part 2 content: raised basketball, snowboard underside, kayak paddle, boxing gloves, and the headlines RISE ABOVE, CARVE WILD, DRIVE DEEP and MAKE IMPACT.",
+    "Part 3 content: tennis racket grid, wooden gymnastics rings, speed-skating blades, recurve bow and arrow; headlines TURN THE MATCH, DEFY GRAVITY, CHASE THE LINE and STAY TRUE.",
+    "Part 4 content: wooden baseball bat, loaded barbell plate, surfboard in a wave barrel, satin rhythmic-gymnastics ribbon; headlines SWING BEYOND, RAISE THE LIMIT, RIDE THE ROAR and TRACE THE AIR.",
+    "Part 5 content: goalkeeper glove and diving save, horse and rider jumping, flexible vaulting pole, breakdancer on a supporting palm; headlines KEEP IT OUT, CLEAR THE WAY, BEND THE LIMIT and SPIN YOUR WORLD.",
+    "Part 6 content: rugby ball carried by a running player, bare kicking sole and taekwondo uniform, steel hammer sphere on wire, skateboard underside and trucks; headlines BREAK THE LINE, STRIKE WITH PURPOSE, GATHER THE FORCE and TAKE THE SPACE.",
+    "Part 7 content: feather shuttlecock and badminton serve, granite curling stone, golf iron and shaft, windsurf sail and boom; headlines RULE THE RALLY, GUIDE THE GLIDE, SHAPE THE SHOT and LEAN INTO THE WIND.",
+    "Part 8 content: near volleyball and airborne overhead strike, discus plate with coiled thrower, paired alpine skis and carving skier, table-tennis paddle and table; headlines OWN THE AIR, RELEASE THE POWER, READ THE SLOPE and SET THE PACE."
+  ],
+  "visual_deconstruction": {
+    "reference_observations": "The supplied portrait uses a huge near-camera shoe, a receding runner, dark green-to-mint glow, monumental slanted white type and broad foreground speed softness. Small white copy acts as a calm secondary layer. These describe the source; exact product, brand, pose and type positions are not retained.",
+    "reusable_system": "Oppose an enlarged near contact point with a receding human figure and giant planar lettering; align haze and letter force with the case-specific movement.",
+    "continuation_scope": "Part 9 continues Parts 1 through 8 while replacing the previous thirty-two sports, focal surfaces and exact copy. Preserve the visual grammar, with sport-specific independent compositions."
+  },
+  "composition": {
+    "hierarchy": "Near contact point or equipment first, athlete and movement second, monumental headline sharing the hero scale, small series label and single supporting line last.",
+    "depth": "Three overlapping planes: atmospheric field, white headline, photographic action, with selected foreground streaks passing in front.",
+    "ratio_adaptation": "Each case includes separate 9:16 and 16:9 plans. Rebalance scale and negative space rather than center-cropping."
+  },
+  "typography": {
+    "headline": "Heavy geometric grotesk, uppercase, oblique or dynamically rotated, white, monumental, exactly spelled and readable as complete words despite selected occlusion.",
+    "secondary": "Small but clearly readable white sans-serif, slightly oblique optional; restrained case series and one supporting line; no body paragraph.",
+    "copy_policy": "Render only the three exact case strings, each once; line breaks are flexible but letters and punctuation are not."
+  },
+  "color_palette": {
+    "relationship": "Near-black edges 35-50%, one luminous case hue 20-35%, white typography and lit photographic surfaces 20-35%; estimates are compositional guidance.",
+    "case_hues": [
+      "electric tangerine",
+      "luminous aquamarine",
+      "deep ultraviolet",
+      "signal crimson"
+    ]
+  },
+  "image_treatment": {
+    "texture": "Clean commercial photographic compositing without paper grain or halftone. Preserve an unprinted composite hockey-stick face and short turf fibers, a smooth carbon rowing blade and thin local water sheet, woven cotton judo fabric under finger tension, or a smooth thin jump-rope cord with unmarked handles. Render the selected contact surfaces crisply while receding surfaces and motion peripheries soften intentionally. Use sparse sport-related water or turf displacement only, no decorative particle clouds or distressed typography.",
+    "lighting": "Sculptural hard/soft mixed lighting: dark athlete with bright rim and light on the near contact surface; light and haze share the case hue."
+  },
+  "design_rules": [
+    "Keep the foreground object physically connected to a coherent athlete and valid sporting action.",
+    "White lettering must function as a large spatial plane interacting with the movement.",
+    "Limit finished artwork to the three exact case text strings; do not add logos, pseudocopy or punctuation.",
+    "Maintain clean separation between sharp focal evidence and intentional directional softness.",
+    "Treat each case concept and each aspect ratio as a designed composition."
+  ],
+  "do": [
+    "Check anatomy, contact and equipment continuity at full size.",
+    "Keep the headline readable and white type dominant at thumbnail scale.",
+    "Preserve atmospheric softness and useful quiet space.",
+    "Use sport-specific force geometry to distinguish the four cases."
+  ],
+  "avoid": [
+    "Copying the source shoe, swoosh, slogan or runner pose.",
+    "Four interchangeable centered figures with only color or props changed.",
+    "Random particles, paper grain, fake film damage or decorative HUD graphics.",
+    "Overblurring the contact point, malformed hands, floating equipment or illegible headline."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished premium sports campaign poster as a {ASPECT_RATIO} full-bleed raster. The visual system is extreme near-to-far athletic photography, monumental white oblique typography and dark-to-luminous colored atmosphere. Prioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\nSubject and action: {SUBJECT}\nNear-camera focal evidence: {FOCAL_DETAIL}\nDesign intention and ratio planning: {DESIGN_DIRECTION}\nPalette: {PALETTE}\nRender exactly three text strings, each once, with no quotation marks: large headline \"{MAIN_TEXT}\"; small series label \"{SERIES_TEXT}\"; small supporting line \"{SUPPORT_TEXT}\". The headline must remain completely readable with correct letter order; choose line breaks and bounded overlap to serve the action. Keep small copy clear and comfortably inside the canvas.\nImage treatment: Clean commercial photographic compositing without paper grain or halftone. Preserve an unprinted composite hockey-stick face and short turf fibers, a smooth carbon rowing blade and thin local water sheet, woven cotton judo fabric under finger tension, or a smooth thin jump-rope cord with unmarked handles. Render the selected contact surfaces crisply while receding surfaces and motion peripheries soften intentionally. Use sparse sport-related water or turf displacement only, no decorative particle clouds or distressed typography.\nUse dramatic sculptural lighting and physically plausible connected anatomy/equipment. Clothes and equipment are completely plain and unmarked. Every small clothing panel and equipment surface is blank: no logos, emblems, labels, patches, numbers, white printed accents or decorative pseudo-lettering on kit, footwear, stick, oars, boat, judo collars, belts, ropes or handles. Functional seams and joints only. No extra words or symbols.\nSource content to replace entirely:\n{SOURCE_CONTENT_TO_AVOID}\nDeliver a polished, sparse campaign image with a clear sport-specific design contribution, not a mockup on a wall.",
+  "negative_prompt": "Nike logo, swoosh, PEGASUS42, JUST DO IT, original running-shoe hero, brand marks, printed clothing labels, collar emblems, equipment decals, extra words, punctuation, watermarks, QR code, duplicate limbs, fused fingers, detached equipment, fake sharpness, halftone, paper grain, decorative particles, crowded audience, borders, poster mockup, timid title, illegible copy, interchangeable centered layout, ice-hockey skates or puck, duplicate hockey balls, broken oar shaft, detached rowlock, extra boat, disconnected judo grip, merged opponents, loose floating rope, extra rope handles, prior thirty-two sports and headlines",
+  "examples": [
+    {
+      "case_name": "make-the-turn",
+      "values": {
+        "SUBJECT": "One adult female field-hockey player in a completely plain charcoal athletic top, skirt-short and low unmarked turf shoes, crouched in a wide balanced stance on sparse dark artificial turf. Both hands grip a single field-hockey stick while she controls one small plain white ball beside its hooked end. No other player, helmet, ice or skates.",
+        "FOCAL_DETAIL": "A dramatically enlarged near-lens curved field-hockey stick head lies low against the turf, with a flattened inner face and rounded hook, a single continuous tapering shaft leading to two natural gripping hands and the receding player. One small spherical white ball sits adjacent to the inner hook, clearly separate. The stick face is uninterrupted dark composite with a subtle orange rim, entirely without branding or printed accents.",
+        "DESIGN_DIRECTION": "Use the stick hook as a bold turning curve against the thin linear turf plane. Portrait: the hook fills lower-right, shaft rises diagonally toward the crouched athlete in middle-left; huge white oblique headline fills the upper dark field, small copy in a calm side pocket. Landscape: broad hook and small ball at lower-left, shaft sweeps across to the player at center-right; title spans the top-left dark space. Protect the two-hand grip, curved stick-to-ball relationship and complete title.",
+        "PALETTE": "Near-black warm charcoal edges, electric tangerine atmosphere behind the player, white letters and ball, orange edge light on the dark composite stick.",
+        "MAIN_TEXT": "MAKE THE TURN",
+        "SERIES_TEXT": "HOCKEY SERIES 33",
+        "SUPPORT_TEXT": "CONTROL THE NEXT MOVE"
+      }
+    },
+    {
+      "case_name": "pull-the-horizon",
+      "values": {
+        "SUBJECT": "One adult male single-scull rower in a plain charcoal sleeveless top and shorts, seated in a narrow unmarked racing shell on dark calm water. He is in the drive phase, knees partly extending, torso engaged, each natural hand gripping one of exactly two oar handles. Exactly two continuous oars pivot through functional side rowlocks; one blade is near the camera and the opposite blade is smaller in depth. No teammates or extra boats.",
+        "FOCAL_DETAIL": "The broad near-camera asymmetric spoon blade of one rowing oar dominates the foreground, catching a thin sheet of water. Its unprinted smooth dark carbon surface, slender shaft, side rowlock and handle form one continuous mechanical path to the seated rower's hand. The other oar and hand remain visibly separate across the narrow boat. No paddle held freely without a rowlock.",
+        "DESIGN_DIRECTION": "Let the low water viewpoint and long lateral oar create an expansive horizontal lever. Portrait: near blade fills lower-left over water, one shaft recedes toward the boat and seated rower upper-right; large title stacks in the upper-left dark sky, supporting copy away from spray. Landscape: near blade spans lower-left, shaft and boat lead to rower at center-right, opposite oar extends farther right; title occupies the broad top-left sky. Keep both rowlocks and oar count coherent. Water wake is local, no giant wave.",
+        "PALETTE": "Near-black marine shadows, luminous aquamarine light band across water and sky, white megatype, cool highlights on smooth plain carbon and thin water sheets.",
+        "MAIN_TEXT": "PULL THE HORIZON",
+        "SERIES_TEXT": "ROW SERIES 34",
+        "SUPPORT_TEXT": "STRENGTH IN EVERY STROKE"
+      }
+    },
+    {
+      "case_name": "own-the-grip",
+      "values": {
+        "SUBJECT": "Two adult judo practitioners in a standing grip exchange on a sparse dark mat: a focused female athlete in an entirely plain charcoal judo gi and dark belt faces the camera, gripping the lapel of a second adult practitioner wearing an entirely plain off-white gi and dark belt. The opponent is near the camera with their back/side toward it and only a partial shoulder, torso and supporting sleeve visible. Exactly two people, no spectators. Show controlled sporting grip, no strike or injury.",
+        "FOCAL_DETAIL": "One greatly enlarged natural hand of the charcoal-clad athlete firmly wraps the thick off-white lapel near the lens. Four curled fingers compress the woven cotton edge while a coherent thumb opposes them; the hand, wrist and sleeve connect continuously to the receding female athlete. Fold tension radiates through the opponent's real collar and shoulder, making it clearly worn clothing rather than a floating towel. The other visible hand controls the opponent's sleeve farther in depth.",
+        "DESIGN_DIRECTION": "Make textile tension and the exchange between two bodies define the spatial structure. Portrait: gripping hand and off-white folded collar fill lower-left foreground, near opponent shoulder crops at left edge, focused athlete recedes middle-right; giant title stacks high behind with readable overlap. Landscape: partial off-white opponent frames the near right edge, gripping hand projects into center-right and connects to charcoal athlete at center-left; large title fills upper-left dark space. Keep faces unobstructed when visible, believable four-hand ownership and plain collars/belts with no patches.",
+        "PALETTE": "Near-black violet shadows with deep ultraviolet luminous haze, white typography and off-white woven cotton, violet rim light sculpting the charcoal-clad athlete.",
+        "MAIN_TEXT": "OWN THE GRIP",
+        "SERIES_TEXT": "JUDO SERIES 35",
+        "SUPPORT_TEXT": "FEEL THE SHIFT"
+      }
+    },
+    {
+      "case_name": "keep-the-rhythm",
+      "values": {
+        "SUBJECT": "One adult female jump-rope athlete in a completely plain charcoal fitted sleeveless top, shorts and unmarked low shoes, photographed in a compact two-foot jump above a dark smooth training floor. Both feet are visibly off the floor and close together, both knees softly bent, each natural hand holds exactly one small plain cylindrical jump-rope handle beside her hips. The two handles are joined by exactly one continuous thin flexible cord.",
+        "FOCAL_DETAIL": "One near plain cylindrical jump-rope handle and natural gripping hand dominate the foreground, visibly continuous with the athlete's forearm. Exactly one thin pale round cord exits the tip of that near handle, curves down across the foreground beneath both airborne feet, then rises directly to the tip of the smaller handle held by the other hand. The cord forms one OPEN U-shaped arc with exactly two endpoints at the handles. NO segment above either handle, NO overhead arch, NO closed oval, NO branch, extra loop, ribbon or light ring. Keep the cord-to-handle connections clear.",
+        "DESIGN_DIRECTION": "Let the enlarged near handle and one open U-shaped cord create a low photographic frame beneath the airborne athlete, while giant white oblique lettering fills the dark upper field. Portrait: near handle and gripping hand at middle-right foreground, athlete recedes center-left, lower U cord passes below both feet and rises to the smaller handle at left, with no cord in the title area. Landscape: near handle at right foreground, athlete center-right, lower U cord stretches across the bottom toward the other handle; headline occupies upper-left with calm space for small copy. Preserve one unbranched cord, two handles and two airborne feet. Photograph the exact instant the cord is BELOW the feet, not also overhead.",
+        "PALETTE": "Near-black burgundy field with a luminous signal-crimson atmospheric sweep, white monumental text and a pale plain rope catching red light; dark kit and subtle floor reflection.",
+        "MAIN_TEXT": "KEEP THE RHYTHM",
+        "SERIES_TEXT": "ROPE SERIES 36",
+        "SUPPORT_TEXT": "EVERY BEAT BUILDS MOMENTUM"
+      }
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "style_name": "High End Beverage Torn Paper Collage Style",
+  "style_slug": "high-end-beverage-torn-paper-collage-style",
+  "style_version": "1.0.0",
+  "style_summary": "An upscale beverage poster system using layered torn paper, fibrous edges, muted ivory and kraft stock, absorbed drink stains, oversized ghost typography, menu microtype, and realistic premium drink photography.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main beverage or hero drink",
+    "SUBJECT_ACTION": "visual state or presentation of the beverage",
+    "PRODUCT_OR_PROP": "premium vessel, garnish, ingredient, or service object",
+    "LOCATION": "editorial surface or beverage context",
+    "BACKGROUND_ELEMENTS": "paper layers, stains, menu fragments, and supporting texture details",
+    "MAIN_TEXT": "large cropped headline or product title",
+    "SECONDARY_TEXT": "small tasting notes, origin text, batch line, or menu microcopy",
+    "ACCENT_SYMBOL": "small separator, bracket index, capsule badge, or abstract mark",
+    "WARDROBE_STYLE": "styling direction for any hand, sleeve, or human-adjacent detail",
+    "STYLE_FIDELITY_ANCHORS": "observable traits that must remain visible in every output",
+    "SOURCE_CONTENT_TO_AVOID": "literal reference content that must not be recreated",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Layered horizontal torn-paper strips with rough fibrous white edges",
+    "Warm ivory, kraft brown, espresso black, milk white, caramel amber, and muted botanical accent palette",
+    "Photoreal premium beverage cutouts with crisp rims, foam, ice, condensation, bubbles, or liquid highlights",
+    "Oversized blurred serif or condensed headline type cropped behind products and paper layers",
+    "Small menu-like microtype placed near top bands, side margins, or label fragments",
+    "Absorbed coffee, tea, syrup, or botanical stains embedded in the paper grain",
+    "A mix of sharp commercial drink photography and degraded print texture",
+    "Dense editorial menu hierarchy with strong scale contrast between giant type and tiny notes",
+    "Abstract black label fragments or blocks that feel graphic but never become real logos",
+    "Aged paper tactility, subtle halftone, ink bleed, and refined weathered poster finish"
+  ],
+  "source_content_to_avoid": [
+    "No CU logo, exact brand mark, watermark, username, or signature",
+    "No original menu names such as Countess Latte, Cheesy Salty Mocha, or Sea Salt Plum Latte",
+    "No original Chinese slogans, original English copy, or original price sequence",
+    "No same three-drink arrangement, same cup crops, same black cup identity, or exact latte-art motif",
+    "No recreated source poster layout, same torn edge positions, or same story premise",
+    "No QR codes, platform interface marks, or creator IDs"
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "A dense editorial collage made from stacked torn-paper bands, overlapping beverage photography, and large background type that disappears behind paper layers.",
+    "subject_placement": "The hero drink is large, cropped, and partially interrupted by torn edges; secondary details sit lower or off-axis to balance the poster.",
+    "camera_perspective": "Commercial product photography with a slight top-down or front three-quarter perspective, enough depth to show liquid texture while staying poster-like.",
+    "texture_system": "Fibrous paper, absorbed stains, weathered ink, soft blur, and subtle halftone unify the surface.",
+    "mood": "Premium, tactile, seasonal, and editorial rather than clean corporate or playful."
+  },
+  "composition": {
+    "layout": "Use two to four torn horizontal paper bands over a warm paper field, with product cutouts overlapping at least one torn edge.",
+    "hierarchy": "Large atmospheric headline type sits behind the beverage, small microtype frames the top or side, and stains connect the bands.",
+    "density": "Moderately dense, with purposeful negative space in the top band and heavier texture in lower bands.",
+    "cropping": "Allow beverage vessels and giant type to crop at image boundaries for a campaign-poster feel."
+  },
+  "typography": {
+    "display_type": "Oversized elegant serif or condensed display type, blurred, ink-worn, partially hidden, and cropped.",
+    "microtype": "Small menu fragments, tasting notes, batch labels, bracketed indexes, and origin lines with restrained spacing.",
+    "text_behavior": "Typography functions as both information and texture, never as clean app UI.",
+    "language_tone": "Premium beverage naming, sensory tasting-note language, and short editorial phrases."
+  },
+  "color_palette": {
+    "primary": [
+      "ivory paper #efe9dd",
+      "warm kraft #b18b61",
+      "deep espresso #191713",
+      "milk white #f7f3e8"
+    ],
+    "accent": [
+      "caramel amber #b86d27",
+      "muted tea green #6f7353",
+      "oxidized copper #8a5636"
+    ],
+    "behavior": "Warm, restrained, and tactile. Bright beverage ingredients can appear only as small premium accents."
+  },
+  "photographic_direction": {
+    "rendering": "Realistic high-end beverage photography integrated into a print collage.",
+    "lighting": "Soft commercial highlights on glass, ceramic, liquid, foam, and ice, with gentle shadows that help the product sit between paper layers.",
+    "finish": "Sharp product edges contrasted with faded paper texture, print blur, ink bleed, and stain marks."
+  },
+  "design_rules": [
+    "Build every image as a premium torn-paper beverage poster, not a clean digital menu.",
+    "Keep the main beverage photoreal, crisp, and materially rich.",
+    "Use giant blurred type as an atmospheric layer behind the paper bands.",
+    "Use small menu microtype, bracket markers, and capsule notes sparingly but visibly.",
+    "Make stains irregular and absorbed into paper rather than decorative splashes.",
+    "Replace all source-specific text, logos, menu names, and prices with new fictional beverage copy."
+  ],
+  "do": [
+    "Preserve fibrous torn-paper bands and warm tactile paper texture",
+    "Make beverage photography feel premium and high-end",
+    "Use oversized cropped typography as background atmosphere",
+    "Include absorbed drink stains, ink bleed, and subtle halftone",
+    "Use refined sensory copy and menu fragments without real brand marks"
+  ],
+  "avoid": [
+    "Do not copy the original logo, product names, prices, slogans, or layout",
+    "Do not create QR codes, usernames, watermarks, or platform UI",
+    "Do not turn the style into flat vector art, cartoon, glossy gradient, or clean corporate menu design",
+    "Do not fill the scene with people, cafe interiors, or unrelated props",
+    "Do not use neon colors or overly bright fruit-poster palettes"
+  ],
+  "prompt_template": "Create a high-end beverage editorial poster in the High End Beverage Torn Paper Collage Style. Aspect ratio: {ASPECT_RATIO}. Subject: {SUBJECT}. Subject action or presentation: {SUBJECT_ACTION}. Product or prop: {PRODUCT_OR_PROP}. Location or surface context: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main text to render as large cropped atmospheric typography: {MAIN_TEXT}. Secondary text to render as small premium menu microtype: {SECONDARY_TEXT}. Accent symbol or marker: {ACCENT_SYMBOL}. Human-adjacent styling if present: {WARDROBE_STYLE}. Preserve these style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Avoid recreating this source content: {SOURCE_CONTENT_TO_AVOID}. Use layered horizontal torn paper strips with rough fibrous white edges, warm ivory and kraft paper stock, absorbed beverage stains, oversized blurred serif or condensed display text behind the drink, small menu-like microtype, abstract black label fragments, realistic premium beverage photography, commercial glass or ceramic highlights, subtle halftone, ink bleed, aged paper grain, and a refined seasonal cafe campaign mood. Change all product names, copy, layout details, logo marks, prices, and exact drink arrangement from the reference. No real brand identity.",
+  "negative_prompt": "CU logo, copied brand mark, exact reference menu names, original Chinese slogans, original prices, same three-drink layout, same black cup design, exact latte-art motif, watermark, username, QR code, platform UI, clean corporate menu board, app interface, vector art, cartoon illustration, plastic gradient, neon palette, crowded cafe interior, people-focused lifestyle photo, fake readable barcode, low-resolution text.",
+  "examples": [
+    {
+      "case_name": "botanical-oolong-spritz",
+      "values": {
+        "SUBJECT": "a tall sparkling oolong spritz in a thin crystal glass",
+        "SUBJECT_ACTION": "standing chilled with fine bubbles, condensation, and a curled citrus peel",
+        "PRODUCT_OR_PROP": "clear glass, slim metal stirrer, translucent botanical garnish",
+        "LOCATION": "warm ivory editorial paper surface with layered kraft menu strips",
+        "BACKGROUND_ELEMENTS": "tea-ring stains, faint leaf wash marks, cropped giant text, and small batch labels",
+        "MAIN_TEXT": "OOLONG SPRITZ",
+        "SECONDARY_TEXT": "single garden note / mineral sparkle / batch 06",
+        "ACCENT_SYMBOL": "[01]",
+        "WARDROBE_STYLE": "no person, only refined product styling",
+        "STYLE_FIDELITY_ANCHORS": "torn horizontal paper bands, fibrous white edges, warm kraft palette, giant blurred type, menu microtype, absorbed stains, photoreal beverage cutout",
+        "SOURCE_CONTENT_TO_AVOID": "no CU logo, no original latte names, no sea salt plum copy, no original prices, no same cup arrangement"
+      }
+    },
+    {
+      "case_name": "ceremonial-cacao-cold-brew",
+      "values": {
+        "SUBJECT": "a low ceramic cup of dark ceremonial cacao cold brew",
+        "SUBJECT_ACTION": "resting in a heavy cup with glossy crema-like surface and slow syrup trails",
+        "PRODUCT_OR_PROP": "matte stoneware cup, cacao nib dust, folded tasting card",
+        "LOCATION": "aged cream paper and dark espresso kraft layers",
+        "BACKGROUND_ELEMENTS": "soft cocoa stains, torn menu fragments, faded oversized lettering, and small origin notes",
+        "MAIN_TEXT": "CACAO RITUAL",
+        "SECONDARY_TEXT": "cold brew cacao / roasted depth / velvet finish",
+        "ACCENT_SYMBOL": "EST. 2026",
+        "WARDROBE_STYLE": "optional cropped linen sleeve only, no face",
+        "STYLE_FIDELITY_ANCHORS": "premium torn paper collage, real drink photography, blurred display typography, absorbed drink stains, warm ivory kraft palette, weathered ink texture",
+        "SOURCE_CONTENT_TO_AVOID": "no original logo, no black CU cup, no Countess Latte text, no Cheesy Salty Mocha text, no original price tags"
+      }
+    },
+    {
+      "case_name": "yuzu-matcha-stillness",
+      "values": {
+        "SUBJECT": "an iced yuzu matcha in a ribbed glass",
+        "SUBJECT_ACTION": "showing layered green tea, pale citrus foam, ice, and a restrained yuzu slice",
+        "PRODUCT_OR_PROP": "ribbed glass, ceramic saucer, tiny botanical tasting label",
+        "LOCATION": "quiet high-end paper menu collage with pale kraft and tea-green accents",
+        "BACKGROUND_ELEMENTS": "faint green wash stains, rough torn paper fibers, cropped vertical display letters, and small tasting-note columns",
+        "MAIN_TEXT": "YUZU MATCHA",
+        "SECONDARY_TEXT": "shade grown / citrus cream / slow whisked",
+        "ACCENT_SYMBOL": "[03]",
+        "WARDROBE_STYLE": "no person, no lifestyle scene",
+        "STYLE_FIDELITY_ANCHORS": "horizontal torn-paper layers, ivory and kraft stock, giant faded type, small menu microtype, absorbed stains, photoreal premium drink cutout",
+        "SOURCE_CONTENT_TO_AVOID": "no source Chinese slogans, no original drink names, no sea salt plum reference, no reused price layout, no original logo"
+      }
+    },
+    {
+      "case_name": "mineral-espresso-tonic",
+      "values": {
+        "SUBJECT": "a transparent iced espresso tonic in a faceted glass",
+        "SUBJECT_ACTION": "catching amber espresso ribbons, mineral bubbles, and clear ice reflections",
+        "PRODUCT_OR_PROP": "faceted glass, narrow black abstract label strip, small tasting spoon",
+        "LOCATION": "premium cafe campaign poster on weathered cream and kraft paper",
+        "BACKGROUND_ELEMENTS": "coffee-ring stains, syrup speckles, torn lower paper band, blurred oversized type, and tiny menu indexes",
+        "MAIN_TEXT": "MINERAL TONIC",
+        "SECONDARY_TEXT": "espresso lift / bright mineral / late service",
+        "ACCENT_SYMBOL": "NO. 04",
+        "WARDROBE_STYLE": "no human figure, only product photography",
+        "STYLE_FIDELITY_ANCHORS": "realistic beverage photography, fibrous torn paper bands, warm espresso palette, giant blurred serif text, micro menu notes, stains embedded in paper",
+        "SOURCE_CONTENT_TO_AVOID": "no exact reference drink arrangement, no CU logo, no original black cup, no copied prices, no original menu copy"
+      }
+    }
+  ]
+}

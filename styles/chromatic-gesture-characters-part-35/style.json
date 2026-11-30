@@ -1,0 +1,137 @@
+{
+  "schema_version": "2.2",
+  "style_version": "2.0.0",
+  "style_name": "Chromatic Gesture Characters Part 35 — Restored Proportions",
+  "style_slug": "chromatic-gesture-characters-part-35",
+  "style_summary": "Correct Part35 style while retaining its four stories. Restore gigantic pink facial mass, tiny compressed blue-green body, economical black expressions and soft fine-grain print treatment.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined prioritized CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Joined source and prior-series content exclusions",
+    "SUBJECT": "Exact character count and visual identity",
+    "ACTION": "Concrete action with visible contact and emotional expression",
+    "MEANING": "Intended meaning shown through the image, not rendered as text",
+    "DESIGN_DIRECTION": "Case-specific silhouette, scale and visual tension",
+    "PORTRAIT_PLAN": "Independent tall composition",
+    "LANDSCAPE_PLAN": "Independent wide composition",
+    "MAIN_TEXT": "Exact small uppercase editorial caption"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One gigantic rounded hot-pink/coral HEAD dominates each composition: roughly two-thirds of the main character's visible area, many times larger than the tiny compressed torso. Warm pink/red occupies far more painted area than green/blue clothes.",
+    "[CORE] Tiny emerald and cobalt body pieces tuck directly beneath the huge head: short bent legs, compact sleeves, broad stubby black shoes. Overlapping sculptural blobs, no long neck, lanky body or extended tubular limbs.",
+    "[CORE] Economical solid black eyes or eyelid curves, bold brows and a simple mouth curve. No white sclera, outlined pupils, long angular nose bridge or detailed cartoon features. One compact near-black hair shape.",
+    "[CORE] Large smooth asymmetric round contours and flattened overlapping masses create a sculptural print poster. No gaunt angular head, seams, shoelaces or conventional full-body editorial cartoon.",
+    "[CORE] Saturated magenta/pink softly shifts toward coral across the enormous face. Cobalt and emerald are supporting accents; black anchors expression, hair and shoes. Open neutral off-white paper.",
+    "[CORE] Fine low-contrast print stipple and selective soft airbrush darkening at overlaps, preserving broad smooth gradients. No coarse scratches, charcoal crumbs or heavy gritty floor shadow.",
+    "[FLEX] Retain Part35's stories: tiny dog pulls huge startled head and small body; enormous gentle face bends over a cradled infant; huge uncomfortable head and compressed body sit on tiny chair; giant regretful face lowers toward a small peer.",
+    "[FLEX] Independently compose tall and wide. The huge pink head remains dominant; widen or tilt the head instead of stretching trousers or torso. Keep the essential prop and contacts visible."
+  ],
+  "source_content_to_avoid": [
+    "Original angry seated man's precise hairstyle, giant sideways ear, nostril steam, crossed legs, source caption and creator stamp.",
+    "Part34's exact smile mask, self-cheek cradle, stop palm and shoulder-supported head; preserve its proportions and print grammar, replace its content.",
+    "Rejected Part35 version 1: large green torso, long blue legs, small angular head, elongated neck, white cartoon eyeballs, clothing seams and laces.",
+    "Screenshot UI, thumbnail sidebars, download icons, application cards, logos, signatures, extra words and decorative symbols."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "User compares Part35 with Part34: the previous look has a monumental pink rounded focal mass and tiny green/blue supporting body; version 1 reversed that hierarchy with dominant long clothed limbs and added white eyes.",
+    "reusable_system": "Proportion, color-area hierarchy and facial economy are essential here, alongside fine grain and soft gradients.",
+    "scope": "Style refinement of Part35 in response to explicit visual comparison. Retain four stories and captions to isolate the correction; preserve an archived complete version 1."
+  },
+  "composition": {
+    "hierarchy": "Gigantic pink face first; compressed gesture and necessary small prop second; quiet caption third.",
+    "negative_space": "Clear taut leash, visible cradled baby, chair separate from tiny body, and flower between two owned hands.",
+    "ratio_adaptation": "Broaden or tilt the pink head for wide format; compact body stays tucked underneath. Never fill width with long legs or sleeves."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif in black uppercase",
+    "role": "Small editorial aside, one or two compact lines in paper space",
+    "copy": "MAIN_TEXT exactly once without punctuation. No extra wording, numbers or logos."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Pink/magenta and coral dominate. Emerald/cobalt form a small supporting body. Black marks, hair and shoes anchor the figure on neutral off-white."
+  },
+  "image_treatment": {
+    "medium": "Matte sculptural character screen print with smooth cut-shape contours",
+    "texture": "Fine closely spaced low-contrast stochastic ink stipple, about 1 to 2 pixels at 1500-pixel short edge, mainly inside saturated and black forms. Barely visible paper grain. Preserve smooth pink/coral gradients; no coarse scratches, charcoal crumbs, distress or brown aged paper.",
+    "edges_and_light": "Clean bounded contours, softly diffuse interior airbrush at overlaps and coral-to-pink shifts; no glossy 3D or gritty floor shadow."
+  },
+  "design_rules": [
+    "Huge pink head and tiny body are required style identity, not optional variation.",
+    "Retain each story, exact caption and character count with only its essential small prop.",
+    "Use simple solid black facial marks, flat black hair/shoes and compact rounded anatomy; no white eyeballs or clothing details.",
+    "Show actions through head tilt, short bent arms/legs and readable contact without enlarging clothes.",
+    "Keep fine grain, soft internal gradients, clean contours, sparse paper and small subordinate caption.",
+    "Preserve the same warm-to-cool area hierarchy in both ratios."
+  ],
+  "do": [
+    "Make enormous pink face unmistakably dominant.",
+    "Compress blue/green body into a few short supporting forms.",
+    "Keep captions exact and facial marks economical.",
+    "Expose necessary contacts and props in paper gaps."
+  ],
+  "avoid": [
+    "Long blue legs or giant green torso.",
+    "Small angular head, white eyeballs, seams or laces.",
+    "Repeating Part34 stories instead of retaining Part35 content.",
+    "Coarse distress, heavy floor shadows, glossy rendering, logos or giant text."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} graphic character poster. STYLE CORRECTION: a monumental enormous pink rounded face above a tiny compressed body, like an emotion sculpture printed on neutral off-white paper.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nACTION: {ACTION}\nMEANING: {MEANING} Do not render this explanation.\nDESIGN INTENTION: {DESIGN_DIRECTION}\n\nRATIO: for 9:16 use {PORTRAIT_PLAN} For 16:9 use {LANDSCAPE_PLAN} Follow only the requested plan. Pink facial mass is much larger than all clothing combined. Compact connected anatomy, all essential contacts visible.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once, no punctuation or quotation marks. Quiet small bold black uppercase sans-serif aside in paper space, about 2% canvas-height letters and at most a quarter-canvas width. No other wording or branding.\n\nPRINT: Fine closely spaced low-contrast stochastic ink stipple, about 1 to 2 pixels at 1500-pixel short edge, inside saturated/black forms, barely visible on paper. Broad soft coral-to-hot-pink face gradient and local dark airbrush at overlaps. Clean bounded contours; no scratches, charcoal debris or heavy cast shadows.\n\nAVOID SOURCE CONTENT:\n{SOURCE_CONTENT_TO_AVOID}\n\nVisual priority: massive soft pink face, tiny blue-green body, simplified black expression, broad smooth curves and matte grain. Never small-head, broad-shirt, long-trouser-leg editorial cartoon.",
+  "negative_prompt": "Small head, elongated angular face, white eye sclera, outlined pupils, long nose bridge, giant shirt, long blue legs, stretched torso, tall conventional cartoon person, seams, shoelaces, realistic anatomy, source ear/steam/stamp, Part34 poses, coarse distress, gritty floor shadow, realistic scene, glossy 3D, extra limbs/characters, detached head, logos, extra wording or giant headline.",
+  "examples": [
+    {
+      "case_name": "who-walks-who",
+      "values": {
+        "SUBJECT": "Exactly ONE character and ONE tiny pink-red dog. Huge hot-pink/coral rounded head is roughly two-thirds of main character area. Black compact hair, simple black brows/eyes/mouth, no white eyes. Tiny emerald torso and short folded cobalt legs with stubby black shoes. Dog has four short legs, black ears/nose and emerald collar; one black leash.",
+        "ACTION": "Tiny dog pulls right on a continuous taut leash gripped by the character's small attached hand. Huge startled face tips toward dog, black raised brows and O mouth. Tiny body tips forward beneath head, one short foot skids, other lifts, free short arm balances. No elongated limbs.",
+        "DESIGN_DIRECTION": "A giant startled pink face being led by a tiny dog; small body struggles beneath. Warm face dominates and leash explains the reversal.",
+        "PORTRAIT_PLAN": "Vast pink head fills upper/middle, tips right. Tiny torso, folded legs and stubby feet beneath in lower quarter. Taut leash crosses paper from small hand to dog at lower-right. Small caption upper-left.",
+        "LANDSCAPE_PLAN": "Huge broad pink face leans across left/middle, tiny body tucked beneath lower-left. Tiny dog right pulls leash across paper gap. Widen HEAD, keep body short.",
+        "MEANING": "A very small desire or attachment can end up steering a much bigger life. Humorous reversal of who is in charge.",
+        "MAIN_TEXT": "WHO WALKS WHO"
+      }
+    },
+    {
+      "case_name": "big-love-soft-steps",
+      "values": {
+        "SUBJECT": "Exactly ONE parent and ONE sleeping infant. Huge hot-pink/coral rounded head is roughly two-thirds of main character area. Black compact hair, simple black brows/eyes/mouth, no white eyes. Tiny emerald torso and short folded cobalt legs with stubby black shoes. Parent has gentle curved black closed eyes and small smile. Infant has one tiny sleeping pink face in a compact cobalt swaddle.",
+        "ACTION": "Two short connected arms cradle baby securely immediately beneath one side of huge face, both small hands support swaddle. Enormous gentle face bends toward baby. One short shoe rises onto toe with lifted heel; other compact bent leg lifts. Protective quiet movement, no huge walking legs.",
+        "DESIGN_DIRECTION": "The gentle pink face is monumental, with a tiny sleeping baby below cheek. Tiny toe-balanced feet express a big emotional presence choosing softness.",
+        "PORTRAIT_PLAN": "Enormous pink face fills upper/middle, tilting down-right toward baby below cheek. Compact arms cradle baby at lower-middle, tiny body and two stubby shoes at bottom, one on toe. Caption upper-left.",
+        "LANDSCAPE_PLAN": "A vast tilted pink oval face spans left/center; tiny torso/legs tuck beneath left, baby cradled below cheek near center-right. Black gentle eyelids and tiny toe-balanced shoes visible. No long legs.",
+        "MEANING": "Strength can choose gentleness. Someone physically enormous makes every step soft to protect someone tiny.",
+        "MAIN_TEXT": "BIG LOVE SOFT STEPS"
+      }
+    },
+    {
+      "case_name": "i-outgrew-this",
+      "values": {
+        "SUBJECT": "Exactly ONE adult and ONE miniature childhood chair. Huge hot-pink/coral rounded head is roughly two-thirds of main character area. Black compact hair, simple black brows/eyes/mouth, no white eyes. Tiny emerald torso and short folded cobalt legs with stubby black shoes. Face has tired black brows and downcurved mouth. Chair has cobalt seat/backrest and four black legs.",
+        "ACTION": "Adult tries to fit on miniature chair: gigantic face presses visually over compact body, two short knees folded beside bottom of face; two attached small hands rest on knees. Seat, backrest and four chair legs visible under small hips. Head looks down with discomfort, chair intact.",
+        "DESIGN_DIRECTION": "An enormous awkward pink emotional mass on an impossibly small childhood seat. Pink face is much larger in area than blue legs combined; compressed posture shows mismatch.",
+        "PORTRAIT_PLAN": "Huge rounded pink face fills upper two-thirds, lowered toward two little folded blue knees at chin. Small emerald torso underneath. Chair exposed between short legs at lower-center, stubby shoes bottom. Caption upper-left.",
+        "LANDSCAPE_PLAN": "Huge tilted pink face spreads broadly through upper-middle. Small green torso and short bent blue legs tuck below. Miniature chair exposed lower-center. Widen head, not trousers.",
+        "MEANING": "A role or expectation that once fit can become too small as a person grows. Recognize the mismatch rather than squeezing yourself forever.",
+        "MAIN_TEXT": "I OUTGREW THIS"
+      }
+    },
+    {
+      "case_name": "sorry-is-a-start",
+      "values": {
+        "SUBJECT": "Exactly TWO adult peers. Main person A: Huge hot-pink/coral rounded head is roughly two-thirds of main character area. Black compact hair, simple black brows/eyes/mouth, no white eyes. Tiny emerald torso and short folded cobalt legs with stubby black shoes. Person B is small overall, a small pink face with black marks, cobalt top and emerald trousers. One tiny red flower with green stem.",
+        "ACTION": "A lowers enormous regretful face toward B in humble bow, tiny body tilted and short knees bent. One connected short hand lies on A's own chest; other offers flower into paper gap below their faces. B upright, cautiously reaching. Regretful black brows/downturned mouth, no romantic grin. Huge face dominates over A's clothes.",
+        "DESIGN_DIRECTION": "Enormous vulnerable pink face lowered toward a small peer; body almost hidden beneath it. Humility through head angle, compressed posture and regret. Flower tiny, no supported shoulder-head pose.",
+        "PORTRAIT_PLAN": "Vast rounded pink face upper-left/middle tilts toward small B at right. Tiny emerald body/short blue legs below-left. Own chest hand visible, offering hand/flower center-right, two bodies and four feet. Small caption upper-left.",
+        "LANDSCAPE_PLAN": "Huge pink face spans left toward small B center-right, lowered toward B's face. Tiny bent body beneath lower-left. Flower/hands in paper gap; no large arched green torso.",
+        "MEANING": "Humility makes repair possible: a person can lower their stance and begin an apology, while the other person retains choice.",
+        "MAIN_TEXT": "SORRY IS A START"
+      }
+    }
+  ]
+}

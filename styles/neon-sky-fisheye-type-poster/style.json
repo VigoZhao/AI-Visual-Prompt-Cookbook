@@ -1,0 +1,170 @@
+{
+  "style_name": "Neon Sky Fisheye Type Poster",
+  "style_slug": "neon-sky-fisheye-type-poster",
+  "style_version": "2.1.0",
+  "style_summary": "A high-energy editorial photo-poster system built from extreme low-angle fisheye photography, one dramatically foreshortened subject, enormous fluorescent-yellow grotesk typography, a saturated cyan-blue field, scattered microcopy, and tactile grainy print finishing.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "The single hero person or object",
+    "SUBJECT_ACTION": "The dynamic action frozen at its peak moment",
+    "PRODUCT_OR_PROP": "The foreground prop or object pushed toward the lens",
+    "LOCATION": "The minimal environment or open-air setting",
+    "BACKGROUND_ELEMENTS": "Sparse atmospheric details behind the subject and typography",
+    "MAIN_TEXT": "A short oversized uppercase headline split across the composition",
+    "SECONDARY_TEXT": "Small supporting words or editorial metadata distributed around the subject",
+    "ACCENT_SYMBOL": "A small typographic or geometric accent",
+    "WARDROBE_STYLE": "Bold editorial wardrobe and color-block styling",
+    "STYLE_FIDELITY_ANCHORS": "Observable visual traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "One dominant editorially photographed subject fills most of the frame and is frozen at a peak-action instant.",
+    "Extreme ground-level ultra-wide or fisheye perspective creates dramatic foreshortening, with one limb or prop much larger near the lens.",
+    "Massive fluorescent acid-yellow uppercase grotesk typography spans edge to edge and sits partly behind the subject as a structural background layer.",
+    "A saturated cyan-to-turquoise open field occupies most of the negative space, with only sparse pale atmospheric details.",
+    "The palette is tightly controlled: cyan-blue field, fluorescent yellow type, one warm saturated wardrobe accent, and neutral gray or off-white details.",
+    "The hero subject overlaps and occludes portions of the headline while remaining cleanly readable as a photographic cutout.",
+    "Small acid-yellow supporting words and compact editorial metadata are scattered asymmetrically through open gaps around the subject.",
+    "Hard daylight and punchy commercial contrast preserve bright highlights, deep garment folds, and a clear silhouette.",
+    "Visible fine film grain, slightly softened print edges, mild ink texture, and subtle color noise create a late-1990s or early-2000s music-editorial poster finish.",
+    "The composition feels airborne, rebellious, youthful, and kinetic while remaining sparse enough for the giant type and single subject to dominate."
+  ],
+  "source_content_to_avoid": [
+    "The original pale-haired young person falling feet-first toward the camera.",
+    "The exact airborne flailing pose, raised right arm, extended sneaker sole, and dangling hand silhouette.",
+    "The red jacket, pale pink shirt, ripped cuffed jeans, white socks, white sneakers, and small red shoe mark.",
+    "The handheld dark cylindrical prop or exact combination of clothing and accessories from the source.",
+    "The exact cyan-sky cloud arrangement and original photographic identity or face.",
+    "The words FLYING, AND, FALLING, THE THRILLING LACK OF CONTROL, or any original credits and numbers.",
+    "Any brand logo, shoe logo, watermark, username, creator signature, platform mark, QR code, or copied identity mark.",
+    "A direct recreation of the original poster layout, line breaks, text positions, story premise, or body silhouette."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Experimental youth-culture editorial photography poster with bold Swiss-grotesk display type and tactile analog print treatment.",
+    "composition_and_layout": "A single foreshortened subject cuts diagonally across a mostly open cyan field while gigantic headline fragments lock to the outer edges and small microcopy floats in negative-space pockets.",
+    "subject_placement": "The subject occupies roughly two-thirds of the frame, crosses the center, breaks the typographic plane, and sends one limb or prop toward the camera.",
+    "camera_or_perspective": "Ground-level 14mm-equivalent or fisheye view aimed upward, with forced perspective, extreme near-far scale change, and slight optical edge stretch.",
+    "typography_style": "Ultra-heavy uppercase neo-grotesk or geometric grotesk, very tight tracking, cropped at edges, stacked in oversized fragments, with tiny uppercase companion copy.",
+    "color_palette_behavior": "Cyan-blue dominates; fluorescent yellow forms nearly all typography; a single warm red, orange, or magenta wardrobe accent separates the subject from the field.",
+    "graphic_elements": "Oversized word blocks, tiny isolated captions, compact number or date metadata, and one restrained accent symbol; no decorative illustration system.",
+    "texture_and_finish": "Fine film grain, subtly imperfect ink coverage, mild chromatic noise, slightly soft photographic edges, and a matte printed-poster surface.",
+    "lighting": "Hard clear daylight from above with bright hair or object rims, crisp highlights, and strong but not crushed shadows.",
+    "mood_and_cultural_reference": "Rebellious fashion editorial, alternative music cover, skate-video title card, and late-1990s youth-magazine energy.",
+    "reusable_design_rules": "Use one subject, one extreme perspective event, one giant fluorescent headline, one cyan field, scattered microcopy, and a restrained grainy print finish.",
+    "things_to_avoid": "No multi-person scene, no dense setting, no conventional eye-level portrait, no polished 3D render, no ornate display font, and no copied source text or identity."
+  },
+  "composition": {
+    "primary_structure": "One diagonal hero silhouette collides with a giant typographic background layer.",
+    "layout_grid": "Headline fragments lock to top, side, and lower edges; supporting text occupies small gaps rather than forming a conventional text block.",
+    "subject_scale": "The subject fills 60 to 75 percent of the frame, with a foreground limb or prop enlarged to roughly two to four times its distant scale.",
+    "negative_space": "Preserve broad uninterrupted cyan areas around the silhouette and between large letterforms.",
+    "depth": "Create depth through lens distortion, body overlap, and type occlusion rather than environmental detail.",
+    "cropping": "Allow headline letters and the nearest limb or prop to crop decisively at image edges."
+  },
+  "typography": {
+    "headline": "Fluorescent acid-yellow, uppercase, ultra-heavy grotesk with tight tracking, simple geometry, abrupt line breaks, and edge cropping.",
+    "supporting_text": "Tiny uppercase yellow words and compact metadata, widely separated and placed asymmetrically.",
+    "layering": "The headline sits behind the hero photograph; selected small words may sit in front in clear negative space.",
+    "restrictions": "Use only the supplied original text; do not invent logos, artist names, credits, or source wording."
+  },
+  "color_palette": {
+    "dominant": "Saturated cyan-blue or turquoise, approximately 55 to 65 percent of the image.",
+    "headline": "Fluorescent lemon or acid yellow, approximately 20 to 30 percent.",
+    "subject_accent": "One bold warm red, vermilion, coral, or magenta clothing or prop area, approximately 10 to 15 percent.",
+    "neutrals": "Weathered gray, off-white, charcoal, and natural skin tones in controlled amounts.",
+    "behavior": "Use broad flat color masses with strong complementary separation and no multicolor rainbow palette."
+  },
+  "photographic_direction": {
+    "camera": "Ground-level ultra-wide or fisheye editorial camera, aimed upward at the subject with the nearest prop or limb almost touching the lens.",
+    "motion": "Freeze a decisive high-energy gesture with minimal motion blur so the silhouette and typography remain crisp.",
+    "lighting": "Hard directional daylight with bright rim accents and punchy editorial contrast.",
+    "finish": "Photographic realism filtered through fine analog grain, slight print softness, subtle ink texture, and clean high-resolution output.",
+    "subject_rendering": "Natural anatomy except for believable optical foreshortening; keep hands, face, and the featured prop coherent."
+  },
+  "design_rules": [
+    "Keep exactly one hero subject and one primary foreground prop or limb.",
+    "Let the photographed subject cover portions of the giant headline so image and type form one interlocked composition.",
+    "Use fluorescent yellow typography as architecture rather than a caption placed on top.",
+    "Maintain a mostly empty cyan field and resist adding scenery, stickers, icons, or secondary characters.",
+    "Place supporting microcopy as a few isolated typographic beats in the remaining negative space.",
+    "Use strong fisheye foreshortening while preserving believable human anatomy and product geometry.",
+    "Apply analog grain and print softness lightly enough that the output still reads as clean editorial photography."
+  ],
+  "do": [
+    "Use a dramatic ground-up camera angle and clear near-far scale contrast.",
+    "Choose a short two-to-four-word headline that can be split into massive fragments.",
+    "Build the palette around cyan, acid yellow, and one warm subject accent.",
+    "Keep the single subject sharply readable against the open background.",
+    "Crop type and foreground forms with confidence at the frame edges.",
+    "Retain fine grain, mild print imperfection, and a matte editorial finish."
+  ],
+  "avoid": [
+    "Do not recreate the original falling person, outfit, pose, text, credits, or exact shoe-forward silhouette.",
+    "Do not include logos, watermarks, usernames, QR codes, platform UI, or creator marks.",
+    "Do not use multiple people, a detailed cityscape, a crowded room, or a dense collage.",
+    "Do not use eye-level portrait framing, telephoto compression, polished 3D rendering, or vector-flat illustration.",
+    "Do not add rainbow colors, ornate serif lettering, handwritten fonts, excessive effects, or decorative clutter.",
+    "Do not use heavy blur, dirty compression, extreme scratches, malformed anatomy, or illegible headline text."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished image in the \"neon-sky-fisheye-type-poster\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: photograph exactly one dominant hero subject from an extreme ground-level ultra-wide or fisheye viewpoint. Fill 60 to 75 percent of the frame with a diagonal peak-action silhouette, push one prop or limb very close to the lens for pronounced but believable foreshortening, and keep broad cyan negative space. Interlock the subject with oversized type by placing the headline behind the subject and allowing decisive edge crops.\n- Typography: use the supplied main text as massive fluorescent acid-yellow uppercase ultra-heavy neo-grotesk lettering, with tight tracking, abrupt stacked line breaks, and letters spanning or cropping at the frame edges. Set the supplied secondary text as a few tiny acid-yellow uppercase words and compact metadata beats, scattered asymmetrically in open gaps. Keep all requested words legible and do not add names, logos, or invented credits.\n- Color: use a saturated cyan-to-turquoise field as the dominant color, fluorescent lemon yellow for typography, one warm red, vermilion, coral, or magenta subject accent, and only restrained gray, off-white, charcoal, and natural tones elsewhere.\n- Texture and lighting: use hard clear daylight, punchy commercial contrast, crisp peak-action freezing, fine analog film grain, mild ink texture, subtly softened print edges, and a matte late-1990s editorial poster finish.\n- Graphic elements: rely on giant type, a few isolated microcopy fragments, compact numeric-style metadata, and the supplied accent symbol only; keep the field sparse and free of decorative clutter.\n\nAvoid: the literal source person, falling pose, red-jacket-and-ripped-jeans outfit, sneaker-sole composition, original wording, original credits, exact facial identity, logos, watermarks, usernames, QR codes, platform marks, multiple people, dense scenery, eye-level portrait framing, telephoto compression, ornate fonts, rainbow colors, 3D rendering, vector illustration, heavy blur, excessive scratches, malformed anatomy, distorted hands, and illegible headline text.\n\nImportant content rule: match the style fidelity anchors first, then make the specified new subject, action, prop, setting, wardrobe, and wording clearly different from the source content.",
+  "negative_prompt": "original falling person, original face, pale spiked hair, red jacket, pink shirt, ripped cuffed jeans, sneaker sole toward camera, original words or credits, copied pose, copied layout, logo, brand mark, watermark, username, platform UI, QR code, multiple people, dense scenery, conventional eye-level portrait, telephoto look, ornate serif, script font, rainbow palette, 3D render, vector illustration, excessive collage, heavy motion blur, extreme grunge, compression artifacts, malformed anatomy, extra limbs, broken hands, unreadable headline, invented credits",
+  "examples": [
+    {
+      "case_name": "subway-saxophonist",
+      "values": {
+        "SUBJECT": "a lone young saxophonist with a focused expression",
+        "SUBJECT_ACTION": "leaning into a forceful sustained note while stepping across the camera's low viewpoint",
+        "PRODUCT_OR_PROP": "the wide brass bell of an unbranded tenor saxophone thrust close to the lens",
+        "LOCATION": "an abstract open-air transit platform reduced to a cyan field",
+        "BACKGROUND_ELEMENTS": "one faint pale vapor streak and a barely visible horizontal platform edge",
+        "MAIN_TEXT": "BREAK THE QUIET",
+        "SECONDARY_TEXT": "BRASS / BREATH / 02:17 / PLAY IT LOUD",
+        "ACCENT_SYMBOL": "a small four-point star",
+        "WARDROBE_STYLE": "vermilion windbreaker, charcoal wide-leg trousers, off-white shirt, no visible brands"
+      }
+    },
+    {
+      "case_name": "rooftop-gardener",
+      "values": {
+        "SUBJECT": "a lone rooftop gardener with windblown dark curls",
+        "SUBJECT_ACTION": "reaching upward to water a tall unseen planter while twisting across the frame",
+        "PRODUCT_OR_PROP": "a silver watering-can rose and stream of droplets enlarged near the lens",
+        "LOCATION": "a minimal rooftop under a clean turquoise sky",
+        "BACKGROUND_ELEMENTS": "two soft off-white cloud wisps and a thin parapet line",
+        "MAIN_TEXT": "GROW UPWARD",
+        "SECONDARY_TEXT": "ROOT / RISE / 06:40 / CITY BLOOM",
+        "ACCENT_SYMBOL": "a small plus sign",
+        "WARDROBE_STYLE": "coral utility vest over an off-white work shirt, slate trousers, green gloves, no logos"
+      }
+    },
+    {
+      "case_name": "bicycle-mechanic",
+      "values": {
+        "SUBJECT": "a lone bicycle mechanic with close-cropped hair",
+        "SUBJECT_ACTION": "lifting and spinning a repaired wheel overhead in a triumphant diagonal gesture",
+        "PRODUCT_OR_PROP": "an unbranded bicycle wheel and silver hub dominating the near foreground",
+        "LOCATION": "an outdoor workshop threshold abstracted into a flat cyan-blue field",
+        "BACKGROUND_ELEMENTS": "one pale sun flare, a short dark ground strip, and sparse dust specks",
+        "MAIN_TEXT": "KEEP IT ROLLING",
+        "SECONDARY_TEXT": "TRUE / TUNE / 18:05 / BACK IN MOTION",
+        "ACCENT_SYMBOL": "a small open circle",
+        "WARDROBE_STYLE": "bright red-orange mechanic overshirt, cream tee, graphite work trousers, no brand patches"
+      }
+    },
+    {
+      "case_name": "midnight-baker",
+      "values": {
+        "SUBJECT": "a lone expressive pastry chef with a sharp cropped haircut",
+        "SUBJECT_ACTION": "snapping a flour-dusted cloth upward while presenting a fresh loaf in the other hand",
+        "PRODUCT_OR_PROP": "a round flour-scored sourdough loaf pushed close to the lens",
+        "LOCATION": "a bakery loading doorway transformed into a sparse cyan editorial field",
+        "BACKGROUND_ELEMENTS": "one soft powder cloud and a faint cream doorway edge",
+        "MAIN_TEXT": "MAKE A MESS",
+        "SECONDARY_TEXT": "MIX / HEAT / 00:32 / BAKED ALIVE",
+        "ACCENT_SYMBOL": "a small diagonal slash",
+        "WARDROBE_STYLE": "magenta chef jacket over an off-white apron, charcoal trousers, no embroidery or logos"
+      }
+    }
+  ]
+}

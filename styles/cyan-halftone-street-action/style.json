@@ -1,0 +1,116 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Cyan Halftone Street Action",
+  "style_slug": "cyan-halftone-street-action",
+  "style_summary": "Playful extreme-wide street-sport photography with cold cyan architectural depth, white diagonal repeat-text ribbons and oversized condensed type under an intentional fine black halftone screen.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Core and flexible relationships",
+    "SOURCE_CONTENT_TO_AVOID": "Source content exclusions",
+    "SCENE": "New sport and coherent equipment",
+    "TITLE": "Short main title",
+    "RIBBON": "Repeated tape wording",
+    "CAPTION": "Small editorial copy",
+    "DIRECTION": "Portrait design intention",
+    "WIDE_DIRECTION": "Landscape design intention"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Extreme close wide-angle sports photography gives a foreshortened foreground athlete exaggerated presence against tall receding urban architecture and a visible court or street.",
+    "[CORE] Cool cyan/teal sky and deep petrol shadows contrast with warm natural skin, pale sportswear and bright white graphic elements.",
+    "[CORE] A diagonal white ribbon with repeated short black words crosses the photographic depth, masked behind the main athlete rather than across the face.",
+    "[CORE] Huge white condensed heavy grotesk lettering interlocks with body or ground; deliberate fine black halftone dots form a visible editorial print screen across photo and ribbon.",
+    "[FLEX] Let each sport choose near-lens anatomy or equipment, silhouette, movement axis, camera roll and typography placement.",
+    "[FLEX] Ribbon angle, headline baseline, amount of architectural space and compact secondary figure may change; do not force a lower title band or clone a tennis swing."
+  ],
+  "source_content_to_avoid": [
+    "Original tennis player likeness, bleached hair and green sunglasses",
+    "TENNIS CHANGE title and original series/caption wording",
+    "Source tennis club emblem and parental advisory badge",
+    "Exact tennis court, source partner placement and swing silhouette"
+  ],
+  "visual_deconstruction": {
+    "observation": "A dramatically close player overlaps a diagonal white tennis tape. Dark teal high-rises exaggerate the lens tilt; bowed white condensed title locks into legs and blue court. A fine black dot screen ties the layers together.",
+    "transfer": "Use athletic gesture as a graphic diagonal and new sport-specific title relationships, retaining urban editorial print character."
+  },
+  "composition": {
+    "portrait": "Large connected action silhouette spans useful height; title fits around limbs or gear, court visible with architectural depth. No empty lower zone.",
+    "landscape": "Recompose action across width, ribbon supplies counterdirection and typography occupies photographic gaps, not separate text/photo panels."
+  },
+  "typography": {
+    "headline": "Oversized tightly spaced white condensed grotesk, optional controlled arced baseline, legible entire short word.",
+    "support": "Repeated black short tape word and tiny white italic series annotation; no badges copied from source."
+  },
+  "color_palette": {
+    "base": "Cyan sky, teal city, deep blue/petrol ground, white lettering and pale clothing; one understated physical clothing accent."
+  },
+  "image_treatment": {
+    "texture": "Fine regular black halftone dots visibly cover photograph and white ribbon, moderate strength with face readability preserved. Subtle photographic grain; no brown paper, random heavy scratches or blur filter."
+  },
+  "design_rules": [
+    "Keep equipment connections and athletic balance plausible.",
+    "Mask ribbon behind main body to clarify depth.",
+    "Make type participate in movement without losing whole letters.",
+    "Vary action silhouette and headline placement across cases.",
+    "Maintain readable skin and facial features beneath fine dots."
+  ],
+  "do": [
+    "Use real urban perspective.",
+    "Create content-driven action/type interlock.",
+    "Adapt each aspect ratio independently."
+  ],
+  "avoid": [
+    "Copied tennis swing with a substituted prop.",
+    "Floating equipment, repeated panels or vacant bottom thirds.",
+    "Heavy dot patterns obliterating eyes or unreadable headline."
+  ],
+  "negative_prompt": "No tennis, original slogan, parental advisory label, watermark, logo, QR code, bleached-hair source likeness, extra limbs, detached equipment, sepia, giant empty footer, illegible headline.",
+  "prompt_template": "Create a full-bleed urban sports editorial poster in {ASPECT_RATIO}. {STYLE_FIDELITY_ANCHORS} Scene: {SCENE}. Exact main headline: {TITLE}. Diagonal white ribbon repeats only {RIBBON} in small black letters. Small white annotation: {CAPTION}. Portrait direction: {DIRECTION}. For landscape instead: {WIDE_DIRECTION}. Render authentic photographic daylight, cyan/teal environment with natural skin and deep petrol shadows. Apply a deliberate visible fine regular black halftone screen across photo and tape, moderate strength, keeping eyes and fingers readable; subtle photo grain, no aged paper. Exclude {SOURCE_CONTENT_TO_AVOID}.",
+  "examples": [
+    {
+      "case_name": "basket-drive",
+      "values": {
+        "SCENE": "Adult Black woman basketball player with tied braids, pale grey sleeveless jersey and navy shorts, driving low on an outdoor blue city court between tall teal buildings. Her near hand dribbles an orange basketball close to low lens, other arm balances behind; crouched torso and legs remain physically connected. No logos.",
+        "TITLE": "DRIVE",
+        "RIBBON": "FULL COURT",
+        "CAPTION": "CITY STUDIES / 01",
+        "DIRECTION": "Orange ball low-left very near camera, face center-high and planted leg down right create a C-shaped movement. DRIVE tilts gently up across lower court behind near leg while remaining readable. Ribbon sweeps opposite direction behind shoulders. Avoid title-only bottom strip.",
+        "WIDE_DIRECTION": "Low dribble advances across width from right athlete to near-left ball; DRIVE occupies central lower court with limited leg overlap, diagonal ribbon crosses upper architectural depth."
+      }
+    },
+    {
+      "case_name": "skate-carve",
+      "values": {
+        "SCENE": "Adult East Asian male skateboarder with dark curly hair, cream long-sleeve shirt, dusty coral loose trousers and plain navy helmet, carving a skateboard on a banked urban concrete plaza. Low camera near front wheels; both feet stay on one coherent board, knees bent, arms extended at different heights, blue glass towers behind.",
+        "TITLE": "CARVE",
+        "RIBBON": "STREET FLOW",
+        "CAPTION": "CITY STUDIES / 02",
+        "DIRECTION": "Board and front wheel assembly sweep across lower-right foreground; body leans left, raised arm supplies upper reach. CARVE large upright condensed at upper-right sky, partly behind balancing arm but readable; ribbon slopes low behind hips and above board, no copied bottom headline.",
+        "WIDE_DIRECTION": "One continuous skateboard sweeps from lower-left to center, leaning rider occupies middle-right. CARVE fills upper-left architectural gap with readable letters, ribbon traverses low middle behind legs."
+      }
+    },
+    {
+      "case_name": "handball-rebound",
+      "values": {
+        "SCENE": "Adult Latina handball player with dark ponytail, white cropped athletic tee and cobalt shorts, lunging sideways toward a small red ball rebounding near a blue outdoor handball wall. Open striking palm at mid-height, other arm balances; both arms and legs visible in plausible athletic extension. Low wide camera close to her near palm; distant tall city facade beyond wall.",
+        "TITLE": "REBOUND",
+        "RIBBON": "PLAY THE WALL",
+        "CAPTION": "CITY STUDIES / 03",
+        "DIRECTION": "Open near hand on upper-left, torso center-right, bent leading knee lower-center creates lateral tension. REBOUND condensed white word runs diagonally on court from lower-left toward right without losing letters. White ribbon follows opposing rising diagonal behind body; red ball distinct from fingers.",
+        "WIDE_DIRECTION": "Broad lateral lunge across lower half with near palm at left and face center; REBOUND tall white title in upper blue wall area with hand overlapping only a small edge. Ribbon tilts across background above hips."
+      }
+    },
+    {
+      "case_name": "roller-turn",
+      "values": {
+        "SCENE": "Adult white female quad roller skater with short dark hair, cream polo, navy shorts and pale yellow knee pads, making a controlled crossover turn on blue painted city pavement. Close fisheye camera near one leading four-wheel quad skate, knees flexed and torso leaning, arms forming an open balancing arc. Modern cyan towers and hard sun.",
+        "TITLE": "ROLL",
+        "RIBBON": "OWN THE TURN",
+        "CAPTION": "CITY STUDIES / 04",
+        "DIRECTION": "Near quad skate bottom-center prominent but attached to leg, second skate recedes left and leaning face upper-right. ROLL forms a broad rising arc through middle-left negative space behind torso, white ribbon crosses upper background at counter-angle. Continuous movement connects top and bottom.",
+        "WIDE_DIRECTION": "Near four-wheel skate at lower-right, torso leans into upper-center, receding skate lower-left. ROLL broad condensed letters occupy left sky/building gap; ribbon diagonally links right background to left midground behind body."
+      }
+    }
+  ]
+}

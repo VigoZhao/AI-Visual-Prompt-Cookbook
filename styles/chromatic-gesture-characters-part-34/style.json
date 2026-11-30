@@ -1,0 +1,149 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters Part 34 — Feelings Have Weight",
+  "style_slug": "chromatic-gesture-characters-part-34",
+  "style_summary": "Part34 follows the user's selected character-emotion direction: a burdened smile mask, tender self-embrace, a gentle stop gesture and a friend supporting a heavy head. Exaggerated body-part scale and readable poses express pressure, self-care, boundaries and mutual support in the source chromatic print language.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-content exclusions",
+    "CHARACTERS": "Recognizable simplified character identities and number",
+    "GESTURE": "The exact readable bodily action and emotion",
+    "SCALE_METAPHOR": "One deliberate exaggerated scale relationship that amplifies the emotion",
+    "MEANING": "Emotional intent, not additional words or symbolic decorations",
+    "DESIGN_DIRECTION": "Independent silhouette and compositional intention",
+    "PALETTE_DIRECTION": "Character and shape color roles",
+    "MAIN_TEXT": "Exact sole uppercase caption without punctuation",
+    "PORTRAIT_PLAN": "Independent 9:16 pose arrangement",
+    "LANDSCAPE_PLAN": "Independent 16:9 pose arrangement"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Exaggerated asymmetric character silhouettes use enormous expressive heads or hands, small compressed bodies, broad simplified limbs and economical cut-shape masses.",
+    "[CORE] Hot pink/magenta and coral-red skin or focal shape masses contrast with saturated cobalt and emerald clothing on open off-white matte paper.",
+    "[CORE] Economical near-black eyes, brows and mouth marks carry clear facial emotion; black hair, shoes and local inner-bend/contact shade add graphic weight without outlining every form.",
+    "[CORE] Crisp bounded silhouettes and mostly flat color, with selective softly diffused dark-to-color spray shade and fine stochastic print grain; no glossy 3D cartoon or realistic skin.",
+    "[CORE] Character gesture and expression dominate; one small bold black uppercase sans-serif aside sits in paper space, subordinate to the image.",
+    "[FLEX] Express pressure, self-acceptance, kind boundaries and social support through visibly readable body actions. Each character belongs to one coherent body; purposeful oversized parts are allowed, accidental extra limbs or detached heads are not.",
+    "[FLEX] Four different emotional silhouettes: a compressed crouch under a smiling mask, a face enclosed by one's own gentle arms, an asymmetrical standing character with an enormous outward palm, and a two-person leaning support group.",
+    "[FLEX] Recompose wide and tall versions independently. Preserve facial expression, hand ownership and decisive physical contacts; vary lean, spread, pose proportion and scale while leaving useful paper space."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, exact side-part hairstyle, nostril steam puffs, crossed short legs and original wardrobe placement.",
+    "The exact words A LITTLE(BIG) MAD., the oval creator stamp, source signature, watermark or logo.",
+    "Part33 generic band arrangements and object substitutions: paperclip becoming a bird, candle flame becoming butterfly, die turning into staircase and paint tube making a doorway. Part34 uses character emotions.",
+    "Earlier exact character-object actions such as hugging a giant pear, carrying a box stack, wrapping a giant umbrella or holding an hourglass. No incidental props are introduced to fill the scene.",
+    "Extra floating emotion icons, hearts, speech bubbles, thought clouds, tears, arrows, explanatory labels, decorative particles or a scene backdrop.",
+    "A disconnected mask mistaken for a second living head, hands without arms, a detached giant head on a stand or extra unseen people helping; preserve the specified character count."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "The reference's enormous face turns emotion into silhouette: brows and mouth are economical black marks, body proportions amplify feeling, warm/cool massing and local grainy spray create monumental print weight. Reuse this emotional shape grammar with new gestures and characters.",
+    "scope": "The user explicitly selected character emotion, exaggerated actions expressing pressure, self or interpersonal relationships. Part34 therefore returns to readable figures, not generic abstract symbols or fused everyday objects. Each emotion must have visible expression and bodily evidence before copy."
+  },
+  "composition": {
+    "hierarchy": "Read expression and bodily gesture first, exaggerated scale second and exact quiet caption third. Keep the character identities, limb ownership and contact points clear at thumbnail size.",
+    "negative_space": "Paper under the lifted mask reveals the tired real face; a cradle of arms holds the calm self-embrace; paper between the raised palm and visible friendly face clarifies a kind boundary; a gap between the two torsos keeps the leaning support group readable.",
+    "ratio_adaptation": "Follow only the requested ratio plan. Change pose spread, lean and paper distribution independently. Keep emotion-defining faces, hands and contacts visible without squeezing the group into a tiny central icon."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif in black uppercase",
+    "role": "Small editorial aside in paper space; compact one or two lines, never a poster-sized headline",
+    "copy": "Render MAIN_TEXT exactly once without punctuation. No other words, labels, numbers, speech bubbles or signature."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Face and pose must communicate the specified emotion without relying on the caption.",
+    "Exaggeration is purposeful: a heavy smiling mask, self-cradling arms, an enormous stop palm or a friend's oversized head. Keep limbs attached coherently and make hand ownership readable.",
+    "Respect the stated character count. The mask is a held hollow prop with eye openings, not an extra person or a detached anatomical head.",
+    "Keep the four silhouette rhythms and emotional tensions distinct: strain, tenderness, calm assertion and relieved reliance.",
+    "Render exact small caption once, outside critical faces, hands and contact regions. No added symbols, slogans or branding.",
+    "Preserve sparse monumental graphic massing, warm/cool blocks, local spray shade and fine print grain; no glossy cartoon, photorealism, coarse distress or cluttered environments."
+  ],
+  "do": [
+    "Show specific expressions and decisive body contacts at readable scale.",
+    "Use huge-to-small proportion changes to intensify the emotional action, with coherent anatomy.",
+    "Keep hands as simple readable flattened shapes rather than detailed realistic fingers.",
+    "Recompose both ratios while preserving the emotional cue and exact caption."
+  ],
+  "avoid": [
+    "Passive character poses beside symbolic props or added emotional icons.",
+    "Interchangeable front-facing characters with only caption changes.",
+    "Detached limbs, extra hands, masks mistaken for living heads, duplicated faces or ambiguous contact.",
+    "Glossy 3D, realistic skin, coarse worn paper, giant text or extra brands."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} character-emotion editorial poster in the Chromatic Gesture Characters print language. A standalone raster image on edge-to-edge off-white matte paper, no mockup frame.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nCHARACTERS: {CHARACTERS}\nREADABLE EMOTIONAL GESTURE: {GESTURE}\nONE SCALE METAPHOR: {SCALE_METAPHOR}\nMEANING: {MEANING} Express this through face and body; do not add these words or any emotion icons.\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: For 9:16 use: {PORTRAIT_PLAN} For 16:9 use: {LANDSCAPE_PLAN} Follow only the requested ratio's plan. Keep the emotion-defining expressions, hands and contacts visible and clearly connected to the correct characters.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once, no quotation marks or punctuation. Small bold black uppercase grotesk sans-serif in useful paper space. Compact one or two lines, no wider than approximately a quarter of the canvas. No other text, labels, numbers, brand, signature or logo.\n\nPRINT FINISH: Fine low-contrast stochastic ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and near-black shapes, very faint on off-white paper. Local dark grain at bends, overlaps and contacts. Crisp silhouette edges, selective softly diffused dark-to-color spray, mostly flat matte ink. No polished 3D character rendering or realistic materials.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nKeep expressive simplified anatomy coherent. No extra characters, floating symbols, scene dressing, glossy effects, scratch distress, outer border or motion trails. The expression and action should read at thumbnail size.",
+  "negative_prompt": "Original angry seated man, exact source layout, side-part source hair, giant sideways ear, nostril steam, source stamp or wording. No anonymous bands, object-to-object morphing, decorative emotion icons, hearts, thought bubbles, tears, extra props, extra people, extra arms, disconnected hands, detached living heads, duplicated faces, tangled limbs, threatening violence, realistic flesh, glossy 3D cartoon, photorealism, giant headline, extra wording, punctuation, brand, logo, watermark, scratches or distressed paper.",
+  "examples": [
+    {
+      "case_name": "the-weight-of-a-smile",
+      "values": {
+        "CHARACTERS": "Exactly ONE stylized adult character with short upright black crop hair, a small tired pink/coral face, emerald top, cobalt trousers and black shoes. Plus exactly ONE enormous hollow hot-pink smiling face MASK held above them as a prop: two clear off-white eye holes and one black curved smiling mouth, no body, ears or hair on the mask.",
+        "GESTURE": "The character crouches with knees bent and shoulders compressed, lifting the enormous smiling mask with BOTH hands under its lower edge. Their tired real face remains fully visible in the paper gap below the mask, with inward worried brows and a short tense mouth. Both hands visibly support the mask; arms connect to their shoulders. The mask smiles confidently while the real person visibly strains beneath it.",
+        "SCALE_METAPHOR": "The hollow smile mask is several times larger than the real head and weighs down the crouched body. Its cheerful expression is the burden being held up, not an anatomical second head.",
+        "MEANING": "Maintaining a cheerful exterior can be exhausting when the person underneath is struggling.",
+        "DESIGN_DIRECTION": "A top-heavy smiling silhouette over a compressed real body makes emotional performance visible. Prioritize contrast between the mask's open smiling mouth and the small worried face below, plus two lifting contacts and bent knees. No literal weights, emoji or theatrical scene.",
+        "PALETTE_DIRECTION": "Dominant hot-pink/coral skin and focal masses, emerald and cobalt garments or sleeves in broad simple shapes, economical near-black face marks, hair and shoes, local dark contact shade, off-white paper. Flat matte saturated print.",
+        "MAIN_TEXT": "A SMILE CAN BE HEAVY",
+        "PORTRAIT_PLAN": "Huge broad mask fills upper-middle/right; crouched person is compressed directly beneath it in lower-middle. Real face visible in an open white gap below the mask's edge, arms push upward into two separated lower-edge contacts. Show feet and bent knees. Caption upper-left paper, not on the mask.",
+        "LANDSCAPE_PLAN": "Turn the mask into a broad asymmetric horizontal load across middle-upper. The crouched character sits below its center-left with real face visible, one lifting arm reaching farther than the other. Broaden the paper gap around the tired face; two contacts and both bent knees clear. Caption upper-left."
+      }
+    },
+    {
+      "case_name": "be-on-your-own-side",
+      "values": {
+        "CHARACTERS": "Exactly ONE relaxed adult character with one enormous softly oval hot-pink/coral head, short uneven black fringe, tiny cobalt torso, emerald sleeves and short cobalt legs with black shoes. Two oversized soft pink hands belong to their own two arms.",
+        "GESTURE": "The character gently cradles and embraces their OWN face: both long bent arms emerge from their shoulders, curve outward and upward, and bring broad soft palms to the two cheeks; simple fingers rest gently along the outer cheek edges. Chin rests lightly above the embracing forearms. Eyes are soft closed black curves, brows relaxed and mouth a small quiet smile. The shoulders drop and body feels at ease. No gripping, pulling, panic or covering the ears.",
+        "SCALE_METAPHOR": "The two enormous gentle hands form a protective cradle around the person's own large face; the small body gives the gesture the tenderness of making oneself safe.",
+        "MEANING": "Self-acceptance and kindness toward oneself: be a source of support for your own vulnerable feelings.",
+        "DESIGN_DIRECTION": "A leaning rounded head inside a soft asymmetric arm cradle, with calm expression and relaxed posture. Unlike the strained lifting in case 1, these arms rest and hold tenderly. Keep this a single coherent self-embracing character, not someone holding a mask or a disembodied head.",
+        "PALETTE_DIRECTION": "Dominant hot-pink/coral skin and focal masses, emerald and cobalt garments or sleeves in broad simple shapes, economical near-black face marks, hair and shoes, local dark contact shade, off-white paper. Flat matte saturated print.",
+        "MAIN_TEXT": "BE ON YOUR OWN SIDE",
+        "PORTRAIT_PLAN": "Large head tilts gently toward left through center; both palms cradle its lower cheeks, with broad emerald arms circling below and a small cobalt torso/legs visible underneath. Calm face open to viewer. One arm sits slightly higher for asymmetry. Caption upper-left paper.",
+        "LANDSCAPE_PLAN": "Lean the head sideways toward center-left in a broad relaxed cradle of arms extending across middle. Small coherent torso and bent legs drift toward lower-right, still connected to the head and both shoulders. Emphasize calm closed eyes and gentle cheek contacts. Caption upper-left."
+      }
+    },
+    {
+      "case_name": "a-gentle-no",
+      "values": {
+        "CHARACTERS": "Exactly ONE adult character, one coral-pink friendly face with short cobalt hair, emerald top, cobalt trousers and black shoes. One arm has an enormous hot-pink open hand; the other has a small pink hand resting on their own chest.",
+        "GESTURE": "Standing calmly with feet grounded and shoulders relaxed, the character raises one enormous OPEN PALM outward toward the viewer in a clear stop/no gesture. Exactly five simple digits: four broad fingers and one side thumb, hand attached through its wrist and arm. Their face remains clearly visible beside the palm, with a small friendly smile and gently curved eyes/brows. Other hand rests quietly on their own chest. No clenched fist, anger, high-five partner or threatening push.",
+        "SCALE_METAPHOR": "The huge open palm makes the boundary visible, while the small friendly face and hand on chest show warmth and self-respect. One clear asymmetrical palm-to-person contrast.",
+        "MEANING": "A boundary can be firm without losing kindness.",
+        "DESIGN_DIRECTION": "Make assertiveness and warmth coexist in one readable pose. The palm is the monumental focal mass and the face a secondary but visible emotional cue. Keep space between their silhouettes so the palm does not hide the smile. No prohibition icon or raised middle finger.",
+        "PALETTE_DIRECTION": "Dominant hot-pink/coral skin and focal masses, emerald and cobalt garments or sleeves in broad simple shapes, economical near-black face marks, hair and shoes, local dark contact shade, off-white paper. Flat matte saturated print.",
+        "MAIN_TEXT": "NO CAN BE KIND",
+        "PORTRAIT_PLAN": "Enormous raised palm occupies upper-left/middle; character stands lower-right beside it, with friendly face visible beyond the palm's right edge and small other hand on chest. Arm connects palm to shoulder. Five digits read in silhouette; feet grounded. Caption in upper-left paper above the palm.",
+        "LANDSCAPE_PLAN": "Huge upright palm fills left-center, and the character stands on right leaning lightly away while keeping the wrist/arm connection clear. Leave an airy paper notch between palm and smiling face. Small hand on chest, both feet visible. Caption upper-left paper."
+      }
+    },
+    {
+      "case_name": "let-someone-help",
+      "values": {
+        "CHARACTERS": "Exactly TWO adult characters. Person A has an enormous hot-pink/coral head, small emerald torso, cobalt legs and black shoes, short jagged black hair. Person B is taller-bodied with a much smaller coral head, emerald rounded hair, cobalt top, emerald trousers and black shoes. Their identities and arm ownership stay distinct.",
+        "GESTURE": "Person A is visibly tired and leans their still-attached huge head sideways onto Person B's shoulder. Person B gently supports the giant cheek/jaw with one broad pink hand and steadies Person A's upper arm with their other hand. A's neck connects head to their small torso; both figures have visible coherent bodies and grounded feet. A's eyes soften closed with a relieved small mouth, and B's face shows calm attentive warmth. A is being helped, not carried as a detached head or crushed beneath a load.",
+        "SCALE_METAPHOR": "A's heavy-feeling giant head is much bigger than B's head, yet B's shoulder and two deliberate supporting contacts help A rest. A burden becomes shared through a clear human interaction, no symbolic props.",
+        "MEANING": "Support and mutual trust: another person can help carry the weight of a difficult day.",
+        "DESIGN_DIRECTION": "An asymmetric two-person group with a huge tired head leaning toward a small attentive face. Keep the shoulder contact, hand under cheek and hand on arm legible, with clear separation between the two torsos. Kind support, not physical collapse or injury.",
+        "PALETTE_DIRECTION": "Dominant hot-pink/coral skin and focal masses, emerald and cobalt garments or sleeves in broad simple shapes, economical near-black face marks, hair and shoes, local dark contact shade, off-white paper. Flat matte saturated print.",
+        "MAIN_TEXT": "YOU CAN LEAN ON ME",
+        "PORTRAIT_PLAN": "A's large tilted head dominates upper-left/middle, with their small body below-left. B stands to the right with a visible small face beside the large cheek, one hand under A's jaw and the other on A's upper arm. Shoulder contact clear, both sets of feet and separate torsos visible. Caption upper-left paper.",
+        "LANDSCAPE_PLAN": "Spread the group diagonally across the canvas: A's huge head extends from left toward B's shoulder at center-right, A's small torso/legs below-left, and B's taller body under right. Small warm B face visible beyond the supported cheek. Preserve jaw support, arm steadying and two coherent bodies. Caption upper-left."
+      }
+    }
+  ]
+}

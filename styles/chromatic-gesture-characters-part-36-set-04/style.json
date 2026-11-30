@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters Part36 Set04 — Small Rebellions",
+  "style_slug": "chromatic-gesture-characters-part-36-set-04",
+  "style_summary": "Four sparse surreal jokes break everyday rules: an independent reclining shadow, hands wringing a raincloud, a person emerging through the paper surface, and an airborne anvil carried like a balloon.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined priority anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Joined previous-content exclusions",
+    "SCENE": "Character count, action and spatial relationship",
+    "DESIGN_DIRECTION": "Case-specific visual proposition and meaning",
+    "PORTRAIT_PLAN": "Tall composition",
+    "LANDSCAPE_PLAN": "Wide composition",
+    "MAIN_TEXT": "Exact small caption"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Bold asymmetric cut-paper-like silhouettes built from broad curves, wedges and rounded folded masses. Graphic shapes first, anatomy elastically exaggerated but connected and legible.",
+    "[CORE] Saturated hot pink shifting into coral red for exposed skin, emerald and cobalt for clothing, near-black for compact hair, simple expressions and broad shoes; neutral off-white paper. Warm and cool blocks interlock; no fixed percentage or dominant body part.",
+    "[CORE] Economical black eyes or eyelid marks, brows and mouth. No white eye shapes or detailed facial modeling. Expressive faces are small components of a larger gestural silhouette when the concept benefits.",
+    "[CORE] Matte screen-print finish: fine low-contrast stipple inside color blocks, smooth localized coral-pink gradients and restrained soft darkening at overlap. Clean contours; no glossy 3D, inflated toy shading or coarse distress.",
+    "[FLEX] Freely vary head/body/hand/foot scale, posture, crop and viewpoint to make each action structural. Long limbs, small heads and body-dominant pictures explicitly allowed. No giant-head template.",
+    "[FLEX] One impossible relationship per picture, staged as a physical action rather than illustrated with explanation: autonomous shadow, squeezable weather, traversable paper, buoyant iron.",
+    "[FLEX] Vary silhouette and hierarchy: upright versus reclining, opposing twisting hands, a diagonal opening in paper, and a floating heavy mass above a walking body. Pink hands, cool clothing and black graphic masses can each take the lead."
+  ],
+  "source_content_to_avoid": [
+    "Original angry giant face, giant ear, steam puffs, caption and artist stamp.",
+    "Prior face knots, mouth covering, exhale ribbons and face-covering palms.",
+    "Previous frame pushing, handshake bridge, walking ring and pause-bar resting.",
+    "Screenshot chrome, brands, signatures, extra labels, decorative symbols and explanatory arrows."
+  ],
+  "visual_deconstruction": {
+    "observed": "Previous set establishes broad flat body gestures and limited palette. Current user requests unrestricted creative continuation.",
+    "reuse": "Matte grain, local gradients, cut-shape silhouettes, black expression and pink/coral-cobalt-emerald palette; all body proportions open.",
+    "new_contribution": "Surreal single-rule violations involve shadow, weather, picture surface and gravity; avoid generic motivational pose."
+  },
+  "composition": {
+    "hierarchy": "Read impossible relationship first, connected physical gesture second, small exact caption last.",
+    "space": "Keep shadow floor, cloud droplets, paper slit and floating anvil distinct from body contours.",
+    "ratios": "Tall/wide counterparts preserve causal relationship while moving and changing scale of figures and props."
+  },
+  "typography": {
+    "family": "Bold compact grotesk sans-serif",
+    "scale": "Quiet uppercase aside, about 2-3 percent of height",
+    "copy": "Exact MAIN_TEXT once, no punctuation or other words."
+  },
+  "color_palette": {
+    "paper": "#F2F1EB",
+    "pink": "#EF46BD",
+    "coral": "#F53535",
+    "cobalt": "#293BA0",
+    "emerald": "#137C60",
+    "ink": "#0E0F0E"
+  },
+  "image_treatment": {
+    "medium": "Flat expressive editorial screen-print poster",
+    "texture": "Fine low-contrast ink grain roughly 1-2 pixels at 1500px short edge in colored and black forms; nearly plain paper. No coarse distress.",
+    "light": "Local soft airbrush overlap shading and warm pink-to-coral gradients. No global 3D volume or toy gloss."
+  },
+  "design_rules": [
+    "One surreal relationship per case; keep contact points visually explicit.",
+    "Exaggerated anatomy still has coherent owned hands and feet.",
+    "Four different overall silhouettes and uses of black/pink masses.",
+    "Exact caption once, no brands or explanatory labels.",
+    "Independent ratio staging; no crop-only variants."
+  ],
+  "do": [
+    "Make impossible action immediately visible.",
+    "Use open paper to isolate shadow, rain, fold or airborne object.",
+    "Vary figure scale and viewpoint while preserving graphic style."
+  ],
+  "avoid": [
+    "Repeated giant-face or generic standing-person template.",
+    "Decorative props with no role in the action.",
+    "Glossy 3D, realistic flesh, white eyes or coarse scratches.",
+    "Multiple unrelated surreal jokes in one poster."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} editorial art poster on neutral off-white paper.\nSTYLE SYSTEM:\n{STYLE_FIDELITY_ANCHORS}\n\nSCENE: {SCENE}\nDESIGN INTENTION: {DESIGN_DIRECTION}\n\nCOMPOSITION: For 9:16 use {PORTRAIT_PLAN} For 16:9 use {LANDSCAPE_PLAN} Follow only the requested ratio. Head/body ratios are deliberately open. Make the whole-body action and spatial relationship immediately readable.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once, no quotation marks or punctuation. Small bold black uppercase grotesk aside in free paper, about 2-3 percent canvas height, never cover the action. No other words or logos.\n\nPRINT FINISH: crisp bounded cut-shape contours, flat broad color masses, hot pink-to-coral local gradients, restrained soft darkening only at overlaps. Fine low-contrast stochastic print stipple within color, nearly plain paper. Expressive graphic print, no toy-like inflated volume, no realistic flesh or detailed features.\n\nREPLACE THESE CONTENTS:\n{SOURCE_CONTENT_TO_AVOID}\nOne clear action. No explanatory arrows, extra symbols, clutter, disconnected anatomy or white eyes.",
+  "negative_prompt": "Repeated huge oval head and tiny body, white sclera, glossy 3D toy, fine realistic anatomy, clothing seams, laces, clutter, arrows, extra wording, brand, watermark, disconnected hands, accidental extra limbs, coarse distressed texture.",
+  "examples": [
+    {
+      "case_name": "shadow-on-strike",
+      "values": {
+        "SCENE": "Exactly ONE colorful adult and their ONE solid near-black cast shadow. Adult has a medium-small pink/coral head, black hair/eyes, emerald shirt, long cobalt trouser shapes and broad black shoes. Adult stands with both hands on hips and looks down sideways in amused surprise. The flat shadow is connected to one shoe at its foot end but has its own different pose: a clearly recognizable reclining human silhouette on the paper ground, head resting on folded arms, one knee casually raised. Shadow has no color, face, volume or extra outline; a playful autonomous cast shadow, not a second real person.",
+        "DESIGN_DIRECTION": "The shadow has clocked off before its owner. Comic disagreement between an upright working body and a relaxed horizontal silhouette. Shadow large enough that head, arms and bent knee read instantly.",
+        "PORTRAIT_PLAN": "Slightly overhead view. Color adult stands in upper-middle/left, dark reclining shadow extends diagonally toward lower-right, shoe-to-shadow-foot connection visible. Open paper surrounds shadow; caption top-left.",
+        "LANDSCAPE_PLAN": "Color adult occupies left third, reclining shadow stretches horizontally through lower-right, attached at the adult shoe. Adult looks down-right. Shadow entire relaxed silhouette visible, caption upper-left.",
+        "MAIN_TEXT": "SHADOW ON STRIKE"
+      }
+    },
+    {
+      "case_name": "weather-in-hand",
+      "values": {
+        "SCENE": "ONE stylized adult with pink/coral face, economical black features, emerald shirt and folded cobalt legs. Their two dramatically enlarged PINK HANDS grip opposite ends of ONE soft BLACK RAINCLOUD and twist it gently like wringing a wet towel. Cloud remains an unmistakable rounded scalloped cloud silhouette with a narrowed twisted middle. Three to five big COBALT RAINDROPS fall directly from squeezed center into one small cobalt puddle below. Both giant hands clearly connect to the person's two arms. Focused playful expression. No lightning, sky scene, realistic storm, damage or extra clouds.",
+        "DESIGN_DIRECTION": "Weather becomes something tactile you can handle. Two opposing oversized hands and compressed cloud dominate; droplets show direct consequence. A light humorous impossible household action.",
+        "PORTRAIT_PLAN": "Large pink hands and black cloud across upper-middle, face peeks beside one wrist, compact crouched body below-left. Vertical column of blue drops falls into puddle below cloud; keep drops separate from legs. Caption top-left.",
+        "LANDSCAPE_PLAN": "Cloud and two pink hands span center; medium figure behind/left crouches with both arms attached. Drops fall into small puddle in lower-center paper gap. Body, cloud and rain do not merge. Caption top-left.",
+        "MAIN_TEXT": "WEATHER IN HAND"
+      }
+    },
+    {
+      "case_name": "through-here",
+      "values": {
+        "SCENE": "ONE character is halfway emerging through ONE long diagonal slit in the off-white POSTER PAPER itself. A single broad curled flap has a COBALT reverse side and an off-white front, making the paper thickness and fold obvious. Person with pink/coral face and large pink hands, green upper body and blue legs pushes the curled flap aside with one attached hand and plants the other palm on the flat paper surface. Head, shoulders, one bent knee and one black shoe project into view; the remaining leg disappears cleanly BEHIND the page. Calm mischievous grin and simple black eyes. Clean folded paper, no torn flesh, no realistic wound, no doorframe, wall, rectangle, scenery or second person.",
+        "DESIGN_DIRECTION": "The blank page is no longer a passive backdrop: someone comes through it from the other side. Off-white/cobalt flap and owned pink hands explain two layers. A figure actively changes the picture plane.",
+        "PORTRAIT_PLAN": "Long diagonal opening from upper-right toward lower-left through middle; character leans out toward lower-left, one large pink hand lifts curled cobalt-backed flap at upper-right. Caption upper-left untouched paper.",
+        "LANDSCAPE_PLAN": "Low broad diagonal slit across center, curled cobalt-backed flap lifted toward upper-right. Person emerges left/center, one hand flat on front paper, one knee and shoe forward. Clear layered overlap. Caption upper-left.",
+        "MAIN_TEXT": "THROUGH HERE"
+      }
+    },
+    {
+      "case_name": "light-work",
+      "values": {
+        "SCENE": "ONE jaunty walking adult with a medium-small pink/coral head, simple black features, emerald shirt, elastic cobalt legs and black shoes holds ONE thin black balloon string in an oversized pink hand. At the upper end floats ONE unmistakable solid BLACK ANVIL, like a helium balloon: flat top, pointed horn, narrow waist and wide foot. String attaches under the anvil's base, curves gently down to the hand; no actual balloon, no extra object, no shadow suggesting it rests on anything. Anvil visibly floats far above the figure with ample paper gap. Person grounded, relaxed free hand in pocket, amused smile. No industrial scenery.",
+        "DESIGN_DIRECTION": "Heavy work unexpectedly becomes light. The visual punchline is the exact silhouette of a weighty iron anvil behaving as a buoyant balloon. Upward black mass and easy walking stride balance in empty paper.",
+        "PORTRAIT_PLAN": "Large airborne black anvil near upper-right; long fine curved tether down to pink hand around middle-left. Walking figure in lower half with long stride and feet grounded; caption upper-left clear of anvil.",
+        "LANDSCAPE_PLAN": "Black anvil floats upper-left/center and walking adult in lower-right. Thin curved tether bridges generous diagonal paper gap from base to hand. Both full anvil and feet visible. Caption upper-left.",
+        "MAIN_TEXT": "LIGHT WORK"
+      }
+    }
+  ]
+}

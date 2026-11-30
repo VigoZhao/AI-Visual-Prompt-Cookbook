@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Blue Veil Editorial — Part 3",
+  "style_slug": "blue-veil-editorial-set-03",
+  "style_summary": "Part 3 of Blue Veil Editorial preserves icy monochrome hammered glass and white hand-cut typography across an untamed horse, curling citrus rind, an origami crane and a late train emerging from darkness.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "Canvas aspect ratio: 9:16 or 16:9.",
+    "STYLE_FIDELITY_ANCHORS": "Priority-ordered CORE and FLEX rules injected from the canonical anchor list.",
+    "SOURCE_CONTENT_TO_AVOID": "Source-specific identity, pose, wording and marks to replace.",
+    "SUBJECT": "Concrete new photographic subject and its observable physical qualities.",
+    "DESIGN_DIRECTION": "The idea expressed by subject scale, glass transparency and spatial interaction.",
+    "RATIO_DIRECTION": "Separate portrait and landscape composition plans; follow only the matching ratio.",
+    "MAIN_TEXT": "Exact sole headline, with capitalization preserved and no added punctuation."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build a full-bleed photographic image seen through a continuous near-camera pebbled or hammered frosted-glass plane, with selectively clearer organic apertures revealing meaningful subject details.",
+    "[CORE] Use a tightly unified cold blue tonal family: near-black navy shadows, saturated cobalt midtones and icy blue-white highlights. Preserve bold light-dark masses beneath the textured veil.",
+    "[CORE] Contrast the crisp small-scale foreground glass relief with softly diffused areas behind it and a few focused photographic details. The texture must feel optical and tactile, not digital noise.",
+    "[CORE] Add one clear white custom hand-cut or brush-carved uppercase headline, compact and weighty, with irregular sharp terminals, uneven widths and readable counters; keep a sparse image-first hierarchy.",
+    "[FLEX] Shape the clear and opaque regions in response to the case idea: a curve, slit, opening or refractive fold should reveal or obscure something meaningful rather than act as a generic filter.",
+    "[FLEX] Change subject category, viewpoint, crop and apparent scale freely; macro detail, sculptural still life and spatial depth can all belong to this family.",
+    "[FLEX] Let the subject's contours determine title placement, line breaks and negative space. Recompose for each ratio without repeating a fixed bottom-centered title layout.",
+    "[FLEX] Vary the balance of pale ice and dense navy across cases while remaining unmistakably blue; use restrained optical bloom where physically motivated."
+  ],
+  "source_content_to_avoid": [
+    "The source young person's recognizable face, black straight fringe and frontal cheek-squeezing pose.",
+    "The repeated fingers framing and pulling the cheeks and mouth in the source.",
+    "The word FROSTED and its distinctive exact letter construction.",
+    "The original centered face plus bottom-centered single-word arrangement as a mandatory layout.",
+    "Any source creator identity, watermark, platform mark, QR code or brand logo.",
+    "The Part 1 subjects and wording: close ear portrait / LISTEN, headphones / RESONANCE, calla lily / NIGHT BLOOM, spiral stairwell / QUIET HOURS.",
+    "The Part 2 subjects and wording: leaping dancer / LET GO, jellyfish / DRIFT, zipper / UNFASTEN, mountain panorama / FAR AWAY."
+  ],
+  "visual_deconstruction": "The source is a tightly cropped frontal portrait with fingers compressing the cheeks. A textured translucent layer breaks the image into rippled granules while localized smoother paths reveal the eyes, lips and hands. Pale upper corners oppose dense navy hair and lower clothing. Saturated cool grading links skin and backdrop, and a short irregular white word anchors the bottom. The portable system is tactile optical obstruction plus selective intimacy and bold white handmade type; face identity, pose, exact word and placement are replaceable content.",
+  "composition": "One continuous immersive image with no framing device, panels or mockup. Each case uses one strong subject-to-glass interaction and one quiet title zone. Keep the glass plane optically coherent across the canvas while allowing broad clear regions. Portrait builds vertical tension; landscape establishes lateral relationships and its own crop, rather than expanding or mechanically cropping the portrait.",
+  "typography": "A custom uppercase wordmark-like headline in white: substantial strokes, hand-cut wedge ends, irregular yet intentional widths and organic joins. Readable letters and open counters outrank novelty. The headline is the sole text and appears exactly once, with no punctuation or reflected text copy. Avoid generic sans-serif, elegant serif and thin script. Title size and line break follow the case; keep all letters inside safe edges.",
+  "color_palette": {
+    "base": [
+      "#031B32 midnight navy",
+      "#07559B deep cobalt",
+      "#3598E4 glacial blue",
+      "#A9D8F5 pale ice",
+      "#F2F8FC frost white"
+    ],
+    "relationship": "Monochrome cold blue duotone with substantial navy anchors and luminous ice highlights. White title remains distinct from the lightest image region.",
+    "proportions": "The photograph occupies nearly all the canvas. Dense dark subject masses and light glass areas vary by composition; lettering occupies a compact minority of the image."
+  },
+  "image_treatment": "A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine high-frequency blue-white and navy micro-ridges. Medium-to-strong visibility across opaque regions, softer refraction around organically varying clear regions, no artificial uniform overlay. The subject behind the glass retains photographic anatomy or object geometry, locally focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports, rather than substitutes for, the glass. Keep the headline crisp and unaffected. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.",
+  "design_rules": [
+    "Use one exact instance of MAIN_TEXT and no other readable words, symbols, labels or logo.",
+    "Give each theme a specific relationship between its focal feature and the glass transparency.",
+    "Keep important contours and headline legible while allowing intentional optical ambiguity in peripheral imagery.",
+    "Use lighting and real depth to distinguish front glass from the subject behind it.",
+    "Adapt subject scale, clear aperture and title zone separately for each ratio.",
+    "Keep the four compositions visibly distinct through structure and interaction, rather than color shifts alone."
+  ],
+  "do": [
+    "Preserve blue-black density and ice-white luminosity together.",
+    "Inspect exact wording, physical geometry, natural anatomy and fine glass relief.",
+    "Use the clear region as a storytelling device and reserve useful space for the title.",
+    "Make the landscape counterpart a deliberate composition of the same concept."
+  ],
+  "avoid": [
+    "Do not copy the source person, cheek-pulling gesture or FROSTED lettering.",
+    "Do not turn every case into a centered close-up with a bottom caption.",
+    "Do not replace hammered glass with snow, rain, cracked glass, pixel noise or flat blur.",
+    "Do not add brands, secondary copy, technical diagrams, frames or ornamental UI."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished {ASPECT_RATIO} full-bleed raster editorial poster in the Blue Veil Editorial style. The image is the poster itself, not a framed print or mockup.\n\nPrioritized visual system:\n{STYLE_FIDELITY_ANCHORS}\n\nNew photographic subject: {SUBJECT}\nDesign intention: {DESIGN_DIRECTION}\nRatio-specific composition: {RATIO_DIRECTION}\n\nThe only text is exactly \"{MAIN_TEXT}\". Print it once in white custom hand-cut uppercase lettering with substantial strokes, irregular wedge terminals and readable open counters. Quotation marks are delimiters and must not be printed. Choose spacing and line breaks that support the composition. No other text, punctuation, numbers, reflected text, logos or marks.\n\nMaterial and photographic treatment: A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine blue-white and navy micro-ridges. Texture has medium-to-strong visibility across opaque regions and softer refraction around organically varying clear regions; it is not an artificial uniform overlay. The subject behind it has real photographic anatomy or geometry, local focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports the glass. Keep the headline crisp. Use near-black navy, deep cobalt, glacial blue, pale ice and white only, with convincing depth and light-dark contrast. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.\n\nReplace source content: {SOURCE_CONTENT_TO_AVOID}\n\nFollow only the composition plan for {ASPECT_RATIO}. Convey the theme through the glass interaction and subject arrangement. Keep important focal features and all title letters intact within the frame. Exclude generic typefaces, missing or extra letters, added copy, brand marks, watermarks, UI, cards, borders, malformed anatomy, impossible object geometry, plastic CGI appearance, unrelated props, flat noise filters, global blur and excessive sharpening.",
+  "negative_prompt": "source face or fringe, cheek pulling, FROSTED, copied source layout, extra text, extra punctuation, reflected duplicate text, missing letters, generic sans-serif, delicate serif, brand marks, logo, watermark, QR code, UI, frame, product label, snowflakes, ice crystals, condensation droplets, cracked glass, digital static, heavy grunge, plastic CGI, impossible anatomy, impossible object geometry, rainbow colors, warm orange light, global blur, oversharpening",
+  "examples": [
+    {
+      "case_name": "untamed-presence",
+      "values": {
+        "SUBJECT": "A real black horse photographed in close three-quarter profile, showing its entire head with two natural ears, one clearly visible eye, broad muzzle and a substantial sweep of dark mane blown gently sideways. The neck descends out of frame. Healthy realistic equine anatomy and fine hair detail, cold rim light on black fur; no saddle, reins, bridle, harness, person or jewelry.",
+        "DESIGN_DIRECTION": "Make the mane and the glass clearing share a directional surge. An asymmetric broad opening reveals the horse's eye and muzzle, while the outer mane dissolves beneath pebbled frost. The horse is a weighty photographic presence with a calm but alert gaze; wind-blown hair supplies movement without making a fantastical smoke animal. Contrast glossy hair and soft muzzle against hard granular glass.",
+        "RATIO_DIRECTION": "For 9:16, place the head high and right of center, facing diagonally left, keep both ears and muzzle within frame, and let the mane sweep rightward and down; place UNTAMED as one broad line in a quiet lower navy field. For 16:9, place the head in the left half looking toward the open right side, with mane extending toward the far left; let a clear region follow its profile and put UNTAMED as one line in the dark right half, away from the muzzle.",
+        "MAIN_TEXT": "UNTAMED"
+      }
+    },
+    {
+      "case_name": "citrus-uncoiling",
+      "values": {
+        "SUBJECT": "A real partially peeled lemon with one continuous attached spiral of thick rind, photographed as a sculptural studio still life behind glass. The upper fruit retains a patch of naturally dimpled peel, pale pith wraps the exposed rounded fruit, and the long rind curls downward in two loose turns with its cut thickness visible. The whole photographic scene is graded monochrome cold blue, including the fruit; no yellow color, knife, plate, hand or additional fruit.",
+        "DESIGN_DIRECTION": "Let peeling become revelation: a narrow curling clearer path in the glass loosely follows the single attached strip of rind, widening at the fruit. Distinguish dimpled skin, soft pith and granular front glass. The suspended curl should have weight and coherent attachment, with deep negative space through the open loops. Avoid concentric decorative rings or detached peel fragments.",
+        "RATIO_DIRECTION": "For 9:16, suspend the rounded fruit in the upper-left quadrant, let the peel spiral down toward lower center, and place BITTER SWEET on two compact lines in a lower-right navy pocket without crossing the rind. For 16:9, place the fruit near the upper-right third and let its long curling rind bend down and toward the center, creating a broad sideways rhythm; place BITTER SWEET on two lines in the dark left third. Keep the main fruit and end of the peel visible.",
+        "MAIN_TEXT": "BITTER SWEET"
+      }
+    },
+    {
+      "case_name": "folded-flight",
+      "values": {
+        "SUBJECT": "One carefully folded origami crane made from thick matte white fibrous paper, photographed as a real small sculpture behind glass. Show a recognizable slender pointed beak, folded neck, compact body, two sharply creased wings and a raised pointed tail. Cold blue light reveals the paper fibers and crisp folded planes; no printed pattern, hanging string, stand, hand or additional objects.",
+        "DESIGN_DIRECTION": "Use two tapering angular areas of clearer glass aligned with the crane's folded wings, joined by one softer central opening around the body. The continuous glass must remain unbroken; these are changes in opacity, not cracks or shattered shards. Contrast matte paper planes and hard folds with the rounded pebbled surface. Make the white bird look light but physically folded, not a real bird or floating plastic model.",
+        "RATIO_DIRECTION": "For 9:16, enlarge the crane diagonally through the middle, one wing rising toward the upper-right and the other reaching lower-left; retain the whole beak, both wing tips and tail. Reserve dark upper-left space for PAPER SKY on two lines. For 16:9, set the three-quarter-view crane across the left two thirds with wings spreading laterally and pointed head angled toward center; place PAPER SKY on two lines in a quiet dark right third. Preserve distinct folds and useful breathing room.",
+        "MAIN_TEXT": "PAPER SKY"
+      }
+    },
+    {
+      "case_name": "last-arrival",
+      "values": {
+        "SUBJECT": "A real unbranded stainless-steel passenger train with a plain angular cab approaching on a gently curving track at night, seen from a low three-quarter viewpoint through textured glass. One leading cab and connected coaches recede into darkness. The front has two small cold-white rectangular headlights at its lower corners, dark reflective rectangular windshields, and a broad smooth uninterrupted metal panel below the windshield. This central nose panel is entirely blank, with no badge, oval, emblem, plate, number, name or ornamental fitting. The dark windows reflect the night and show no occupants. Rails converge with believable perspective; a small amount of cool atmospheric haze surrounds the light beams. No station signs, logos, people, readable destination display or warm lights.",
+        "DESIGN_DIRECTION": "Make arrival visible through a curved corridor of clarity. A tapered clearing follows the converging track and opens around the illuminated train front, while heavy hammered glass obscures the surrounding night. Tiny distant coaches and the enlarging cab create depth. The headlights may glow optically through adjacent frosted areas, but the cab remains recognizable and highlights must not erase its structure.",
+        "RATIO_DIRECTION": "For 9:16, place the approaching cab in the lower-middle/right area, with connected coaches receding toward the upper left and curved rails entering from the bottom; reserve upper-right dark glass for LAST TRAIN on two lines. For 16:9, put the leading cab left of center, let coaches taper toward the far left, and curve the near rails diagonally toward the lower right; put LAST TRAIN in two lines within a dark upper-right pocket, separated from the headlight beams.",
+        "MAIN_TEXT": "LAST TRAIN"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.2",
+  "style_name": "Signal Rupture Dossier",
+  "style_slug": "signal-rupture-dossier",
+  "style_summary": "Cinematic sci-fi character dossiers where cold steel space, vermilion black blocks, misregistered acid-yellow ink lines and oversized narrow names interlock. Four references merge into one variable composition system.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined ordered CORE and FLEX rules",
+    "SOURCE_CONTENT_TO_AVOID": "Joined source exclusions",
+    "SUBJECT": "Original character, action and industrial environment",
+    "DESIGN_DIRECTION": "Theme-driven hierarchy and separately planned portrait/landscape composition",
+    "MAIN_TEXT": "Exact English character name",
+    "SECONDARY_TEXT": "Exact occupational dossier classification"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Original sci-fi human or humanoid character key art combines cinematic 3D presence with a technical dossier (R4+R2).",
+    "[CORE] Receding industrial space, tactile materials and cold light with a sharp warm rim preserve cinematic depth (R4).",
+    "[CORE] Coal and vermilion masses meet powder-blue light and limited acid-yellow signal zones (R1+R2+R3).",
+    "[CORE] Tall condensed upright sans name blocks overlap the hero, contrasted with neutral grotesk dossier captions (R3+R2).",
+    "[CORE] Fine print grain covers the render while one displaced acid-yellow contour exposure carries scratch ink and halftone (R3).",
+    "[CORE] Interrupted hairline registers and compact technical texture text sit at several depths around the hero (R2).",
+    "[CORE] Solid and outline name fragments interlock with the body across four or five planes with high visual tension (R1).",
+    "[FLEX] Choose crop, camera, name direction and zone arrangement to express the character occupation.",
+    "[FLEX] Vary vermilion, blue and charcoal proportions while retaining visible acid registration marks.",
+    "[FLEX] Primary copy stays readable and exact; texture captions can repeat, fade, crop and overlap."
+  ],
+  "source_content_to_avoid": [
+    "Magik, blonde winged headpiece, spiked black armour and source insignia",
+    "Gundam, RX-0, Unicorn, horned robot face and source blueprints",
+    "Pragmata, Diana, Hugh, carrying duo and CAPCOM branding",
+    "Escalator woman, pink firearm, HUNTING, brush logos and UV badge",
+    "Source wording, signature layouts, creator marks, watermarks and corporate emblems"
+  ],
+  "visual_deconstruction": {
+    "references": {
+      "R1": "_refs/multi-01/ref1-red-hud-character.jpg; red-black HUD key art, layered condensed text, fine grain",
+      "R2": "_refs/multi-01/ref2-mecha-swiss-dossier.jpg; Swiss mecha dossier, cold light, schematic registers",
+      "R3": "_refs/multi-01/ref3-acid-yellow-ink-sketch.webp; acid-yellow scratch ink, condensed name slabs, dense action",
+      "R4": "_refs/multi-01/ref4-3d-escalator-render.webp; cinematic 3D human, receding architecture, warm rim"
+    },
+    "grammar": "Character key art, technical editorial microtype, condensed display names, industrial perspective and print texture are shared genre grammar.",
+    "signature": "Replace R1 wing/outline monolith, R2 frontal face/blueprints, R3 framed carried duo and R4 centered escalator/logo stack with asymmetric occupational scenes and a localized displaced ink-exposure silhouette. Never reproduce one source layout.",
+    "fusion": {
+      "genre_hero": "R4+R2 original human/humanoid",
+      "palette": "R1 vermilion/coal + R2 cold blue + R3 acid accents",
+      "finish": "R4 modeled 3D base; R3 ink exposure localized, not global flattening; R1 fine grain",
+      "type": "R3 condensed names + R2 grotesk captions + R1 occlusion",
+      "layout": "R2 interrupted registers + R1 layered body/type interlock",
+      "secondary": "R2 route-line derivatives, not copied diagrams",
+      "energy": "A distinct 70–85% active, 4–5-plane dossier with moderate ink disorder and high perspective tension",
+      "balance": "7 CORE anchors: R1 contributes 2 shared/1 sole, R2 3 shared/1 sole, R3 2 shared/1 sole, R4 1 shared/1 sole; none dominates more than about half. Every reference visibly contributes.",
+      "conflict_resolution": "Use R4 as volumetric base and R3 as 15–25% displaced contour exposure. Discard R4 brush logos; select condensed type from R3 and neutral caption class from R2."
+    },
+    "energy": {
+      "density": "High, 70–85% active surface; essential",
+      "layering": "Four or five planes: industrial depth, body, displaced ink, names, dossier marks; essential",
+      "disorder": "Moderate localized scratch ink, halftone, registration shift; essential, without global paper tears",
+      "tension": "High scale jumps, asymmetry, perspective and partial letter/body occlusion; essential"
+    }
+  },
+  "composition": {
+    "hierarchy": "Original character and name duel for focus; metadata stays subordinate. No permanent left/right template.",
+    "ratios": "Portrait compresses depth and vertical mass; landscape repositions character and broadens scene/letter interactions rather than cropping.",
+    "layering": "Body interrupts names; ink exposure drifts out of silhouette; selected dossier lines bridge foreground and space."
+  },
+  "typography": {
+    "primary": "Tall heavy condensed upright sans Latin names, solid/outline interaction, exact readable letters.",
+    "secondary": "Neutral grotesk classification, exact and legible.",
+    "texture": "Small codes, route numerals and dense schematic caption blocks can be imperfect and partially obscured."
+  },
+  "color_palette": {
+    "coal": "#101719",
+    "vermilion": "#C43A2F",
+    "powder_blue": "#9BAFC4",
+    "acid_yellow": "#D5DF38",
+    "warm_white": "#EEE9D2",
+    "behavior": "Coal/blue spatial base 50–65%, red 20–30%, acid 8–15%, pale text/highlights remainder; proportions flex by scene."
+  },
+  "image_treatment": {
+    "base": "Cinematic physically modeled 3D with tactile workwear, ceramic and metal, volumetric industrial depth.",
+    "texture": "Fine low-to-medium print grain across render; medium scratch hatch and visible halftone confined to a displaced acid silhouette zone, approximately 15–25% of hero area; slight registration offset intentional. No blanket damage or random torn paper."
+  },
+  "design_rules": [
+    "Keep a human or humanoid occupational sci-fi hero in each case.",
+    "Fuse all four references in every sample rather than alternating source styles.",
+    "Use four or five conflicting planes, asymmetry and visible title occlusion.",
+    "Primary names and unit labels must match exact case values; texture text is graphic material.",
+    "Compose both ratios independently with the same character, material vocabulary and story."
+  ],
+  "do": [
+    "Show tactile 3D volume against flat ink exposure.",
+    "Let occupation reshape camera and typographic interaction.",
+    "Keep the rough print zone visible but preserve spatial depth."
+  ],
+  "avoid": [
+    "Source characters, costumes, emblems or recognizable scene replicas.",
+    "Uniform centered portraits with swapped props and words.",
+    "Sterile infographic grids or globally flat duotone treatment."
+  ],
+  "prompt_template": "Create one finished {ASPECT_RATIO} sci-fi character dossier poster. Cinematic industrial depth collides with dense printed registers, scarlet masses and a displaced acid-yellow scratch-ink exposure of the hero. Use high tension and four or five overlapping planes, with controlled quiet pockets.\n{STYLE_FIDELITY_ANCHORS}\nSubject: {SUBJECT}\nDesign intent: {DESIGN_DIRECTION}\nRender primary name exactly \"{MAIN_TEXT}\" and classification exactly \"{SECONDARY_TEXT}\". Keep these readable while the body interrupts selected edges; subordinate decorative codes and technical texture captions may be dense, repeated, cut or faded. Use the ratio-specific plan, not a crop of another format. Maintain one coherent world with original costume and scene.\nExclude source content: {SOURCE_CONTENT_TO_AVOID}\nAvoid clean template cards, cartoon flatness, decorative corporate logos, duplicated limbs and generic motivational slogans.",
+  "negative_prompt": "copied source character or costume, winged helmet, Gundam face, CAPCOM logo, pink firearm, escalator, brush signature logo, tidy infographic cards, low-detail plastic, random torn paper, illegible primary name, duplicate anatomy",
+  "examples": [
+    {
+      "case_name": "ballast-pilot",
+      "values": {
+        "MAIN_TEXT": "MORA",
+        "SECONDARY_TEXT": "SALVAGE UNIT",
+        "SUBJECT": "Adult female deep-sea salvage pilot with cropped copper hair, graphite pressure suit and ribbed ceramic shoulder seals, crouching on a suspended ballast cage; round floodlight and thick umbilical, submerged dock chamber.",
+        "DESIGN_DIRECTION": "Compressed triangular pose; portrait looks up at the crouched figure with tall name behind cage; landscape shifts cage right with sweeping cable and name spanning left foreground. Heavy pressure becomes dense overlapping forms."
+      }
+    },
+    {
+      "case_name": "rail-courier",
+      "values": {
+        "MAIN_TEXT": "IVO",
+        "SECONDARY_TEXT": "TRANSIT UNIT",
+        "SUBJECT": "Adult bald male transit courier in steel-blue padded jacket and segmented orange shin guards, leaping sideways between two maintenance trains, carrying a sealed cylindrical dispatch tube; overhead industrial rail junction.",
+        "DESIGN_DIRECTION": "Full-body overhead view, a long perforated ticket band cuts beneath the leap. Portrait follows deep vertical tracks and lateral limbs; landscape stretches the two trains apart and extends the title band across their gap."
+      }
+    },
+    {
+      "case_name": "archive-keeper",
+      "values": {
+        "MAIN_TEXT": "VESPER",
+        "SECONDARY_TEXT": "MEMORY UNIT",
+        "SUBJECT": "Original ceramic humanoid archive keeper with a smooth asymmetric face, one black recessed optical slit and exposed fine cable neck; extreme left-facing profile bust in a chamber of receding memory spools.",
+        "DESIGN_DIRECTION": "Massive profile crop, eye near upper third, curved spool diagram wraps nape. Portrait stacks name as a single tall upright word beside the cheek; landscape keeps giant profile at left, complete name cutting through the long trailing neck cables."
+      }
+    },
+    {
+      "case_name": "orbital-rigger",
+      "values": {
+        "MAIN_TEXT": "NIX",
+        "SECONDARY_TEXT": "ORBITAL UNIT",
+        "SUBJECT": "Adult androgynous orbital rigger in off-white flexible EVA workwear and charcoal harness, amber translucent visor showing a face; upside-down diagonal body suspended on a taut tether inside a huge orbital docking shaft.",
+        "DESIGN_DIRECTION": "Bold case: extreme foreshortening, boots close to lens and head lower, tether slices oversized readable name. Portrait descends along twisted shaft; landscape rotates the entire diagonal into a long zero-gravity traverse. Name remains upright to viewer, body does not."
+      }
+    }
+  ],
+  "style_version": "1.0"
+}

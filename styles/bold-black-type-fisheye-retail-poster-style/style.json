@@ -1,0 +1,166 @@
+{
+  "style_name": "Bold Black Type Fisheye Retail Poster Style",
+  "style_slug": "bold-black-type-fisheye-retail-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A clean retail poster system built from massive black condensed typography on a white field, studio cutout photography, fisheye product reach, saturated wardrobe accents, and one simple circular sale badge.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "White seamless studio background with strong negative space and no environmental clutter.",
+    "Huge black all-caps condensed sans headline occupying the upper half or back plane.",
+    "Top-weighted typographic hierarchy where letters are cropped by frame edges or hidden behind the subject.",
+    "A single photographic cutout subject isolated with crisp edges and a soft grounding shadow.",
+    "Forced-perspective fisheye product reach, with the product or prop oversized closest to the lens.",
+    "Saturated pop accents, usually one vivid wardrobe color and one high-contrast badge color.",
+    "Flat circular sticker or badge with small repeated curved text used as the only graphic ornament.",
+    "Low-angle wide-lens retail campaign energy with the subject leaning, jumping, crouching, or reaching into frame.",
+    "Clean commercial lighting, high contrast, minimal grain, and glossy product highlights.",
+    "Sparse object count: one subject, one hero prop, one headline block, and one badge."
+  ],
+  "source_content_to_avoid": [
+    "Do not use the Janado name, any phone brand logo, or any platform or creator mark.",
+    "Do not reuse the exact words BLACK WEEKS, SALE SALE SALE, or the same circular sale wording.",
+    "Do not recreate a pink smartphone held toward the camera.",
+    "Do not recreate the same crouching woman, hot-pink suit, yellow sunglasses, yellow shoes, or body silhouette.",
+    "Do not copy the exact hand-and-phone reach composition from the reference.",
+    "Do not use the same phone-shopping story premise or refurbished electronics campaign.",
+    "Do not include Apple logos, camera-module details, watermarks, usernames, QR codes, or signature marks."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Minimal high-impact retail promotion poster with fashion-editorial cutout photography and typographic dominance.",
+    "composition_logic": "A white vertical canvas is topped by a small brand-like wordmark area and dominated by two stacked black headline words. The subject breaks the type plane and projects a product toward the lens, creating depth while the rest of the layout stays flat.",
+    "subject_placement": "The figure sits below and in front of the headline, cropped or angled dynamically so the hero prop becomes the largest foreground form.",
+    "camera_perspective": "Wide-angle low or overhead fisheye feel, using exaggerated near-lens scale and strong diagonal reach.",
+    "typography": "Ultra-heavy uppercase grotesk or condensed sans with tight spacing, black fill, minimal tracking, and monumental scale.",
+    "color_behavior": "Mostly white and black with two saturated accents: one fashion or product color and one bright badge color.",
+    "graphic_elements": "One simple flat circular badge with repeated small text along a curve; otherwise no decorative clutter.",
+    "texture_finish": "Clean studio ad finish with crisp photographic edges, soft shadow, and glossy product surfaces."
+  },
+  "composition": {
+    "layout": "Use a sparse white field with a massive black headline block in the upper or rear plane, a single cutout subject in the foreground, and one circular badge near a lower corner.",
+    "hierarchy": "Headline first, foreground product second, subject face/body third, badge fourth.",
+    "depth": "Keep the typography and badge graphically flat while the subject and prop use photographic depth and forced perspective.",
+    "cropping": "Allow headline letters and limbs to crop against the frame, but keep the product or prop legible and dominant."
+  },
+  "typography": {
+    "headline": "Use huge black all-caps condensed sans lettering with heavy weight, tight spacing, and minimal line gap.",
+    "microcopy": "Use small clean sans text repeated around a circular badge or in a compact top mark.",
+    "placement": "Anchor the main headline in the top half or back plane so the subject overlaps it.",
+    "text_behavior": "Text should be bold graphic mass, not a paragraph, not a decorative script, and not distressed."
+  },
+  "color_palette": {
+    "base": "White background and black headline should occupy most of the visual field.",
+    "accent_1": "One saturated fashion or product color such as hot coral, electric blue, lime, orange, or cobalt.",
+    "accent_2": "One badge color such as yellow, cyan, magenta, or acid green.",
+    "proportions": "About 70 percent white and black, 20 percent saturated subject or product color, 10 percent badge accent."
+  },
+  "photographic_direction": {
+    "rendering": "Photographic studio cutout with crisp commercial edges, clean skin or material detail, and soft realistic shadows.",
+    "lens": "Wide-angle or fisheye retail-ad perspective with the prop closest to camera exaggerated in scale.",
+    "lighting": "Even bright studio light with strong clarity and no moody darkness.",
+    "finish": "Glossy, sharp, clean advertising finish with minimal texture and no vintage grain."
+  },
+  "design_rules": [
+    "Keep the layout sparse and poster-like, not a full scene.",
+    "Use one oversized foreground prop or product as the main depth cue.",
+    "Keep typography black, huge, and structurally important.",
+    "Use a single circular badge as the only secondary graphic device.",
+    "Use saturated styling accents, but keep the background pure white.",
+    "Make the subject overlap or partially obscure the headline."
+  ],
+  "do": [
+    "Create a commercial retail campaign poster with clean studio lighting.",
+    "Use forced perspective so the hero prop feels close to the viewer.",
+    "Make the headline large enough to read as abstract black architecture.",
+    "Use minimal but punchy color accents.",
+    "Maintain crisp cutout edges and a soft contact shadow."
+  ],
+  "avoid": [
+    "No copied brand names, phone logos, exact source text, watermarks, QR codes, or usernames.",
+    "No dense store interiors, product grids, price-tag clutter, or many small objects.",
+    "No cinematic dark lighting, grunge texture, halftone, paper collage, or illustration-only rendering.",
+    "No 3D toy render, vector mockup, UI screenshot, or flat SVG substitute.",
+    "No recreation of the original pink phone reach, pink suit, yellow sunglasses, or Black Weeks sale premise."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Bold Black Type Fisheye Retail Poster Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: sparse white studio field, huge black all-caps condensed headline in the top or rear plane, one photographic cutout subject overlapping the text, one oversized foreground prop pushed toward the lens, one flat circular badge near a lower corner.\n- Typography: monumental black uppercase grotesk or condensed sans, tight spacing, thick strokes, two-line headline when useful, tiny clean sans microcopy around the badge.\n- Color: mostly white and black with one saturated wardrobe or product accent and one bright circular badge accent; keep the palette simple and high contrast.\n- Photography: crisp commercial studio cutout, wide-angle fisheye exaggeration, glossy prop highlights, clean skin or material detail, soft realistic shadow, no visible background set.\n- Graphic elements: one flat circular sticker or seal with repeated secondary text and {ACCENT_SYMBOL} separators; no extra labels, no decorative clutter.\n\nImportant content rule: match the style first, then change the source content. Use the requested new subject, new prop, new headline, new badge text, and new retail story while avoiding the source content.",
+  "negative_prompt": "Do not include the Janado name, BLACK WEEKS, SALE SALE SALE, any phone brand logo, Apple logo, QR code, watermark, username, creator signature, copied person, pink smartphone, hot-pink suit, yellow sunglasses, exact crouching pose, dense retail shelf, product grid, price clutter, dark cinematic lighting, grunge texture, halftone print, vector-only artwork, 3D toy render, web screenshot, or UI mockup.",
+  "examples": [
+    {
+      "case_name": "juice-pop-launch",
+      "values": {
+        "SUBJECT": "a young dancer with short curly hair",
+        "SUBJECT_ACTION": "lunging toward the viewer while presenting a tall beverage can close to the lens",
+        "PRODUCT_OR_PROP": "oversized mango-lime sparkling juice can with glossy condensation and no brand logo",
+        "LOCATION": "seamless white studio retail poster",
+        "BACKGROUND_ELEMENTS": "massive black headline letters behind the subject, one cyan circular badge at the lower left",
+        "MAIN_TEXT": "FRESH DROP",
+        "SECONDARY_TEXT": "CHILL CHILL CHILL",
+        "ACCENT_SYMBOL": "•",
+        "WARDROBE_STYLE": "cobalt track jacket, orange socks, clean white sneakers",
+        "STYLE_FIDELITY_ANCHORS": "white studio field, huge black condensed type, single cutout subject, fisheye foreground prop, saturated wardrobe accent, flat circular badge, crisp commercial lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no phone, no Janado, no BLACK WEEKS, no SALE SALE SALE, no pink suit, no yellow sunglasses, no phone-brand logo"
+      }
+    },
+    {
+      "case_name": "sneaker-flash-week",
+      "values": {
+        "SUBJECT": "a skateboarder with a shaved head",
+        "SUBJECT_ACTION": "kicking one sneaker toward the camera while balancing in a compact crouch",
+        "PRODUCT_OR_PROP": "chunky lime-and-white sneaker exaggerated nearest to the lens",
+        "LOCATION": "pure white studio campaign poster",
+        "BACKGROUND_ELEMENTS": "oversized black stacked headline type, one magenta circular badge tucked behind the lower body",
+        "MAIN_TEXT": "STREET DEAL",
+        "SECONDARY_TEXT": "MOVE MOVE MOVE",
+        "ACCENT_SYMBOL": "•",
+        "WARDROBE_STYLE": "electric blue windbreaker, black shorts, lime socks",
+        "STYLE_FIDELITY_ANCHORS": "white negative space, giant black uppercase typography, cutout photography, fisheye product scale, saturated accents, one flat badge, soft shadow",
+        "SOURCE_CONTENT_TO_AVOID": "no smartphone, no electronics campaign, no Janado mark, no BLACK WEEKS text, no pink suit, no yellow sunglasses"
+      }
+    },
+    {
+      "case_name": "coffee-gear-drop",
+      "values": {
+        "SUBJECT": "a city courier with a confident expression",
+        "SUBJECT_ACTION": "leaning forward and thrusting an insulated tumbler toward the viewer",
+        "PRODUCT_OR_PROP": "glossy red stainless travel tumbler with a black lid and no logo",
+        "LOCATION": "white studio poster with no real environment",
+        "BACKGROUND_ELEMENTS": "huge black cropped headline across the upper background, one acid-yellow badge near the bottom right",
+        "MAIN_TEXT": "HOT GEAR",
+        "SECONDARY_TEXT": "READY READY READY",
+        "ACCENT_SYMBOL": "•",
+        "WARDROBE_STYLE": "bright green courier jacket, black cargo pants, red cap",
+        "STYLE_FIDELITY_ANCHORS": "sparse white field, monumental black condensed headline, single photo cutout subject, wide-angle reach, glossy product foreground, bright circular badge",
+        "SOURCE_CONTENT_TO_AVOID": "no phone prop, no original brand, no source sale wording, no pink tailored suit, no yellow eyewear, no copied pose"
+      }
+    },
+    {
+      "case_name": "bloom-kit-week",
+      "values": {
+        "SUBJECT": "a florist with braided hair",
+        "SUBJECT_ACTION": "springing forward while offering a compact seedling tray close to the lens",
+        "PRODUCT_OR_PROP": "teal seedling starter tray with small green sprouts and no logo",
+        "LOCATION": "minimal white studio retail poster",
+        "BACKGROUND_ELEMENTS": "two huge black headline words behind the subject, one orange circular badge at the lower left",
+        "MAIN_TEXT": "BLOOM WEEK",
+        "SECONDARY_TEXT": "GROW GROW GROW",
+        "ACCENT_SYMBOL": "•",
+        "WARDROBE_STYLE": "sunny yellow utility vest, white shirt, teal work pants",
+        "STYLE_FIDELITY_ANCHORS": "white seamless background, giant black type block, isolated studio cutout, fisheye foreground prop, saturated wardrobe color, flat round badge, soft shadow",
+        "SOURCE_CONTENT_TO_AVOID": "no smartphone, no Janado text, no Black Weeks text, no sale-circle copy, no hot-pink suit, no yellow sunglasses, no phone-shopping premise"
+      }
+    }
+  ]
+}

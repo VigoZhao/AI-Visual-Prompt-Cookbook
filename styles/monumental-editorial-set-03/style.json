@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Monumental Editorial — Set 03",
+  "style_slug": "monumental-editorial-set-03",
+  "style_summary": "Monumental clean condensed white typography meets wet clay, fire, sunlit architecture and airborne silk. A tactile editorial series that changes material, physical scale, color field and image-type relationship in each case.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9.",
+    "STYLE_FIDELITY_ANCHORS": "Joined priority-ordered style anchors.",
+    "SOURCE_CONTENT_TO_AVOID": "Joined source and previous-set content exclusions.",
+    "SUBJECT": "Concrete photographic subject and essential materials.",
+    "MAIN_TEXT": "Exact uppercase headline, without added punctuation.",
+    "PALETTE": "Case-specific dominant field color, white lettering, and material accent relationship.",
+    "DESIGN_DIRECTION": "Distinct concept and portrait/landscape composition intentions.",
+    "CAMERA": "Shell-seeded camera choice supporting the subject."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Premium photographic editorial poster with one strongly art-directed focal subject at an extreme, tactile scale.",
+    "[CORE] Monumental heavy condensed uppercase sans-serif headline, white or cream, with clean graphic edges and clear complete words.",
+    "[CORE] Deliberate shared depth between image and typography: precise overlaps, a meaningful gap, a counter, or a reflection integrates them into one composition.",
+    "[CORE] Dramatic directional light and high tonal contrast reveal the subject material and shape without flattening the photographic detail.",
+    "[CORE] Sparse hierarchy: one subject relationship, one short headline, large simple background fields, and decisive scale contrast.",
+    "[FLEX] Subjects can span intimate craft, an elemental macro photograph, monumental architecture and moving fabric. Human hands, a pure object or a large empty space can carry the image.",
+    "[FLEX] Use each case palette as a new dominant atmosphere with one field color, white lettering, and material accents; warm taupe and rust are choices from the earlier set, not obligatory colors.",
+    "[FLEX] Typography orientation, camera, crop, negative space, and the image-type interaction change with the subject. The four cases must have different compositional mechanics rather than one interchangeable template."
+  ],
+  "source_content_to_avoid": [
+    "The original basketball player, her identity, outfit, pose, ball, Nike swoosh, source slogans, and source names.",
+    "The previous set skater, tucked diver, leaping dancer, sprinter, skateboard bowl, swimming pool, track lanes, and sports clothing.",
+    "The previous exact phrases TAKE FLIGHT, HOLD YOUR BREATH, ONE CLEAN LINE, and OUTLAST LIGHT.",
+    "A repeated sepia/taupe cast, faux-aged beige typography, and the same athlete-over-two-title-bands arrangement across every case.",
+    "Recognizable brand marks, signatures, watermarks, platform identifiers, and invented additional readable copy.",
+    "The previous set calla lily, glossy leaves, trumpeter, brass trumpet, torn sourdough, chrome ribbon chair, and the exact headlines GROW WILD, MAKE NOISE, BREAK BREAD, SOFT METAL.",
+    "All reference screenshot interface chrome, rounded image frame, Canvas badge, thumbnail strip, labels and resolution text."
+  ],
+  "visual_deconstruction": "The user-selected screenshot preserves the same essential poster grammar: extraordinary condensed type scale, detailed material photography, bright clean white lettering and an intentional collision of subject and letterform. This continuation changes the content domains and composition mechanics: compressing wet clay, a single burning diagonal, architectural voids and suspended translucent folds. Screenshot UI is excluded.",
+  "composition": "Four independent systems: hands compress a large clay vessel against a rigid title; a diagonal match and rising flame cut between offset word blocks; an architectural opening organizes the headline and distant sky; a billowing silk ribbon alternates in front of and behind typography. Keep complete exact words readable. Adapt each system separately to portrait and landscape.",
+  "typography": "Very heavy narrow uppercase sans-serif lettering in pure white or cream, printed flat with clean edges. Keep all case headline words complete and unambiguous. Vary orientation, scale rhythm, spacing and depth relationship; do not apply the same stacked layout to all four. Reflections may repeat fragments but must not substitute for the complete primary headline.",
+  "color_palette": "Lilac and earthy umber for ceramics; soot black and hot amber for flame; turquoise sky and pale sand for architecture; deep aubergine with vermilion silk for fabric. Clean ivory-white type ties the series together.",
+  "image_treatment": "Photoreal editorial imaging with distinct wet slip sheen, charred wood and luminous flame, sunlit mineral concrete and fine translucent silk weave. Texture belongs to the photographed material at believable scale; shadows are firm and intentional. Graphic type is clean, opaque white or cream, with no damage or global grain filter.",
+  "design_rules": [
+    "Preserve monumental condensed type and physical image-type interaction across all cases.",
+    "Change the subject domain, main color atmosphere, and compositional mechanism together for meaningful differentiation.",
+    "Maintain complete exact headline readability and clear subject identity despite layering.",
+    "Recompose for both ratios with useful negative space and no mechanical crop of the other version.",
+    "Request native 2K output: 1152x2048 for 9:16 and 2048x1152 for 16:9; verify actual saved pixel dimensions and document any required delivery-size conversion."
+  ],
+  "do": [
+    "Let material or action directly determine the typography interaction.",
+    "Keep clean high-contrast white or cream letter silhouettes.",
+    "Use case-specific light and color while preserving the same editorial scale language."
+  ],
+  "avoid": [
+    "Previous-set sports subjects or repeating the same warm gray grading.",
+    "Replacing content without changing the underlying layout relationship.",
+    "Extra words, punctuation drift, logos, watermarks, unreadable letter occlusion, or distressed graphic type."
+  ],
+  "prompt_template": "Create one finished editorial campaign poster in {ASPECT_RATIO}. Output native 2K pixels: 1152 x 2048 for a 9:16 canvas, or 2048 x 1152 for a 16:9 canvas. This is a new creative extension of a monumental photographic typography style. PRIORITIZED STYLE: {STYLE_FIDELITY_ANCHORS}\nSUBJECT: {SUBJECT}\nCAMERA: {CAMERA}\nPALETTE: {PALETTE}\nEXACT HEADLINE: {MAIN_TEXT}\nRender that phrase exactly once as the primary headline, without punctuation or any additional copy, in giant heavy condensed white or cream uppercase sans-serif type. All words must remain readable.\nDESIGN INTENTION: {DESIGN_DIRECTION}\nUse lifelike high-end editorial photography, material-appropriate directional light, sparse art direction and strong scale contrast. Keep fine texture inside the photographed material; graphic letters are clean, solid and unweathered. Preserve the specified reference-style texture, edge character and intentional softness at their described scale, intensity and locations. Avoid artifacts that are absent from the intended style; do not automatically denoise, sharpen, polish or distress the image.\nEXCLUDE: {SOURCE_CONTENT_TO_AVOID}\nDeliver one borderless poster, no mockup, no contact sheet, no UI, no watermark. Honor the requested 2K pixel dimensions.",
+  "negative_prompt": "old sports subjects, calla lily, trumpet, bread, chrome chair, copied previous composition, Nike logo, Canvas badge, screenshot UI, contact sheet, distressed lettering, beige aged paper, repeated sepia filter, incorrect text, added punctuation, duplicated headline, branding, watermark, extra limbs, malformed fingers, plastic clay, impossible fire, melted architecture, render-like material, ribbon made of liquid",
+  "examples": [
+    {
+      "case_name": "raw-form",
+      "values": {
+        "SUBJECT": "Two adult potter hands coated in glossy wet umber clay shaping the upper walls of one large freshly thrown ceramic vessel on a partially visible wheel. The vessel is a stout open cylinder with concentric throwing ridges; an outside hand and a hand touching the inner rim create believable pressure. No whole person, no studio clutter.",
+        "MAIN_TEXT": "RAW FORM",
+        "PALETTE": "A luminous saturated lilac studio field, earthy dark umber clay, warm natural skin under wet slip, clean ivory-white letters. Precise grazing side light reveals wet ridges.",
+        "DESIGN_DIRECTION": "Contrast the yielding clay with rigid monumental letters. In portrait a nearly frame-wide vessel fills the lower two-thirds, RAW sits high and FORM lies across the upper shoulder zone, with only tiny lower-edge overlaps so every letter remains identifiable. The open vessel rim echoes the O counter. In landscape put the vessel and opposing hands off-center left, extend the title through the open lilac right side, and let just a clay-coated fingertip cross a letter edge. Emphasize sculptural pressure, not a bread-tearing pose.",
+        "CAMERA": "Very close slightly elevated studio view, with the circular rim foreshortened and tactile wheel ridges sharply visible."
+      }
+    },
+    {
+      "case_name": "slow-burn",
+      "values": {
+        "SUBJECT": "One real wooden match at extravagant macro scale, with a black blistered charred head, a short glowing ember and one narrow amber flame rising naturally upward. The wooden shaft enters diagonally from the lower edge. Small authentic flame detail, no explosion, no hands, no smoke clouds.",
+        "MAIN_TEXT": "SLOW BURN",
+        "PALETTE": "Almost-black soot field, clear white letters, honey-orange flame with a pale yellow core and a tiny ember-red accent. Dramatic luminous subject with enough soft rim light to reveal the burnt wood.",
+        "DESIGN_DIRECTION": "Make the very small object feel monumental through scale. Offset the two compressed word masses so the match runs through a purposeful diagonal black channel between them. Let only the pale flame tip pass across a small edge of a letter, preserving complete legibility and clean white text. In portrait exploit the tall flame and long angled shaft; in landscape move the burning head into one third and run the shaft across the bottom while the two words occupy the other negative spaces. Do not add extra matches or typographic repetitions.",
+        "CAMERA": "Extreme side macro with the head sharp and the shaft running on a shallow diagonal toward camera."
+      }
+    },
+    {
+      "case_name": "wide-open",
+      "values": {
+        "SUBJECT": "A monumental sand-colored concrete arch pavilion standing alone in a dry pale desert. One broad asymmetric curved wall and a large tall open arch frame a distant flat horizon. Realistic architectural photograph with fine mineral texture, deep clean shadow and no people, furniture or signage.",
+        "MAIN_TEXT": "WIDE OPEN",
+        "PALETTE": "Bright turquoise-cyan sky, pale chalk-sand concrete, deep cool teal shadows and crisp white headline. Hard late-afternoon sunlight creates a long precise diagonal shadow.",
+        "DESIGN_DIRECTION": "Use the contrast between a huge solid wall and an empty opening as the composition. Typography is flat graphic white ink, not physical 3D letters. In portrait the low viewpoint makes the arch tower upward; place huge WIDE above the arch and OPEN across the clear sky visible through or beside the opening, choosing positions that leave all letter silhouettes readable. In landscape push the arch toward the left, open a broad turquoise field on the right, and extend the words laterally with a small foreground wall-edge overlap. Preserve enough unlettered space to feel genuinely expansive. The pavilion must remain plausible architecture rather than a letter-shaped sculpture.",
+        "CAMERA": "Ground-level oblique architectural view emphasizing the thick arch reveal and the long clean shadow."
+      }
+    },
+    {
+      "case_name": "soft-power",
+      "values": {
+        "SUBJECT": "One broad long piece of vermilion-orange silk caught airborne in a studio, twisting into an elegant asymmetric S-shaped billow. Fine silk weave, translucent thin edges and luminous tight folds; no body, mannequin, support, water, metal or additional fabric pieces.",
+        "MAIN_TEXT": "SOFT POWER",
+        "PALETTE": "Deep dark aubergine field, incandescent vermilion silk with peach translucent edges, clean white typography. A crisp side-backlight illuminates the fold edges while leaving rich plum negative space.",
+        "DESIGN_DIRECTION": "The air-filled silk and the huge condensed words interlace in depth. Route the flowing fabric through an open letter counter or around an outer word edge, alternating one foreground fold and one background fold while the primary letters stay fully readable. In portrait the cloth rises as an asymmetric serpentine column and the title occupies two contrasting gaps. In landscape stretch the S-curve sideways across the canvas and let SOFT POWER read as a wide typographic rhythm. Keep the fabric visibly woven and soft, with no liquid splash resemblance and no duplication of the phrase.",
+        "CAMERA": "Close side-backlit studio photograph with the nearest fold projecting forward and the far end tapering into the dark field."
+      }
+    }
+  ]
+}

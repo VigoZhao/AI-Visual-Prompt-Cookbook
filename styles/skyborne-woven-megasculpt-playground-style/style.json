@@ -1,0 +1,163 @@
+{
+  "style_name": "Skyborne Woven Megasculpt Playground Style",
+  "style_slug": "skyborne-woven-megasculpt-playground-style",
+  "style_version": "1.0.0",
+  "style_summary": "A surreal high-altitude 3D poster style built from floating activity platforms above a thick cloud ocean, enormous white woven megasculptures, tiny human scale figures, clean sky-blue gradients, pastel deck surfaces, distant skyline silhouettes, and polished optimistic advertising light.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "Primary giant sculpture, structure, attraction, or scene hero.",
+    "SUBJECT_ACTION": "Readable action or spatial gesture performed by the main subject and tiny figures.",
+    "PRODUCT_OR_PROP": "Object, platform feature, tool, instrument, display, or prop that defines the activity.",
+    "LOCATION": "High-altitude environment or cloudborne setting.",
+    "BACKGROUND_ELEMENTS": "Cloud layers, distant skyline, cables, miniature figures, railings, signs, or secondary details.",
+    "MAIN_TEXT": "Short readable oversized headline integrated into the scene without using real brand marks.",
+    "SECONDARY_TEXT": "Small supporting text, platform markings, or neutral event label.",
+    "ACCENT_SYMBOL": "Abstract decorative mark, simple icon, or structural accent that is not a logo.",
+    "WARDROBE_STYLE": "Tiny figure styling, activity outfit, or color-coded costume direction.",
+    "STYLE_FIDELITY_ANCHORS": "Observable style traits that must remain visible in the generated image.",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate.",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Surreal cloud-top environment with a floating rectangular or modular activity platform suspended above a dense, soft cloud ocean.",
+    "One enormous white woven megasculpture dominates the upper frame, made from airy lattice material, braided mesh, translucent strands, and inflatable-looking volume.",
+    "Giant readable letters or simple symbolic forms are physically integrated into the sculpture, with rounded inflated block shapes and clean white material.",
+    "Tiny human figures populate the platform to create extreme scale contrast against the sculpture and sky.",
+    "Camera sits slightly below or level with the platform, using a heroic wide-angle perspective that looks across the deck toward the towering sculpture.",
+    "Palette is mostly bright sky blue, cloud white, pale icy blue, soft coral or warm orange deck accents, and tiny saturated figure colors.",
+    "Lighting is crisp daylight with soft atmospheric haze, luminous cloud bounce, gentle shadows, and glossy high-end 3D render polish.",
+    "Platform surfaces use clean sporty or playful graphic markings, thin white lines, railings, glass-like edges, and pastel blue structural frames.",
+    "Background contains a low distant futuristic city skyline or horizon silhouettes softened by haze, never competing with the main sculpture.",
+    "Image density balances epic negative sky space with many small human details on the deck; the sculpture and platform remain the two dominant masses.",
+    "The finish feels like a dreamlike commercial key visual: optimistic, precise, smooth, weightless, and monumental rather than gritty or documentary."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the Nike word, Nike-like block letters, swoosh, check mark, sportswear logo, or any recognizable brand mark.",
+    "Do not recreate a basketball court, hoop, backboard, basketball players, orange basketballs, free-throw markings, or the exact sport platform premise.",
+    "Do not copy the exact swoosh-shaped white sculpture, exact NIKE lettering, or the giant shoe-swoosh silhouette from the source image.",
+    "Do not reuse the exact blue-and-coral basketball court layout, hoop position, court lines, player arrangement, or hanging sculpture cables as literal content.",
+    "Do not include creator signatures, watermarks, platform marks, usernames, QR codes, copyright text, or real advertising logos.",
+    "Do not make the scene a direct sportswear campaign, sneaker launch, athlete endorsement, or brand activation.",
+    "Do not switch into flat illustration, pixel art, comic panels, collage, lo-fi poster, dark sci-fi, dystopian city, or realistic ground-level photography.",
+    "Do not crowd the image with unrelated props, excessive text blocks, signage clutter, dark storm clouds, fire, explosions, or gloomy weather."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Surreal polished 3D advertising key visual with cloudborne architecture, monumental woven sculpture, and tiny human activity scenes.",
+    "layout": "The frame is vertically heroic in the reference, with open blue sky occupying the top, a giant white sculpture crossing the upper and middle area, a floating deck in the lower third, and clouds filling the bottom and horizon.",
+    "subject_placement": "A colossal white lattice sculpture sits above and behind the platform, curving through the scene and carrying oversized rounded letters as physical volume.",
+    "perspective": "Wide-angle high-altitude perspective with the platform seen from slightly above or across its front edge, making the deck readable while the sculpture towers behind it.",
+    "texture_finish": "Smooth high-resolution 3D render with glossy clean surfaces, soft volumetric clouds, airy mesh strands, subtle translucency, and refined daylight haze.",
+    "mood": "Aspirational, playful, futuristic, serene, and spectacular, like a premium sports or lifestyle campaign imagined as a floating dream park."
+  },
+  "composition": {
+    "frame": "Build the image around two dominant masses: a lower floating activity platform and an upper giant white woven sculpture, with a large open sky gradient behind them.",
+    "hierarchy": "The sculpture is the first read, the platform activity is the second read, and tiny figures plus skyline details reward closer inspection.",
+    "layering": "Place dense clouds below the platform, the platform in the foreground or lower middle, the sculpture behind and above it, and a faint city skyline on the distant horizon.",
+    "scale": "Use extreme size contrast: tiny people should be small enough to emphasize that the sculpture is monumental and architectural.",
+    "spacing": "Keep the sky clean and expansive, avoid filling every area with objects, and preserve a premium commercial sense of air and altitude."
+  },
+  "typography": {
+    "headline": "Use short brand-neutral words as giant rounded physical letters built from the same white woven lattice material as the sculpture.",
+    "integration": "Letters should feel structural, suspended, inflated, and embedded in the sculpture rather than printed flat on top of the image.",
+    "microcopy": "Use minimal tiny platform markings or neutral labels only when helpful; do not use dense editorial text or real brand signage.",
+    "legibility": "Main letters must remain readable at a glance while avoiding any source brand name or similar silhouette."
+  },
+  "color_palette": {
+    "base": "Clear sky blue gradient, cloud white, pearl white, and pale icy blue dominate the image.",
+    "platform": "Use pastel blue, glassy cyan, cool gray, and soft coral or warm orange deck zones as clean activity surfaces.",
+    "accents": "Tiny figure clothing and props may use controlled red, yellow, green, violet, or navy accents for scale details.",
+    "lighting": "Colors should be bright and airy, softened by haze and cloud bounce rather than heavy contrast.",
+    "proportions": "About 45 percent sky blue, 30 percent cloud and sculpture white, 15 percent platform blue or cyan, 7 percent coral or warm deck accent, and 3 percent tiny saturated human details."
+  },
+  "image_treatment": {
+    "rendering": "Use polished high-resolution 3D rendering with realistic cloud volume, clean architectural geometry, and smooth commercial post-production.",
+    "material": "Render the sculpture as white braided mesh, woven cable, netted fabric, or inflatable lattice with subtle translucency and soft shadowing.",
+    "lens": "Use a wide-angle or elevated architectural lens that preserves the monumental scale while keeping the platform activity readable.",
+    "atmosphere": "Add soft haze, sunlight diffusion, cloud bounce, and crisp blue-sky clarity without dark vignettes or gritty texture."
+  },
+  "design_rules": [
+    "Make each sample a finished surreal 3D campaign key visual, not a flat poster, mockup, or diagram.",
+    "Use one floating platform and one giant white woven sculpture as the core structure.",
+    "Integrate the main text as physical sculpture or huge environmental lettering, never as a copied brand logo.",
+    "Place tiny human figures on the platform to communicate use, scale, and playfulness.",
+    "Keep the cloudscape bright, volumetric, and optimistic, with a distant softened skyline when useful.",
+    "Use clean pastel platform graphics and railings, but avoid the original basketball court and sports equipment.",
+    "Preserve the white lattice material, heroic perspective, airy blue palette, and high-end render finish.",
+    "Change the activity, props, headline, platform layout, and sculpture shape for every case."
+  ],
+  "do": [
+    "Use huge white woven lattice sculpture forms above a floating cloud platform.",
+    "Keep the sky luminous, the clouds soft, and the render polished and premium.",
+    "Use tiny figures, railings, platform markings, and distant skyline details for scale.",
+    "Make the main text brand-neutral and physically integrated into the sculpture.",
+    "Use soft coral and pastel blue surfaces as clean deck accents without copying the court."
+  ],
+  "avoid": [
+    "No Nike, swoosh, check mark, NIKE-like lettering, real logos, usernames, watermarks, QR codes, or creator signatures.",
+    "No basketball court, hoop, backboard, basketballs, players, court-line layout, sneaker launch, or sportswear ad premise.",
+    "No exact source sculpture silhouette, exact source letter arrangement, or white swoosh-like arc.",
+    "No dark storm scene, dystopian skyline, gritty realism, ground-level photography, flat vector illustration, comic panels, collage, or pixel art.",
+    "No crowded signage, excessive text, sale badges, price tags, celebrity faces, recognizable athletes, or protected characters.",
+    "No muddy colors, noisy low-resolution texture, warped unreadable text, malformed tiny figures, or heavy blur."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Skyborne Woven Megasculpt Playground Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules as concrete visual requirements:\n- Composition: create a surreal polished 3D campaign key visual with a floating platform in the lower third or lower middle, dense volumetric clouds below it, a clean expansive blue sky gradient above, and one enormous white woven megasculpture rising behind and over the platform.\n- Monumental sculpture: build the main sculpture from pearl-white braided mesh, airy lattice, netted fabric, or inflatable-looking woven cable. It should have rounded block volume, subtle translucency, soft shadows, and giant readable brand-neutral letters or symbols integrated as physical forms.\n- Perspective and scale: use a heroic wide-angle high-altitude view that keeps the platform readable while making the sculpture feel architectural and colossal. Place tiny people on the deck for extreme scale contrast and avoid making them the main subject.\n- Platform design: use a clean rectangular or modular activity deck with pastel blue structural edges, glass-like railings, thin white markings, and soft coral or warm orange activity zones. The platform should be playful and functional without resembling a basketball court.\n- Color and lighting: preserve a bright sky-blue, cloud-white, pearl-white, icy-blue, and soft-coral palette with crisp daylight, soft atmospheric haze, luminous cloud bounce, and gentle commercial shadows.\n- Background elements: add a low distant futuristic city skyline or horizon silhouette softened by haze, fine suspension strands only if they support the sculpture, and small props tied to the new activity.\n- Typography: make {MAIN_TEXT} appear as short brand-neutral giant rounded 3D letters built into the woven sculpture. Use {SECONDARY_TEXT} only as tiny neutral platform marking or event label, not as a real logo.\n- Human detail: scatter tiny figures in {WARDROBE_STYLE} across the platform, interacting with {PRODUCT_OR_PROP} and the activity, with clean miniature silhouettes and controlled bright clothing accents.\n- Texture and finish: render crisp high-resolution 3D surfaces, soft clouds, clean mesh strands, smooth platform reflections, and premium advertising polish. Keep the scene serene, optimistic, weightless, and monumental.\n\nAvoid Nike, swoosh, check marks, sportswear logos, real brand marks, basketball courts, hoops, backboards, basketballs, court lines, sneaker campaigns, athlete endorsements, copied source lettering, copied source sculpture silhouette, watermarks, usernames, platform marks, QR codes, dark storm clouds, gritty realism, dystopian scenes, flat vector art, comic panels, collage, pixel art, crowded signs, price tags, celebrity faces, protected characters, muddy colors, low-resolution artifacts, warped unreadable text, and malformed tiny figures.\n\nImportant content rule: match the style fidelity anchors first, then change the source content. Use new activities, new platform layouts, new props, new sculpture shapes, and new brand-neutral text while preserving the cloudborne megasculpture visual system.",
+  "negative_prompt": "Nike, swoosh, check mark, sportswear logo, real brand logo, NIKE-like lettering, basketball court, hoop, backboard, basketball, court lines, sneaker launch, athlete endorsement, copied source sculpture, copied source layout, watermark, username, platform mark, QR code, creator signature, copyright text, celebrity face, recognizable athlete, protected character, dark storm clouds, dystopian skyline, gritty realism, ground-level photography, flat vector art, comic panel, collage, pixel art, crowded signage, sale badge, price tag, excessive text blocks, muddy colors, heavy noise, low-resolution artifacts, warped unreadable text, malformed tiny people, heavy blur",
+  "examples": [
+    {
+      "case_name": "sky-library-reading-deck",
+      "values": {
+        "SUBJECT": "a monumental white woven open-book sculpture with rounded giant letters spelling READ across its upper pages",
+        "SUBJECT_ACTION": "arching above a floating library deck while tiny visitors read, lean on railings, and gather around quiet seating islands",
+        "PRODUCT_OR_PROP": "transparent reading tables, floating book kiosks, slim lamp posts, and a small telescope-like page viewer",
+        "LOCATION": "a calm high-altitude cloud library suspended above a bright cloud ocean",
+        "BACKGROUND_ELEMENTS": "soft layered clouds below, faint futuristic skyline on the horizon, thin support strands, glass railings, and tiny book carts",
+        "MAIN_TEXT": "READ",
+        "SECONDARY_TEXT": "cloud library / open hours",
+        "ACCENT_SYMBOL": "small abstract folded-page icon",
+        "WARDROBE_STYLE": "tiny visitors in pale blue, white, coral, and lemon casual outfits with simple backpacks and cardigans"
+      }
+    },
+    {
+      "case_name": "cloud-garden-market",
+      "values": {
+        "SUBJECT": "a giant pearl-white woven flower canopy with rounded block letters spelling BLOOM threaded through the petals",
+        "SUBJECT_ACTION": "hovering over a floating garden market platform where tiny people water planters, arrange produce, and walk along pastel paths",
+        "PRODUCT_OR_PROP": "raised cloud planters, translucent seed trays, small watering tools, and compact market tables",
+        "LOCATION": "a skyborne garden plaza above soft morning clouds",
+        "BACKGROUND_ELEMENTS": "rolling cloud banks, distant hazy skyline towers, delicate suspension cords, blue platform rails, and miniature greenhouse frames",
+        "MAIN_TEXT": "BLOOM",
+        "SECONDARY_TEXT": "sky garden / fresh picks",
+        "ACCENT_SYMBOL": "minimal sprout-shaped white icon",
+        "WARDROBE_STYLE": "tiny gardeners and visitors in white aprons, pastel cyan jackets, coral caps, and small green gloves"
+      }
+    },
+    {
+      "case_name": "airborne-music-stage",
+      "values": {
+        "SUBJECT": "an enormous white woven sound-wave ribbon sculpture carrying rounded giant letters spelling SOUND",
+        "SUBJECT_ACTION": "curling above a floating music stage while tiny performers rehearse and small audience groups gather along the deck",
+        "PRODUCT_OR_PROP": "minimal stage riser, unbranded speakers, slim microphone stands, cable-free light bars, and small seating blocks",
+        "LOCATION": "a bright open-air concert deck floating over clouds at midday",
+        "BACKGROUND_ELEMENTS": "deep cloud ocean, faint city horizon, glass railings, thin hanging strands, blue stage edges, and soft coral performance zones",
+        "MAIN_TEXT": "SOUND",
+        "SECONDARY_TEXT": "air stage / session one",
+        "ACCENT_SYMBOL": "simple circular wave icon",
+        "WARDROBE_STYLE": "tiny performers in clean white, navy, coral, and electric-blue stagewear with no logos"
+      }
+    },
+    {
+      "case_name": "observatory-orbit-deck",
+      "values": {
+        "SUBJECT": "a colossal white woven orbital-ring sculpture with rounded giant letters spelling ORBIT suspended through the ring",
+        "SUBJECT_ACTION": "rising behind a floating observatory deck as tiny visitors point telescopes toward the sky and trace star paths on the floor",
+        "PRODUCT_OR_PROP": "compact telescopes, circular star-map floor inlays, transparent console tables, and small observation stools",
+        "LOCATION": "a cloud-top observatory platform above a luminous blue horizon",
+        "BACKGROUND_ELEMENTS": "billowing clouds, distant slim skyline silhouettes, fine support strands, pale blue railings, and subtle sky-map markings",
+        "MAIN_TEXT": "ORBIT",
+        "SECONDARY_TEXT": "cloud observatory / night preview",
+        "ACCENT_SYMBOL": "small abstract orbit-dot icon",
+        "WARDROBE_STYLE": "tiny visitors and guides in white coats, pale blue jackets, coral scarves, and dark navy pants"
+      }
+    }
+  ]
+}

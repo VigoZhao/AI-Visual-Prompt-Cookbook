@@ -1,0 +1,172 @@
+{
+  "style_name": "Neon Cutout Type Clash Poster Style",
+  "style_slug": "neon-cutout-type-clash-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A loud flat poster system built from oversized black CJK-style type blocks, white outlined panels, neon paper-cut characters, sticker arrows, warning-label fragments, and scattered chunky objects on a matte gray field.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Matte light gray poster background with hard-edged white rectangular panels and thin black panel borders.",
+    "Oversized black block typography dominates the composition, cropped and stacked like modular CJK display lettering.",
+    "High-density collage layout with overlapping text slabs, figures, labels, arrows, and scattered props, leaving very little calm negative space.",
+    "Flat vector rendering with no realistic shading, using simple filled shapes and thick black keylines.",
+    "Neon spot-color figures in yellow, cyan blue, magenta pink, and green, balanced against black typography and gray background.",
+    "Naive paper-cut character anatomy with angular limbs, simplified heads, and poster-like silhouette poses.",
+    "Sticker grammar: small arrows, capsule labels, hazard triangles, underline bars, outlined frames, and floating chunky fragments.",
+    "Slightly off-register, low-fi screenprint feeling with crisp but imperfect edges and a compressed poster-screenshot finish.",
+    "Objects float around the scene as flat cutout shards rather than perspective-rendered products.",
+    "Energetic street-poster mood that feels urgent, playful, noisy, and hand-assembled."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the coffee shop or studio premise from the reference.",
+    "Do not use coffee beans, coffee cups, the original brown bean fragments, or cafe product storytelling.",
+    "Do not copy the exact source text, including Chinese headline fragments, English studio wording, or arrow-label captions.",
+    "Do not duplicate the source character poses, color placement, falling-object action, or four-person arrangement.",
+    "Do not include any brand mark, creator signature, watermark, platform logo, QR code, or identifiable original logo.",
+    "Do not preserve the exact white-panel layout, the exact top-right mascot movement, or the triangular warning sign content."
+  ],
+  "visual_deconstruction": {
+    "style_category": "flat street poster, low-fi vector collage, typographic sticker chaos",
+    "composition_logic": "large black type blocks act as architecture; neon cutout figures and props crash across those blocks; small directional labels create motion between panels",
+    "subject_placement": "subjects sit low or diagonally across the poster, often partially covering typography and pushing into the margins",
+    "perspective": "nearly orthographic and flat, with only slight diagonal slants and no deep scene space",
+    "texture": "screenprint-like digital flatness with hard edges, mild compression, and deliberately imperfect geometry",
+    "mood": "urgent, playful, noisy, mischievous, urban, promotional, and handmade"
+  },
+  "composition": {
+    "hierarchy": "type first, neon figures second, labels and props third",
+    "layout_density": "crowded but legible, with overlapping blocks and cropped shapes",
+    "frame_behavior": "figures and text can be cut off by the image edge; white panels can stack behind the main action",
+    "movement": "diagonal arrows, floating props, and tilted sticker labels imply fast motion"
+  },
+  "typography": {
+    "primary_type": "huge black block CJK-style display glyphs with square counters and compressed proportions",
+    "secondary_type": "small capsule-label microcopy in simple sans-serif lettering",
+    "placement": "type is arranged as physical poster blocks, sometimes behind figures and sometimes on top of white panels",
+    "readability": "headline should feel bold and graphic; some microcopy may function as visual texture"
+  },
+  "color_palette": {
+    "background": [
+      "matte light gray",
+      "white poster panels",
+      "solid black type and outlines"
+    ],
+    "neon_accents": [
+      "lemon yellow",
+      "cyan blue",
+      "hot magenta",
+      "emerald green",
+      "occasional tan or orange prop color"
+    ],
+    "rules": "Use black and white for structure, gray for air, and four loud neon accents for character and label energy. Avoid smooth gradients and painterly color mixing."
+  },
+  "image_treatment": {
+    "rendering": "flat vector illustration with thick black outlines and paper-cut silhouettes",
+    "lighting": "no natural lighting; contrast comes from black type, white panels, and neon spot colors",
+    "finish": "low-fi poster-scan finish, crisp edges, no photorealistic texture",
+    "depth": "nearly zero depth; use overlap instead of perspective"
+  },
+  "design_rules": [
+    "Anchor every image with at least two oversized black typographic blocks on white or gray poster surfaces.",
+    "Use two to four neon cutout figures or mascot-like silhouettes, each in a different flat spot color.",
+    "Scatter a small set of flat prop fragments around the main action, keeping them graphic and outlined.",
+    "Add capsule arrows, warning labels, underlines, or small signs to connect movement across the composition.",
+    "Keep the layout noisy and compressed without becoming realistic, painterly, or cinematic.",
+    "Treat text as a graphic object integrated into the collage, not as a clean editorial caption."
+  ],
+  "do": [
+    "Use thick black keylines around every figure, prop, label, and panel.",
+    "Let characters overlap and partially cover the main headline.",
+    "Keep backgrounds simple, flat, and poster-like.",
+    "Use Chinese text naturally when the case calls for it, while keeping it as bold graphic display lettering.",
+    "Change all subject matter, text, props, and story premise from the source."
+  ],
+  "avoid": [
+    "Avoid photorealism, 3D rendering, airbrushed gradients, soft shadows, cinematic lighting, or deep perspective.",
+    "Avoid copying the source coffee-studio theme, coffee beans, exact source wording, or exact character arrangement.",
+    "Avoid clean corporate minimalism, premium packaging mockups, luxury editorial layouts, or balanced empty margins.",
+    "Avoid watermarks, logos, QR codes, usernames, social platform chrome, or creator signatures.",
+    "Avoid using the reference image as a direct content blueprint."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Neon Cutout Type Clash Poster Style\" visual style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors that must remain visible: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these style rules: matte light gray field, stacked white outlined panels, huge black block CJK-style display typography, high-density overlapping collage, neon flat paper-cut figures in yellow/cyan/magenta/green, thick black keylines, sticker arrows, warning-label fragments, underlines, chunky floating cutout props, low-fi screenprint finish, nearly orthographic flat perspective, no realistic scene depth. Important content rule: match the style first, then change the literal content; use new subjects, props, text, and scene details. Keep all visible text cleanly integrated as graphic poster type rather than a watermark or brand logo.",
+  "negative_prompt": "photorealistic scene, 3D render, glossy product mockup, smooth gradients, soft cinematic lighting, realistic coffee shop, coffee beans, cafe studio branding, copied source text, copied character poses, copied four-person arrangement, clean minimalist layout, luxury editorial spacing, social media watermark, QR code, username, platform logo, brand logo, creator signature, realistic shadows, painterly brushwork, deep perspective, excessive empty space",
+  "examples": [
+    {
+      "case_name": "夜市修理摊",
+      "values": {
+        "SUBJECT": "三名霓虹色街头修理员和一个小型电器摊位",
+        "SUBJECT_ACTION": "在拥挤招牌前抢修一台冒火花的旧收音机",
+        "PRODUCT_OR_PROP": "扳手、电线圈、蓝色收音机、散落螺丝",
+        "LOCATION": "雨后夜市入口的临时维修摊",
+        "BACKGROUND_ELEMENTS": "白色招牌板、斜向箭头、价签碎片、几何电火花",
+        "MAIN_TEXT": "今晚修好",
+        "SECONDARY_TEXT": "马上来  现场开工",
+        "ACCENT_SYMBOL": "⚡",
+        "WARDROBE_STYLE": "纸片感工装背心、短裤、运动鞋，颜色分别为黄、蓝、绿",
+        "STYLE_FIDELITY_ANCHORS": "灰底、黑色巨型字块、白色框线面板、霓虹剪纸人物、厚黑描边、拥挤贴纸箭头、低保真丝网印刷质感",
+        "SOURCE_CONTENT_TO_AVOID": "不要咖啡、咖啡豆、咖啡店、原图文字、原图四人姿态或原始箭头文案"
+      }
+    },
+    {
+      "case_name": "雨天快递站",
+      "values": {
+        "SUBJECT": "四个彩色剪纸快递员和一排奇怪包裹",
+        "SUBJECT_ACTION": "在暴雨图标和巨大字牌之间追赶即将滑走的包裹",
+        "PRODUCT_OR_PROP": "绿色防水包、粉色胶带、黄色扫码枪、蓝色推车",
+        "LOCATION": "社区门口的临时快递棚",
+        "BACKGROUND_ELEMENTS": "倾斜白色面板、黑色大字、雨滴符号、方向标签、警示三角",
+        "MAIN_TEXT": "别让它跑",
+        "SECONDARY_TEXT": "今日送达  立即签收",
+        "ACCENT_SYMBOL": "→",
+        "WARDROBE_STYLE": "夸张雨衣、短檐帽、胶靴，平面块色处理",
+        "STYLE_FIDELITY_ANCHORS": "高密度灰底海报、粗黑中文字块、霓虹人物、贴纸标签、扁平正交视角、厚描边、碎片化道具",
+        "SOURCE_CONTENT_TO_AVOID": "不要咖啡主题、豆子碎片、咖啡工作室英文、源图主标题或相同角色构图"
+      }
+    },
+    {
+      "case_name": "地下排练房",
+      "values": {
+        "SUBJECT": "一支由霓虹色人物组成的地下乐队",
+        "SUBJECT_ACTION": "在巨型黑字和白色框线海报前调试噪音乐器",
+        "PRODUCT_OR_PROP": "红色合成器、青色扩音器、黄色鼓槌、绿色效果器",
+        "LOCATION": "狭窄地下排练房的入口海报墙",
+        "BACKGROUND_ELEMENTS": "贴纸闪电、指向箭头、黑白音量条、折角标签、悬浮音符碎片",
+        "MAIN_TEXT": "今晚太响",
+        "SECONDARY_TEXT": "排练中  别敲门",
+        "ACCENT_SYMBOL": "!",
+        "WARDROBE_STYLE": "极简街头演出服，宽大短袖、马甲和运动裤，全部扁平色块",
+        "STYLE_FIDELITY_ANCHORS": "白色边框面板、巨大黑色字形、压缩排版、霓虹纸片人物、无真实光影、粗线条、海报扫描感",
+        "SOURCE_CONTENT_TO_AVOID": "不要咖啡、原图英文标识、原图中文标语、咖啡豆形状或复制源图动作"
+      }
+    },
+    {
+      "case_name": "社区运动会",
+      "values": {
+        "SUBJECT": "几名彩色社区运动员和一个夸张计分牌",
+        "SUBJECT_ACTION": "在终点线前互相追逐并撞散数字牌",
+        "PRODUCT_OR_PROP": "接力棒、软垫、绿色计分牌、粉色口哨",
+        "LOCATION": "社区操场的临时活动海报墙",
+        "BACKGROUND_ELEMENTS": "黑色大字、白色公告框、方向箭头、奖牌贴纸、几何跑道线",
+        "MAIN_TEXT": "现在开跑",
+        "SECONDARY_TEXT": "别迟到  右转集合",
+        "ACCENT_SYMBOL": "★",
+        "WARDROBE_STYLE": "简化运动背心、短裤、护腕和跑鞋，色彩像剪纸块",
+        "STYLE_FIDELITY_ANCHORS": "扁平灰底、黑白字牌架构、霓虹黄蓝粉绿角色、厚黑轮廓、拥挤标签、漂浮碎片、低保真海报质感",
+        "SOURCE_CONTENT_TO_AVOID": "不要咖啡产品、咖啡店场景、豆子道具、源图人物排列、源图文字和品牌样式"
+      }
+    }
+  ]
+}

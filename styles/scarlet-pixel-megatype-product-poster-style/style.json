@@ -1,0 +1,161 @@
+{
+  "style_name": "Scarlet Pixel Megatype Product Poster Style",
+  "style_slug": "scarlet-pixel-megatype-product-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A product-culture poster style built from an off-white print field, colossal scarlet block typography, one oversized isometric pixel-art product hero, thick black stair-step outlines, saturated arcade color panels, sparse editorial microcopy, tiny technical labels, and a simple hard shadow.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "Primary product, object, or product-like artifact used as the poster hero.",
+    "SUBJECT_ACTION": "Readable product gesture, placement, or implied use without recreating the source product.",
+    "PRODUCT_OR_PROP": "Secondary prop, accessory, module, handle, cable, strap, tool, or detail shown without brand marks.",
+    "LOCATION": "Minimal poster setting or product display context.",
+    "BACKGROUND_ELEMENTS": "Sparse technical labels, microcopy blocks, barcode-like marks, and small layout details.",
+    "MAIN_TEXT": "Short oversized headline or bottom pixel-type phrase.",
+    "SECONDARY_TEXT": "Small supporting editorial text, metadata, or category copy.",
+    "ACCENT_SYMBOL": "Abstract icon, pixel badge, tiny side panel mark, or separator that is not a logo.",
+    "WARDROBE_STYLE": "Material, surface, finish, casing, or styling direction for the product hero.",
+    "STYLE_FIDELITY_ANCHORS": "Observable style traits that must remain visible in the generated image.",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate.",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Off-white or warm-white print background with subtle paper grain and large areas of clean negative space.",
+    "Colossal scarlet-red geometric block headline at the top, cropped by the frame and partially hidden behind the product hero.",
+    "One oversized isometric pixel-art product object dominates the center and lower right, built from chunky square blocks rather than smooth illustration.",
+    "Thick black stair-step outlines, jagged pixel edges, and hard black contour lines define the product silhouette and internal panels.",
+    "Flat arcade palette: scarlet red, cyan, lime green, warm orange, white, light gray, charcoal, and black used in bold separated panels.",
+    "Simple black elliptical or wedge shadow beneath the object, with no realistic cast-light complexity.",
+    "Sparse technical poster details: tiny left-side paragraph blocks, narrow barcode-like strips, small corner metadata, and a vertical side information panel.",
+    "A heavy black pixel-font phrase or short label sits near the bottom as a second typographic anchor.",
+    "Graphic density stays low: a few precise labels and symbols around one hero object, not a crowded retail catalog.",
+    "The finish feels like a clean retro game ad, product poster, and streetwear editorial hybrid, with crisp high-resolution output that preserves pixelated edges."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a sneaker, high-top shoe, footwear sole, laces, ankle collar, or sports shoe product story.",
+    "Do not reuse the Nike word, red NIKE-like top wordmark, swoosh/check logo, Jordan jumping silhouette, Air Force text, or Just Do It slogan.",
+    "Do not copy the exact shoe angle, red lace stack, white toe box, gray sole, orange heel panel, green side swoosh-like panel, or blue side slot.",
+    "Do not include the original footer labels, artist credit, date, QR code, vertical AIR FRC / JDI panel, or barcode placement as literal source content.",
+    "Do not use any recognizable sportswear brand, athlete logo, protected mark, creator signature, watermark, username, platform mark, or scannable QR code.",
+    "Do not duplicate the exact source layout as a shoe ad with the same top word, bottom slogan, and right-side label stack.",
+    "Do not make the image photorealistic, 3D rendered, smooth vector-only, manga-panel based, or cluttered with price tags and retail claims."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Retro pixel-art product editorial poster with megatype branding energy and sparse technical print-system annotations.",
+    "layout": "A square poster source with the top third occupied by cropped scarlet block letters, a single large pixelated product hero overlapping the type, supporting microcopy at left and right, and a black pixel phrase anchoring the lower band.",
+    "subject_placement": "The product is large, three-quarter isometric, tilted from lower left to upper right, and placed over generous negative space with a hard black grounding shadow.",
+    "perspective": "Isometric product-ad perspective with shallow depth, no camera blur, and exaggerated block-built volume.",
+    "texture_finish": "Clean digital output that mimics printed poster grain while retaining deliberately jagged pixel edges and black keyline structure.",
+    "mood": "Bold, confident, arcade-like, technical, streetwear-adjacent, and collectible without using any real brand identity."
+  },
+  "composition": {
+    "frame": "Use an off-white poster field with a fixed top megatype band, central isometric product hero, sparse side annotations, bottom pixel-type phrase, and one hard black shadow.",
+    "hierarchy": "The scarlet top headline is the largest graphic mass, the pixel product is the main focal point, and the bottom black pixel phrase acts as a secondary anchor.",
+    "layering": "Place the scarlet headline behind the hero object, keep microcopy and barcode-like labels on the surface layer, and let the shadow ground the product.",
+    "crop": "Crop headline letters aggressively at the top and side edges, while keeping the product mostly readable and oversized.",
+    "spacing": "Maintain clear white space around the hero and avoid filling the poster with extra products or dense sales information."
+  },
+  "typography": {
+    "headline": "Use enormous scarlet-red modular block letters with square counters, tight spacing, cropped tops and sides, and a heavy geometric poster rhythm.",
+    "bottom_type": "Use a short black pixel-font phrase near the bottom, wide and heavy, with blocky letterforms that echo early arcade display type.",
+    "microcopy": "Use small black condensed sans-serif paragraphs, tiny metadata, narrow barcode-like marks, and a vertical side panel with stacked letters or short neutral labels.",
+    "behavior": "Typography should behave as image architecture: letters are oversized, cropped, overlapped by the product, and balanced by tiny precision labels."
+  },
+  "color_palette": {
+    "base": "Warm off-white paper and cool light gray provide most of the field.",
+    "primary": "Scarlet red dominates the top headline and selected product panels.",
+    "accent_panels": "Cyan, lime green, warm orange, and small blue details appear as separated pixel blocks inside the product.",
+    "linework": "Black and charcoal keylines create the stair-step outline, internal product seams, microcopy, and bottom type.",
+    "proportions": "About 55 percent off-white, 20 percent scarlet, 10 percent black or charcoal, 10 percent gray or white product panels, and 5 percent cyan/lime/orange accents."
+  },
+  "image_treatment": {
+    "rendering": "Use high-resolution raster output that clearly displays low-resolution pixel-art construction, with crisp square edges and no soft vector smoothing.",
+    "lighting": "Use flat even poster lighting with color-block volume and a simple black shadow rather than realistic highlights.",
+    "edge_quality": "Keep thick black stair-step contours, 90-degree corners, stepped diagonals, and hard separations between color panels.",
+    "surface": "Add subtle printed paper grain across the background while keeping the product clean, bold, and sharply legible."
+  },
+  "design_rules": [
+    "Build each sample as a finished product-culture poster, not as a plain object render.",
+    "Use one dominant isometric pixel-art object and no secondary product crowd.",
+    "Keep the top scarlet megatype cropped, massive, and partially hidden by the hero object.",
+    "Use tiny technical labels, barcode-like strips, and side-panel marks as neutral layout grammar, not copied source branding.",
+    "Make the product panels blocky and saturated, with black keylines and stair-step edges visible at first glance.",
+    "Include a short black bottom pixel-type phrase that changes per case and does not copy the source slogan.",
+    "Preserve the sparse white poster field and hard black grounding shadow.",
+    "Change the product category, text, labels, and symbolic marks for every case."
+  ],
+  "do": [
+    "Use oversized scarlet top typography, off-white paper, and one central pixel-art product hero.",
+    "Preserve thick black jagged outlines, stepped diagonals, and chunky square color panels.",
+    "Add sparse microcopy, barcode-like strips, tiny metadata, and a neutral vertical side information panel.",
+    "Use a black pixel-font bottom phrase as a structural design element.",
+    "Keep all product content fictional, brand-neutral, and free of protected marks."
+  ],
+  "avoid": [
+    "No sneakers, shoes, footwear soles, laces, shoe ad premise, or source product silhouette.",
+    "No Nike, swoosh/check marks, Jordan silhouettes, Air Force, Just Do It, QR codes, artist credits, or copied source labels.",
+    "No real brand logos, app marks, usernames, watermarks, signatures, athlete marks, or scannable codes.",
+    "No realistic product photography, glossy 3D render, smooth vector poster, manga panel, comic halftone page, or dense catalog ad.",
+    "No crowded shelves, price tags, sale badges, spec overload, random extra objects, or low-resolution compression artifacts.",
+    "No illegible main type, deformed product geometry, muddy colors, gradients that erase pixel edges, or generic stock-poster composition."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Scarlet Pixel Megatype Product Poster Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules as concrete visual requirements:\n- Composition: finished product-culture poster on an off-white paper field with a colossal scarlet-red geometric block headline cropped across the top, one oversized isometric pixel-art product hero overlapping the headline, sparse side annotations, a black pixel-font phrase near the bottom, and a simple hard black elliptical or wedge shadow below the object.\n- Product scale: make one fictional brand-neutral product dominate the center and lower right; use a three-quarter isometric angle, a diagonal stance from lower left to upper right, and chunky square pixel blocks for all volume and panel changes.\n- Pixel rendering: preserve thick black stair-step outlines, jagged diagonals, square color cells, hard black internal contour lines, and crisp low-resolution pixel construction inside a clean high-resolution raster image.\n- Typography: use huge scarlet modular block letters at the top, tiny black editorial microcopy blocks, narrow barcode-like strips, small metadata, a neutral vertical side information panel, and a short heavy black pixel-font bottom label.\n- Color: keep most of the poster warm off-white, use scarlet red as the primary type color, black and charcoal for outlines and bottom text, white and gray for product structure, and limited cyan, lime green, warm orange, or small blue accents as separated product panels.\n- Graphic elements: add only a few neutral technical details such as miniature paragraphs, barcode-like ticks, corner metadata, tiny outline boxes, and an abstract pixel badge or separator; do not use real logos or scannable QR codes.\n- Texture and finish: apply subtle printed paper grain to the background, flat even poster lighting, clean hard edges, minimal shadow, and no realistic studio reflections.\n\nAvoid sneakers, shoes, laces, soles, sportswear brand marks, swoosh/check logos, jumping athlete silhouettes, copied source slogans, copied source labels, QR codes, watermarks, usernames, platform marks, real logos, price tags, dense catalog clutter, photorealistic rendering, glossy 3D, smooth vector-only illustration, manga panels, comic halftone pages, muddy digital noise, illegible typography, and low-resolution artifacts.\n\nImportant content rule: match the style fidelity anchors first, then change the source content. Use new subjects, new product categories, new label text, new side-panel details, and new abstract symbols while preserving the poster grammar.",
+  "negative_prompt": "sneaker, shoe, footwear sole, laces, ankle collar, shoe ad, Nike, swoosh, check logo, Jordan silhouette, jumping athlete logo, Air Force, Just Do It, copied red wordmark, copied source layout, QR code, artist credit, watermark, username, platform mark, real brand logo, athlete mark, price tag, sale badge, crowded retail catalog, photoreal product photography, glossy 3D render, smooth vector-only poster, manga panel, comic halftone page, soft airbrushed gradients, muddy colors, illegible type, random pseudo-logo, low-resolution compression artifacts",
+  "examples": [
+    {
+      "case_name": "instant-camera-flash",
+      "values": {
+        "SUBJECT": "a fictional square instant camera with a chunky viewfinder, oversized shutter, and angular fold-out flash module",
+        "SUBJECT_ACTION": "tilted diagonally as if snapping forward from the poster field, with the lens block pointed toward the lower left",
+        "PRODUCT_OR_PROP": "plain wrist strap and a small blank film cartridge slot with no brand marks",
+        "LOCATION": "minimal off-white product poster field",
+        "BACKGROUND_ELEMENTS": "tiny left microcopy paragraph, barcode-like tick strip, neutral vertical side information panel, small footer metadata",
+        "MAIN_TEXT": "SNAP FAST",
+        "SECONDARY_TEXT": "pocket optic / field test 04",
+        "ACCENT_SYMBOL": "small abstract red-and-cyan pixel aperture badge",
+        "WARDROBE_STYLE": "white and charcoal camera casing with scarlet top plate, cyan lens ring, lime status block, and warm orange flash panel"
+      }
+    },
+    {
+      "case_name": "portable-synth-blast",
+      "values": {
+        "SUBJECT": "a fictional portable music sampler with square drum pads, a short keyboard row, and a raised speaker grille",
+        "SUBJECT_ACTION": "floating in a three-quarter isometric angle with the control surface slanting up toward the viewer",
+        "PRODUCT_OR_PROP": "coiled plain audio cable and two simple knob caps without logos",
+        "LOCATION": "minimal off-white studio poster field",
+        "BACKGROUND_ELEMENTS": "small technical copy block, barcode-like strip, neutral side-panel letters, tiny bottom metadata",
+        "MAIN_TEXT": "BEAT LOAD",
+        "SECONDARY_TEXT": "sample deck / rhythm unit",
+        "ACCENT_SYMBOL": "tiny lime pixel waveform badge",
+        "WARDROBE_STYLE": "charcoal and white sampler shell with scarlet pads, cyan screen, lime button row, and orange speaker detail"
+      }
+    },
+    {
+      "case_name": "field-toolbox-kit",
+      "values": {
+        "SUBJECT": "a fictional compact field toolbox with a blocky handle, latch plates, and stacked modular drawers",
+        "SUBJECT_ACTION": "angled upward from lower left to upper right as if ready to open, with the handle crossing the top silhouette",
+        "PRODUCT_OR_PROP": "plain mini wrench silhouette and unbranded compartment tab",
+        "LOCATION": "minimal off-white workshop poster field",
+        "BACKGROUND_ELEMENTS": "left-side microcopy, small barcode-like marks, narrow vertical panel, fine corner label boxes",
+        "MAIN_TEXT": "BUILD NOW",
+        "SECONDARY_TEXT": "utility kit / module index",
+        "ACCENT_SYMBOL": "abstract black-and-lime pixel hex badge",
+        "WARDROBE_STYLE": "white and gray toolbox body with scarlet drawers, cyan latch detail, lime handle pad, and warm orange corner blocks"
+      }
+    },
+    {
+      "case_name": "racing-drone-lift",
+      "values": {
+        "SUBJECT": "a fictional compact racing drone with chunky prop guards, angular central shell, and block-built landing feet",
+        "SUBJECT_ACTION": "banked diagonally across the poster with the front shell enlarged and the rear prop guards receding in pixel perspective",
+        "PRODUCT_OR_PROP": "plain battery pack and tiny antenna fins with no decals",
+        "LOCATION": "minimal off-white tech poster field",
+        "BACKGROUND_ELEMENTS": "tiny specification paragraph, barcode-like tick strip, neutral vertical side label, small footer issue number",
+        "MAIN_TEXT": "LIFT MODE",
+        "SECONDARY_TEXT": "flight unit / test grid",
+        "ACCENT_SYMBOL": "small cyan-and-scarlet pixel rotor icon",
+        "WARDROBE_STYLE": "white and charcoal drone frame with scarlet top shell, cyan sensor block, lime battery tab, and small warm orange wire marks"
+      }
+    }
+  ]
+}

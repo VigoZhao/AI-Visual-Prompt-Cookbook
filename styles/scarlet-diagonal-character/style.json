@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.2",
+  "style_name": "Scarlet Diagonal Character",
+  "style_slug": "scarlet-diagonal-character",
+  "style_summary": "Scarlet science-fiction character dossiers with grayscale brush-rendered heroes, giant slanted solid/outline display lettering, technical marginalia and forceful layered cropping.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime style anchors joined from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime exclusions joined from this spec",
+    "SUBJECT": "Original character identity and attire",
+    "DESIGN_DIRECTION": "Case-specific meaning, camera and ratio composition",
+    "MAIN_TEXT": "Exact primary Latin codename"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Keep illustrated science-fiction character key art with an original adult human or humanoid as the dominant hero.",
+    "[CORE] Use scarlet flat fields, near-black shadows, chalk-white type and cool grayscale painted figures.",
+    "[CORE] Use oversized wide angular italic display capitals with sharp serif-like terminals, combining solid white and thin outline lettering.",
+    "[CORE] Interlock diagonal title, figure and foreground outline echoes through purposeful occlusion and edge cropping.",
+    "[CORE] Preserve dry painted contour strokes and restrained fine print grain; no heavy grunge, torn paper or glossy 3D finish.",
+    "[CORE] Keep a dense active center, small technical texture-text blocks and hard diagonal tension against quieter red areas.",
+    "[FLEX] Change camera, pose, crop and title slope to express each character story without copying the source layout.",
+    "[FLEX] Recompose each ratio with different figure placement and title travel while keeping the same character and codename."
+  ],
+  "source_content_to_avoid": [
+    "The reference woman, pale silver bob and red-eyed identity",
+    "The source low-angle front torso pose and exact crop",
+    "The source asymmetric fitted costume, X-shaped belt buckle and emblems",
+    "All source title wording, 2026 date, diamond diagram and captions",
+    "Source creator signatures, watermarks, usernames and logos"
+  ],
+  "visual_deconstruction": {
+    "genre": "Science-fiction illustrated character key art / fictional dossier cover",
+    "hierarchy": "Grayscale hero and giant white diagonal lettering compete, while tiny technical notes sit in scarlet gaps.",
+    "energy": {
+      "density": "Essential: dense active center, about three quarters visually occupied; red corners can remain quiet.",
+      "layering": "Essential: field, technical marks, solid title, painted character and outline title overlap.",
+      "disorder": "Restrained: scratched brush contours and light print grain; no torn-paper chaos or heavy misregistration.",
+      "tension": "Essential: cropped anatomy, large scale jumps, slanted title against body axis; no tidy grid."
+    }
+  },
+  "composition": {
+    "principle": "Let story determine camera and figure/type collision; retain off-edge scale and diagonal movement.",
+    "ratios": "Portrait builds along the long axis; landscape redistributes pose, cape, glove or collar across the wide field rather than cropping portrait."
+  },
+  "typography": {
+    "class": "Wide angular italic display capitals with sharply cut serif-like terminals; solid white and thin white outline versions.",
+    "primary": "Exact case codename, readable as a whole despite controlled overlap.",
+    "texture": "Tiny black dossier captions, numerals, bar patterns and simple technical line diagrams may fragment, repeat or fade; no exact reading required."
+  },
+  "color_palette": {
+    "scarlet": "#C62C1D",
+    "ink": "#111716",
+    "chalk": "#ECEEEB",
+    "cool_gray": "#9DA7A9",
+    "behavior": "Scarlet fills the flat background, grayscale hero covers much of it, white title makes diagonal cuts; no extra chromatic accent needed."
+  },
+  "image_treatment": {
+    "medium": "Painterly digital character illustration, not a photograph or smooth CGI.",
+    "texture": "Fine restrained print grain across flat field; directional chalk and charcoal brush streaks on face, fabric and armor at contour scale. Light abrasion only; solid letters remain mostly sharp.",
+    "light": "Hard tonal sculpting with near-black face planes and cool pale rim strokes."
+  },
+  "design_rules": [
+    "Keep the hero an original adult science-fiction character.",
+    "Preserve diagonal solid/outline type collisions and at least four visual planes.",
+    "Match exact primary codename and permit texture-text fragmentation.",
+    "Use different camera, silhouette and title interaction in every case.",
+    "Recompose both aspect ratios intentionally."
+  ],
+  "do": [
+    "Use strong silhouette and large off-edge forms.",
+    "Let small technical marks imply character function.",
+    "Keep red areas flat and painting visibly stroked."
+  ],
+  "avoid": [
+    "Copying the source character or costume.",
+    "Generic motivational slogan layouts or clean balanced grids.",
+    "Heavy grunge, tears, rust, glossy 3D render or extra colorful accents."
+  ],
+  "prompt_template": "Create a finished {ASPECT_RATIO} science-fiction character key-art poster. Scarlet flat field, cool grayscale brush-painted hero, massive slanted chalk-white lettering: dense, layered and confrontational with restrained print grain.\n{STYLE_FIDELITY_ANCHORS}\nCharacter: {SUBJECT}\nArt direction: {DESIGN_DIRECTION}\nPrimary title exactly: \"{MAIN_TEXT}\". Every letter must remain recognizable; combine one solid readable title with thin outline echoes crossing the figure. Tiny black technical dossier text, numerals and diagrams are texture, allowed to fragment and overlap. Use those marks to support this character's story.\nReplace source content: {SOURCE_CONTENT_TO_AVOID}\nNo branding, watermarks, copied emblem, smooth CGI or balanced template grid.",
+  "negative_prompt": "Copied source identity or costume, malformed primary letters, unrecognizable primary word, duplicated limbs, generic slogan poster, smooth 3D plastic skin, rainbow accents, heavy torn-paper grime, watermarks, brand logos.",
+  "examples": [
+    {
+      "case_name": "vesper",
+      "values": {
+        "SUBJECT": "Original adult female courier with cropped black hair, angular pale face, segmented gray flight jacket and oversized black gauntlets.",
+        "DESIGN_DIRECTION": "Overhead camera on a compact crouch; a foreshortened forearm thrusts toward the viewer. Portrait: coiled body occupies lower center and title climbs past the arm. Landscape: forearm sweeps across frame, body left of center, title spans the opposite diagonal. Courier path becomes a broken technical trajectory, never a literal road.",
+        "MAIN_TEXT": "VESPER"
+      }
+    },
+    {
+      "case_name": "moth",
+      "values": {
+        "SUBJECT": "Original elderly male signal listener, bald head, angular weathered profile, small cybernetic ear receiver and huge circular black acoustic collar with gray ribbed mantle.",
+        "DESIGN_DIRECTION": "Severe side-profile head close-up, eye looking off-frame. Portrait: head fills upper right, diagonal title rises through lower collar. Landscape: enormous profile left, cropped collar arcs across bottom and title cuts rightward behind it. Hairline foreground letters skim the ear and collar; small waveform diagrams suggest listening.",
+        "MAIN_TEXT": "MOTH"
+      }
+    },
+    {
+      "case_name": "rift",
+      "values": {
+        "SUBJECT": "Original adult dark-skinned female gravity diver with short textured hair, closed gray pressure suit, black ribbed shoulder plates and thin external suspension cables.",
+        "DESIGN_DIRECTION": "Bold case: upside-down extreme close-up, face entering from upper edge, shoulders suspended above, one bent gloved arm visible. Portrait: off-center inverted face and steep descending giant title slice across neck and shoulder. Landscape: face hangs near right third and an enlarged glove enters left, title descends through the gap. Push scale jumps and foreground outline overprint harder than reference.",
+        "MAIN_TEXT": "RIFT"
+      }
+    },
+    {
+      "case_name": "null",
+      "values": {
+        "SUBJECT": "Original broad adult humanoid sentinel, faceless black helmet, layered chalk-gray ceramic back armor and a heavy split black cape, no emblems.",
+        "DESIGN_DIRECTION": "Rear three-quarter full-figure kneel with head turned slightly, viewed from low side angle. Portrait: broad armored back low in frame and title climbs above and behind, thin outline echo crosses cape. Landscape: kneeling body on right, long cape pulled left across title strokes. Angular calibration diagram mirrors the bowed silhouette; never a front-facing bust.",
+        "MAIN_TEXT": "NULL"
+      }
+    }
+  ],
+  "style_version": "1.0"
+}

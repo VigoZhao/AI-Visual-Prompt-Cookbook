@@ -1,0 +1,111 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Kraft Interior Perspective Type",
+  "style_slug": "kraft-interior-perspective-type",
+  "style_summary": "Immersive inside-package photography: folded kraft walls become the typographic stage around a bright opening, with a person and meaningful object crossing between outside and lens.",
+  "category": "Travel + City",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Core and flexible relationships",
+    "SOURCE_CONTENT_TO_AVOID": "Original identities and content",
+    "SCENE": "New person, action and object",
+    "MAIN_TEXT": "Two short words printed on separate inside surfaces",
+    "DETAIL_TEXT": "Exact subordinate package copy",
+    "DIRECTION": "Portrait composition",
+    "WIDE_DIRECTION": "Landscape composition"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Camera is physically inside a kraft paper package looking outward; folded walls converge around an irregular bright aperture, framing a real person and a near object.",
+    "[CORE] Monumental distressed ink lettering is printed on the paper walls and follows their folds and perspective; the opening separates the headline into large surface-bound words.",
+    "[CORE] Warm fibrous brown paper and deep colored ink contrast with a bright neutral exterior and realistic contemporary photographic skin, clothing and objects.",
+    "[CORE] Small utilitarian stamps and short receipt-like text belong on the side walls, subordinate to the image and large type.",
+    "[FLEX] Container proportions, camera tilt, opening shape and near-object scale change with the contents and action.",
+    "[FLEX] People, objects, print color, two-word message, hand placement and word arrangement are original; do not repeat a reaching red-hoodie silhouette."
+  ],
+  "source_content_to_avoid": [
+    "Original man, sunglasses and red hoodie combination",
+    "TAKE YOURS headline and original motivational copy",
+    "Original receipt values, serial number, stamps and layout",
+    "Original QR codes, source brands and creator marks"
+  ],
+  "visual_deconstruction": {
+    "observation": "Kraft enclosure is both photographic frame and printed poster. The large hand crosses the bright aperture; red ink wraps the foreground folds.",
+    "transfer": "Keep interior viewpoint and surface typography. Invent meaningful packing/unpacking actions and four different object silhouettes."
+  },
+  "composition": {
+    "portrait": "Folded walls surround all edges; object and person occupy the opening at different depths. Integrate large words into available near paper, without a detached footer.",
+    "landscape": "Rebuild a broad aperture and left/right wall typography with a lateral object movement; avoid stretching or cropping a portrait."
+  },
+  "typography": {
+    "headline": "Heavy condensed uppercase ink, modest worn edges, readable whole words despite perspective.",
+    "details": "Small utilitarian condensed labels, only short supplied copy, optional decorative barcode strokes without URLs."
+  },
+  "color_palette": {
+    "system": "Natural warm kraft, near-black labels, one rich dark print accent tied to an object detail; bright exterior and natural skin."
+  },
+  "image_treatment": {
+    "texture": "Visible fine paper fibres and fold scuffs on paper only; locally worn ink, realistic skin and object material, coherent crease shadows. No sepia filter on entire photograph."
+  },
+  "design_rules": [
+    "Make all letters adhere to real paper planes.",
+    "Keep hands, object grips and container dimensions plausible.",
+    "Use each object/action to create a distinct silhouette and viewpoint.",
+    "Keep opening bright but populated by subject and object; avoid empty dead center.",
+    "Make both ratios designed independently, with readable main words."
+  ],
+  "do": [
+    "Use fold shadows to establish enclosure.",
+    "Let objects motivate reach and scale.",
+    "Preserve fresh photographic light outside the paper."
+  ],
+  "avoid": [
+    "Flat poster overlays or detached typography.",
+    "Four identical reaching hands with exchanged products.",
+    "Impossible grips, duplicate fingers, giant empty opening or excessive tiny copy."
+  ],
+  "negative_prompt": "No TAKE YOURS, red hoodie, sunglasses, logos, QR code, watermark, brand, copied source identity, floating typography, extra fingers, disconnected hands, sepia skin, fake studio flat lay.",
+  "prompt_template": "Create one full-bleed photographic campaign poster, aspect {ASPECT_RATIO}. {STYLE_FIDELITY_ANCHORS} Scene: {SCENE}. Exact two main words: {MAIN_TEXT}. Only secondary text: {DETAIL_TEXT}. Portrait direction: {DIRECTION}. For landscape use instead: {WIDE_DIRECTION}. Print all text physically on the inside kraft surfaces, huge main words and tiny subordinate labels. Realistic extreme wide-angle optics with coherent depth and motivated hand/object contact; natural outside light. Paper has fine fibres and fold scuffs, localized worn ink; person and objects retain clean natural color. Exclude: {SOURCE_CONTENT_TO_AVOID}.",
+  "examples": [
+    {
+      "case_name": "record-drop",
+      "values": {
+        "SCENE": "An adult woman with short curly hair in cobalt work jacket lowers a vinyl record in a plain cream square sleeve into a sturdy kraft record shopping bag. Camera at bag bottom looks upward; she grips sleeve by its two side edges with both hands, sleeve angled toward lens, face visible above.",
+        "MAIN_TEXT": "DEEP CUT",
+        "DETAIL_TEXT": "SIDE A / LISTEN CLOSE / 01",
+        "DIRECTION": "Near cream sleeve cuts diagonally through lower-right opening, woman upper-left. DEEP huge on upper folded wall, CUT on lower wall; dark cobalt ink. One handle arcs outside opening, square sleeve and angular paper create distinct interlock.",
+        "WIDE_DIRECTION": "Broad bag opening; woman's face on right, square sleeve advances from right toward near left. DEEP across upper-left wall and CUT across lower-right folded wall, cobalt ink, compact stamp left."
+      }
+    },
+    {
+      "case_name": "citrus-catch",
+      "values": {
+        "SCENE": "An adult male market vendor in a clean green apron places a small mesh bag of oranges into a large open kraft grocery sack. Camera inside sack angled toward side opening. One hand grips mesh knot while other steadies the bottom; oranges very near lens, friendly face farther above.",
+        "MAIN_TEXT": "FRESH PICK",
+        "DETAIL_TEXT": "MARKET DAY / SUN GROWN / 02",
+        "DIRECTION": "Round oranges dominate lower-left opening, vendor's face upper-right and green sleeve diagonal across. FRESH upper wall and PICK lower-right wall in dark forest green ink. Broad side gusset with small market stamp; no giant reaching bare hand.",
+        "WIDE_DIRECTION": "Wide mouth of grocery sack; orange mesh bundle center-left foreground, vendor leans from upper-right. FRESH on left inside gusset and PICK lower-right near fold, readable forest-green lettering. Keep round fruit and whole coherent hands visible."
+      }
+    },
+    {
+      "case_name": "clay-lift",
+      "values": {
+        "SCENE": "An adult East Asian female ceramic artist in charcoal apron lifts a large handmade turquoise bowl out of a kraft-lined corrugated delivery box. Camera inside the box below bowl level, two hands support opposite sides of bowl. Her face appears through the gap above its rim. Four real box flaps frame the outside daylight.",
+        "MAIN_TEXT": "MADE SLOW",
+        "DETAIL_TEXT": "STUDIO GOODS / HANDLE WITH CARE / 03",
+        "DIRECTION": "Turquoise bowl looms in middle-right, artist face upper-left, two opposing supporting hands visible. MADE on left upper flap and SLOW broad lower near flap in dark brick ink. Box architecture angular and asymmetric; no bag handles.",
+        "WIDE_DIRECTION": "Low broad box opening with bowl centered but tilted to show glazed rim, artist face left above. MADE on upper-right flap and SLOW lower-left flap, deep brick ink. Two side supports anchor object, no arbitrary reaching fingers."
+      }
+    },
+    {
+      "case_name": "trail-pack",
+      "values": {
+        "SCENE": "An adult Black male hiker in ochre overshirt packs a rolled teal sleeping mat into a tall heavy kraft equipment bag. View from deep inside bag, round end of rolled mat approaches lens diagonally, both hands press around its outer cylindrical surface. Hiker face is visible high to one side, pale outdoor sky beyond.",
+        "MAIN_TEXT": "GO FAR",
+        "DETAIL_TEXT": "PACK LIGHT / START EARLY / 04",
+        "DIRECTION": "Circular mat end near lower-center with concentric foam visible, continuous roll recedes diagonally to upper-right beside hiker face upper-left. GO upper wall and FAR lower foreground wall in deep burgundy ink. Tall creases dramatize tunnel without copying source pose.",
+        "WIDE_DIRECTION": "Bag lies sideways, camera within broad side opening; rolled mat sweeps left-to-right horizontally toward lens at right, face visible on left. GO on upper inside wall left and FAR lower wall right in burgundy ink. Natural horizontal packing action, no portrait crop."
+      }
+    }
+  ]
+}

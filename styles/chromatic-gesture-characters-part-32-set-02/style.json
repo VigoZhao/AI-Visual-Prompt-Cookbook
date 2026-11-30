@@ -1,0 +1,172 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 32 Set 02",
+  "style_slug": "chromatic-gesture-characters-part-32-set-02",
+  "style_summary": "Part 32 of Chromatic Gesture Characters, set 2: spaces that break their rules: a reflection stepping out of a mirror, a shadow opening an entrance, folds turning a plane into volume and a giant balanced on empty space. Keeps saturated colour blocks, local sprayed shadows and grainy paper.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-specific content exclusions",
+    "SUBJECT": "One surreal graphic construction that violates one visible spatial rule",
+    "ACTION": "The visible relationship that makes the spatial paradox readable",
+    "DESIGN_DIRECTION": "A concise intention for a surprising visual mechanism beyond object substitution",
+    "PALETTE_DIRECTION": "Roles of saturated colors within the shared chromatic system",
+    "MAIN_TEXT": "Only visible wording, exact uppercase spelling without added punctuation",
+    "PORTRAIT_PLAN": "Composition intention for the 9:16 image",
+    "LANDSCAPE_PLAN": "Composition intention for the 16:9 image"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build monumental asymmetric silhouettes from circles, flattened capsules, broad wedges and flowing contour cuts. Reduce forms into expressive graphic masses with bold joinery and emphatic scale.",
+    "[CORE] Use near-black as reduced cut-shape marks and structural weight at contacts, voids and overlaps; keep the contrast strong and the imagery spare.",
+    "[CORE] Pair a dominant hot pink or magenta mass with an adjacent warm red or coral gradient and saturated cobalt and emerald counterweights on open off-white paper.",
+    "[CORE] Keep most surfaces flat and crisply bounded, with localized dark-to-color airbrush shading at overlaps or bends and fine print grain; depth remains graphic rather than glossy 3D.",
+    "[CORE] Let one clear visual relationship carry each poster. Small bold black uppercase sans-serif copy sits in useful negative space, subordinate to the image.",
+    "[FLEX] Break one spatial rule per image: a reflection crosses its mirror, a shadow opens a passage, a fold gives flat color physical volume, and a heavy body balances across two clear gaps. Make the transition itself visible.",
+    "[FLEX] Use an open mirror boundary, a curling shadow-door, an angular folded plane or an asymmetrical floating mass as distinct silhouette rhythms. A surprising connection matters more than adding decorative objects.",
+    "[FLEX] Recompose portrait and landscape independently, protecting each decisive transition, cut, crease or empty contact. Scale and tilt may change to give each ratio its own visual tension."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions.",
+    "Part 9 content: three-ball juggler, shoe tying, horseshoe magnet and elephant fountain; replace these concepts.",
+    "Part 10 content: rolling pin cook, percussionist, magnifying eye and chameleon; replace these concepts.",
+    "Part 11 content: squeezed citrus, roller skater, lantern carrier and pelican; replace these concepts.",
+    "Part 12 content: paper airplane release, archer, abacus and seal with ball; replace these concepts.",
+    "Part 13 content: conductor, puzzle pieces, mushroom and woodpecker; replace these concepts.",
+    "Part 14 content: zipper, weightlifting, watering a flower and kangaroo; replace these concepts.",
+    "Part 15 content: cello, sweeping broom, yo-yo and flamingo; replace these concepts.",
+    "Part 16 content: pancake flip, handbell, jump rope and whale; replace these concepts.",
+    "Part 17 content: bubble blowing, flag bearer, typewriter and pangolin; replace these concepts.",
+    "Part 18 content: boxing, ice cream cone, combing hair and sea turtle; replace these concepts.",
+    "Part 19 content: tennis, opening mail, wrench and owl; replace these concepts.",
+    "Part 20 content: coffee grinder, ribbon dancer, rubber stamp and walrus; replace these concepts.",
+    "Part 21 content: sleeping face island and boat, palm staircase, cosmic eye and bird shadow; replace these concepts.",
+    "Part 22 content: sound arcs from mouth, wind-worn empty coat, flowing clock and perfume profile; replace these concepts.",
+    "Part 23 content: feather tethering floating stone, twisted face loop, pillow embracing wedge and shared-crown profiles; replace these concepts.",
+    "Part 24 content: bowing tower and house, breathing wave, peeled dune and stream, moon sheltering window; replace these concepts.",
+    "Part 25 content: crocodile trusting a bird, caterpillar carrying a train, jellyfish sheltering a pedestrian, robot inspecting a dandelion; replace these concepts.",
+    "Part 26 content: suitcase containing mountains and river, fish crossing vertical water sheet, person walking on wall, spinning top on leaf tip; replace these concepts.",
+    "Part 27 first-batch content: balloon pinched through square ring, nearly opened flower bud, cassette ribbon ending as a leaf, palm holding a tear; replace these concepts and captions.",
+    "Part 27 second-batch content: rhinoceros with cloud horn, footprint-pip die and trail, hinged heart door, cactus with greeting palms; replace these subjects, transformations and captions.",
+    "Part 28 content: knotted pencil, faucet with upward U-turn water, supple anvil and marionette with severed wrist strings; replace these subjects, interactions and captions.",
+    "Part 29 content: seahorse protecting an empty tail pocket, compass pointer extending into a path, microphone cable forming an empty speech outline, and empty scale pan outweighing a blue sphere; replace these subjects, interactions and captions.",
+    "Part 30 content: toaster rising sun, iron smoothing a folded horizon, spoon holding a tide, bottle containing a lightning bolt; replace these subjects, interactions and captions.",
+    "Part 31 content: weighted comma perch, yielding parentheses and cube, bowing exclamation with dot, loosened woven hash; replace these symbols, interactions and captions.",
+    "Part32 first-set content: two-lobed cell with two cores, breathing leaf slit, three-node mycelium network and synapse signal transfer; replace these structures, interactions and captions."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part32 Set02 creative reinterpretation: four spatial paradoxes change how surfaces, shadows, folds and gravity behave. The user's request for more creative image effects is addressed through visible boundary crossings rather than color changes or added scenery."
+  },
+  "composition": {
+    "hierarchy": "The impossible relationship first, a monumental graphic construction second, the small exact caption third. Build one memorable contradiction without filling the paper with scenery.",
+    "negative_space": "Use off-white around the mirror crossing, inside the shadow doorway, along the fold crease and in two unsupported contact gaps. Negative space must explain the paradox.",
+    "ratio_adaptation": "Follow the applicable case plan. Change placement, tilt and span for the ratio while keeping the same spatial mechanism; never crop a portrait into the landscape."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside, subordinate to the illustration; one or two compact readable lines, never headline scale.",
+    "copy": "Render MAIN_TEXT verbatim once. Line breaks are flexible; no additional punctuation, byline, labels or fabricated logo."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Each case must visibly violate its stated spatial rule; a static object with decorative extra shapes does not satisfy this set.",
+    "Preserve the decisive construction: one escaping reflected disc, one shadow passage, one split flat-to-volume disc at a fold, or two separated empty contacts beneath a heavy block.",
+    "Keep transformation continuity and occlusion deliberate. Parts must visibly belong to the same event rather than an unrelated stack of floating shapes.",
+    "Keep the exact small caption readable and away from the decisive crossing, doorway, fold and gravity gaps.",
+    "Create edge-to-edge artwork on off-white paper, with no photographed set or external poster mockup. The mirror frame is a depicted object, not a page border.",
+    "Keep the palette and object count controlled; localized graphic shade may suggest depth, but no realistic glass glare, shiny plastic or gratuitous scenery."
+  ],
+  "do": [
+    "Use monumental asymmetric masses, reduced black graphic accents and clear subject-recognition cues.",
+    "Use white gaps as structural parts of the gesture.",
+    "Recompose both ratios deliberately.",
+    "Keep texture integrated with ink and preserve clean silhouette contours."
+  ],
+  "avoid": [
+    "Copying the source character, angry pose, steam icons or signature.",
+    "Photorealistic people, shiny toy renderings, generic cute mascots or outlined cartoons.",
+    "Huge headline typography, dense labels, decorative stars and extra logos.",
+    "Four identical centered seated poses with different accessories.",
+    "Repeating the prior person-holding-an-oversized-tool format; mere accessory substitution does not meet this brief."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} surreal editorial poster in the Chromatic Gesture Characters visual system. Standalone raster artwork, edge-to-edge off-white matte paper, no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nVISIBLE SPATIAL PARADOX: {ACTION}\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: for 9:16 use this portrait plan: {PORTRAIT_PLAN} For 16:9 use this landscape plan: {LANDSCAPE_PLAN} Use only the plan matching the requested ratio, making one coherent image with useful paper margins.\n\nTEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Small plain bold black uppercase grotesk sans-serif, one or two compact lines in a meaningful empty pocket. It is a quiet editorial aside, never a large headline. No other words, punctuation, labels or logo.\n\nPRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, mostly inside saturated and black shapes and very faint in off-white paper. Dark grain concentrates in shaded overlaps. Crisp silhouette edges, selective soft dark-to-color spray gradients at folds and overlaps. Matte ink, mostly flat graphic forms; no glossy 3D rendering or coarse distress.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no additional text, logo, signature, watermark, source angry character, steam puffs, realistic glass glare, shiny plastic, photographed set, outside mockup border, clutter, decorative motion marks or huge typography. Every surprising transition should be visually legible without explanatory labels.",
+  "negative_prompt": "Source angry man, white steam puffs, original caption or creator stamp, copied identity, signature, watermark, logos, extra words, added punctuation, huge headline, dense labels, photorealism, shiny 3D toy rendering, transparent glass glare, outlined cartoon, coarse canvas weave, distress scratches, photographic backdrop or outer mockup frame. No passive prop substitution, repeated centered icon layout, unmotivated floating decoration, decorative speed lines or broken unintended connections. No original characters or prior series concepts listed in SOURCE CONTENT TO REPLACE. No mirror hardware clutter, literal human reflected face, door handles or buildings, realistic landscape inside folded paper, book text or diagram arrows. No hidden strings, extra supports or touching objects in the designated gravity gaps.",
+  "examples": [
+    {
+      "case_name": "reflection-goes-first",
+      "values": {
+        "SUBJECT": "A giant tilted upright mirror, its thick hot-pink/coral rounded rectangular frame enclosing a near-black flat mirror plane. One small solid hot-pink oval source-disc floats just outside the mirror's left side. Its SINGLE larger cobalt oval reflection occupies the mirror plane but is peeling out across the lower-right frame edge, like a stiff disc with a bent lower lip. A slim emerald underside is revealed at that crossing. No people, face, limbs, ornate mirror hardware or additional reflected discs.",
+        "ACTION": "The blue reflection acts before its pink source. Most of the cobalt disc still belongs to the black mirror plane, while its lower-right part visibly crosses IN FRONT OF the pink frame and curls out into the off-white paper. Preserve this clear occlusion transition and the small pink source-disc beside the mirror; the escaping reflection is not a second unrelated ball placed on the floor.",
+        "DESIGN_DIRECTION": "Use a boundary violation as the visual hook: a flat reflected color shape acquires a projecting edge and escapes its pink container. An asymmetrical dark window, warm outside source and enlarged cool reflection create an impossible mismatch. Keep the frame, source and crossing distinct, with sparse paper.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red form the dominant monumental structure; cobalt carries the paradoxical moving or changing element, emerald marks one revealing inner edge or support, near-black gives weight to voids and contact shade. Open off-white paper and fine matte ink grain, localized spray shading only.",
+        "MAIN_TEXT": "GO BEFORE YOURSELF",
+        "PORTRAIT_PLAN": "Mirror rises diagonally through the tall center-right, complete rounded frame visible with a natural paper margin. Small pink source-disc at left-middle outside the frame. Large cobalt reflection peels over the lower-right frame edge toward the foreground, emerald underside at the crossing. Tiny caption in upper-left paper, separate from the source.",
+        "LANDSCAPE_PLAN": "Lay the mirror on a broad diagonal across center-right, with the small pink source-disc on left-middle paper. The blue reflection peels over the mirror's right/lower rim into paper at right. Spread the source-to-reflection relationship horizontally; keep frame and crossing fully visible. Tiny caption upper-left."
+      }
+    },
+    {
+      "case_name": "shadow-becomes-passage",
+      "values": {
+        "SUBJECT": "One monumental solid hot-pink/coral standing capsule-shaped column, broad and asymmetrical with a rounded top, no holes or face. From its base one near-black projected shadow extends along the paper and then curls upright at its far end as a thick black arch doorway. The doorway has one clearly open off-white passage, a compact emerald inner lip, and one small cobalt rounded cube partly crossing the threshold. No other doors, buildings, handles, stairs or spheres.",
+        "ACTION": "A shadow becomes usable space. The dark strip remains visibly attached to the column's base, lies flat at first, then lifts and curves into a standing black doorway at its far end. The single blue cube passes halfway through the open white arch, partly occluded by one black door edge. This is one continuous transformed shadow, not a separate black sculpture next to the column.",
+        "DESIGN_DIRECTION": "Make a normally flat absence open into a passage. Contrast the blunt filled pink column with a long low black strip and one upward curling portal. The white doorway and the small cube demonstrate the paradox. Sparse ground, no scenery or explanatory diagram.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red form the dominant monumental structure; cobalt carries the paradoxical moving or changing element, emerald marks one revealing inner edge or support, near-black gives weight to voids and contact shade. Open off-white paper and fine matte ink grain, localized spray shading only.",
+        "MAIN_TEXT": "TAKE THE DARK WAY",
+        "PORTRAIT_PLAN": "Pink column occupies upper-left/middle; its attached shadow extends down-right and curls into an open black portal in lower-right. One cobalt cube partly passes through that portal and the emerald inner lip is visible. Tiny caption in upper-right paper. Keep the joining shadow strip and white opening clearly readable.",
+        "LANDSCAPE_PLAN": "Pink column stands at left-middle, with attached shadow extending broadly to right then curling upward into a black doorway at right-middle. One cobalt cube crosses its white passage. Emphasize the left-to-right flat-shadow-to-open-space transformation; tiny caption upper-left outside the column."
+      }
+    },
+    {
+      "case_name": "fold-makes-volume",
+      "values": {
+        "SUBJECT": "One giant hot-pink/coral sheet with two broad planar faces joined by ONE pronounced diagonal fold, like a sharply bent open corner, not a book or paper airplane. Emerald is visible on the folded underside. Exactly ONE cobalt circular motif straddles the fold: its left semicircle is flat printed ink on the left pink face, while its right semicircle lifts away from the right pink face into a rounded solid half-sphere. The two blue halves align at the fold into one changing disc. No extra blue circles, scenery, text on the sheet or complex origami.",
+        "ACTION": "The same flat printed circle acquires volume when it crosses a crease. The blue left half stays flat, with no edge thickness or cast shadow, while the blue right half projects as a rounded half-sphere and casts one local black graphic shadow on the right pink plane. Keep the two halves visibly aligned along the ONE crease. The crease is a transition, not a white gap severing the circle.",
+        "DESIGN_DIRECTION": "Let folding change the ontology of the image: graphic ink becomes a body. Contrasting a flat semicircle and an outward rounded half on a strong angular pink fold makes the transformation legible. Use a single large warm corner with a green reverse, not a detailed landscape or ordinary folded-paper icon.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red form the dominant monumental structure; cobalt carries the paradoxical moving or changing element, emerald marks one revealing inner edge or support, near-black gives weight to voids and contact shade. Open off-white paper and fine matte ink grain, localized spray shading only.",
+        "MAIN_TEXT": "FOLD INTO ANOTHER DIMENSION",
+        "PORTRAIT_PLAN": "Pink sheet forms a large slanted folded corner through the center, crease running down diagonally. The single blue circle bridges the crease near middle; flat half on left plane, rounded projecting half on right plane. Emerald underside shows below. Tiny caption upper-left paper; fold and blue transformation remain fully inside frame.",
+        "LANDSCAPE_PLAN": "Spread two broad pink sheet faces across the center with a clear diagonal crease nearer right of center. Single blue circle bridges the crease, left half flat and right half visibly rounded forward, dark local shadow on the right face. Emerald underside at lower-right; tiny caption upper-left paper. Wider planes, same one-circle transformation."
+      }
+    },
+    {
+      "case_name": "balance-on-nothing",
+      "values": {
+        "SUBJECT": "Three fully visible separated matte graphic objects: one large warm pink/coral tilted rounded triangular slab in the UPPER part of the paper, one TINY cobalt ball near the middle-lower part, and one short emerald tapered pedestal near the bottom. The pink slab's pointed lower corner aligns above the tiny blue ball. The ball is much smaller than EACH of the TWO empty gaps between the three objects. White paper must visibly separate the slab from the ball and the ball from the pedestal; no contours cropped, no strings, no extra props.",
+        "ACTION": "A heavy pink slab balances across TWO enormous absent contacts. Show a conspicuous WHITE EMPTY BAND between the slab's lowest corner and the blue ball, and another WHITE EMPTY BAND between the bottom of the ball and the top of the green support. EACH gap is at least the FULL blue-ball diameter, preferably larger. No near-touching edges or narrow slivers of white: the ball is isolated with abundant white space above and below. A compact black oval shadow remains contained on the top of the green support.",
+        "DESIGN_DIRECTION": "Make nothing act as a fulcrum. An extreme scale contrast, a tilted heavy upper mass and two impossible white separations create visible tension. Black underside shade gives the pink block weight, while clear empty contacts hold the composition. Avoid a conventional scale or a decorative collection of hovering blobs.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red form the dominant monumental structure; cobalt carries the paradoxical moving or changing element, emerald marks one revealing inner edge or support, near-black gives weight to voids and contact shade. Open off-white paper and fine matte ink grain, localized spray shading only.",
+        "MAIN_TEXT": "BALANCE ON NOTHING",
+        "PORTRAIT_PLAN": "Use explicit separated height zones in a tall 9:16 poster: full pink slab in y=12–43 percent, its lowest tip stopping by y=43 percent; tiny blue ball entirely in y=60–67 percent; full short green pedestal in y=83–94 percent. Keep both intervening height zones completely off-white. Pink slab width about 65 percent of page and blue ball diameter about 8 percent of page width. Large white gaps above AND below the isolated ball. All contours fully visible. Tiny caption upper-left paper. Do not zoom in or make the block tall.",
+        "LANDSCAPE_PLAN": "Use explicit separated height zones in a wide 16:9 poster: complete tilted pink slab in y=12–41 percent, full tiny cobalt ball in y=58–66 percent, full short green pedestal in y=82–93 percent. Each intermediate zone is empty off-white and is larger than the ball diameter. Pink slab stretches across about 55 percent of width; sphere and support align beneath its low corner at center-right. Preserve all silhouettes inside paper margins; tiny caption upper-left."
+      }
+    }
+  ]
+}

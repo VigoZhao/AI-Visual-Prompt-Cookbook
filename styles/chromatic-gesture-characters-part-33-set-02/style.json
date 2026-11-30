@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters Part 33 Set 02 — Ordinary Things Unexpected Possibilities",
+  "style_slug": "chromatic-gesture-characters-part-33-set-02",
+  "style_summary": "Part33 direction correction: readable everyday archetypes transformed by one clear impossible event. Abstracted monumental cut-shape forms retain the source chromatic print language, while a paperclip-bird, candle-butterfly, dice-stairway and paint-doorway make four meanings visible without relying on captions.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined excluded source content",
+    "SUBJECT": "The instantly recognizable simplified main archetype",
+    "VISUAL_TURN": "One clear surreal transformation physically joined to the subject",
+    "MEANING": "The intended idea suggested by the visible transformation, not extra text",
+    "DESIGN_DIRECTION": "Compositional intent and focal transformation",
+    "PALETTE_DIRECTION": "Color roles within the source print palette",
+    "MAIN_TEXT": "The exact sole uppercase caption without punctuation",
+    "PORTRAIT_PLAN": "Independent 9:16 composition",
+    "LANDSCAPE_PLAN": "Independent 16:9 composition"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Monumental asymmetric graphic silhouettes: simplified rounded wedges, broad ink bands and economical cut-shape masses, with exaggerated scale and very little descriptive detail.",
+    "[CORE] Dominant hot pink/magenta and adjacent coral-red turn against cobalt blue and emerald green accents on open off-white matte paper.",
+    "[CORE] Near-black is concentrated weight at inner bends, contact points and selected defining details; avoid a black outline around every object.",
+    "[CORE] Mostly flat saturated ink, crisp bounded silhouettes, selective soft dark-to-color spray shade and fine stochastic print grain; never a glossy 3D render.",
+    "[CORE] Image first, transformation second and a small bold black uppercase sans-serif aside last; sparse editorial hierarchy.",
+    "[FLEX] Use recognizable archetypes in a highly abstracted graphic language. One impossible but visually explicit transformation per case makes the idea readable: clip opens into bird, flame expands into butterfly, chance cube grows steps, pigment becomes an opening.",
+    "[FLEX] Keep four visibly different silhouettes and spatial gestures: an elongated open loop and wing, a upright warm column and bilateral wings, an angular block and descending step run, and a tipped tube feeding a broad arch.",
+    "[FLEX] Adapt both ratios independently. Protect subject-defining details and the continuous transformation join, leaving useful paper around the caption; vary lean, scale, direction and spacing."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man, enlarged ear, side-parted hair, nostril steam, clothing placement and enormous black shoes.",
+    "The exact source words A LITTLE(BIG) MAD. and any source signature, oval creator stamp, logo or watermark.",
+    "Previous Part33 Set01: three offset broad layers, two-branch warm/cool fork, overlapping generic impressions with a shared white cut, and a three-armed connected ribbon body. Do not reuse these abstract-only arrangements or captions.",
+    "Earlier exact premises such as footprint-shaped dice pips and a footprint trail, paper-airplane release, origami crane folding, folded disc gaining volume, mirror escape or shadow doorway. Ordinary archetypes here receive new interactions.",
+    "A detached bird beside a closed clip, a decorative butterfly hovering over an ordinary candle, a freestanding staircase next to a die, or an unrelated painted arch next to a tube; the new form must visibly originate from the subject.",
+    "Do not imitate a stock flat icon, photoreal product catalogue, comic panel or technical diagram; the art remains an expressive monumental print."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "The source converts recognizable anatomy into exaggerated, economical color masses. Transfer its scale contrast, sparse black defining marks, saturated warm/cool blocks, local grainy spray shade and quiet copy, not the exact angry character.",
+    "scope": "The user rejected Part33's unclear abstract direction. This new batch uses recognizable but heavily abstracted archetypes and one connected transformation each. Clarity of subject and visible event takes priority over generic nonrepresentational bands. Human meanings remain visual metaphor, not literal explanatory diagrams."
+  },
+  "composition": {
+    "hierarchy": "Read the main archetype at thumbnail size, then notice its impossible change. Keep the transformation joined and large enough to read. Small copy is subordinate and not needed to identify the event.",
+    "negative_space": "The clip's open interior, paper around the wick-to-wing transition, the stepped path below the cube and the doorway's open interior differentiate the four silhouettes.",
+    "ratio_adaptation": "Follow only the requested ratio plan. Keep all key defining details, connected origins and endpoints visible. Deliberately recompose width and tilt rather than cropping one ratio into another."
+  },
+  "typography": {
+    "family": "Plain compact bold grotesk sans-serif in black uppercase",
+    "role": "Small editorial aside in paper space, one or two short lines if needed",
+    "copy": "Render MAIN_TEXT exactly once, with flexible line breaks but no additional punctuation, labels, numbers, signatures or brand names. Dice pips are physical dots, not text."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Subject recognition and the impossible event must survive a thumbnail view without reading the caption.",
+    "Use a single connected visual transformation; never substitute a detached decorative symbol or two unrelated adjacent props.",
+    "Keep source-defined shapes and details economical: clip bends, candle wick, butterfly wings, round dice pips, stair corners, tube crimp/nozzle and doorway void.",
+    "Four different silhouettes and clear spatial gestures are required, not four versions of a forked ribbon.",
+    "Main caption exact once, small black uppercase, clear of the critical join and without any other wording or signature.",
+    "Preserve a matte graphic print with local contact shade; no photoreal metal, wax, polished plastic or liquid reflections."
+  ],
+  "do": [
+    "Use strongly simplified recognizable contours as anchors for the metaphor.",
+    "Make the change visibly continuous with its source and give it a clear silhouette.",
+    "Check subject and event at thumbnail size before expanding to the second ratio.",
+    "Use independent wide and tall layouts, quiet exact copy and the source palette."
+  ],
+  "avoid": [
+    "Generic abstract-only bands that need prose to explain the concept.",
+    "Passive symbols hovering near otherwise unchanged objects.",
+    "Many simultaneous surreal tricks, extraneous faces, scenery or motion marks.",
+    "Glossy 3D product rendering, coarse distressed paper, tiny decorative fragments or extra branding."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} editorial art poster in the Chromatic Gesture Characters print language. A standalone raster artwork on edge-to-edge off-white matte paper, no mockup frame.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nMAIN SUBJECT: {SUBJECT}\nTHE ONE VISIBLE TRANSFORMATION: {VISUAL_TURN}\nINTENDED MEANING: {MEANING} Suggest this meaning through the visibly connected event; do not add these words or explanatory symbols.\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: For 9:16 use: {PORTRAIT_PLAN} For 16:9 use: {LANDSCAPE_PLAN} Follow only the requested ratio plan. Keep recognition-defining parts and the transformation visible and leave useful paper space.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once, no quotation marks or punctuation. Small bold black uppercase grotesk sans-serif, one or two compact lines in paper space. No other text, labels, explanations, numbers, signature or logo.\n\nPRINT FINISH: Fine low-contrast stochastic ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and near-black shapes and very faint on paper. Local dark grain at bends, overlaps and contacts. Crisp silhouette edges, selective softly diffused dark-to-color spray, mostly flat matte ink. Depict simplified objects graphically, not as polished physical products.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nKeep the image sparse. No extra props, detached symbolic decorations, scenery, outer border, glossy effects, coarse scratches or motion trails. The reader should see what the subject is and how it changes before reading the caption.",
+  "negative_prompt": "No original angry man, nostril steam, source stamp or source wording. No abstract-only generic ribbon arrangement, anonymous blob, outline corporate icon, unrelated hovering symbol, extra props, decorative particles or complex scene. No shiny metal, realistic wax drips, wet liquid reflections, plastic 3D sculpture, photoreal product photography, distressed paper, scratches, signature, watermark, brand logo, explanatory labels, extra words or added punctuation.",
+  "examples": [
+    {
+      "case_name": "clip-becomes-wing",
+      "values": {
+        "SUBJECT": "ONE enormous hot-pink paperclip, recognizable from two nested elongated rounded U bends and broad parallel flat bands. A sparse black shaded inner bend adds weight. Its upper free tip has opened away from the inner loop.",
+        "VISUAL_TURN": "The opened upper free end continues directly into ONE simplified cobalt/emerald bird with a compact side-profile head, short black beak, one tiny black eye and a single broad raised wing. The warm clip end widens continuously into the blue bird neck/body without a gap: the paperclip itself is becoming the bird. The lower two nested U bends remain unmistakably a paperclip. No separate flying bird or additional feathers.",
+        "MEANING": "Freedom begins when a familiar constraint opens into a new possibility.",
+        "DESIGN_DIRECTION": "Contrast the tight parallel paperclip bends below with the expansive bird wing above. The open end is the hinge of the idea; make continuity explicit. Sparse flat print shapes, not wire metal or an ornate bird illustration.",
+        "PALETTE_DIRECTION": "Hot pink/coral dominate the main body, cobalt and emerald articulate selected transformed parts, small near-black defining marks and local shade make the event readable; off-white paper stays open. No silver metal or realistic materials.",
+        "MAIN_TEXT": "BREAK THE LOOP",
+        "PORTRAIT_PLAN": "Lean the tall pink clip from lower-left toward upper-right; preserve both lower nested U bends within paper. At its opened upper tip, the bird body grows toward right with its wing raised into upper-right. Caption upper-left. One compact bird, no detached pieces.",
+        "LANDSCAPE_PLAN": "Tilt the elongated paperclip along a low left-to-center diagonal, both nested U bends visible. Its free right end rises into the bird body and a broad upward wing on right. Spread the closed-to-open contrast across the width. Small caption upper-left."
+      }
+    },
+    {
+      "case_name": "flame-becomes-butterfly",
+      "values": {
+        "SUBJECT": "ONE large hot-pink/coral candle: an upright blunt cylinder represented by a simple broad body and shallow oval top, with exactly one short black wick. Very little wax detail and no holder.",
+        "VISUAL_TURN": "At the wick, one warm flame-shaped base expands seamlessly into ONE unmistakable butterfly silhouette: slim dark central body, two short antennae and four broad rounded asymmetrical wings. The lower warm flame base touches the wick; its upper body and paired wings are the transformed flame, not a detached butterfly hovering above an ordinary flame. Warm pink/red wings dominate with one cobalt upper wing and compact emerald lower-wing reverse. No second conventional flame.",
+        "MEANING": "A small source of warmth can become the beginning of change.",
+        "DESIGN_DIRECTION": "Make flame and butterfly a single changing silhouette, anchored on the black wick. The candle is massive and simple; the wing spread supplies the surprise. Avoid decorative butterfly motifs or many realistic wing veins.",
+        "PALETTE_DIRECTION": "Hot pink/coral dominate the main body, cobalt and emerald articulate selected transformed parts, small near-black defining marks and local shade make the event readable; off-white paper stays open. No silver metal or realistic materials.",
+        "MAIN_TEXT": "LET CHANGE GLOW",
+        "PORTRAIT_PLAN": "Candle rises from lower-middle with its full oval top and wick clear around center. Flame-butterfly spreads broad wings through upper-middle, offset slightly right, its base touching the wick. Leave upper-left paper for the caption and keep both wing tips and candle base visible.",
+        "LANDSCAPE_PLAN": "Place the broad short candle at lower-left/center, with its wick-to-butterfly transformation rising diagonally to the right. Enlarge the wide wing span, keeping the flame base, wick and oval top clear. Caption upper-left paper, no scattered butterflies."
+      }
+    },
+    {
+      "case_name": "chance-becomes-steps",
+      "values": {
+        "SUBJECT": "ONE oversized pink/coral die, unmistakable as a rounded cube in simplified three-plane graphic perspective. Use ordinary round near-black pips arranged plausibly on the visible faces, no letters, numerals, footprint-shaped pips or extra die. A cobalt side face gives a flat printed depth cue.",
+        "VISUAL_TURN": "One lower-right corner of the die extends continuously into a solid emerald/pink stairway of exactly FOUR broad descending steps toward the open paper. The stairway is the same material coming out of the corner and changing the cube's silhouette; its top joins the die face and its bottom extends outward into space. No detached ladder, separate building, person, rolling trail or arrow.",
+        "MEANING": "Chance becomes useful when it is turned into a next step.",
+        "DESIGN_DIRECTION": "The readable chance cube keeps its dots while one corner becomes an actionable path. Use a strong cube-to-step contrast and a single clear connected join. The staircase should be bold and substantial, with four distinct tread/riser corners, not decorative notches.",
+        "PALETTE_DIRECTION": "Hot pink/coral dominate the main body, cobalt and emerald articulate selected transformed parts, small near-black defining marks and local shade make the event readable; off-white paper stays open. No silver metal or realistic materials.",
+        "MAIN_TEXT": "MAKE YOUR NEXT MOVE",
+        "PORTRAIT_PLAN": "Large die occupies upper-left/middle, three graphic faces and round pips visible. A lower-right corner continues into four broad steps descending diagonally toward lower-right, all tread corners inside the paper. Caption upper-left above the die; useful white space around the steps.",
+        "LANDSCAPE_PLAN": "Move the large die to left-middle and let the four-step continuation spread downward and across the right half. Make the cube origin, all four tread/riser corners and the final end clear. Caption upper-left paper. No extra floor, wall or figure."
+      }
+    },
+    {
+      "case_name": "pigment-becomes-doorway",
+      "values": {
+        "SUBJECT": "ONE oversized hot-pink/coral artist paint tube, recognizable by a broad flattened flexible body, a simple folded/crimped top edge and a short cobalt screw-neck nozzle. Unbranded, no printed label and no detached cap.",
+        "VISUAL_TURN": "A thick hot-pink pigment strip visibly exits the nozzle and continues without a gap into ONE broad freestanding arch-shaped doorway. It curves upward, across a rounded top, and back down to make two substantial sides surrounding one large clean off-white open interior. An emerald inner reverse and local black contact shade reveal the arch. The doorway is being made from the tube's continuous paint; not a separate arch, not a painted rainbow and not a scene of a real building.",
+        "MEANING": "Making something can create an opening where none existed.",
+        "DESIGN_DIRECTION": "Turn pigment into spatial possibility using one unmistakable tube-to-arch continuity. Keep the crimped tube shape and screw neck clear, and make the arch's tall open interior look like an entrance, with its two feet separate and its top connected.",
+        "PALETTE_DIRECTION": "Hot pink/coral dominate the main body, cobalt and emerald articulate selected transformed parts, small near-black defining marks and local shade make the event readable; off-white paper stays open. No silver metal or realistic materials.",
+        "MAIN_TEXT": "MAKE AN OPENING",
+        "PORTRAIT_PLAN": "Tilt the large tube downward from upper-left into middle-left, nozzle pointing down/right. The connected pigment turns across lower-middle and rises into a broad tall doorway on the right/lower-right. Keep nozzle-to-pigment join, crimp and complete arch interior clear. Caption upper-left away from tube.",
+        "LANDSCAPE_PLAN": "Large tube tilts down-right on the left half; nozzle faces center-bottom. Thick pigment continuously exits toward a monumental arch on right, leaving a wide off-white doorway opening and two visible feet. Keep tube top, neck and full arch inside useful margins. Small caption upper-left."
+      }
+    }
+  ]
+}

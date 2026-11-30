@@ -1,0 +1,165 @@
+{
+  "style_name": "Editorial Photo-Mask Wordstack",
+  "style_slug": "editorial-photo-mask-wordstack",
+  "style_version": "2.1.0",
+  "style_summary": "A disciplined fashion-editorial poster system built from three stacked rows of monumental rounded grotesk letters that act as clipping masks for one continuous macro photograph, balanced by crisp white gutters, vertical condensed metadata, small utility tabs, and an oxblood-neutral print palette.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A clean pale-white editorial field with narrow outer margins and three dense stacked display rows.",
+    "Monumental ultra-heavy geometric uppercase letters occupy roughly 80 to 90 percent of the canvas.",
+    "The display letters function as photographic clipping masks, with imagery visible only inside the glyph silhouettes.",
+    "One coherent close-up photograph is fragmented across multiple letters and rows rather than shown as a complete rectangular scene.",
+    "Extreme macro cropping reveals partial textures, forms, hands, machinery, flora, or architecture without showing the whole subject at once.",
+    "Crisp white gutters and letter counters sharply separate the photographic glyphs; there is no full-bleed background photograph.",
+    "A tight modular grid leaves asymmetrical side channels for rotated labels, small white tabs, numerals, and a decorative non-scannable parallel-rule motif.",
+    "Ultra-heavy rounded grotesk display typography is paired with compact condensed uppercase supporting typography.",
+    "The palette behaves as roughly 55 to 65 percent pale white neutral, 25 to 35 percent oxblood or crimson, with restrained charcoal or deep navy accents.",
+    "Photography uses soft diffuse frontal light, moderate tonal contrast, lightly desaturated color, and subtle matte editorial-print grain.",
+    "The poster remains flat and frontal, with hard mask edges and no cast shadows, bevels, extrusion, perspective typography, or 3D effects.",
+    "The mood combines Swiss-grid order, provocative fashion-zine scale, tactile macro photography, and utilitarian catalog metadata."
+  ],
+  "source_content_to_avoid": [
+    "The source cosmetics brand name, wordmark, or the exact MAY / BEL / LINE letter sequence and row breaks.",
+    "The phrases NEW YORK, FSHN WEEK, 2019, the printed serial digits, or close substitutes.",
+    "The exact barcode; any parallel-rule motif must be abstract, decorative, and non-scannable.",
+    "The recognizable red-haired, blue-eyed beauty model or any close recreation of her identity.",
+    "The exact eyes, open red-lip mouth, teeth, neck, chest, hair, expression, pose, or crop arrangement.",
+    "A cosmetics, lipstick, makeup campaign, beauty portrait, or fashion-week advertising premise.",
+    "An identical glyph arrangement or matching placement of the source auxiliary labels and date tabs.",
+    "Any brand logo, signature, watermark, username, platform mark, QR code, or identity mark."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Late-2010s experimental fashion-editorial poster combining Swiss modular typography with photographic letter masking.",
+    "composition_logic": "Three tightly stacked rows of giant clipped-image letterforms dominate the field, while narrow side channels carry rotated labels, serial-like microtype, small white tabs, and parallel-rule accents.",
+    "subject_placement": "A single coherent subject is photographed at macro scale and distributed across the glyph interiors so only selected fragments are visible.",
+    "camera_perspective": "Straight-on or near-frontal macro photography with shallow spatial depth; the poster plane itself remains flat and orthographic.",
+    "texture_finish": "Hard clean clipping edges over lightly desaturated, softly lit photography with restrained matte paper grain and mild reproduced-print softness.",
+    "mood_cultural_reference": "Clinical Swiss-grid discipline colliding with provocative independent fashion-zine scale and utilitarian catalog metadata."
+  },
+  "composition": {
+    "layout": "Build three dense, unequal stacked bands of oversized uppercase letterforms on a white field; adapt the exact word breaks to the ratio without copying the source arrangement.",
+    "hierarchy": "Photographic display letters are the first read, fragmented macro subject is the second read, and rotated condensed metadata plus tabs are the tertiary read.",
+    "cropping": "Crop the source photograph so aggressively that the viewer reconstructs the subject from fragments inside multiple glyphs; never reveal a complete rectangular image.",
+    "spacing": "Use narrow outer margins, crisp white gutters between letters and rows, and one asymmetric side channel that interrupts the main grid.",
+    "ratio_behavior": "For 4:5, emphasize a tall three-tier word stack; for 5:4, spread the same three-tier logic laterally while retaining giant masked glyphs and a slim metadata channel."
+  },
+  "typography": {
+    "main_type": "Ultra-heavy uppercase geometric grotesk or rounded slab grotesk with broad strokes, compact counters, softly rounded corners, and extremely tight spacing; the type is a photo mask, not solid ink.",
+    "supporting_type": "Narrow condensed uppercase sans, set vertically or rotated ninety degrees in dark oxblood or charcoal, with disciplined tracking and compact catalog-like alignment.",
+    "microtype": "Tiny serial-like numerals and short utility labels may appear as texture but must remain fictional, non-branded, and non-scannable.",
+    "text_integrity": "Use only the case headline and supporting copy; do not introduce brand names, years from the source, or extra marketing slogans."
+  },
+  "color_palette": {
+    "base": "Clean white to very pale warm gray, occupying the majority of the surface.",
+    "primary_photo_color": "Oxblood, dried-crimson, muted burgundy, and dark wine tones inside the photographic letterforms.",
+    "skin_or_material_neutral": "Pale blush, soft stone, bone, or brushed-metal neutral highlights chosen to suit the new subject.",
+    "dark_accent": "Restrained charcoal, near-black, or deep blue-black for supporting type and shadow fragments.",
+    "behavior": "Keep the palette narrow, subdued, and materially photographic; avoid bright rainbow color, neon gradients, or glossy commercial color grading."
+  },
+  "photographic_direction": {
+    "rendering": "Use one coherent high-resolution macro editorial photograph as the image source, then reveal it exclusively through the giant letter masks.",
+    "lighting": "Soft diffuse frontal or broad side light with gentle highlight rolloff, moderate contrast, and no theatrical rim glow.",
+    "focus": "Crisp focal details at the most informative fragments with mild natural falloff elsewhere; avoid artificial bokeh overload.",
+    "finish": "Lightly desaturated analog-editorial reproduction with subtle matte grain, clean clipping boundaries, and no heavy glitch degradation."
+  },
+  "design_rules": [
+    "Use three stacked rows of monumental photo-filled letters as the dominant architecture.",
+    "Reveal one continuous macro photograph only through the glyph silhouettes.",
+    "Keep the background white and the gutters crisp; never place a full rectangular photo behind the type.",
+    "Reserve one narrow asymmetric channel for rotated condensed metadata and utility accents.",
+    "Include at most one abstract non-scannable parallel-rule block and a few compact white tabs.",
+    "Adapt word breaks for the canvas while avoiding the source's exact letter sequence and placement.",
+    "Maintain the oxblood, pale-neutral, and charcoal palette proportions across every case.",
+    "Keep the layout flat, sparse, typographically dominant, and editorial rather than promotional."
+  ],
+  "do": [
+    "Make the giant rounded glyph masks occupy most of the canvas.",
+    "Fragment the new subject coherently across several letters and all three rows.",
+    "Use sharp white channels and counters to create rhythm and legibility.",
+    "Pair the wordstack with one rotated condensed label and restrained micro-metadata.",
+    "Preserve the narrow oxblood-neutral palette and soft matte macro photography.",
+    "Keep auxiliary rules decorative, fictional, and visibly non-scannable."
+  ],
+  "avoid": [
+    "No source brand, source phrases, original year, original serial number, recognizable model, cosmetics campaign, or beauty close-up.",
+    "No complete face, open lipstick mouth, red-haired portrait, or source crop arrangement.",
+    "No real barcode, QR code, logo, watermark, username, app mark, or commercial identity.",
+    "No full-bleed photograph, separate photo panel, dense collage, product pack shot, or conventional magazine cover.",
+    "No thin serif headline, script lettering, outlined type, drop shadows, bevels, extrusion, or 3D typography.",
+    "No rainbow palette, neon gradients, glossy CGI, heavy glitch noise, torn-paper collage, or decorative sticker clutter."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} raster poster in the Editorial Photo-Mask Wordstack visual style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these concrete style rules: use a clean pale-white editorial field with narrow margins; construct three dense unequal stacked rows of ultra-heavy uppercase rounded geometric grotesk letters that occupy 80 to 90 percent of the canvas; use those letterforms as hard-edged clipping masks for one continuous macro photograph of the new subject, with the photograph visible only inside the glyphs and coherently fragmented across multiple letters and rows; preserve crisp white gutters and counters with no full-bleed background image; adapt the word breaks to the selected aspect ratio without copying the source layout; place a slim asymmetric side channel containing one rotated condensed uppercase label, fictional serial-like microtype, a few compact white tabs, and at most one abstract non-scannable parallel-rule motif; keep the palette near 60 percent white, 30 percent oxblood or muted crimson photography, and 10 percent charcoal or deep navy accents; use soft diffuse frontal light, moderate contrast, lightly desaturated color, restrained matte print grain, and clean mask boundaries; keep the entire poster flat, sparse, grid-disciplined, and typographically dominant. Avoid the source cosmetics brand, source words, source year, original barcode, recognizable source model, beauty campaign, lipstick mouth, complete face, logos, watermarks, QR codes, real barcodes, full rectangular photo panels, full-bleed photography, thin serif or script type, outlined or extruded lettering, bevels, cast shadows, 3D effects, glossy CGI, rainbow color, neon gradients, heavy glitch noise, dense collage, and sticker clutter. Important content rule: match the style fidelity anchors first, then change the source content completely by using the supplied new subject, action, prop, location, text, and story premise.",
+  "negative_prompt": "Source cosmetics brand or wordmark, MAY BEL LINE letter sequence, NEW YORK, FSHN WEEK, 2019, source serial digits, exact barcode, scannable barcode, QR code, recognizable red-haired blue-eyed model, beauty portrait, makeup campaign, lipstick mouth, open mouth, complete face, source pose or crop, logos, watermarks, usernames, platform marks, full-bleed photo, rectangular photo panel, conventional magazine cover, dense collage, product pack shot, thin serif type, script type, outline type, bevel, extrusion, drop shadow, 3D typography, glossy CGI, rainbow palette, neon gradient, heavy glitch, torn paper, sticker clutter, illegible cluttered copy.",
+  "examples": [
+    {
+      "case_name": "nocturne-botanical",
+      "values": {
+        "SUBJECT": "a pale luna moth and an oxblood orchid",
+        "SUBJECT_ACTION": "the moth slowly opening its wings as dew gathers on the orchid petals",
+        "PRODUCT_OR_PROP": "a small brushed-metal botanical specimen tag",
+        "LOCATION": "a misted nocturnal glasshouse",
+        "BACKGROUND_ELEMENTS": "dark leaves, condensed glass, fine wing scales, and soft greenhouse structure",
+        "MAIN_TEXT": "NOCTURNE split into NOC / TUR / NE across three unequal rows",
+        "SECONDARY_TEXT": "BOTANICAL STUDY / GLASSHOUSE 04",
+        "ACCENT_SYMBOL": "a small crescent mark with an abstract non-scannable parallel-rule block",
+        "WARDROBE_STYLE": "not applicable; no person, no clothing, organic macro still life"
+      }
+    },
+    {
+      "case_name": "velocity-transit",
+      "values": {
+        "SUBJECT": "a burgundy streamlined commuter train",
+        "SUBJECT_ACTION": "banking through a rain-wet elevated station at night",
+        "PRODUCT_OR_PROP": "an illuminated signal mast",
+        "LOCATION": "a modern elevated urban rail platform",
+        "BACKGROUND_ELEMENTS": "wet steel, reflected track lights, rain beads, and blurred structural ribs",
+        "MAIN_TEXT": "VELOCITY split into VE / LOC / ITY across three unequal rows",
+        "SECONDARY_TEXT": "NIGHT LINE / PLATFORM 07",
+        "ACCENT_SYMBOL": "a compact directional chevron with an abstract non-scannable parallel-rule block",
+        "WARDROBE_STYLE": "not applicable; no person, industrial transit photography"
+      }
+    },
+    {
+      "case_name": "earthwork-studio",
+      "values": {
+        "SUBJECT": "a craftsperson's clay-covered hands and a dark red stoneware vessel",
+        "SUBJECT_ACTION": "shaping the vessel on a spinning pottery wheel with the face kept completely outside frame",
+        "PRODUCT_OR_PROP": "a wooden rib tool and a coil of cutting wire",
+        "LOCATION": "a quiet ceramic studio",
+        "BACKGROUND_ELEMENTS": "wet clay ridges, wheel rings, linen cloth, and shadowed shelving",
+        "MAIN_TEXT": "EARTHWORK split into EAR / THW / ORK across three unequal rows",
+        "SECONDARY_TEXT": "MATERIAL STUDY / KILN 06",
+        "ACCENT_SYMBOL": "a small concentric-ring mark with an abstract non-scannable parallel-rule block",
+        "WARDROBE_STYLE": "charcoal work apron visible only as a cropped textile fragment; no face"
+      }
+    },
+    {
+      "case_name": "deep-field-signal",
+      "values": {
+        "SUBJECT": "a white radio telescope dish and exposed receiver assembly",
+        "SUBJECT_ACTION": "pivoting toward a muted crimson dawn sky",
+        "PRODUCT_OR_PROP": "the geometric receiver feed and support truss",
+        "LOCATION": "a remote desert observatory",
+        "BACKGROUND_ELEMENTS": "pale mineral ground, fine truss details, distant low ridges, and atmospheric haze",
+        "MAIN_TEXT": "SIGNAL split into SIG / NA / L across three unequal rows",
+        "SECONDARY_TEXT": "DEEP FIELD / ARRAY 12",
+        "ACCENT_SYMBOL": "a small coordinate crosshair with an abstract non-scannable parallel-rule block",
+        "WARDROBE_STYLE": "not applicable; no person, precise scientific infrastructure photography"
+      }
+    }
+  ]
+}

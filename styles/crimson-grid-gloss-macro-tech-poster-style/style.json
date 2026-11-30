@@ -1,0 +1,190 @@
+{
+  "style_name": "Crimson Grid Gloss Macro Tech Poster",
+  "style_slug": "crimson-grid-gloss-macro-tech-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A high-density retro-future editorial poster system that pairs an oversized glossy macro photograph with a narrow technical dossier rail, all segmented by thin white rounded grids over a saturated crimson field and finished with restrained analog print grain.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main product, specimen, machine, or sculptural object",
+    "SUBJECT_ACTION": "how the subject is presented, tested, opened, scanned, or activated",
+    "PRODUCT_OR_PROP": "supporting object, product, instrument, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "short futuristic display headline",
+    "SECONDARY_TEXT": "compact technical microcopy",
+    "ACCENT_SYMBOL": "small repeated geometric symbol",
+    "WARDROBE_STYLE": "styling direction for any visible hands or human elements",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A rigid asymmetric editorial split: a narrow technical dossier rail occupies roughly 26 to 32 percent of the frame while one dominant macro photograph fills the remaining field.",
+    "The entire poster is subdivided by hairline white rules into many unequal rounded-corner modules, including horizontal slices through the hero photograph.",
+    "The hero subject is extremely close, glossy, tactile, and aggressively cropped so only selected surfaces or mechanisms are visible.",
+    "A saturated crimson and scarlet field dominates, balanced by porcelain white, pale gray, black-red shadows, and small chrome reflections.",
+    "Photographic depth and liquid specular highlights coexist with flat two-dimensional diagrams, line art, and typography.",
+    "The dossier rail contains one wireframe object study, one optical stripe or contour graphic, one small technical text block, and one wireframe terrain or waveform panel.",
+    "The display headline uses a custom geometric techno alphabet with thin-to-medium strokes, wide spacing, cut corners, and altered crossbars.",
+    "Secondary labels use tiny uppercase monospaced or technical grotesk lettering arranged in short stacked lines.",
+    "Fine analog grain, restrained halftone noise, slight ink bleed, and softened photo sharpness unify photography and graphics without obscuring key edges.",
+    "Hard frontal or side lighting creates wet-looking white highlights and dense burgundy shadows, with no soft pastel ambience.",
+    "The layout is dense and almost archival, yet remains disciplined through repeated white borders, aligned baselines, and a limited palette.",
+    "The mood blends late-1990s cyber editorial design, experimental fashion catalogues, industrial diagnostics, and synthetic laboratory imagery."
+  ],
+  "source_content_to_avoid": [
+    "The exact pale human face, extreme mouth crop, glossy red lips, visible teeth, tongue, or distinctive facial expression from the source.",
+    "Black metallic spikes, thorn-like hardware around a mouth, liquid dripping from lips, or the same beauty-versus-danger story premise.",
+    "The source name PARSIFAL, the four repeated circular glyphs, the model or survival-system copy, the first-person thorn paragraph, or any source wording.",
+    "The exact torus wireframe drawing, the exact striped panels, the exact wavy topography, or the same panel illustrations copied literally.",
+    "The exact left-sidebar-to-face grid map, including identical module sizes, crop boundaries, and object placement.",
+    "The same scarlet cosmetic styling, white-painted skin, black hood, or identifiable pose and anatomy.",
+    "Any watermark, username, creator credit, platform mark, QR code, signature, logo, brand mark, or product identity.",
+    "A direct recreation of the source story, subject, scene, prop, typography content, or distinctive identity."
+  ],
+  "visual_deconstruction": {
+    "style_category": "retro-future cyber editorial poster, technical fashion dossier, macro photographic grid collage",
+    "composition_logic": "A narrow red information rail and a much larger photographic field are locked into a single outer frame. Thin white rounded rectangles subdivide both zones, turning the poster into an archival interface without behaving like a literal screen UI.",
+    "subject_placement": "The main subject fills most of the wide field and is cropped at multiple edges. Horizontal grid rules cut across it, while a narrow strip on the far edge may show a secondary detail crop.",
+    "camera_perspective": "Extreme macro or close product photography from a slightly oblique angle, with shallow spatial depth, enlarged surfaces, and selective focus.",
+    "typography_behavior": "One medium-to-large geometric display title sits in the upper or middle dossier rail. Tiny monospaced specifications and compact labels occupy lower modules and behave partly as visual texture.",
+    "color_palette_behavior": "Crimson is the dominant base and photographic tint. White rules and pale highlights create structure, while deep wine shadows and small chrome or charcoal accents add depth.",
+    "graphic_elements": "Hairline rounded grids, wireframe meshes, contour fields, optical stripes, tiny four-dot corner ornaments, barcode-like ticks, micro labels, and modular crops.",
+    "texture_finish": "Glossy tactile photography is passed through fine print grain, subtle halftone, slight blur, and faint ink bleed. Flat line graphics retain crisp white strokes.",
+    "lighting": "Hard directional light produces wet specular highlights, blown white edges, reflective chrome glints, and dense red-black shadow pockets.",
+    "mood": "Clinical but sensual, engineered, archival, synthetic, confrontational, and distinctly late-1990s to early-2000s cyber editorial."
+  },
+  "composition": {
+    "outer_frame": "Use a thin white perimeter rule with softly rounded corners and a minimal inset margin.",
+    "primary_split": "Reserve approximately 26 to 32 percent for a dossier rail and 68 to 74 percent for the dominant macro photograph.",
+    "grid_system": "Subdivide both zones with thin white rules into unequal modules; use two to four horizontal slices through the hero image and occasional narrow edge crops.",
+    "hero_crop": "Let the main subject fill 70 to 95 percent of the photographic field and crop it aggressively at two or more edges.",
+    "information_rail": "Stack a wireframe study, display title, microcopy, optical pattern, small secondary diagram, and lower waveform or terrain module.",
+    "aspect_ratio_rules": {
+      "4:5": "Use a tall poster with the dossier rail on the left and the hero image extending vertically across the right; keep the bottom waveform module visible.",
+      "5:4": "Use a wide editorial plate with a left dossier rail and broad right hero field; distribute three or four horizontal image slices and preserve the asymmetric split."
+    }
+  },
+  "typography": {
+    "headline": "Custom geometric techno display lettering, uppercase, wide tracking, thin-to-medium strokes, cut corners, interrupted crossbars, and compact placement inside the dossier rail.",
+    "secondary": "Tiny uppercase monospaced or technical grotesk labels, stacked in short lines with generous line spacing and occasional numeric ticks.",
+    "text_behavior": "Keep the main title to one or two short words. Use new generic technical language only; all copy must be unrelated to the source.",
+    "legibility": "The main title should be recognizable and intentional. Microcopy may be partly abstracted as texture but should remain clean, brandless, and non-identifying."
+  },
+  "color_palette": {
+    "primary": [
+      "saturated signal crimson #e11b16",
+      "hot scarlet #f22a1b",
+      "porcelain white #f4f0e8"
+    ],
+    "secondary": [
+      "deep oxblood #3a090c",
+      "fog gray #c9c4c0",
+      "charcoal red-black #160b0c"
+    ],
+    "accent": [
+      "small chrome silver reflections",
+      "rare pale cyan-gray glint"
+    ],
+    "proportions": "Approximately 65 percent crimson and scarlet, 22 percent pale photographic surfaces and white rules, 10 percent oxblood shadows, and 3 percent chrome or cool glints.",
+    "behavior": "Treat crimson as both a flat graphic field and a photographic color cast; avoid broad rainbow palettes, warm beige minimalism, or multiple competing accent hues."
+  },
+  "photographic_direction": {
+    "rendering_mode": "Extreme macro editorial photography combined with flat technical line graphics and diagram modules.",
+    "surface_quality": "Prioritize wet gloss, translucent resin, polished ceramic, rubber, glass, brushed metal, or lacquered surfaces with visible specular highlights.",
+    "camera": "Macro lens or tightly cropped close-product lens from a slightly oblique view, with shallow depth and selective focus.",
+    "lighting": "Hard directional flash or narrow studio light, bright white specular streaks, red bounce, and deep burgundy shadows.",
+    "post_processing": "Strong crimson color grade, compressed contrast, fine analog grain, restrained halftone, faint ink bleed, and slight photo softness while preserving readable borders and diagrams."
+  },
+  "design_rules": [
+    "Treat the white rounded grid as structural architecture, not a decorative overlay.",
+    "Keep the left dossier rail visually independent from the hero photograph while aligning both to the same outer frame.",
+    "Use exactly one dominant macro subject and a small number of supporting detail crops.",
+    "Combine realistic tactile photography with precise flat white diagrams in every output.",
+    "Include at least three dossier modules: a wireframe study, an optical or contour pattern, and a technical microcopy block.",
+    "Use a short original techno headline and entirely new secondary copy.",
+    "Preserve the crimson-white-oxblood palette and allow only tiny chrome or cool glints.",
+    "Apply visible but restrained print grain; do not let noise overpower boundaries, typography, or surface detail.",
+    "Change the hero subject, supporting prop, diagram geometry, title, and story premise for every case.",
+    "Keep all imagery and text brandless, clean of watermarks, and unrelated to the source identity."
+  ],
+  "do": [
+    "Use a narrow dossier rail beside an oversized macro photograph.",
+    "Use thin white rounded modules that slice across both flat graphics and photography.",
+    "Use crimson fields, porcelain highlights, oxblood shadows, and tiny chrome reflections.",
+    "Use glossy tactile materials, hard specular light, shallow depth, and aggressive cropping.",
+    "Use original wireframe studies, contour maps, optical stripes, four-dot ornaments, and micro labels.",
+    "Use a short geometric techno headline and compact generic supporting copy.",
+    "Use fine analog grain and slight print softness while keeping the grid crisp."
+  ],
+  "avoid": [
+    "Do not recreate the source face, lips, mouth, teeth, tongue, spikes, liquid drip, or danger-beauty premise.",
+    "Do not use the name PARSIFAL, source paragraphs, source labels, or copied glyph arrangements.",
+    "Do not copy the exact torus, wave mesh, optical pattern, panel dimensions, or source grid map.",
+    "Do not turn the design into a clean modern dashboard, flat vector infographic, sparse Swiss poster, or full-bleed cinematic photograph.",
+    "Do not replace the limited crimson palette with neon rainbow gradients or many accent colors.",
+    "Do not use soft lifestyle lighting, pastel mood, beige minimalism, or diffuse natural daylight.",
+    "Do not add real logos, brand marks, watermarks, usernames, platform UI, QR codes, or creator signatures.",
+    "Do not overuse grain, glitch, chromatic aberration, torn paper, ransom-note collage, or illegible text."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"crimson-grid-gloss-macro-tech-poster-style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these literal style rules. Build a rigid asymmetric editorial split with a narrow technical dossier rail occupying about 28 percent of the frame and one dominant macro photographic field occupying about 72 percent. Enclose the poster in a thin white rounded perimeter and subdivide both zones with hairline white rounded-corner modules; let two to four horizontal rules slice through the hero photograph. Crop the single hero subject extremely close so glossy surfaces fill most of the photographic field, with one narrow edge detail crop allowed. In the dossier rail, include a new wireframe object study, a new optical stripe or contour panel, a compact technical microcopy block, tiny four-dot ornaments, and a lower wireframe terrain or waveform module. Set the short main headline in custom geometric uppercase techno lettering with wide tracking, cut corners, and interrupted crossbars; use tiny uppercase monospaced labels for secondary text. Use a strict signal-crimson, hot-scarlet, porcelain-white, oxblood, and red-black palette with only tiny chrome or pale cool glints. Photograph with a macro lens from a slightly oblique angle, shallow depth, hard directional flash, wet white specular streaks, reflective highlights, and dense burgundy shadows. Unify the photograph and flat diagrams with fine analog print grain, restrained halftone, slight ink bleed, and mild softness, while keeping the white borders and major lettering clean.\n\nAvoid: no copied human face or mouth, no glossy red lips, no teeth or tongue, no black spikes or thorn hardware, no source name or source copy, no exact source diagrams, no identical grid map, no real logo, no watermark, no username, no QR code, no platform mark, no clean dashboard UI, no flat vector-only poster, no rainbow gradient, no pastel lifestyle light, no beige minimalism, no torn-paper collage, no ransom-note type, no excessive glitch, no heavy noise, no low resolution.\n\nImportant content rule: match the reference style first, then change the source content. Use a new subject, new action, new prop, new setting, new diagrams, and new text while preserving the style fidelity anchors.",
+  "negative_prompt": "No copied pale face, no extreme mouth crop, no glossy red lips, no teeth, no tongue, no black metal spikes, no thorn hardware, no liquid dripping from a mouth, no PARSIFAL, no source survival-system copy, no copied first-person paragraph, no exact torus wireframe, no exact optical stripe panel, no exact wave mesh, no identical grid layout, no brand logo, no watermark, no username, no QR code, no platform UI, no signature, no modern app dashboard, no flat vector-only art, no sparse Swiss minimalism, no cinematic full-bleed scene, no rainbow neon gradient, no pastel palette, no beige lifestyle styling, no soft natural daylight, no torn-paper collage, no ransom-note typography, no excessive glitch, no chromatic-aberration overload, no heavy destructive noise, no illegible headline, no low resolution.",
+  "examples": [
+    {
+      "case_name": "orbital-weather-drone",
+      "values": {
+        "SUBJECT": "a compact brandless orbital weather drone with a translucent sensor dome and lacquered red heat-shield petals",
+        "SUBJECT_ACTION": "resting open on a calibration cradle while a robotic probe scans its sensor array",
+        "PRODUCT_OR_PROP": "a chrome calibration probe and modular ceramic cradle",
+        "LOCATION": "a crimson aerospace diagnostics bay",
+        "BACKGROUND_ELEMENTS": "new orbital path wireframes, pressure contour stripes, generic telemetry ticks, and cropped reflections of lab hardware",
+        "MAIN_TEXT": "SKY TRACE",
+        "SECONDARY_TEXT": "ATMOSPHERE UNIT / CALIBRATION ACTIVE / RANGE 08",
+        "ACCENT_SYMBOL": "four tiny diamond points",
+        "WARDROBE_STYLE": "no visible person; only a slim mechanical probe enters the frame"
+      }
+    },
+    {
+      "case_name": "seed-vault-capsule",
+      "values": {
+        "SUBJECT": "a translucent botanical seed-vault capsule containing a curled crimson fern sprout and suspended moisture beads",
+        "SUBJECT_ACTION": "opening under inspection as segmented glass shells separate around the living specimen",
+        "PRODUCT_OR_PROP": "a brandless ceramic preservation ring with tiny chrome latches",
+        "LOCATION": "a synthetic seed archive laboratory",
+        "BACKGROUND_ELEMENTS": "new germination wireframes, cellular contour bands, specimen index marks, and one narrow crop of glass condensation",
+        "MAIN_TEXT": "VITAL SEED",
+        "SECONDARY_TEXT": "ARCHIVE CELL / HUMIDITY STABLE / CYCLE 12",
+        "ACCENT_SYMBOL": "four tiny circular points",
+        "WARDROBE_STYLE": "no visible person; the specimen is handled by clean ceramic mechanisms"
+      }
+    },
+    {
+      "case_name": "modular-audio-console",
+      "values": {
+        "SUBJECT": "a sculptural brandless modular audio console with translucent red keys, porcelain rotary controls, and polished steel patch bays",
+        "SUBJECT_ACTION": "activating as one key depresses and a row of optical level meters wakes",
+        "PRODUCT_OR_PROP": "a coiled clear audio cable with a chrome connector",
+        "LOCATION": "an experimental sound-measurement studio",
+        "BACKGROUND_ELEMENTS": "new waveform wireframes, interference stripes, frequency contour blocks, and a narrow crop of vibrating speaker mesh",
+        "MAIN_TEXT": "SIGNAL CORE",
+        "SECONDARY_TEXT": "MODULAR TONE / INPUT 04 / RESONANCE READY",
+        "ACCENT_SYMBOL": "four tiny square points",
+        "WARDROBE_STYLE": "one anonymous hand may appear only as a cropped red rubber fingertip pressing a control, with no face or identity"
+      }
+    },
+    {
+      "case_name": "kinetic-running-shoe",
+      "values": {
+        "SUBJECT": "a brandless sculptural running shoe with porcelain mesh, a translucent crimson sole, and small chrome tension plates",
+        "SUBJECT_ACTION": "flexing on a mechanical gait-testing platform as the sole compresses under measured force",
+        "PRODUCT_OR_PROP": "a compact force plate with ceramic hinges",
+        "LOCATION": "a crimson footwear motion laboratory",
+        "BACKGROUND_ELEMENTS": "new pressure-map contours, lace-path wireframes, stride curves, technical ticks, and a narrow macro crop of sole texture",
+        "MAIN_TEXT": "MOTION TEST",
+        "SECONDARY_TEXT": "FLEX INDEX / LOAD CYCLE 27 / TRACTION READY",
+        "ACCENT_SYMBOL": "four tiny cross points",
+        "WARDROBE_STYLE": "no visible model; use only the shoe and the mechanical testing rig"
+      }
+    }
+  ]
+}

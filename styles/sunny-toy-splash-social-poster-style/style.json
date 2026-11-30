@@ -1,0 +1,177 @@
+{
+  "style_name": "Sunny Toy Splash Social Poster Style",
+  "style_slug": "sunny-toy-splash-social-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-energy mobile poster style built from glossy toy-like 3D characters, a tilted rounded screen portal, saturated summer colors, thick block headline typography, and playful sticker/doodle accents. The system feels like a youth campaign key visual: loud, polished, dimensional, and built for immediate social feed impact.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Tall social campaign poster logic with a compact top badge zone, a large central action scene, and an oversized bottom headline block.",
+    "Sunny yellow or warm candy-color background occupying a major share of the layout, balanced by glossy cyan, aqua, and deep blue action forms.",
+    "A tilted rounded-rectangle screen or portal frame behind the subject, with transparent glass edges, bevel highlights, and a strong sense of depth.",
+    "Large toy-like 3D subject in the foreground, cropped aggressively so one limb or prop pushes toward the viewer in exaggerated perspective.",
+    "Smooth C4D/plastic rendering with soft bevels, oversized facial features, bright catchlights, and polished toy-surface shading.",
+    "Sweeping liquid, ribbon, foam, air, or motion shapes that curl from the frame toward the viewer as a sculptural action path.",
+    "Bold CJK-inspired display headline near the lower third with white fill, thick black outline, hard drop shadow, and compressed stacked rhythm.",
+    "A second energetic handwritten brush-script layer or neon marker slash crossing behind or through the headline.",
+    "Floating sticker badges, small speech bubbles, hearts, sparkles, transparent bubbles, and rounded decorative blobs around the hero scene.",
+    "Foreground elements use shallow-depth blur and partial cropping to create a feed-ad snapshot feeling while the main subject remains crisp.",
+    "Lighting is bright, clean, and commercial: high saturation, glossy highlights, soft sky-blue reflections, no gritty texture.",
+    "The composition should feel dense and kinetic but still readable, with the subject and headline forming the two dominant visual masses."
+  ],
+  "source_content_to_avoid": [
+    "The exact short-video platform mark, licensed cartoon sea-character logo, or any recognizable brand collaboration lockup from the reference.",
+    "The sponge-shaped mascot hat, starfish-style headpiece, red-haired girl, duplicated background rider, or any character silhouette from the source.",
+    "The source surfing premise, ocean-wave phone exit, beachwear promotion, yellow patterned board, and exact summer outfit story.",
+    "The original Chinese headline, search-bar callout, footer copyright line, platform marks, and any watermark or creator signature.",
+    "The exact top logo placement, split brand lockup, source mascot sticker, or identical bottom typography wording.",
+    "Any direct reuse of the original face expression, camera crop, board angle, hat shape, or blue-wave shape as a recognizable scene copy."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Glossy 3D cartoon social advertising poster with mobile-campaign typography and toy-commercial rendering.",
+    "composition_logic": "A stacked poster: top identity/badge strip, large tilted screen portal, oversized foreground action subject, and a heavy typographic block anchored at the bottom.",
+    "subject_placement": "The primary subject is huge, off-center, diagonally crossing the frame, with a near-camera limb or prop cropped by the canvas edge.",
+    "camera_perspective": "Wide-angle toy photography illusion with strong foreshortening, a low-to-mid camera angle, and objects bursting forward from a screen-like frame.",
+    "typography_behavior": "Large block headline dominates the lower third; secondary text appears as compact pill labels or small badges; script strokes add speed and handmade energy.",
+    "color_behavior": "Warm yellow and candy pastels contrast with saturated cyan/blue action forms, with small hot-pink, lime, white, and red accent marks.",
+    "graphic_elements": "Rounded screen frame, stickers, bubbles, icons, brush slashes, hearts, speech bubbles, and semi-transparent foreground blobs.",
+    "finish": "Polished 3D toy plastic, glossy glass rim, soft bloom highlights, clean vector-like doodles, and shallow foreground blur."
+  },
+  "composition": {
+    "layout": "Use a dense feed-ad poster hierarchy: compact top decorative identity area, tilted rounded portal in the center, oversized 3D action subject breaking the portal plane, and a large bottom headline.",
+    "scale": "The subject should occupy roughly half of the frame area in vertical layouts and at least one third in horizontal layouts; the headline must remain visually heavy.",
+    "depth": "Layer the design from background color field to screen portal, action flow, foreground subject, blurred foreground blobs, then bottom type.",
+    "aspect_ratio_behavior": "For 9:16, stack vertically with the subject falling diagonally into the viewer. For 16:9, spread the portal and action path horizontally while keeping the headline bold and prominent."
+  },
+  "typography": {
+    "headline": "CJK-inspired block display type, white fill, black outline, subtle blue-gray side shadow, stacked or compressed, large enough to overlap the action scene.",
+    "script_layer": "Loose neon brush-script strokes, marker slashes, or hand-drawn speed lines in yellow, aqua, or lime, layered behind or across the headline.",
+    "secondary_text": "Small pill-shaped label, rounded badge, or tiny caption strip; keep it clean and campaign-like without platform marks.",
+    "text_rule": "Do not imitate any source wording. Use new short headline text and new supporting copy for every case."
+  },
+  "color_palette": {
+    "dominant": [
+      "sunny yellow",
+      "aqua cyan",
+      "deep pool blue",
+      "clean white"
+    ],
+    "accents": [
+      "hot pink",
+      "lime green",
+      "soft peach skin tone",
+      "candy red",
+      "pale sky blue"
+    ],
+    "behavior": "Keep a warm bright field behind the action, let cyan/blue sculpt the main motion volume, then use pink/lime/white for small visual sparks and sticker accents."
+  },
+  "image_treatment": {
+    "rendering": "Glossy high-resolution 3D toy illustration with commercial C4D polish, smooth rounded geometry, bright specular highlights, and soft ambient occlusion.",
+    "lighting": "Clean summer studio lighting mixed with sky-blue environmental reflections; strong clarity on the subject and mild bloom on glass or liquid edges.",
+    "texture": "Mostly smooth plastic and glass; avoid grain, grit, painterly brush texture, or realistic documentary photography.",
+    "depth_of_field": "Main subject and headline crisp; foreground decorative blobs and tiny edge elements can be soft and motion-blurred."
+  },
+  "design_rules": [
+    "Build the scene around a tilted rounded screen portal that feels like a glossy app-window or toy display, but contains no platform identity.",
+    "Make the hero subject break the frame boundary with one exaggerated near-camera limb or prop for kinetic perspective.",
+    "Use sweeping blue, cyan, or translucent motion forms to connect the screen portal to the foreground action path.",
+    "Anchor the lower third with oversized CJK-inspired block lettering and a second brush-script energy layer.",
+    "Place small stickers, badges, bubbles, and icons around the action path; keep them secondary to subject and headline.",
+    "Preserve a cheerful commercial toy-ad mood with saturated color, clean lighting, and rounded shape language."
+  ],
+  "do": [
+    "Use glossy 3D cartoon/toy rendering with strong depth and polished plastic surfaces.",
+    "Keep the palette bright, sunny, aquatic, and candy-like, with yellow and cyan/blue as major anchors.",
+    "Make the poster feel like a finished social campaign key visual rather than a rough sketch.",
+    "Use new subjects, props, text, and story premises for every generated case.",
+    "Keep typography large, outlined, dimensional, and tightly integrated with the action scene."
+  ],
+  "avoid": [
+    "Do not include platform logos, watermarks, QR codes, creator handles, copyright lines, or recognizable brand marks.",
+    "Do not recreate the source's sponge mascot, starfish hat, red-haired child, surfboard, ocean wave, or exact promotion premise.",
+    "Do not shift into flat vector art, vintage paper collage, gritty street poster, anime cel shading, or photoreal product photography.",
+    "Do not make the layout sparse; this style needs dense kinetic action, large type, and decorative social-poster accents.",
+    "Do not use the original reference text or a near-translation of it."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished social campaign poster in the Sunny Toy Splash Social Poster Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop or product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe and styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these visual rules: compact top badge zone without real logos; tilted rounded glassy screen portal behind the action; oversized glossy 3D toy-like subject breaking out toward the viewer with exaggerated wide-angle perspective; sweeping cyan, blue, or translucent motion forms; sunny yellow/candy-color background; floating bubbles, stickers, hearts, speech bubbles, sparkles, and soft blurred foreground blobs; oversized lower-third CJK-inspired block headline with white fill, thick black outline, and hard shadow; energetic handwritten brush-script strokes crossing the headline; bright commercial summer lighting, clean C4D plastic surfaces, soft bevels, crisp subject, mild bloom on glass and liquid edges. Important content rule: preserve the style anchors first, then change the content completely from the source. Use no recognizable brands, no platform marks, no watermark, no QR code, and no source characters.",
+  "negative_prompt": "No real platform logos, no brand collaboration lockups, no watermark, no QR code, no creator handle, no copyright footer, no sponge-shaped mascot, no starfish hat, no red-haired source character, no surfboard, no ocean-wave phone exit, no exact source headline, no app search bar, no copied sticker face, no flat vector poster, no rough storyboard, no grunge paper collage, no photorealistic ad photography, no horror mood, no muted palette, no sparse minimalist layout.",
+  "examples": [
+    {
+      "case_name": "soda-delivery",
+      "values": {
+        "SUBJECT": "a cheerful toy courier with oversized goggles and peach-colored cheeks",
+        "SUBJECT_ACTION": "bursting forward on a transparent bubble scooter while reaching toward the viewer with one gloved hand",
+        "PRODUCT_OR_PROP": "a crate of glowing fruit soda bottles strapped to the scooter",
+        "LOCATION": "a candy-colored city plaza seen through a tilted rounded glass portal",
+        "BACKGROUND_ELEMENTS": "sparkling soda ribbons, tiny fruit stickers, sky-blue glass rim highlights, floating hearts and bubbles",
+        "MAIN_TEXT": "果味起飞",
+        "SECONDARY_TEXT": "fresh pop route",
+        "ACCENT_SYMBOL": "✦",
+        "WARDROBE_STYLE": "white delivery vest, lemon-yellow helmet, aqua sneakers, glossy toy-plastic finish",
+        "STYLE_FIDELITY_ANCHORS": "dense social poster hierarchy, tilted screen portal, glossy 3D toy subject, sunny yellow and cyan palette, oversized outlined lower headline, brush-script energy strokes, floating sticker accents",
+        "SOURCE_CONTENT_TO_AVOID": "no platform mark, no licensed mascot, no sponge hat, no starfish headpiece, no surfing scene, no source headline, no watermarked footer"
+      }
+    },
+    {
+      "case_name": "kite-arcade",
+      "values": {
+        "SUBJECT": "a small toy inventor with round glasses and a bright orange scarf",
+        "SUBJECT_ACTION": "leaping out of a glowing arcade portal while pulling a star-shaped kite through curling sky ribbons",
+        "PRODUCT_OR_PROP": "a translucent star kite with tiny blinking charms",
+        "LOCATION": "a rooftop play deck above a pastel city at noon",
+        "BACKGROUND_ELEMENTS": "turquoise wind trails, sticker clouds, small speech bubbles, confetti sparks, rounded glass frame",
+        "MAIN_TEXT": "星风上线",
+        "SECONDARY_TEXT": "rooftop play lab",
+        "ACCENT_SYMBOL": "★",
+        "WARDROBE_STYLE": "short-sleeve white jumpsuit, orange scarf, lime wristbands, smooth collectible-toy proportions",
+        "STYLE_FIDELITY_ANCHORS": "large foreground toy character, screen-frame breakout, bright commercial lighting, cyan motion path, block headline with black outline, handwritten marker slashes, social-sticker decorations",
+        "SOURCE_CONTENT_TO_AVOID": "no original mascot or platform identity, no beachwear promotion, no board-riding action, no copied face, no exact top lockup, no footer signature"
+      }
+    },
+    {
+      "case_name": "garden-bounce",
+      "values": {
+        "SUBJECT": "a playful toy gardener with a round cap and oversized expressive eyes",
+        "SUBJECT_ACTION": "bouncing toward the viewer over a twisting stream from a giant garden hose",
+        "PRODUCT_OR_PROP": "a glossy watering hose shaped like a blue ribbon",
+        "LOCATION": "a miniature rooftop garden inside a rounded app-window frame",
+        "BACKGROUND_ELEMENTS": "giant leaves, flower stickers, soap bubbles, tiny ladybug icons, sunlit yellow backdrop",
+        "MAIN_TEXT": "花园弹跳",
+        "SECONDARY_TEXT": "splash garden day",
+        "ACCENT_SYMBOL": "♡",
+        "WARDROBE_STYLE": "white cropped utility outfit, mint clogs, yellow cap, toy-smooth skin and plastic fabric folds",
+        "STYLE_FIDELITY_ANCHORS": "glossy C4D toy rendering, warm yellow field, cyan-blue liquid motion, aggressive foreground crop, lower-third outlined type, neon brush-script overlay, sticker-bubble grammar",
+        "SOURCE_CONTENT_TO_AVOID": "no source platform logo, no sponge or sea-character costume, no surfboard or ocean wave, no copied character pose, no search label, no copyright line"
+      }
+    },
+    {
+      "case_name": "candy-orbit",
+      "values": {
+        "SUBJECT": "a smiling toy space rider with a transparent bubble helmet",
+        "SUBJECT_ACTION": "racing forward on a floating candy-ring cycle through a curved blue energy trail",
+        "PRODUCT_OR_PROP": "a pastel candy-ring cycle with small capsule lights",
+        "LOCATION": "a cheerful miniature candy planet framed by a tilted rounded glass screen",
+        "BACKGROUND_ELEMENTS": "lollipop planets, pink jelly blobs, aqua spark trails, sticker badges, soft blurred foreground bubbles",
+        "MAIN_TEXT": "糖环冲刺",
+        "SECONDARY_TEXT": "planet snack tour",
+        "ACCENT_SYMBOL": "○",
+        "WARDROBE_STYLE": "white short space suit, aqua gloves, pink socks, polished plastic helmet and toy-like boots",
+        "STYLE_FIDELITY_ANCHORS": "feed-poster density, toy commercial finish, tilted portal, wide-angle breakout perspective, blue action ribbon, sunny candy palette, bold CJK display headline, brush-script speed layer",
+        "SOURCE_CONTENT_TO_AVOID": "no recognizable brand marks, no licensed sea cartoon identity, no source wave-surfing premise, no source outfit promotion, no original headline, no watermark or footer"
+      }
+    }
+  ]
+}

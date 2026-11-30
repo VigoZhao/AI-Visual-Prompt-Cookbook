@@ -1,0 +1,172 @@
+{
+  "style_name": "Blue Photocopy Sticker Zine Poster",
+  "style_slug": "blue-photocopy-sticker-zine-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A raw 1990s street-zine poster style built from a faded blue paper field, jagged off-white sticker cutouts, crushed black photocopy photo-collage subjects, huge loose graffiti lettering, visible CMYK speckle, halftone dirt, and scanned flyer wear.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject or figure cut out as a black photocopy collage element",
+    "SUBJECT_ACTION": "dynamic action, reach, jump, lean, crouch, swing, carry, or mid-motion gesture",
+    "PRODUCT_OR_PROP": "new prop, object, tool, instrument, food item, package, or product anchor",
+    "LOCATION": "simple poster field or minimal implied setting behind the cutout layers",
+    "BACKGROUND_ELEMENTS": "rough paper grain, small torn sticker tabs, ink speckles, paste-up scraps, and scan damage",
+    "MAIN_TEXT": "large custom marker headline or abstract graffiti word",
+    "SECONDARY_TEXT": "tiny handmade supporting text on a torn label",
+    "ACCENT_SYMBOL": "small rough arrow, star, burst, underline, or hand-drawn registration mark",
+    "WARDROBE_STYLE": "clothing, styling, surface texture, or object treatment for the subject",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal reference content that must not be recreated",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Faded denim-blue paper field dominates the background with visible scan grain and low-contrast wear.",
+    "Main figures and props are black-and-white photocopy cutouts with crushed shadows, blown highlights, and gritty halftone texture.",
+    "Jagged off-white sticker backing shapes sit behind every major element, forming irregular angular islands rather than clean frames.",
+    "Composition is layered like a paste-up flyer: oversized headline near the top or edge, large action cutout in the middle, smaller prop or label near the lower edge.",
+    "Typography is huge, loose, marker-like, and graffiti-adjacent, with rough edges and black ink density instead of polished font precision.",
+    "Palette is extremely restricted: dusty blue, dirty off-white, dense black, and tiny cyan-magenta-green print speckles.",
+    "Depth stays flat and graphic; overlap, scale, and sticker borders create hierarchy instead of realistic lighting or perspective.",
+    "Edges are rough, torn, photocopied, and slightly misregistered, with no clean vector outlines or smooth masks.",
+    "Small zine-flyer details appear as handmade arrows, label scraps, tape-like tabs, and accidental print artifacts, never as app UI.",
+    "Overall mood is handmade street flyer, skate-shop wall paste-up, youth-culture zine cover, and xeroxed local-event poster."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a skateboarder, skate trick, skateboard deck, or the original jumping/crouching pose.",
+    "Do not use the Stussy name, script lettering, exact logo silhouette, or any brand-identifying mark from the reference.",
+    "Do not copy the barcode block, bottom-right signature tag, shape-design wording, creator mark, or watermark-like elements.",
+    "Do not repeat the same top-heavy Stussy word layout or the exact torn outline arrangement from the reference.",
+    "Do not reproduce the photographed person's face, hairstyle, clothing silhouette, body angle, shoe position, or hand placement.",
+    "Do not use the original black shirt emblem, exact board photo strip, or skate-shop story premise.",
+    "Do not include QR codes, usernames, platform marks, real logos, or readable brand labels.",
+    "Do not make the content about skateboarding unless explicitly requested in a future prompt."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "1990s photocopy streetwear flyer, skate-zine paste-up poster, sticker collage, rough halftone product/figure cutout",
+    "composition_logic": "A blue paper field is interrupted by jagged white sticker islands that hold a large black photocopy cutout, a huge rough headline, and a smaller lower prop or label. The layout is energetic but sparse enough that the blue background remains visible.",
+    "subject_placement": "The primary subject is oversized, cropped, and suspended over off-white backing shapes. Limbs, props, or typography may push toward the frame edge, but the system stays poster-flat.",
+    "perspective": "Minimal real perspective. Objects are flattened into photocopy layers; scale jumps and overlap create motion.",
+    "texture_finish": "Coarse halftone dots, xerox dirt, scanned paper fibers, misregistration speckles, noisy black ink, and imperfect cut edges.",
+    "mood": "Raw, handmade, slightly rebellious, graphic, street-level, and archival rather than polished or commercial."
+  },
+  "composition": {
+    "primary_layout": "Use an asymmetrical paste-up hierarchy: huge black marker text, one dominant cutout subject, one prop/object anchor, and a tiny handmade label.",
+    "negative_space": "Keep 40 to 55 percent of the frame as exposed blue paper so the collage feels like a printed flyer rather than a busy illustration.",
+    "cutout_system": "Place irregular off-white sticker shapes behind the subject, headline, prop, and label. Let them overlap and jut outward with angular torn edges.",
+    "movement": "Use diagonal limbs, tilted props, or slanted text to create motion while keeping the camera flat and poster-like."
+  },
+  "typography": {
+    "headline": "Large black hand-marker graffiti lettering, loose and rough, with dry-brush density and uneven baseline.",
+    "secondary": "Tiny handmade microtext on a torn label or sticker scrap; it should feel photocopied and imperfect, not typeset.",
+    "placement": "Headline sits high, side-loaded, or behind the subject as a graphic mass. Secondary text stays small and incidental.",
+    "legibility": "The headline can be expressive and partly abstract, but it must use new words and avoid any reference branding."
+  },
+  "color_palette": {
+    "faded_denim_blue": "#6F8AAA",
+    "dirty_sticker_white": "#EDEFE6",
+    "photocopy_black": "#111111",
+    "ink_gray_noise": "#6D6D67",
+    "cyan_speckle": "#5BA7B3",
+    "magenta_speckle": "#B26478",
+    "green_speckle": "#7D956A",
+    "aged_paper_shadow": "#C7C7B8"
+  },
+  "image_treatment": {
+    "rendering_mode": "Raster photo-collage poster, not vector illustration. Convert subjects and props into crushed black-and-white photocopy cutouts with halftone dot structure.",
+    "lighting": "Flat copied light with hard posterized shadows and no realistic cast shadows.",
+    "surface": "Scanned matte paper with dust, grain, ink skips, and tiny CMYK registration speckles across the off-white shapes.",
+    "edge_quality": "Jagged sticker borders, rough torn silhouettes, imperfect masks, and slightly dirty outline edges."
+  },
+  "design_rules": [
+    "Begin with a faded blue paper field and preserve visible empty space around the collage.",
+    "Build all important visual elements as overlapping off-white sticker islands with jagged angular edges.",
+    "Render the subject and prop as black-and-white photocopy cutouts with dense black shadows and halftone decay.",
+    "Use one oversized rough black marker headline as a graphic shape, not as clean typography.",
+    "Add only a few small hand-made accents such as arrows, stars, torn labels, underlines, and registration speckles.",
+    "Keep the palette restricted to blue, off-white, black, gray, and tiny CMYK flecks.",
+    "Make content new while preserving the paste-up hierarchy, paper grain, rough cutouts, and street-zine mood."
+  ],
+  "do": [
+    "Use jagged off-white sticker backing behind the headline, subject, prop, and label.",
+    "Keep the subject large, black, gritty, and photocopied with flat poster contrast.",
+    "Let blue paper remain visible as the main field.",
+    "Use new handmade words and symbols that feel like marker ink.",
+    "Preserve halftone dots, scan dirt, paper fibers, and registration speckles.",
+    "Use asymmetry, overlap, and diagonal motion rather than realistic depth."
+  ],
+  "avoid": [
+    "Do not copy the original brand text, logo style, barcode, signature, person, skateboard, clothing emblem, or exact pose.",
+    "Do not introduce glossy 3D, chrome, neon gradients, polished vector art, or clean corporate advertising.",
+    "Do not use realistic photographic backgrounds, cinematic lighting, or deep perspective scenes.",
+    "Do not add QR codes, usernames, watermarks, platform marks, real brand names, or app interface elements.",
+    "Do not make the layout too crowded with many props, price tags, or long text blocks.",
+    "Do not switch into anime, comic-book superhero art, luxury editorial, or modern streetwear campaign photography."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the Blue Photocopy Sticker Zine Poster visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules: use a faded denim-blue scanned paper field; build the composition from jagged dirty off-white sticker backing shapes; render the subject and prop as black-and-white crushed photocopy cutouts with coarse halftone dots, xerox dirt, blown highlights, dense black shadows, and imperfect masks; keep the image flat and poster-like with hierarchy made by overlap and scale, not realistic lighting; place huge rough black marker graffiti lettering as a top, side, or background graphic mass using the main text; place tiny handmade secondary text on a torn label scrap; add a few rough arrows, stars, underlines, tape-like tabs, or print registration speckles; preserve a limited palette of dusty blue, dirty off-white, photocopy black, gray noise, and tiny cyan-magenta-green flecks.\n\nAvoid: no skateboarder, no skateboard, no skate trick, no Stussy text or logo, no barcode, no copied brand marks, no watermark, no username, no QR code, no app UI, no clean vector art, no glossy 3D, no chrome, no neon gradient, no polished streetwear campaign, no cinematic depth, no long paragraphs, no perfect typography, no realistic clutter, no anime, no superhero comic style.\n\nImportant content rule: match the reference style first, then change the source content completely. Use new subjects, new actions, new props, new scene details, and new text while preserving the style fidelity anchors.",
+  "negative_prompt": "skateboarder, skateboard, skate trick, Stussy, copied logo, copied signature, barcode, QR code, watermark, username, creator ID, platform logo, app interface, real brand label, exact reference text, exact reference pose, clean vector illustration, glossy 3D render, chrome text, neon gradient, polished corporate ad, luxury editorial lighting, cinematic background depth, smooth airbrush shading, long paragraph text, perfect typography, anime, superhero comic art, dense realistic scene clutter",
+  "examples": [
+    {
+      "case_name": "rooftop-dj-cable-drop",
+      "values": {
+        "SUBJECT": "a young rooftop DJ as a black photocopy cutout",
+        "SUBJECT_ACTION": "leaning forward while dropping one hand toward a portable mixer",
+        "PRODUCT_OR_PROP": "a compact cassette mixer and coiled audio cable",
+        "LOCATION": "minimal rooftop utility wall reduced to flat poster scraps",
+        "BACKGROUND_ELEMENTS": "blue paper grain, torn white sticker slabs, scattered ink dust, tiny paste-up tabs, and scan scratches",
+        "MAIN_TEXT": "NOISE RUN",
+        "SECONDARY_TEXT": "late signal 02",
+        "ACCENT_SYMBOL": "rough lightning underline",
+        "WARDROBE_STYLE": "oversized black windbreaker, loose utility pants, chunky shoes, flattened into xerox shadow blocks",
+        "STYLE_FIDELITY_ANCHORS": "faded blue field, jagged off-white sticker islands, black photocopy cutout figure, huge marker headline, halftone dirt, CMYK speckles, flat paste-up hierarchy",
+        "SOURCE_CONTENT_TO_AVOID": "no skateboarder, no skateboard, no skate trick, no Stussy lettering, no barcode, no copied signature tag, no original face or pose"
+      }
+    },
+    {
+      "case_name": "corner-florist-bundle-swing",
+      "values": {
+        "SUBJECT": "a night-shift florist as a gritty monochrome cutout",
+        "SUBJECT_ACTION": "swinging a wrapped bundle of flowers across the frame",
+        "PRODUCT_OR_PROP": "a crinkled paper bouquet with stems and tape",
+        "LOCATION": "flat corner-shop doorway suggested by torn sticker geometry",
+        "BACKGROUND_ELEMENTS": "dusty blue paper, off-white pasted panels, photocopy smears, small star marks, and imperfect registration dots",
+        "MAIN_TEXT": "PETAL STATIC",
+        "SECONDARY_TEXT": "fresh after dark",
+        "ACCENT_SYMBOL": "small jagged starburst",
+        "WARDROBE_STYLE": "dark apron over a boxy shirt, cuffed pants, heavy shoes, all crushed into black xerox texture",
+        "STYLE_FIDELITY_ANCHORS": "blue scanned paper, dirty white sticker backing, black halftone photo cutouts, oversized marker type, rough zine collage spacing, flat overlap depth",
+        "SOURCE_CONTENT_TO_AVOID": "no skateboard, no skater body language, no Stussy wordmark, no barcode label, no copied bottom-right tag, no original outfit emblem"
+      }
+    },
+    {
+      "case_name": "basement-runner-box-lift",
+      "values": {
+        "SUBJECT": "an underground courier as a high-contrast photocopy figure",
+        "SUBJECT_ACTION": "lifting a taped cardboard box while stepping sideways",
+        "PRODUCT_OR_PROP": "a battered shipping box covered with blank tape strips",
+        "LOCATION": "plain basement corridor reduced to flat pasted paper angles",
+        "BACKGROUND_ELEMENTS": "blue paper field, torn white backing shards, gray xerox dust, hand-cut arrows, and speckled print noise",
+        "MAIN_TEXT": "FAST HANDS",
+        "SECONDARY_TEXT": "route unknown",
+        "ACCENT_SYMBOL": "rough black arrow",
+        "WARDROBE_STYLE": "dark hoodie, wide work pants, reflective strap rendered as dirty off-white paper, heavy black shoes",
+        "STYLE_FIDELITY_ANCHORS": "asymmetric paste-up layout, jagged sticker silhouettes, blue/off-white/black palette, rough marker headline, halftone photocopy subject, scanned flyer wear",
+        "SOURCE_CONTENT_TO_AVOID": "no skate deck, no jumping skater pose, no Stussy script, no barcode block, no creator mark, no original person or shirt graphic"
+      }
+    },
+    {
+      "case_name": "radio-kitchen-pan-flip",
+      "values": {
+        "SUBJECT": "a late-night cook as a black-and-white xerox cutout",
+        "SUBJECT_ACTION": "flipping a pan upward with one arm stretched wide",
+        "PRODUCT_OR_PROP": "a dented frying pan and a small portable radio",
+        "LOCATION": "tiny kitchen counter abstracted into sticker-paper blocks",
+        "BACKGROUND_ELEMENTS": "worn blue flyer paper, jagged off-white collage backing, tiny paste labels, ink smudges, and color registration flecks",
+        "MAIN_TEXT": "HOT STATIC",
+        "SECONDARY_TEXT": "open window mix",
+        "ACCENT_SYMBOL": "rough curved underline",
+        "WARDROBE_STYLE": "black short-sleeve work shirt, loose trousers, white sock flashes, all flattened with noisy photocopy grain",
+        "STYLE_FIDELITY_ANCHORS": "faded denim-blue background, torn white sticker islands, black crushed photo cutouts, huge rough graffiti-like lettering, sparse zine-flyer accents, xerox halftone damage",
+        "SOURCE_CONTENT_TO_AVOID": "no skateboard, no skater, no Stussy lettering, no barcode or QR-like block, no copied lower label, no original crouched silhouette"
+      }
+    }
+  ]
+}

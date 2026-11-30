@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Kinetic Ribbon Megatype",
+  "style_slug": "kinetic-ribbon-megatype",
+  "style_summary": "Oversized dark italic type on a cold white ground interweaves with a realistic floating subject and a fluorescent 3D wide ribbon; the ribbon turns into motion, scent or sound waves depending on the theme.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined prioritized style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Source content excluded from new artwork",
+    "SUBJECT": "Photographic focal subject",
+    "MAIN_TEXT": "Exact English headline",
+    "PALETTE": "Dark ink, fluorescent ribbon, pale background colors",
+    "DESIGN_DIRECTION": "Theme-driven spatial interaction with distinct plans for both ratios"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Monumental extra-bold condensed italic uppercase sans-serif lettering acts as a dark architectural plane, not a small caption.",
+    "[CORE] One sharply cut photographic hero has convincing perspective and studio lighting, floating above a pale spacious ground with soft spatial shadow.",
+    "[CORE] A broad fluorescent ribbon with subtle dimensional shading alternates behind and in front of the hero or letter plane, creating unmistakable depth.",
+    "[CORE] Strong pale-ground/dark-type/electric-accent contrast; sparse art direction with no surrounding scene or decorative clutter.",
+    "[FLEX] Shape the ribbon as a meaningful motion or sensory path for each subject; loops, ramps, spirals and waves are available rather than a mandatory infinity symbol.",
+    "[FLEX] Choose text arrangement, subject scale and asymmetry to make the case concept readable; selective overlap may never destroy whole words.",
+    "[FLEX] Recompose portrait vertically and landscape laterally, preserving the concept and generous breathing space instead of cropping a master.",
+    "[FLEX] Vary dark ink and fluorescent hue as a coherent pair; retain photographic realism and restrained material highlights."
+  ],
+  "source_content_to_avoid": [
+    "The female tennis player and her overhead serving pose",
+    "Tennis racket, tennis ball and tennis match story",
+    "The exact phrase GAME SET MATCH",
+    "The reference three-line word wall and exact lime infinity path",
+    "Any brand logo, watermark, creator identity or platform mark"
+  ],
+  "visual_deconstruction": {
+    "source": "Landscape tennis campaign: extremely heavy forest-green italic type nearly fills canvas; foreshortened airborne person bridges letters; lime ribbon crosses several depth planes; cool off-white background and low soft shadows.",
+    "transfer": "Retain optical weight, cutout realism and foreground-background threading; replace sport, action, slogan and exact ribbon silhouette."
+  },
+  "composition": {
+    "hierarchy": "Letter plane establishes scale, photographic hero supplies focal detail, fluorescent path conducts the eye. Leave pale breathing space.",
+    "portrait": "Use vertical progression or stacked rhythm, keeping hero and complete words within edges.",
+    "landscape": "Use lateral tension or an open cross-canvas path with a separately placed hero and readable lettering."
+  },
+  "typography": {
+    "family": "Extra-bold tightly spaced condensed grotesk, italic uppercase",
+    "treatment": "Solid dark ink, clean edges; huge but not a substitute for subject hierarchy",
+    "legibility": "Exact short headline only; do not conceal entire letters or add random copy."
+  },
+  "color_palette": {
+    "ground": "Cool near-white, approximately 60% visible negative ground where composition allows",
+    "ink": "Deep near-black chromatic ink",
+    "accent": "One vivid fluorescent hue on the wide ribbon",
+    "photo": "Natural photographic skin/materials; restrained coordinating wardrobe or object color"
+  },
+  "image_treatment": {
+    "texture": "Clean commercial cutout photography; fine natural skin, fabric, ceramic and polymer detail only in the photographic subject. Smooth type and matte-satin ribbon; no global grain or distressed edges.",
+    "lighting": "Soft directional studio key, credible contact and cast shadows, moderate depth shading on ribbon; avoid glossy CGI skin."
+  },
+  "design_rules": [
+    "Use only the case headline as text.",
+    "Give ribbon a theme-specific spatial role and legible depth crossings.",
+    "Preserve plausible human anatomy and functional object geometry.",
+    "Adapt each ratio deliberately with complete headline and focal object within frame."
+  ],
+  "do": [
+    "Balance oversized typography with breathing space.",
+    "Make each case visually express its own concept.",
+    "Use selective occlusion and soft shadows for physical depth."
+  ],
+  "avoid": [
+    "Do not reconstruct the tennis advertisement with substituted props.",
+    "No small badges, logos, dates, decorative microcopy or extra props.",
+    "No illegible whole-word occlusion or ambiguous extra limbs."
+  ],
+  "prompt_template": "Create a finished premium advertising poster, aspect ratio {ASPECT_RATIO}. Visual priorities: {STYLE_FIDELITY_ANCHORS}\nPhotographic hero: {SUBJECT}\nOnly visible text, exactly: \"{MAIN_TEXT}\".\nPalette: {PALETTE}\nConcept and ratio-specific art direction: {DESIGN_DIRECTION}\nExclude source content: {SOURCE_CONTENT_TO_AVOID}\nUse clean studio cutout photography, natural fine material detail on the hero, smooth crisp ink typography, matte-satin ribbon with subtle shaded turns, pale seamless ground and soft spatial shadows. Keep all headline words readable, preserve plausible anatomy and object function. Design a single borderless finished poster, not a mockup or collection.",
+  "negative_prompt": "No tennis imagery, no GAME SET MATCH, no logos, watermark, extra text, collage panels, busy scenery, distressed print texture, extra limbs, melted products, unreadable headline or generic concentric decorative rings.",
+  "examples": [
+    {
+      "case_name": "ride-the-curve",
+      "values": {
+        "SUBJECT": "One adult male skateboarder in dark teal streetwear and pale sneakers, knees bent in a believable aerial carve with both feet aligned over one clearly formed skateboard.",
+        "MAIN_TEXT": "RIDE THE CURVE",
+        "PALETTE": "Cool porcelain ground, midnight teal lettering, acid-lime ribbon.",
+        "DESIGN_DIRECTION": "The ribbon is a sculptural skate ramp tracing a sharp banked turn under the board and then behind the letter plane. The board is aligned tangentially with this path. Landscape: skater on right crossing the end of a long low ramp, title occupies left and upper plane. Portrait: an ascending banked ribbon leads from lower left to skater above center; words occupy staggered open zones. Avoid a ring encircling a centered person."
+      }
+    },
+    {
+      "case_name": "own-the-beat",
+      "values": {
+        "SUBJECT": "One adult woman contemporary dancer in plum athletic separates, full-body side-view turning leap, two clear arms and two legs with one bent knee and one extended leg, natural fabric and skin.",
+        "MAIN_TEXT": "OWN THE BEAT",
+        "PALETTE": "Cool off-white ground, black-plum lettering, electric coral ribbon.",
+        "DESIGN_DIRECTION": "A broad ribbon makes an open corkscrew tracing the dancers rotational momentum, with visibly different widths through perspective. Landscape: dancer left of center, enormous BEAT anchored right, open ribbon sweeping diagonally between. Portrait: dancer rises through a vertical open spiral, headline split above and below with plenty of air. Ribbon never resembles an extra limb and never wraps around the neck."
+      }
+    },
+    {
+      "case_name": "wake-the-senses",
+      "values": {
+        "SUBJECT": "A single photoreal warm ivory ceramic espresso cup and matching saucer, floating at a restrained tilt, visible dark coffee surface and one intact handle; no liquid spilling.",
+        "MAIN_TEXT": "WAKE THE SENSES",
+        "PALETTE": "Pale warm-white ground, near-black espresso-brown lettering, fluorescent tangerine ribbon.",
+        "DESIGN_DIRECTION": "A broad ribbon emerges visually from behind the coffee surface as abstract aroma, expanding in a rising open S curve between the words, without looking like poured liquid. Landscape: small cup in lower-left foreground, monumental SENSES extends toward right and aroma arcs across its upper edge. Portrait: cup low, aroma rises through the negative gap between upper and lower word groups. This is a calm still life with dramatic scale contrast, not an athlete-shaped product swap."
+      }
+    },
+    {
+      "case_name": "feel-the-frequency",
+      "values": {
+        "SUBJECT": "One pair of premium cobalt-blue over-ear headphones, believable padded headband connecting exactly two earcups, suspended in three-quarter perspective with an open central space, no branding.",
+        "MAIN_TEXT": "FEEL THE FREQUENCY",
+        "PALETTE": "Icy near-white ground, deep navy lettering, fluorescent yellow ribbon.",
+        "DESIGN_DIRECTION": "One broad sculptural ribbon passes through the open headband space and unfolds into a measured sound-wave undulation, making sound spatial. Keep mechanical headphone geometry recognizable and separated from the ribbon. Landscape: headphones on left, open wave travels toward huge FREQUENCY on right. Portrait: headphones near upper middle, wave descends between two readable word zones. Do not turn the ribbon into a closed halo or coil around both earcups."
+      }
+    }
+  ]
+}

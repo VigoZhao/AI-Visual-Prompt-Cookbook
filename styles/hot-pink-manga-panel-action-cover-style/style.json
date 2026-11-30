@@ -1,0 +1,173 @@
+{
+  "style_name": "Hot Pink Manga Panel Cute Action Cover Style",
+  "style_slug": "hot-pink-manga-panel-action-cover-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-impact cute-heroine action-cover poster system combining a realistic close-lens young adult female lead, black-and-white manga panel collage, oversized hot-pink tabloid typography, acid green accent scraps, and gritty halftone print damage.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "A realistic cute young adult female lead dominates the frame, shot from a dramatic close-lens perspective with one prop or playful gesture pushed toward the camera.",
+    "The background is a dense black-and-white manga page collage made from tilted rectangular panels, speed lines, ink hatching, close-up eyes, and cropped comic faces.",
+    "The composition uses cover-poster hierarchy: cute female lead in front, manga collage behind, huge headline typography anchored across the lower third.",
+    "Large hot-pink block type is heavy, compressed, slightly irregular, and partly overlapped by the foreground subject.",
+    "Acid green and tiny cyan scraps appear as low-percentage torn labels, diagonal bars, or halftone patches near the bottom and edges.",
+    "The image has a rough zine-print finish with visible halftone dots, photocopy grain, paper scuffs, chromatic fringe, and imperfect registration.",
+    "Depth comes from photo cutout layering and lens foreshortening, while the printed manga background remains flat and graphic.",
+    "The palette is mostly black, white, charcoal, skin or object tones, with hot pink as the dominant graphic color and acid green as the secondary accent.",
+    "The lead should feel attractive, cute, stylish, expressive, and cover-idol-like without copying the source girl.",
+    "Small secondary text behaves like noisy tabloid microtype or pseudo-manga margin marks, never as a readable brand watermark."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the source-specific teenage schoolgirl, sailor-style school uniform, or school-fight heroine identity.",
+    "Do not show a clenched fist punching directly at the viewer.",
+    "Do not copy the exact angry face, long black hair silhouette, or original pose from the source.",
+    "Do not use the words Esperi, Fight Girl, Vesper, or any similar source title.",
+    "Do not reuse the same school-fight story premise or manga heroine identity.",
+    "Do not include the original watermark, signature, platform text, username, or creator mark.",
+    "Do not copy the exact manga panels, exact eyes, exact panel layout, or exact bottom text placement from the source."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Cute photo-manga action cover, zine poster, and Y2K tabloid collage hybrid.",
+    "composition_logic": "A single realistic cute female lead breaks forward from the center while flat manga panels tile the entire background and oversized typography locks the lower third.",
+    "subject_placement": "The cute young adult female lead is centered, slightly tilted, cropped aggressively, and scaled so the forward prop or playful gesture becomes the nearest visual anchor.",
+    "camera_perspective": "Ultra-close wide-angle or action-camera perspective with strong foreshortening, front-facing impact, and shallow separation from the background.",
+    "typography_style": "Huge heavy hot-pink condensed lettering, rough edge quality, slightly compressed baselines, and small noisy microtype in white or black.",
+    "palette_behavior": "Monochrome manga background, realistic subject tones, high-saturation hot pink headline, and acid green/cyan scraps in small quantities.",
+    "graphic_elements": "Tilted manga panels, speed-line wedges, cropped eyes, halftone bands, torn label strips, sticker-like micro captions, and rough print artifacts.",
+    "texture_finish": "Gritty photocopy grain, screenprint dots, slight color misregistration, paper scuffs, and compressed social-poster sharpness.",
+    "lighting": "Punchy frontal editorial light on the female lead, hard enough to pop from the flat comic background without becoming cinematic.",
+    "mood": "Cute, defiant, kinetic, loud, street-zine, manga-fan, and pop-culture cover energy."
+  },
+  "composition": [
+    "Use one large central cute young adult female lead rather than a group scene.",
+    "Push one prop or playful gesture close to the lens for immediate foreground impact, but do not use a fist punch.",
+    "Fill the entire background with angled black-and-white manga panels and ink textures.",
+    "Keep the lower third reserved for huge hot-pink headline typography that can be partially hidden by the subject.",
+    "Use acid green or cyan scraps only as small edge accents, not as the main background color.",
+    "Keep the frame crowded, cropped, and poster-like, with very little empty space."
+  ],
+  "typography": [
+    "Use oversized heavy condensed hot-pink display text across the lower third.",
+    "Let parts of the foreground subject overlap or interrupt the headline.",
+    "Use small white, black, or acid green microtype as noisy cover-detail texture.",
+    "Keep text rough, compressed, tabloid-like, and imperfect rather than clean corporate typography.",
+    "Avoid readable watermarks, usernames, app marks, or brand signatures."
+  ],
+  "color_palette": {
+    "base": "black, white, charcoal, and pale gray manga ink collage",
+    "subject": "realistic skin, hair, fabric, product, or object tones with punchy contrast",
+    "primary_accent": "electric hot pink for the largest typography",
+    "secondary_accent": "acid green with occasional cyan scraps for small sticker-like marks",
+    "texture": "black halftone dots, photocopy gray grain, scuffed white paper",
+    "proportions": "about 60 percent monochrome manga collage, 25 percent cute realistic female lead and prop, 10 percent hot pink type, 5 percent acid green or cyan accent"
+  },
+  "photographic_direction": [
+    "Render the female lead as a realistic editorial cutout with crisp edges, attractive styling, and strong foreground scale.",
+    "Use wide-angle close-lens foreshortening for the prop, hand-held object, or playful gesture nearest the camera.",
+    "Separate the subject from the flat manga collage with contrast and subtle edge shadow, not cinematic depth of field.",
+    "Keep the background as printed black-and-white manga paper, not a real room or rendered 3D environment.",
+    "Preserve zine-print artifacts, halftone grain, registration offset, and social-poster compression."
+  ],
+  "design_rules": [
+    "Extract the cute action-cover grammar and manga collage treatment, not the original fighter character.",
+    "Always combine a realistic cute female lead with a flat black-and-white manga panel background.",
+    "Anchor the poster with huge hot-pink lower-third typography and small acid green scraps.",
+    "Use foreground foreshortening for energy while changing the action, subject styling, prop, and story premise.",
+    "Make the whole image feel like a printed underground manga magazine cover photographed for a social feed."
+  ],
+  "do": [
+    "Use dense black-and-white manga panels behind the female lead.",
+    "Use a single realistic cute close-up subject with dramatic foreshortening.",
+    "Use hot-pink oversized lower-third cover typography.",
+    "Use acid green or cyan as small torn-label accents.",
+    "Use halftone dots, photocopy grain, scuffs, and rough registration."
+  ],
+  "avoid": [
+    "Avoid copied schoolgirls, sailor uniforms, clenched fist punches, copied long-black-hair fighter silhouettes, and the original story premise.",
+    "Avoid the exact source title, source microtext, watermark, username, platform mark, QR code, or signature.",
+    "Avoid underage sexualization, lingerie styling, or fetish framing.",
+    "Avoid clean corporate layouts, luxury editorial minimalism, polished vector posters, and soft pastel palettes.",
+    "Avoid 3D toy renders, anime-only illustration, flat vector characters, or realistic rooms replacing the manga collage."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"hot-pink-manga-panel-action-cover-style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: one realistic cute young adult female lead dominates the frame, shot from a dramatic close-lens wide-angle perspective with a prop or playful gesture pushed toward the viewer, layered over a full-bleed tilted black-and-white manga panel collage, with huge hot-pink lower-third headline typography partly overlapped by the subject.\n- Character appeal: make the female lead cute, stylish, expressive, charismatic, and cover-idol-like, with attractive fashion styling and bright presence; keep her clearly different from the source girl and never use a school uniform.\n- Typography: use massive heavy condensed hot-pink cover type across the bottom, rough tabloid edges, compressed spacing, tiny white or acid green microtype as noisy texture, and no readable watermark or username.\n- Color: mostly monochrome manga ink panels and charcoal grain, realistic subject tones, electric hot pink as the main graphic color, and small acid green or cyan torn-label accents near the bottom and edges.\n- Texture and lighting: gritty photocopy zine grain, halftone dots, paper scuffs, slight chromatic fringe, imperfect print registration, punchy frontal editorial light on the subject, and flat printed manga paper behind.\n- Graphic elements: angled manga frames, cropped ink eyes, speed-line wedges, screentone patches, rough sticker scraps, torn neon labels, and compressed social-poster sharpness.\n\nAvoid: no school uniform, no sailor uniform, no underage sexualization, no clenched fist punching at camera, no copied long black hair fighter pose, no source title text, no Esperi, no Fight Girl, no Vesper, no watermark, no username, no platform logo, no QR code, no clean corporate poster, no soft pastel palette, no 3D toy render, no anime-only illustration.\n\nImportant content rule: match the reference style first, then change the source content. Use a new cute young adult female lead, new prop or product, new action, new background details, and new headline text while preserving the style fidelity anchors.",
+  "negative_prompt": "school uniform, sailor uniform, underage sexualization, clenched fist punch, punching at viewer, copied long black hair fighter, source face, Esperi, Fight Girl, Vesper, watermark, username, creator signature, platform logo, QR code, exact manga panels from source, clean corporate design, minimalist layout, soft pastel palette, 3D toy render, anime-only character art, full comic strip, realistic room background, luxury editorial spread",
+  "examples": [
+    {
+      "case_name": "neon-courier-cutie",
+      "values": {
+        "SUBJECT": "a cute young adult woman night courier with a bob haircut and glossy helmet",
+        "SUBJECT_ACTION": "surging forward while playfully thrusting a neon delivery pouch toward the lens",
+        "PRODUCT_OR_PROP": "reflective hot-pink delivery pouch with zipper tabs and sticker tape strips",
+        "LOCATION": "imagined city alley converted into a manga-cover collage",
+        "BACKGROUND_ELEMENTS": "black-and-white speed-line panels, cropped comic eyes, diagonal street-sign fragments, photocopy grain, and torn acid green labels",
+        "MAIN_TEXT": "RUSH KISS",
+        "SECONDARY_TEXT": "midnight route / fast lane / issue 07",
+        "ACCENT_SYMBOL": "small acid green lightning sticker",
+        "WARDROBE_STYLE": "cropped dark windbreaker, glossy bike helmet, reflective straps, cute street courier styling, no school uniform",
+        "STYLE_FIDELITY_ANCHORS": "cute realistic female lead, close-lens cutout subject, dense monochrome manga panels, huge hot-pink lower-third type, acid green scraps, gritty halftone zine print",
+        "SOURCE_CONTENT_TO_AVOID": "no source schoolgirl, no sailor uniform, no fist punch, no source title, no long-black-hair fighter, no watermark"
+      }
+    },
+    {
+      "case_name": "kawaii-chef-flame",
+      "values": {
+        "SUBJECT": "a cute young adult woman street chef with short dyed hair and bright confident eyes",
+        "SUBJECT_ACTION": "sliding a steel pan forward so the handle and flame reflection stretch toward the viewer",
+        "PRODUCT_OR_PROP": "scratched steel pan with a hot-pink handle wrap and tiny charm",
+        "LOCATION": "night food-stall action cover setting",
+        "BACKGROUND_ELEMENTS": "monochrome recipe manga panels, inked steam bursts, close-up comic eyes, rough screentone blocks, and small acid green ticket scraps",
+        "MAIN_TEXT": "SWEET HEAT",
+        "SECONDARY_TEXT": "street heat / late order / volume 03",
+        "ACCENT_SYMBOL": "tiny cyan starburst sticker",
+        "WARDROBE_STYLE": "black apron over a fitted tee, rolled sleeves, cute hair clips, practical street-food styling, no uniform collar",
+        "STYLE_FIDELITY_ANCHORS": "cute realistic female lead, extreme lens foreshortening, black-and-white manga background, hot-pink heavy bottom type, photocopy halftone damage",
+        "SOURCE_CONTENT_TO_AVOID": "no source fighter, no punch, no sailor uniform, no source words, no copied face, no creator mark"
+      }
+    },
+    {
+      "case_name": "synth-pop-girl-surge",
+      "values": {
+        "SUBJECT": "a cute young adult woman synth performer with twin mini buns and glitter eye makeup",
+        "SUBJECT_ACTION": "tilting a portable keyboard toward the lens while cables whip across the frame",
+        "PRODUCT_OR_PROP": "compact black synthesizer with bright tape labels and dangling charms",
+        "LOCATION": "basement show poster world built from manga panels",
+        "BACKGROUND_ELEMENTS": "black-and-white sound-effect panels, cropped comic crowd faces, diagonal speed lines, halftone speaker bursts, and acid green tape scraps",
+        "MAIN_TEXT": "NOISE CANDY",
+        "SECONDARY_TEXT": "feedback club / raw signal / side B",
+        "ACCENT_SYMBOL": "small hot-pink slash plus cyan dot",
+        "WARDROBE_STYLE": "oversized black tee, fingerless gloves, cute punk-pop accessories, messy stage styling, no uniform",
+        "STYLE_FIDELITY_ANCHORS": "cute realistic female lead, central close-lens cutout, prop impact, manga collage flat background, giant hot-pink type, green sticker accents, gritty print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no school uniform, no fight pose, no clenched fist, no Esperi or Fight Girl text, no source manga panels"
+      }
+    },
+    {
+      "case_name": "sweet-orbit-mechanic",
+      "values": {
+        "SUBJECT": "a cute young adult woman space mechanic with a short silver pixie cut and star hairpins",
+        "SUBJECT_ACTION": "holding a scratched astronaut helmet visor close to the camera during a launch alarm",
+        "PRODUCT_OR_PROP": "round white helmet with hot-pink tape repairs and a reflective dark visor",
+        "LOCATION": "comic-book launch bay poster collage",
+        "BACKGROUND_ELEMENTS": "monochrome spacecraft manga frames, warning-line wedges, cropped worried ink faces, screentone smoke patches, and torn acid green system labels",
+        "MAIN_TEXT": "ORBIT CUTE",
+        "SECONDARY_TEXT": "launch bay / warning cut / file 12",
+        "ACCENT_SYMBOL": "small acid green triangle sticker",
+        "WARDROBE_STYLE": "cropped utility jacket, fitted work top, utility straps, oil-smudged gloves, cute sci-fi mechanic styling, no school uniform",
+        "STYLE_FIDELITY_ANCHORS": "cute realistic female lead, dramatic foreground object scale, dense black-and-white manga panels, hot-pink lower-third headline, rough zine halftone and scuffs",
+        "SOURCE_CONTENT_TO_AVOID": "no source schoolgirl, no punching fist, no sailor collar, no original source title, no copied hair silhouette, no watermark"
+      }
+    }
+  ]
+}

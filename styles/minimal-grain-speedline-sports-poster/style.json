@@ -1,0 +1,170 @@
+{
+  "style_name": "Minimal Grain Speedline Sports Poster",
+  "style_slug": "minimal-grain-speedline-sports-poster",
+  "style_version": "2.1.0",
+  "style_summary": "A sparse sports editorial poster system built from an expansive warm-white grain field, one low-positioned high-contrast action photograph, long horizontal speed bands, tiny widely tracked uppercase typography, and a single controlled accent color.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "The main athlete or motion-focused subject",
+    "SUBJECT_ACTION": "The decisive athletic action or movement",
+    "PRODUCT_OR_PROP": "The unbranded sport prop or piece of equipment",
+    "LOCATION": "The minimal sporting environment or surface",
+    "BACKGROUND_ELEMENTS": "Sparse environmental marks and horizontal graphic structures",
+    "MAIN_TEXT": "Short widely tracked uppercase title",
+    "SECONDARY_TEXT": "Compact supporting phrase or event line",
+    "ACCENT_SYMBOL": "Small separator, index mark, number, or geometric symbol",
+    "WARDROBE_STYLE": "Unbranded athletic wardrobe and protective gear",
+    "STYLE_FIDELITY_ANCHORS": "Observable visual traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content and identity marks that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "An expansive warm off-white field occupies roughly the upper half or more of the poster, creating deliberate editorial negative space.",
+    "One photographic athlete is isolated at large scale in the lower zone and pushed off center, with the body allowed to overlap the graphic field.",
+    "Long parallel horizontal bands in black, warm white, and one accent color extend from an edge and terminate near or behind the athlete.",
+    "The subject uses a high-contrast cutout-photo treatment with crushed blacks, bright clipped whites, restrained midtones, and crisp silhouette edges.",
+    "A tiny uppercase monospaced or slab-like title with very wide tracking sits near the transition between empty field and speed bands.",
+    "The palette stays near monochrome: warm paper white and deep charcoal dominate while one saturated sport color is used sparingly.",
+    "Fine gray speckle, photocopy grain, subtle halftone, and dry printed-paper texture cover both empty space and photographic areas.",
+    "The composition feels flat and poster-like despite the photographic subject; depth comes from overlap, crop, and tonal separation rather than scenery.",
+    "Movement is expressed through lateral stripes and the athlete's frozen dynamic pose, not through blur, explosions, or dense effects.",
+    "The overall mood is austere, premium, archival, and performance-focused, resembling a limited-run sports editorial print rather than a commercial ad."
+  ],
+  "source_content_to_avoid": [
+    "The Dallas Stars, any NHL team identity, league shield, star crest, sponsor mark, or green-and-white hockey uniform.",
+    "A bearded ice hockey player wearing number 47, the exact crouched skating pose, or any recognizable real athlete.",
+    "Ice hockey sticks, pucks, skates, rink boards, faceoff markings, or the original ice-rink scene.",
+    "The exact black-green-white stripe arrangement and exact placement proportions from the source poster.",
+    "The words DALLAS STARS HOCKEY, player names, jersey numbers, team slogans, event names, or copied supporting text.",
+    "Official sportswear logos, equipment trademarks, team crests, national flags, sponsor graphics, or broadcast overlays.",
+    "Watermarks, usernames, creator signatures, QR codes, app marks, platform logos, or publication identity marks."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Minimalist sports editorial photo poster with analog print distress and geometric speed-line graphics.",
+    "composition_and_layout": "A vast quiet paper field dominates the top while the active visual mass is compressed into the lower half; lateral stripes enter from one edge and an athlete anchors the opposite side.",
+    "subject_placement": "A single full- or three-quarter-body athlete sits low, large, and asymmetrical, often approaching an outer edge while keeping the upper field almost empty.",
+    "camera_or_perspective": "Near eye-level telephoto sports photograph with flattened perspective, isolated action, and no dramatic wide-angle distortion.",
+    "typography_style": "Very small uppercase monospaced or squared slab letters, widely tracked, arranged as one restrained line with a single accent-colored word or segment.",
+    "color_palette_behavior": "Warm gray-white paper and charcoal black occupy most of the image; one saturated athletic accent color repeats in stripes and wardrobe details.",
+    "graphic_elements": "Long horizontal bands, thin rule lines, stepped stripe terminals, small index marks, and occasional compact numeral-like symbols.",
+    "texture_and_finish": "Dry recycled-paper grain, fine speckle, mild photocopy abrasion, subtle halftone in the photograph, and slightly imperfect printed edges.",
+    "lighting": "Hard even arena or daylight exposure converted into graphic high contrast, with bright highlights and dense black shadows.",
+    "mood_and_cultural_reference": "Austere late-1990s to early-2000s sports magazine art direction, premium fan print, archival match-day editorial.",
+    "reusable_design_rules": "Keep the poster sparse, isolate one moving subject, place the subject low, use lateral bands as the only large graphic device, and limit color to one accent.",
+    "things_to_avoid": "No stadium spectacle, crowd, advertising grid, neon glow, cinematic smoke, glossy 3D type, dense stats, or multi-subject collage."
+  },
+  "composition": {
+    "primary_structure": "Large empty upper field, a narrow micro-title near the lower transition, horizontal speed bands below it, and one dominant action subject in the bottom zone.",
+    "layout_grid": "Use an asymmetrical two-zone structure with approximately 55 to 68 percent quiet negative space and 32 to 45 percent active lower composition.",
+    "subject_scale": "The athlete should occupy roughly 38 to 58 percent of the canvas height and remain readable as a sharp cutout silhouette.",
+    "band_behavior": "Use 6 to 12 parallel horizontal bands of varied thickness that enter from one edge, stack tightly, and visually pass behind the subject.",
+    "cropping": "Keep most of the athlete visible; equipment or an extended limb may approach or cross a frame edge while the face and primary action stay legible.",
+    "depth": "Flatten the environment into paper and stripes; use only slight contact shadow, overlap, and tonal cutout separation."
+  },
+  "typography": {
+    "headline": "One short uppercase title line in a squared monospaced, typewriter-like, or slab display face, set at small scale with extreme letter spacing.",
+    "supporting_text": "Optional compact event phrase set on the same baseline or as a tiny secondary line, never a large advertising headline.",
+    "color_behavior": "Most letters are charcoal; one word, short segment, or index character uses the single accent color.",
+    "placement": "Position the title close to the boundary between empty paper and the horizontal bands, aligned to the active lower composition.",
+    "restrictions": "Do not use real team names, athlete names, sponsor copy, real events, jerseys numbers, logos, or long blocks of statistics."
+  },
+  "color_palette": {
+    "dominant": "Warm off-white paper, approximately #ECEDEB to #F3F2ED.",
+    "secondary": "Deep charcoal and near-black, approximately #18191A to #292929.",
+    "accent": "Exactly one saturated athletic color chosen per image, such as cobalt blue, burnt orange, crimson, or electric violet.",
+    "supporting_neutral": "Cool medium gray used only for grain, thin rules, and photographic midtones.",
+    "proportions": "About 68 percent warm paper white, 23 percent charcoal, 7 percent accent color, and 2 percent cool gray texture."
+  },
+  "image_treatment": {
+    "rendering_mode": "Raster sports photography integrated into a flat editorial poster, with a real photographic subject and graphic stripe overlays.",
+    "subject_finish": "High contrast, lightly posterized tones, crushed black equipment and clothing shadows, clipped paper-white highlights, and selective accent-color retention.",
+    "background_finish": "Uniform warm paper field with consistent fine speckle and barely visible print abrasion.",
+    "edge_quality": "Clean cutout silhouette with a slight dry ink edge, not a soft airbrushed extraction or vector outline.",
+    "lighting": "Crisp directional sports lighting translated into graphic tonal blocks without cinematic bloom or deep atmospheric haze."
+  },
+  "design_rules": [
+    "Protect the upper negative space; do not fill it with scenery, statistics, badges, or decorative motifs.",
+    "Use only one athlete and one decisive action in each poster.",
+    "Make horizontal bands the sole large-scale graphic motif and keep their direction strictly lateral.",
+    "Restrict each image to warm paper white, charcoal, cool gray, and one saturated accent color.",
+    "Place typography at small scale with extreme tracking so it acts as a measured editorial label.",
+    "Apply fine analog grain across the complete image while keeping faces, limbs, and equipment structurally clean.",
+    "Keep every athlete, uniform, prop, venue, and text fictional and unbranded."
+  ],
+  "do": [
+    "Use a large quiet field and compress visual activity into the lower portion.",
+    "Freeze a single powerful athletic movement with a readable body silhouette.",
+    "Layer the subject in front of long black, white, and accent-colored bands.",
+    "Use small widely spaced uppercase text with one accent-colored segment.",
+    "Preserve tactile paper speckle and controlled photocopy texture.",
+    "Keep the result minimal, editorial, and print-like."
+  ],
+  "avoid": [
+    "Do not recreate ice hockey, the original player's identity, green team colors, number 47, a puck, or a hockey stick.",
+    "Do not add real teams, leagues, sponsors, apparel marks, athlete likenesses, event logos, or broadcast graphics.",
+    "Do not add crowds, stadium panorama, scoreboards, spotlights, smoke, neon, gradients, or lens flare.",
+    "Do not turn the design into a dense magazine cover, trading card, stats panel, or advertising collage.",
+    "Do not use glossy 3D rendering, cartoon illustration, vector-only silhouettes, or soft painterly treatment.",
+    "Do not allow heavy noise to destroy the face, anatomy, equipment, or small typography."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"minimal-grain-speedline-sports-poster\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: reserve roughly 55 to 68 percent of the canvas as uninterrupted warm off-white negative space, primarily above the action. Place one large photographic athlete asymmetrically in the lower zone. Run 6 to 12 long parallel horizontal bands from one edge behind the athlete, using varied black, paper-white, and accent-color thicknesses. Keep the composition sparse and flat.\n- Typography: set the short main title as tiny uppercase squared monospaced or slab letters with extreme tracking near the boundary between the empty field and the bands. Use charcoal letters with only one short accent-colored word or segment. Keep supporting text minimal.\n- Color: dominate with warm paper white and deep charcoal, retain cool gray only in grain and photographic midtones, and use exactly one saturated accent color repeated in a few stripe and wardrobe details.\n- Texture and lighting: use a real photographic sports subject with crisp high-contrast cutout edges, lightly posterized tonal blocks, crushed blacks, clipped highlights, subtle halftone, dry paper grain, and hard clean sports lighting. Keep anatomy and equipment clear.\n- Graphic elements: use only lateral bands, thin rules, stepped stripe ends, and one tiny index symbol. Depth comes from overlap and tonal separation, never from a scenic environment.\n\nAvoid: real teams, real leagues, athlete likenesses, sponsor marks, logos, jersey numbers, watermarks, QR codes, crowds, stadium panorama, scoreboards, dense statistics, glossy 3D type, neon glow, gradients, smoke, lens flare, cartoon rendering, painterly illustration, soft airbrushing, excessive blur, destructive noise, malformed anatomy, duplicated limbs, unreadable typography.\n\nImportant content rule: match the sparse grainy sports-editorial visual system first, then change all literal source content by using the specified original athlete, action, sport prop, accent color, location, and text.",
+  "negative_prompt": "ice hockey, hockey player, hockey stick, puck, ice skates, green team jersey, number 47, Dallas Stars, NHL, real team, real athlete, celebrity likeness, official logo, league shield, sponsor mark, jersey number, brand mark, watermark, username, QR code, broadcast overlay, crowd, stadium panorama, scoreboard, statistics panel, trading card, magazine cover clutter, multiple athletes, photomontage collage, cinematic smoke, spotlight beams, neon glow, gradients, lens flare, glossy 3D type, cartoon, vector-only silhouette, painterly illustration, soft airbrush, excessive motion blur, destructive grain, malformed body, duplicated limbs, unreadable text",
+  "examples": [
+    {
+      "case_name": "sprinter-launch",
+      "values": {
+        "SUBJECT": "a fictional elite short-distance runner with a focused expression",
+        "SUBJECT_ACTION": "exploding forward from the starting blocks in the first stride",
+        "PRODUCT_OR_PROP": "unbranded starting blocks and track spikes",
+        "LOCATION": "a nearly abstract pale running track reduced to one faint lane line",
+        "BACKGROUND_ELEMENTS": "charcoal and cobalt-blue horizontal speed bands entering from the left, thin lane-rule echoes, empty paper field",
+        "MAIN_TEXT": "FIRST MOTION",
+        "SECONDARY_TEXT": "sprint study / series 01",
+        "ACCENT_SYMBOL": "small square index mark",
+        "WARDROBE_STYLE": "unbranded charcoal sprint suit with restrained cobalt-blue side panels and no numbers"
+      }
+    },
+    {
+      "case_name": "cyclist-apex",
+      "values": {
+        "SUBJECT": "a fictional road cyclist in a low aerodynamic posture",
+        "SUBJECT_ACTION": "leaning decisively through a tight corner at speed",
+        "PRODUCT_OR_PROP": "an unbranded matte-black racing bicycle and plain helmet",
+        "LOCATION": "a minimal pale road surface with one faint curved seam",
+        "BACKGROUND_ELEMENTS": "charcoal, paper-white, and burnt-orange bands sweeping laterally from the right, sparse road-rule marks, wide blank field",
+        "MAIN_TEXT": "HOLD THE LINE",
+        "SECONDARY_TEXT": "corner study / series 02",
+        "ACCENT_SYMBOL": "tiny double-chevron index",
+        "WARDROBE_STYLE": "unbranded black cycling skinsuit with restrained burnt-orange shoulder and sock accents"
+      }
+    },
+    {
+      "case_name": "tennis-return",
+      "values": {
+        "SUBJECT": "a fictional competitive tennis player with a compact athletic stance",
+        "SUBJECT_ACTION": "driving a two-handed return immediately after the bounce",
+        "PRODUCT_OR_PROP": "an unbranded dark tennis racket and a single plain ball",
+        "LOCATION": "a nearly featureless warm-white hard court with one faint baseline",
+        "BACKGROUND_ELEMENTS": "charcoal and crimson horizontal bands entering from the left, a thin net-height rule, expansive grainy paper field",
+        "MAIN_TEXT": "RETURN EARLY",
+        "SECONDARY_TEXT": "baseline study / series 03",
+        "ACCENT_SYMBOL": "small circle-and-line index",
+        "WARDROBE_STYLE": "unbranded charcoal tennis kit with a restrained crimson waist stripe and plain shoes"
+      }
+    },
+    {
+      "case_name": "boxer-pivot",
+      "values": {
+        "SUBJECT": "a fictional flyweight boxer with taped hands and a guarded expression",
+        "SUBJECT_ACTION": "pivoting away from an unseen opponent with one glove raised",
+        "PRODUCT_OR_PROP": "plain unbranded boxing gloves and canvas shoes",
+        "LOCATION": "an abstract warm-white training canvas with one faint rope line",
+        "BACKGROUND_ELEMENTS": "charcoal, paper-white, and electric-violet horizontal bands entering from the right, thin ring-rule echoes, large empty field",
+        "MAIN_TEXT": "SHIFT ANGLES",
+        "SECONDARY_TEXT": "footwork study / series 04",
+        "ACCENT_SYMBOL": "tiny crosshair index",
+        "WARDROBE_STYLE": "unbranded charcoal boxing trunks and gloves with restrained electric-violet trim, no flags or numbers"
+      }
+    }
+  ]
+}

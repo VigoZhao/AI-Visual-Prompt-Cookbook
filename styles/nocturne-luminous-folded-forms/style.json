@@ -1,0 +1,175 @@
+{
+  "style_name": "Nocturne Luminous Folded Forms",
+  "style_slug": "nocturne-luminous-folded-forms",
+  "style_version": "1.0.0",
+  "style_summary": "A surreal literary-cover illustration system built from layered nocturnal terrain, glowing folded geometric objects, elegant high-contrast serif typography, cool teal grain, and restrained magenta-lime edge light.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "The new main subject or symbolic focus for the cover scene.",
+    "SUBJECT_ACTION": "What the subject is doing or how it appears within the layered landscape.",
+    "PRODUCT_OR_PROP": "A new object, artifact, structure, or prop that replaces the source's book forms.",
+    "LOCATION": "The new environment or symbolic landscape.",
+    "BACKGROUND_ELEMENTS": "Secondary terrain, atmospheric, or abstract elements behind the subject.",
+    "MAIN_TEXT": "A new large cover-title phrase, never copied from the reference.",
+    "SECONDARY_TEXT": "Small supporting cover microcopy or fictional credit text.",
+    "ACCENT_SYMBOL": "A small ornamental divider, glyph, star, or line accent.",
+    "WARDROBE_STYLE": "Styling direction if a figure appears, or material treatment if no figure appears.",
+    "STYLE_FIDELITY_ANCHORS": "Observable style traits that must remain visible in every generated sample.",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate.",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Layered horizontal composition with rolling, wave-like bands that create deep but flattened space.",
+    "Large negative space reserved for refined title typography near the upper field, with smaller credit text near the lower edge when vertical.",
+    "Surreal folded or faceted objects partially buried within the layers, cropped by the foreground forms.",
+    "Soft airbrushed gradients with no hard outlines except the crisp edges of folded planes.",
+    "Cool teal, sea-glass, and blue-black palette dominates roughly eighty percent of the image.",
+    "Small neon lime and magenta glows appear on object edges, inner folds, and hidden seams.",
+    "Elegant tall serif typography in white, with delicate italic or script accent text used sparingly.",
+    "Fine speckled print grain covers the entire image, especially in dark sky and shadow areas.",
+    "Lighting feels nocturnal and dreamlike, with luminous objects casting gentle internal glow rather than realistic shadows.",
+    "Objects are simplified into paperlike planes, accordion folds, and geometric silhouettes, never rendered as photoreal products.",
+    "Mood is quiet, literary, mysterious, and contemplative rather than busy, commercial, or cinematic.",
+    "Composition uses shallow poster depth, stacked layers, and soft atmospheric haze instead of true camera realism."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate books, open pages, page blocks, buried volumes, libraries, or the exact folded-book prop from the reference.",
+    "Do not use sand dunes, desert terrain, or the story premise of books hidden in sand.",
+    "Do not use the title text 'THE BOOK OF SAND' or the author name from the reference.",
+    "Do not repeat the same top-center title layout with identical wording or identical title line breaks.",
+    "Do not include any real author signature, publisher mark, watermark, barcode, platform mark, or logo.",
+    "Do not copy the exact arrangement of five glowing book objects across dune bands.",
+    "Do not introduce a realistic photographed book cover, 3D product render, or literal book-jacket mockup.",
+    "Do not preserve the source's specific literary premise; use new symbolic worlds, props, and invented cover text."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Surreal nocturnal editorial cover illustration with vintage literary-poster typography.",
+    "composition_logic": "Stacked horizontal bands create a dream landscape; props emerge from between layers and are partly hidden by foreground shapes.",
+    "subject_placement": "The subject is not a single central figure; it is distributed as glowing artifacts embedded across the landscape.",
+    "perspective": "Flattened poster perspective with shallow spatial overlap, soft atmospheric depth, and minimal vanishing-point geometry.",
+    "typography_role": "Typography behaves as a formal cover masthead, centered and large, while image elements remain quiet below it.",
+    "texture_finish": "Uniform speckled grain and soft print noise unify the illustration and keep gradients tactile.",
+    "mood": "Dreamlike, remote, intelligent, and slightly uncanny."
+  },
+  "composition": {
+    "layout": "Use a cover-like field with stacked rolling bands, a calm upper title zone, and a lower field of layered forms.",
+    "spacing": "Keep generous breathing room around the main title; let props interrupt only the middle and lower bands.",
+    "depth": "Create depth through overlap, haze, and value changes, not through realistic perspective or cast-shadow logic.",
+    "crop_behavior": "Let foreground bands crop objects at their lower and side edges so each object feels discovered inside the terrain."
+  },
+  "typography": {
+    "headline": "Tall, elegant, high-contrast serif capitals in white, centered or strongly aligned, with book-cover scale.",
+    "secondary": "Tiny refined serif or italic script accents, used as quiet microcopy rather than dense information.",
+    "texture": "Type should appear clean and printed, with slight grain integration but no distressed grunge.",
+    "rules": "Never use modern sans-serif ad typography, sticker labels, price tags, UI text, or crowded copy blocks."
+  },
+  "color_palette": {
+    "dominant": [
+      "#0b2331",
+      "#173f48",
+      "#2f6f6e",
+      "#77bfb0"
+    ],
+    "glow_accents": [
+      "#d8ff8b",
+      "#f47ab5",
+      "#dff7df"
+    ],
+    "text": "#f6f7f2",
+    "behavior": "Cool blue-green values dominate; lime glow appears as inner light, magenta as thin rim or shadow-edge color."
+  },
+  "image_treatment": {
+    "rendering": "Soft airbrushed poster illustration with grain, haze, simplified folded geometry, and luminous interior planes.",
+    "lighting": "Night-sky top field with glowing artifacts that provide subtle internal illumination.",
+    "surface": "Matte printed-paper finish with fine speckle, no glossy reflections, no photographic lens effects.",
+    "detail_level": "Moderate detail concentrated in folds and edge glow; large terrain bands remain smooth and quiet."
+  },
+  "design_rules": [
+    "Build the scene from broad layered bands before adding objects or text.",
+    "Place each object so it is partly hidden by a band, making the landscape feel like a surreal archive.",
+    "Use neon accents only as rim light or interior glow, never as a full rainbow palette.",
+    "Keep the title area calmer than the object area so the cover hierarchy remains legible.",
+    "Use folded planes, accordion facets, and tapered wedges as the main shape language.",
+    "Make the overall image quiet and literary, not action-packed, funny, or commercial."
+  ],
+  "do": [
+    "Preserve the teal nocturne palette, speckled grain, and soft airbrushed transitions.",
+    "Use elegant serif cover typography with sparse secondary microcopy.",
+    "Change the content into new symbolic props, settings, and text while preserving the cover-like hierarchy.",
+    "Keep objects simplified, luminous, and partially embedded in rolling layers."
+  ],
+  "avoid": [
+    "Avoid books, sand dunes, desert scenes, copied source text, author names, and exact source layout.",
+    "Avoid photorealism, hard comic outlines, 3D renders, glossy product mockups, and cinematic lens effects.",
+    "Avoid busy advertising layouts, stickers, QR codes, logos, watermarks, UI chrome, and dense small text.",
+    "Avoid warm beige desert palettes or one-note purple-blue gradients that erase the teal-magenta-lime balance."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Nocturne Luminous Folded Forms\" visual style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling or material treatment: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these concrete style rules: use a surreal literary-cover composition with layered rolling horizontal bands, a calm upper typography field, and glowing folded or faceted objects partly buried between layers; render with soft airbrushed gradients, shallow poster depth, fine speckled print grain, and matte paper texture; use a dominant nocturnal teal, sea-glass, and blue-black palette with small neon lime and magenta rim glows on folds and hidden seams; set the main text in elegant tall high-contrast white serif capitals, with tiny refined serif or italic secondary text and a minimal accent symbol; keep the mood quiet, mysterious, intelligent, and contemplative. Important content rule: match the visual style first, then change the source content completely by using new subjects, new props, new scene details, and new cover text. Avoid books, open pages, buried volumes, sand dunes, desert landscapes, copied author names, copied source title text, logos, watermarks, QR codes, photorealism, glossy 3D renders, modern ad typography, crowded labels, and literal book-jacket mockups.",
+  "negative_prompt": "books, open pages, buried books, sand dunes, desert, THE BOOK OF SAND, Jorge Luis Borges, real author names, publisher logos, watermarks, QR codes, barcodes, platform marks, photorealism, 3D render, glossy product mockup, hard comic outlines, crowded advertisement, price labels, UI chrome, realistic shadows, lens flare, beige desert palette",
+  "examples": [
+    {
+      "case_name": "clockwork-reef",
+      "values": {
+        "SUBJECT": "a dreamlike reef of silent clock faces and folded tidal instruments",
+        "SUBJECT_ACTION": "emerging in fragments between dark rolling wave-bands as if uncovered by moonlit water",
+        "PRODUCT_OR_PROP": "accordion-folded brass chronometer shells with glowing lime interiors and magenta edge shadows",
+        "LOCATION": "a nocturnal abstract shoreline made of layered teal water and black-green mist",
+        "BACKGROUND_ELEMENTS": "soft star-speckled sky, distant translucent wave ridges, faint halo haze around each instrument",
+        "MAIN_TEXT": "THE CLOCK REEF",
+        "SECONDARY_TEXT": "a nocturne in seven tides",
+        "ACCENT_SYMBOL": "small crescent divider",
+        "WARDROBE_STYLE": "no figure; all props feel like matte folded paper and translucent enamel rather than metal",
+        "STYLE_FIDELITY_ANCHORS": "layered rolling bands, upper serif title zone, teal nocturne palette, fine grain, neon lime and magenta fold glows, soft airbrushed poster depth",
+        "SOURCE_CONTENT_TO_AVOID": "no books, no pages, no sand dunes, no desert, no copied source title, no author name from the reference"
+      }
+    },
+    {
+      "case_name": "glass-orchard",
+      "values": {
+        "SUBJECT": "an orchard of luminous folded glasshouse roofs",
+        "SUBJECT_ACTION": "rising and sinking across layered night hills like quiet geometric blossoms",
+        "PRODUCT_OR_PROP": "faceted greenhouse ribs, translucent panes, and fan-folded seed trays glowing from within",
+        "LOCATION": "a cool teal hillside orchard under a dark speckled sky",
+        "BACKGROUND_ELEMENTS": "overlapping grassy bands, dim tree silhouettes reduced to soft abstract ridges, thin mist near the horizon",
+        "MAIN_TEXT": "ORCHARD OF LIGHT",
+        "SECONDARY_TEXT": "field notes after midnight",
+        "ACCENT_SYMBOL": "tiny four-point star",
+        "WARDROBE_STYLE": "no figure; structures are simplified into matte paper planes and sea-glass folds",
+        "STYLE_FIDELITY_ANCHORS": "quiet cover hierarchy, rolling layered terrain, elegant white serif title, teal-sea-glass palette, magenta rim shadows, lime interior glow, uniform print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no books, no open pages, no buried volumes, no sand, no desert scene, no source wording or author credit"
+      }
+    },
+    {
+      "case_name": "quiet-signal",
+      "values": {
+        "SUBJECT": "a hidden constellation observatory made of folded signal mirrors",
+        "SUBJECT_ACTION": "tilting upward from between layered polar ridges as if listening to the sky",
+        "PRODUCT_OR_PROP": "thin fan-shaped mirror arrays, triangular antenna panels, and glowing translucent signal vanes",
+        "LOCATION": "an abstract midnight plateau of blue-green snow and shadow",
+        "BACKGROUND_ELEMENTS": "grainy dark sky, aurora-like teal haze, distant soft ridge silhouettes, minimal star dust",
+        "MAIN_TEXT": "THE QUIET SIGNAL",
+        "SECONDARY_TEXT": "observations from the upper dark",
+        "ACCENT_SYMBOL": "fine vertical line ornament",
+        "WARDROBE_STYLE": "no human figure; all instruments are paperlike, faceted, and softly luminous",
+        "STYLE_FIDELITY_ANCHORS": "flattened surreal poster space, stacked bands, glowing faceted objects, restrained neon edges, tall serif cover type, speckled matte texture",
+        "SOURCE_CONTENT_TO_AVOID": "no literary book props, no sand dunes, no desert horizon, no exact source title structure, no recognizable author or publisher marks"
+      }
+    },
+    {
+      "case_name": "porcelain-labyrinth",
+      "values": {
+        "SUBJECT": "a porcelain labyrinth of folded stair forms",
+        "SUBJECT_ACTION": "unfurling in quiet segments through misty tide-like hills",
+        "PRODUCT_OR_PROP": "fan-folded ceramic stair wedges with sea-glass faces and magenta underside glow",
+        "LOCATION": "a dreamlike coastal maze under a deep blue-green night sky",
+        "BACKGROUND_ELEMENTS": "soft layered fog banks, dark foreground curves, pale luminous seams, distant abstract islands",
+        "MAIN_TEXT": "HOUSE OF TIDES",
+        "SECONDARY_TEXT": "maps for a sleeping coast",
+        "ACCENT_SYMBOL": "small diamond glyph",
+        "WARDROBE_STYLE": "no figure; objects appear as matte porcelain and folded paper with translucent glowing edges",
+        "STYLE_FIDELITY_ANCHORS": "large calm title zone, rolling horizontal bands, partial burial by foreground forms, airbrushed teal gradients, lime glow, magenta rim light, fine grain",
+        "SOURCE_CONTENT_TO_AVOID": "no books or page blocks, no sand, no dunes, no desert archive premise, no copied reference text, no signatures or watermarks"
+      }
+    }
+  ]
+}

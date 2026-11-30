@@ -1,0 +1,197 @@
+{
+  "style_name": "Red Studio Sneaker Nameplate Editorial",
+  "style_slug": "red-studio-sneaker-nameplate-editorial",
+  "style_version": "2.1",
+  "style_summary": "A premium sports-fashion advertising style with a saturated red studio cyclorama, glossy floor reflections, monumental sneaker scale, a clear human-to-product action relationship, complete visible sneaker identity marks, and a compact upper-center typographic nameplate mixing geometric sans text with elegant script.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "hero sneaker-led subject or scale relationship",
+    "SUBJECT_ACTION": "editorial action or spatial relationship",
+    "PRODUCT_OR_PROP": "sneaker model, complete logo or identity mark, plaque, support prop, or sculptural object",
+    "LOCATION": "studio set or controlled campaign environment",
+    "BACKGROUND_ELEMENTS": "minimal background elements and surface behavior",
+    "MAIN_TEXT": "upper-center headline text",
+    "SECONDARY_TEXT": "small model-name plaque or supporting microcopy",
+    "ACCENT_SYMBOL": "small separator, line, or decorative mark",
+    "WARDROBE_STYLE": "figure styling or material styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Single saturated red studio cyclorama with a darker glossy red floor.",
+    "One monumental sneaker or sneaker-led object dominates the lower half of the frame.",
+    "A smaller human figure creates a clear product relationship by wearing, tying, touching, presenting, or polishing the shoe or nameplate.",
+    "Low-to-mid camera angle makes the product feel architectural and heavy.",
+    "Upper-center typographic lockup mixes clean geometric sans with a thin elegant script overlay.",
+    "Small model plaque sits under the headline as a restrained campaign mark, while the shoe-side identity mark is complete and unobstructed.",
+    "Large negative space remains around the type and product, with no busy background clutter.",
+    "Soft cinematic studio lighting creates controlled highlights, deep red shadows, and gentle rim light.",
+    "Product materials are tactile and believable: leather, mesh, suede, rubber, foam, and metal.",
+    "Subtle film grain and poster softness keep the image editorial rather than clinical.",
+    "Palette is red-dominant with neutral product materials and one restrained accent color.",
+    "Mood is polished, aspirational, quiet, and luxury sports-focused."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the FILA logo, FILA wordmark, or any direct brand identity from the reference.",
+    "Do not reuse the reference slogan or the exact headline wording.",
+    "Do not recreate the same oversized FILA-style shoe shape, lace pattern, or side-panel cutouts.",
+    "Do not copy the same white outfit, leaning body posture, profile pose, or figure silhouette.",
+    "Do not copy the same face, hair, expression, or identity from the reference image.",
+    "Do not use malformed, cropped, half-hidden, or nonsense shoe logos; if a known sneaker lineage is used, the identity area must be complete and readable.",
+    "Do not recreate the exact shoe-plus-woman story premise; every case needs a direct human-to-product action such as tying, wearing, holding the plaque, or polishing the heel.",
+    "Do not use a direct image-to-image remake of the original poster."
+  ],
+  "visual_deconstruction": {
+    "style_category": "High-fashion sports product campaign photography with poster-like typography.",
+    "composition_logic": "The top third holds compact centered type; the lower frame holds one oversized sneaker form plus a human action cue that points to the shoe logo, lace, heel, tongue, or nameplate.",
+    "subject_placement": "The product is large, sculptural, and often edge-cropped, but the shoe-side logo area remains fully visible; the figure is secondary but actively connected to the product.",
+    "camera_perspective": "Low-to-mid studio camera, slight wide-angle compression, enough distance for the shoe to feel monumental.",
+    "typographic_behavior": "Clean sans headline stacked in short lines with an elegant script word crossing or weaving through it.",
+    "palette_behavior": "Red dominates the world; shoe materials remain neutral or controlled-accent so the product reads clearly.",
+    "texture_finish": "Glossy floor, matte painted backdrop, leather grain, mesh weave, rubber edges, and subtle film grain.",
+    "lighting_mood": "Soft campaign lighting with controlled highlights, quiet shadows, and a polished editorial mood."
+  },
+  "composition": {
+    "layout": "Top-centered text lockup, large hero sneaker below, one smaller human action cue connected to the shoe or plaque, broad negative space.",
+    "density": "Sparse and deliberate; no more than one product and one secondary figure or action prop.",
+    "crop": "The shoe may be cropped by the frame edge to intensify scale, but the shoe logo or identity mark must not be cropped, hidden, or fragmented.",
+    "depth": "Real photographic depth with a seamless cyclorama and reflective floor, not flat vector space.",
+    "aspect_ratio_behavior": "For 9:16, stack type above a vertical product mass. For 16:9, let the shoe stretch horizontally while keeping type centered or slightly offset above."
+  },
+  "typography": {
+    "headline": "White or pearl geometric sans in a centered stacked lockup.",
+    "script": "Thin elegant script word overlaps the headline and adds a fashion editorial accent.",
+    "plaque": "Small centered model-name text or plaque under the headline, brandless and restrained.",
+    "placement": "Typography sits in the upper field with generous breathing room and never competes with the shoe.",
+    "texture": "Clean print-like edges with slight photographic softness, not distressed grunge."
+  },
+  "color_palette": {
+    "dominant": [
+      "saturated studio red",
+      "crimson",
+      "scarlet",
+      "deep oxblood floor"
+    ],
+    "product_neutrals": [
+      "off-white leather",
+      "bone rubber",
+      "black nubuck",
+      "silver mesh",
+      "grey suede",
+      "cream foam"
+    ],
+    "controlled_accents": [
+      "varsity red",
+      "muted blue",
+      "forest green",
+      "metallic silver",
+      "tan"
+    ],
+    "typography": [
+      "white",
+      "chalk",
+      "pearl",
+      "warm light grey"
+    ],
+    "palette_rule": "Keep the environment red-dominant and limit each case to one strong product accent."
+  },
+  "photographic_direction": {
+    "rendering": "High-end photographic realism with campaign-poster finish.",
+    "materials": "Believable leather panels, mesh weave, suede nap, rubber sole texture, brushed metal plaques, and floor reflections.",
+    "lighting": "Large soft studio source with gentle rim light, deep red shadow gradients, and refined product highlights.",
+    "lens": "Low-to-mid camera perspective, controlled wide editorial product photography, mild depth separation.",
+    "finish": "Subtle film grain, no harsh ecommerce cutout sharpness, no flat illustration."
+  },
+  "design_rules": [
+    "Use one monumental sneaker or sneaker-led object as the hero.",
+    "Keep the red cyclorama and glossy floor visible in every sample.",
+    "Place a compact upper-center typographic nameplate above the product.",
+    "Use only one small action cue such as a model tying the lace, wearing the shoe, holding the plaque, or polishing the heel.",
+    "Change the shoe model, human action, headline, plaque, pose, and accent color in every case.",
+    "Keep the shoe identity mark complete and unobstructed; avoid malformed, cropped, or partial logos."
+  ],
+  "do": [
+    "Preserve the red studio, glossy floor reflection, and premium sports campaign mood.",
+    "Make the sneaker sculptural, oversized, and materially detailed.",
+    "Use sparse composition with confident negative space.",
+    "Mix clean sans typography with a refined script overlay.",
+    "Use a small nameplate or model plaque as the campaign mark.",
+    "Make the model's action visibly serve the shoe, logo, lace, heel, tongue, or plaque."
+  ],
+  "avoid": [
+    "Avoid cropped, half-hidden, malformed, or nonsense shoe logos.",
+    "Avoid copying the reference text, outfit, pose, face, product, or story premise.",
+    "Avoid ecommerce catalog layouts, price tags, stickers, QR codes, and UI overlays.",
+    "Avoid cartoon, toy-like 3D, vector, flat illustration, or collage styles.",
+    "Avoid multiple competing products, cluttered set dressing, and noisy backgrounds."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} premium sports-fashion advertising image in the Red Studio Sneaker Nameplate Editorial visual style. Subject: {SUBJECT}. Action and spatial relationship: {SUBJECT_ACTION}. Product or prop: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main upper headline text: {MAIN_TEXT}. Secondary plaque text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or material styling: {WARDROBE_STYLE}. Style fidelity anchors to preserve: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Build a seamless saturated red cyclorama with a darker glossy red floor reflection, one monumental sneaker-led object in the lower frame, and one human action cue that clearly serves the product. The person must be wearing, tying, holding, polishing, pointing to, or presenting the shoe or nameplate; do not leave the person unrelated to the product. Preserve a complete, clear, unobstructed shoe-side logo or model identity area when the case calls for a known sneaker lineage. Use soft cinematic studio lighting, tactile leather or mesh or suede or rubber materials, subtle film grain, and a compact upper-center typography lockup mixing clean geometric sans text with one elegant script word. The image must look like a polished luxury performance campaign poster, not an ecommerce catalog.",
+  "negative_prompt": "No FILA wordmark, no copied reference slogan, no exact reference shoe, no exact reference pose, no incomplete logo, no cropped logo, no hidden logo, no nonsense logo, no watermarks, no usernames, no QR codes, no app UI, no price tags, no ecommerce catalog layout, no busy street scene, no multiple competing hero products, no unrelated person standing beside the shoe, no cartoon rendering, no vector art, no toy-like 3D, no distorted anatomy, no broken typography, no unreadable main headline, no cluttered background.",
+  "examples": [
+    {
+      "case_name": "aj1-high-nameplate",
+      "values": {
+        "SUBJECT": "an AJ1-style high-top basketball sneaker presented as a monumental studio sculpture",
+        "SUBJECT_ACTION": "the model kneels on a low red plinth and ties the oversized sneaker lace, with the face turned toward the shoe and one hand guiding the nameplate line toward the side logo",
+        "PRODUCT_OR_PROP": "color-blocked AJ1 high-top basketball sneaker with cream leather, black panels, red accents, thick rubber sole, complete visible side logo treatment, complete tongue label area, and a brushed metal nameplate",
+        "LOCATION": "seamless red campaign studio with glossy floor",
+        "BACKGROUND_ELEMENTS": "empty red backdrop, soft floor reflection, faint studio haze, no extra props",
+        "MAIN_TEXT": "RISE IN FORM",
+        "SECONDARY_TEXT": "AJ1 HIGH / 1985",
+        "ACCENT_SYMBOL": "thin vertical line",
+        "WARDROBE_STYLE": "minimal off-white athletic tailoring with red satin cuff detail",
+        "STYLE_FIDELITY_ANCHORS": "red cyclorama, glossy floor, monumental shoe scale, compact upper-center sans and script nameplate, soft luxury campaign lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no FILA logo, no reference slogan, no exact FILA shoe, no copied white-outfit leaning pose, no incomplete or hidden shoe logo"
+      }
+    },
+    {
+      "case_name": "air-max-runner-plaque",
+      "values": {
+        "SUBJECT": "an Air Max-style performance runner enlarged into a sculptural campaign object",
+        "SUBJECT_ACTION": "the model holds a chrome model plaque with both hands directly under the sneaker's complete side logo while one foot wears the matching shoe",
+        "PRODUCT_OR_PROP": "silver mesh Air Max-style running shoe with visible full side swoosh-like mark, complete heel window detail, aerodynamic foam sole, chrome plaque, and no broken logo fragments",
+        "LOCATION": "seamless red performance studio with reflective floor",
+        "BACKGROUND_ELEMENTS": "minimal red space, faint chrome reflection, soft vertical shadow gradient",
+        "MAIN_TEXT": "AIR IN MOTION",
+        "SECONDARY_TEXT": "AIR MAX / VISIBLE",
+        "ACCENT_SYMBOL": "small chrome dash",
+        "WARDROBE_STYLE": "tonal red technical suit with silver zipper details, face turned down to the plaque",
+        "STYLE_FIDELITY_ANCHORS": "saturated red studio, large sneaker as architecture, model physically presenting the plaque, centered typography, complete shoe logo, soft cinematic light",
+        "SOURCE_CONTENT_TO_AVOID": "no FILA branding, no copied headline, no woman leaning against a giant shoe, no direct reference shoe pattern, no incomplete or fragmented logo"
+      }
+    },
+    {
+      "case_name": "samba-court-plaque",
+      "values": {
+        "SUBJECT": "a Samba-style low court sneaker treated as a luxury heritage object",
+        "SUBJECT_ACTION": "the model wears the pair and lifts one foot onto a low red step, presenting a ceramic plaque beside the complete three-stripe side identity",
+        "PRODUCT_OR_PROP": "low-profile court sneaker with off-white leather, black three-stripe side identity fully visible, gum sole, gold side text area, ceramic plaque, and clean complete markings",
+        "LOCATION": "red editorial studio with polished lacquer floor",
+        "BACKGROUND_ELEMENTS": "wide negative space, soft floor reflection, muted blue accent echoed faintly in the shadow",
+        "MAIN_TEXT": "COURT POISE",
+        "SECONDARY_TEXT": "SAMBA LOW / GUM",
+        "ACCENT_SYMBOL": "small centered dot",
+        "WARDROBE_STYLE": "cropped red track jacket, cream wide-leg trousers, one foot posed on the product step",
+        "STYLE_FIDELITY_ANCHORS": "top-centered type lockup, red cyclorama, oversized product, model wearing and presenting the shoe, full side identity, glossy floor, restrained fashion campaign mood",
+        "SOURCE_CONTENT_TO_AVOID": "no FILA wordmark, no original slogan, no exact reference pose or face, no copied white outfit, no incomplete side stripes"
+      }
+    },
+    {
+      "case_name": "nb-990-nameplate",
+      "values": {
+        "SUBJECT": "a New Balance 990-style premium runner enlarged into a red studio monolith",
+        "SUBJECT_ACTION": "a seated model polishes the heel tab with one hand while the other hand lightly points toward the complete N side logo and metal model plaque",
+        "PRODUCT_OR_PROP": "grey suede and mesh 990-style runner with complete large N side logo, layered midsole, red metal model plaque, and clean readable heel detail",
+        "LOCATION": "minimal red campaign set with wet-look reflective floor",
+        "BACKGROUND_ELEMENTS": "nearly empty red backdrop, low red floor reflection, single narrow shadow from the seated figure",
+        "MAIN_TEXT": "MADE FOR FORM",
+        "SECONDARY_TEXT": "990 SERIES / GREY",
+        "ACCENT_SYMBOL": "small red chrome underline",
+        "WARDROBE_STYLE": "tailored grey track set with red gloves, seated in a controlled product-care pose",
+        "STYLE_FIDELITY_ANCHORS": "red studio world, monumental sneaker scale, model actively polishing the product, complete side logo, sparse layout, glossy reflection, upper-center mixed typography, premium controlled lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no FILA shoe, no reference woman, no copied posture, no reference text, no incomplete or misshapen N logo"
+      }
+    }
+  ]
+}

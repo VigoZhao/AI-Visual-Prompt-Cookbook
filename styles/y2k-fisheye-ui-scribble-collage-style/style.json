@@ -1,0 +1,161 @@
+{
+  "style_name": "Y2K Fisheye UI Scribble Collage Style",
+  "style_slug": "y2k-fisheye-ui-scribble-collage-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-density Y2K photo-collage style that combines fisheye flash photography, fictional desktop/mobile UI fragments, thick electric-blue marker contours, white graffiti handwriting, and controlled photocopy grain into a messy but legible personal-screen collage.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "new central person, object, or activity anchor",
+    "SUBJECT_ACTION": "changed action or pose for the central subject",
+    "PRODUCT_OR_PROP": "new prop or product-like object that drives the story",
+    "LOCATION": "changed interior, exterior, or urban environment",
+    "BACKGROUND_ELEMENTS": "supporting collage objects, panels, UI fragments, and texture details",
+    "MAIN_TEXT": "large expressive handwritten headline text",
+    "SECONDARY_TEXT": "small fictional UI microcopy or sticker text",
+    "ACCENT_SYMBOL": "simple drawn symbol, cursor mark, slash, star, or verification glyph",
+    "WARDROBE_STYLE": "subject styling, fabric, accessories, and color behavior",
+    "STYLE_FIDELITY_ANCHORS": "observable non-content style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content, names, system marks, and story details to avoid",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Wide-angle phone-flash photo base with exaggerated foreground scale and compressed room depth.",
+    "Dense collage construction with fictional UI windows, alert cards, thumbnail grids, and pasted photo fragments floating over the scene.",
+    "One thick electric-blue marker contour or route line wraps the main subject or cuts through the composition.",
+    "Large white graffiti-like handwritten headline near the top or upper edge, irregular and brushy rather than typographic.",
+    "Mostly gray, off-white, black, cool silver, and neutral photographic tones interrupted by saturated cobalt or electric-blue accents.",
+    "Harsh flash or fluorescent glare, blown highlights, mirror-like reflections, and metallic, glass, or tile surfaces catching light.",
+    "Rough cutout seams, mismatched scale, clipped edges, and snapshot-collage placement rather than clean editorial layout.",
+    "Controlled visible scan grain, photocopy texture, and sharpened analog roughness that unify the layers without becoming random digital noise.",
+    "Fictional UI chrome with rounded white panels, pale gray shadows, blue action accents, tiny thumbnails, and generic microcopy.",
+    "Improvised Y2K screen-native mood: personal, overloaded, energetic, and slightly chaotic."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a young man taking a phone mirror selfie in a bathroom, elevator, or tiled reflective room.",
+    "Do not use the exact phone, toothbrush, striped shirt, headset, AirDrop card, Finder folder window, dock, captcha panel, January calendar, or app icons.",
+    "Do not copy the original handwritten names, studio signature, visible UI labels, brand marks, operating-system marks, or platform-specific chrome.",
+    "Do not reproduce the same blue outline silhouette path, same facial pose, same mirror crop, same right-side stacked panel structure, or same bottom dock strip.",
+    "Do not create a recognizable real person, celebrity, username, watermark, QR code, or creator signature."
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "A primary fisheye flash photograph fills the frame, then multiple fictional interface cards, mini photo panels, thumbnail grids, and marker drawings are layered on top. The hierarchy is crowded but readable: one dominant subject, one white scribble headline, one cobalt marker path, and several smaller UI interruptions.",
+    "subject_placement": "The central subject is cropped close and often pushed toward the viewer by wide-angle distortion. Supporting panels cluster around the subject or near frame edges instead of forming a clean grid.",
+    "camera_perspective": "Use casual phone-camera fisheye or wide-angle perspective with an exaggerated close foreground, off-axis framing, hard flash, glare, and reflective surfaces.",
+    "surface_texture": "The finish should feel printed, rescanned, and compressed, with controlled salt-and-pepper grain, rough cutout seams, and sharpened texture that does not obscure important details.",
+    "ui_layering": "Generic desktop-like and mobile-like UI fragments float above the photo: rounded panels, tiny window chrome, thumbnail grids, alert cards, blue action states, and fictional microcopy."
+  },
+  "composition": {
+    "density": "High density with few quiet areas; overlays and fragments should crowd the frame while leaving one dominant subject readable.",
+    "grid": "No formal grid. Elements are manually stacked, offset, clipped, and slightly misaligned like a screen collage.",
+    "depth": "Photographic depth comes from fisheye flash perspective, while UI and marker elements sit flat on top like pasted stickers.",
+    "cropping": "Use abrupt crops, clipped objects, partial interface windows, and secondary fragments entering from frame edges.",
+    "aspect_ratio_behavior": "For 9:16, stack the subject vertically with UI panels above, beside, and below it. For 16:9, place the main subject to one side and let the opposite side carry the white scribble headline and UI cluster."
+  },
+  "typography": {
+    "headline": "Large white hand-drawn graffiti script with irregular stroke width, messy loops, quick marker energy, and uneven baseline.",
+    "microcopy": "Small generic sans-serif in fictional UI cards, buttons, and labels; readable enough to imply interface behavior but never copied from a real system.",
+    "placement": "Headline belongs near the top or upper side and may overlap noisy backgrounds. UI text belongs inside small cards, labels, buttons, or selection panels.",
+    "restrictions": "Do not use real app names, platform labels, usernames, creator signatures, copied source wording, or real operating-system labels."
+  },
+  "color_palette": {
+    "base": "Grainy grayscale, off-white, cool silver, black, and neutral photographic tones dominate.",
+    "accent": "Saturated electric blue or cobalt blue is the signature accent, used for marker contours, selected states, action buttons, small labels, and props.",
+    "secondary": "Small warm skin, fabric, food, plant, or object tones may appear but should remain subordinate to the gray-white-blue system.",
+    "contrast": "Use high contrast, blown highlights, gritty shadows, and blue accents that feel digitally punched up."
+  },
+  "photographic_direction": {
+    "rendering": "Photographic collage, not illustration. Use real-looking flash snapshots with rough but controlled digital and analog treatment.",
+    "lens": "Fisheye or wide-angle phone lens, close-distance framing, edge distortion, and reflective-surface behavior when appropriate to the new scene.",
+    "lighting": "Direct flash, overhead fluorescent glare, blown highlights, reflective metal, glass, tile, or wet surfaces.",
+    "post_processing": "Controlled grain, photocopy texture, sharpened edges, light compression roughness, and pasted overlay seams; avoid muddy digital speckle or dirty AI texture."
+  },
+  "design_rules": [
+    "Keep the image in a photographic collage genre with real-looking flash texture, not clean vector, anime, 3D, or editorial poster rendering.",
+    "Always include at least one large white hand-drawn headline and one thick electric-blue drawn contour or path.",
+    "Use several generic unbranded UI overlays, but keep them simplified, fictional, and legible.",
+    "Make the main subject and action different from the reference while preserving the messy Y2K desktop-diary mood.",
+    "Let overlays feel manually pasted and slightly chaotic, with controlled texture unifying all layers.",
+    "Keep cobalt blue as the dominant accent, not a full blue monochrome palette."
+  ],
+  "do": [
+    "Use gritty wide-angle flash photography, reflective surfaces, rough cutout layering, and dense screen-collage construction.",
+    "Use fictional UI panels with generic labels, tiny thumbnails, simplified alerts, and blue action states.",
+    "Use hand-drawn white graffiti lettering and electric-blue marker outlines as recurring graphic anchors.",
+    "Change the subject, setting, props, text, and story premise for every case.",
+    "Keep deliberate grain and photocopy texture controlled enough that faces, products, UI details, and small graphics remain readable."
+  ],
+  "avoid": [
+    "Avoid exact mobile or desktop operating-system chrome, app icons, brand marks, watermarks, QR codes, usernames, or creator signatures.",
+    "Avoid recreating a bathroom mirror selfie, a phone covering the face, a toothbrush, a striped shirt, a headset, or the original right-side UI stack.",
+    "Avoid clean minimal layouts, polished fashion editorials, flat vector graphics, anime, glossy 3D, or corporate UI mockups.",
+    "Avoid excess random pixel noise, low-light sensor noise, muddy dithering, dirty AI texture, oversharpened grit, or illegible typography."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} gritty Y2K fisheye flash-photo UI collage in the Y2K Fisheye UI Scribble Collage Style. New content: {SUBJECT} is {SUBJECT_ACTION} with {PRODUCT_OR_PROP} in {LOCATION}. Supporting scene and collage details: {BACKGROUND_ELEMENTS}. Wardrobe and styling: {WARDROBE_STYLE}. Use a real photographic fisheye or wide-angle phone-camera base with hard flash, blown highlights, reflective surfaces, casual off-axis cropping, rough cutout seams, controlled scan grain, photocopy texture, and sharpened analog roughness. Layer fictional, unbranded desktop/mobile-like UI fragments over the photo: rounded white panels, tiny image thumbnails, simplified alert cards, small blue action buttons, and generic readable microcopy reading {SECONDARY_TEXT}. Add a large irregular white hand-drawn graffiti headline reading {MAIN_TEXT}, plus a thick electric-blue marker outline or path wrapping the subject, and include the accent symbol {ACCENT_SYMBOL} as a small drawn or sticker-like mark. Preserve these style anchors: {STYLE_FIDELITY_ANCHORS}. Change the content and avoid these source details: {SOURCE_CONTENT_TO_AVOID}. Keep the collage high-density and chaotic but legible. No real logos, no real app icons, no watermark, no QR code, no copied names, no recognizable celebrity, no exact source layout.",
+  "negative_prompt": "clean vector poster, anime, glossy 3D render, polished fashion editorial, minimal corporate UI, exact operating system interface, real app logos, real brand marks, QR code, username, watermark, copied source text, bathroom mirror selfie, phone covering face, toothbrush, striped shirt, headset, AirDrop, Finder, desktop dock, captcha puzzle, recognizable real person, uncontrolled random pixel noise, low-light sensor noise, muddy dithering, dirty AI texture, illegible UI text, oversharpened grit",
+  "examples": [
+    {
+      "case_name": "night-market-printer-check",
+      "values": {
+        "SUBJECT": "a street food vendor at a night market booth",
+        "SUBJECT_ACTION": "lifting a fresh receipt from a compact printer while plating dumplings",
+        "PRODUCT_OR_PROP": "a cobalt-blue portable receipt printer and a tray of steaming dumplings",
+        "LOCATION": "a rain-slick night market stall with stainless counter panels",
+        "BACKGROUND_ELEMENTS": "steam clouds, wet reflections, fictional order pop-ups, small menu-photo thumbnails, cropped food-detail insets, blue selection tabs",
+        "MAIN_TEXT": "ORDER GLOW",
+        "SECONDARY_TEXT": "select table",
+        "ACCENT_SYMBOL": "//",
+        "WARDROBE_STYLE": "black apron over white tee, clear gloves, silver chain, cobalt tape wrapped around the printer cable",
+        "STYLE_FIDELITY_ANCHORS": "fisheye flash snapshot, reflective glare, dense fictional UI windows, large white graffiti headline, thick electric-blue marker outline, gray-white-black base with cobalt accents, controlled photocopy grain",
+        "SOURCE_CONTENT_TO_AVOID": "no bathroom mirror selfie, no phone covering face, no toothbrush, no striped shirt, no AirDrop or Finder window, no app dock, no copied names"
+      }
+    },
+    {
+      "case_name": "bedroom-sampler-archive",
+      "values": {
+        "SUBJECT": "a bedroom music producer sitting on a carpeted floor",
+        "SUBJECT_ACTION": "cataloging drum samples beside a compact hardware sampler",
+        "PRODUCT_OR_PROP": "a cobalt cassette case, a silver sampler, and tangled patch cables",
+        "LOCATION": "a cramped bedroom studio with a mirror, shelf speakers, and taped notes",
+        "BACKGROUND_ELEMENTS": "waveform thumbnail strips, fictional file-browser cards, small archive alerts, cropped closeups of knobs, loose stickers, blue selection highlights",
+        "MAIN_TEXT": "SAVE TAKE",
+        "SECONDARY_TEXT": "sync folder",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "washed black hoodie, white headphones around the neck, loose denim, blue nail polish",
+        "STYLE_FIDELITY_ANCHORS": "wide-angle phone flash, high-density screen collage, white scribble headline, electric-blue contour path, generic rounded UI panels, reflective surfaces, controlled scan grain",
+        "SOURCE_CONTENT_TO_AVOID": "no young man bathroom selfie, no toothbrush, no striped shirt, no exact source face or pose, no real operating-system labels, no platform logos"
+      }
+    },
+    {
+      "case_name": "subway-flower-swap",
+      "values": {
+        "SUBJECT": "a commuter florist on a late-night subway platform",
+        "SUBJECT_ACTION": "wrapping a bouquet while crouching beside a tiled column",
+        "PRODUCT_OR_PROP": "a roll of cobalt-blue florist tape and white paper flower sleeves",
+        "LOCATION": "a fluorescent subway platform with glossy tiles and a wet floor",
+        "BACKGROUND_ELEMENTS": "blurred train reflection, fictional delivery cards, bouquet thumbnail grid, cropped tile reflections, small status labels, blue accept buttons",
+        "MAIN_TEXT": "PETAL SWAP",
+        "SECONDARY_TEXT": "verify stop",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "dark nylon jacket, white work pants, silver rings, blue scarf tied to a tote",
+        "STYLE_FIDELITY_ANCHORS": "fisheye flash photo, harsh fluorescent glare, dense unbranded UI fragments, electric-blue hand-drawn outline, large white marker lettering, gray-white-blue palette, controlled photocopy texture",
+        "SOURCE_CONTENT_TO_AVOID": "no mirror selfie, no smartphone foreground, no headset, no toothbrush, no AirDrop alert, no Finder folder labels, no copied signature"
+      }
+    },
+    {
+      "case_name": "rooftop-drone-repair",
+      "values": {
+        "SUBJECT": "a rooftop repair student under a service lamp",
+        "SUBJECT_ACTION": "tightening the arm of a small camera drone on a metal utility box",
+        "PRODUCT_OR_PROP": "a cobalt screwdriver, drone propeller guards, and a scratched inspection tablet",
+        "LOCATION": "a windy apartment rooftop with vents, metal railings, and city lights",
+        "BACKGROUND_ELEMENTS": "fictional diagnostics windows, small battery thumbnail panels, cropped screw closeups, blue route marks, alert cards floating near the drone",
+        "MAIN_TEXT": "ARM CHECK",
+        "SECONDARY_TEXT": "confirm flight",
+        "ACCENT_SYMBOL": "OK",
+        "WARDROBE_STYLE": "white overshirt over black thermal, utility gloves, silver keychain, cobalt strap on a tool bag",
+        "STYLE_FIDELITY_ANCHORS": "wide-angle flash snapshot, reflective metal glare, dense pasted UI cards, white graffiti headline, thick cobalt marker contour, rough cutout seams, controlled visible grain",
+        "SOURCE_CONTENT_TO_AVOID": "no bathroom or elevator mirror selfie, no phone covering face, no toothbrush, no striped shirt, no exact right-side UI stack, no real app or platform marks"
+      }
+    }
+  ]
+}

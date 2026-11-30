@@ -1,0 +1,169 @@
+{
+  "style_name": "Mint Low-Angle Editorial",
+  "style_slug": "mint-low-angle-editorial",
+  "style_version": "2.1",
+  "style_summary": "A photographic editorial-poster system built around a monumental low-angle portrait, fluorescent mint condensed typography, smoky grey-lavender atmosphere, masked headline depth, and sparse asymmetric event-information clusters.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "the new main portrait subject, described without a real person's identity",
+    "SUBJECT_ACTION": "a restrained editorial gesture or action",
+    "PRODUCT_OR_PROP": "one simple object or visual anchor associated with the new subject",
+    "LOCATION": "a minimal setting that supports the portrait without becoming a busy scene",
+    "BACKGROUND_ELEMENTS": "a few subdued environmental details that remain secondary to the portrait and type",
+    "MAIN_TEXT": "one short uppercase headline intended for the giant background word",
+    "SECONDARY_TEXT": "concise supporting copy for stacked information clusters and micro-credits",
+    "ACCENT_SYMBOL": "one small geometric separator or typographic symbol",
+    "WARDROBE_STYLE": "editorial clothing and material direction distinct from the source garment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible in every image",
+    "SOURCE_CONTENT_TO_AVOID": "literal reference-image content that must not be recreated",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "One dominant photographic portrait carries the poster, with typography acting as the only major graphic layer.",
+    "The subject fills roughly two thirds of the frame and is decisively cropped at the shoulders or torso rather than shown full body.",
+    "A close low-angle camera view gives the face and upper body monumental editorial scale without using lens distortion as a gimmick.",
+    "One gigantic uppercase ultra-condensed sans-serif word spans the upper field, clips against the canvas, and sits behind the portrait through clean masking.",
+    "Bold condensed numerals or short stacked phrases overlay the lower and side regions in a few separated information clusters.",
+    "Nearly all typography uses one fluorescent mint green against desaturated grey-lavender, charcoal, and natural photographic skin or material tones.",
+    "Subject-over-type occlusion creates a simple three-layer depth system: atmospheric background, giant word, then portrait and foreground copy.",
+    "Hard directional studio side light creates glossy highlight streaks and deep sculptural shadow while the background stays flat and subdued.",
+    "Fine film grain, gentle optical softness, and a slightly compressed print finish temper the otherwise crisp contemporary layout.",
+    "The layout is asymmetric and modular, balancing a few dense information nodes with broad untouched areas of photographic negative space.",
+    "Typography is tall, tightly tracked, flush-left, and bluntly functional, with micro-credits sharing the same condensed family.",
+    "The overall mood recalls an experimental late-1990s or early-2000s European culture magazine: nocturnal, assertive, cool, and editorial rather than commercial-polished."
+  ],
+  "source_content_to_avoid": [
+    "The original young male-presenting fashion model, distinctive wavy dark hair, face, expression, and chin-raised pose.",
+    "The original black hooded technical jacket, zipper arrangement, and shoulder silhouette.",
+    "The literal words LOOKBOOK, 8.00PM, PARIS, NEW YORK, FALL, AUGUST 16-19, 2024, INDEX COLLECTION, and the printed names or credits.",
+    "The exact left-to-right placement of the oversized LOOKBOOK word and the original schedule and location blocks.",
+    "The source premise of a fashion collection lookbook and its event announcement.",
+    "Any recognizable person, copied identity, brand logo, designer name, signature, watermark, username, QR code, or platform mark."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Experimental photographic culture-editorial poster with Swiss-influenced information hierarchy and fashion-magazine image treatment.",
+    "composition_and_layout": "A single monumental portrait breaks a huge headline in the top field; medium and small information blocks sit independently around the body rather than in a rigid grid.",
+    "subject_placement": "The head enters the upper center-left while shoulders and torso spread across the lower field, creating an off-center triangular silhouette.",
+    "camera_and_perspective": "Close low-angle portrait photography, approximately a 35-50 mm equivalent perspective, with a slight upward view and a physically near camera.",
+    "typography_style": "Ultra-condensed uppercase grotesk in three scales: one canvas-sized word, compact bold schedule phrases, and very small credit columns.",
+    "color_behavior": "A single high-luminance mint accent is repeated without hue variation over a smoky mauve-grey and charcoal photographic base.",
+    "graphic_elements": "No frames, stickers, or illustrations; depth comes from typographic cropping, masking, overlap, and scale contrast.",
+    "texture_and_finish": "Subtle grain, light print softness, restrained chromatic noise, and clean but not digitally sterile edges.",
+    "lighting": "Hard lateral key light grazes skin and material surfaces, with deep black shadow and minimal fill.",
+    "mood_and_reference": "Nocturnal editorial confidence with archival magazine energy and a controlled underground-culture edge."
+  },
+  "composition": {
+    "primary_hierarchy": "Portrait first at reading distance, giant word second, then medium schedule or index copy, then micro-credits.",
+    "portrait_scale": "Keep the head-and-torso crop between about 60 and 75 percent of the canvas area.",
+    "headline_zone": "Run one giant word across the upper third or upper half, clipped at one or both edges and partially hidden by the subject.",
+    "information_zones": "Use three to five separated copy clusters; do not merge them into a conventional centered title card.",
+    "ratio_adaptation": "For 4:5, let the torso fall deeply into the lower field; for 5:4, spread the shoulders wider and distribute copy laterally while retaining the same hierarchy.",
+    "negative_space": "Preserve quiet grey-lavender gaps between subject edges and copy clusters so the image never becomes a dense advertisement."
+  },
+  "typography": {
+    "family_character": "Very tall, heavy, ultra-condensed sans-serif with flat terminals and minimal personality beyond proportion and scale.",
+    "headline": "One uppercase word, extremely large, tight tracking, frequently cropped by the canvas and cleanly masked behind the portrait.",
+    "display_copy": "Short uppercase lines or numerals in the same condensed family, stacked with compact leading and abrupt line breaks.",
+    "microcopy": "Tiny uppercase columns, flush-left, high contrast, and limited to brief names, indexes, times, or edition notes.",
+    "color": "Use the same fluorescent mint for every typographic scale; never introduce a rainbow hierarchy.",
+    "text_integrity": "Keep wording short, spell supplied text accurately, and omit any text that cannot be rendered cleanly rather than inventing filler."
+  },
+  "color_palette": {
+    "fluorescent_mint": "#9FECA8",
+    "smoky_lavender_grey": "#7B747F",
+    "deep_charcoal": "#111316",
+    "soft_black": "#050607",
+    "warm_highlight": "#C78C72",
+    "proportion_rule": "Let the desaturated photographic greys and charcoal occupy about 80-88 percent of the frame, mint type about 10-15 percent, and warm subject highlights only the remainder.",
+    "behavior": "Treat mint as a flat spot color with no gradient, glow, outline, or alternate accent hue."
+  },
+  "photographic_direction": {
+    "camera": "Close low-angle portrait, restrained perspective, shallow-to-medium depth of field, and an editorial rather than documentary relationship to the subject.",
+    "subject_rendering": "Natural photographic anatomy and skin or material texture, with one controlled gesture and no theatrical action scene.",
+    "lighting": "Hard side key or narrow beam, deep shadow, glossy grazing highlights, minimal fill, and a flat smoky backdrop.",
+    "finish": "Fine analog grain and mild print softness at final size; retain crisp silhouette masks and legible type edges.",
+    "background": "Simple studio or minimally described location, pushed toward smoky grey-lavender so the typography remains dominant."
+  },
+  "design_rules": [
+    "Build every composition from exactly one portrait, one giant word, and a restrained set of supporting information clusters.",
+    "Mask the giant headline behind the head or shoulders while keeping enough letter area visible for it to read as a deliberate word layer.",
+    "Use fluorescent mint as the only graphic accent and reserve all other color variation for the photograph.",
+    "Keep the camera low and close, but change the subject, gesture, prop, clothing, and story for every new case.",
+    "Balance dense type at two or three focal nodes with generous unprinted areas; never fill every corner.",
+    "Adapt positions to the aspect ratio instead of stretching or cropping a completed opposite-ratio layout."
+  ],
+  "do": [
+    "Use one short, unmistakable headline word and concise supporting copy.",
+    "Let type and portrait overlap with clean, intentional occlusion.",
+    "Preserve hard light, deep shadow, analog grain, and a muted grey-lavender field.",
+    "Choose subjects and props with simple silhouettes that survive the dense type overlay.",
+    "Keep all imagery and identities original and unbranded."
+  ],
+  "avoid": [
+    "Do not reproduce the source model, hair, black hooded jacket, wording, date, cities, credits, or fashion-lookbook premise.",
+    "Do not use wide-angle distortion, full-body action scenes, environmental clutter, multiple people, or montage collage.",
+    "Do not substitute geometric illustration, 3D rendering, vector art, flat UI, or a conventional corporate event-poster layout for the photographic editorial system.",
+    "Do not add secondary accent colors, gradients, neon glows, sticker shapes, decorative borders, or ornamental type effects.",
+    "Do not add logos, watermarks, usernames, QR codes, illegible pseudo-text, or unrequested filler copy."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished photographic editorial poster in the Mint Low-Angle Editorial visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp or visual anchor: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground details: {BACKGROUND_ELEMENTS}\nMain headline text: {MAIN_TEXT}\nSupporting text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe and styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nMatch the style fidelity anchors before introducing content novelty. Construct the image as one monumental close low-angle head-and-torso portrait occupying roughly two thirds of the frame. Place one gigantic uppercase ultra-condensed sans-serif headline across the upper field, cropped by the canvas and cleanly masked behind the subject. Add only three to five separated clusters of bold condensed display copy and tiny condensed micro-credits, with asymmetric editorial spacing and broad quiet areas. Use a single flat fluorescent mint spot color for all typography over a desaturated smoky grey-lavender and charcoal photographic field, retaining natural subject tones only in the photograph. Light the subject with a hard directional side key, glossy grazing highlights, deep sculptural shadow, and minimal fill. Apply fine analog film grain, gentle optical softness, and a slightly compressed print finish while keeping silhouette masks and typography edges deliberate. Adapt the composition natively to {ASPECT_RATIO}; do not stretch an opposite-ratio layout. Render supplied text accurately and omit unrequested filler. The result must read as a finished experimental culture-magazine key visual, not a mockup.\n\nAvoid: no copied face, hair, garment, pose, source wording, source event, brand, logo, watermark, username, QR code, platform mark, pseudo-text, extra people, collage, busy environment, geometric illustration, vector art, 3D render, wide-angle distortion, gradient, glow, outline type, decorative frame, stickers, or secondary accent color. Important content rule: keep the observable visual system, then replace the source subject, gesture, prop, setting, wording, identity, and premise with the new case content.",
+  "negative_prompt": "Copied source person or identity, wavy-haired fashion model, black hooded technical jacket, source fashion-lookbook event, LOOKBOOK, 8.00PM, PARIS, NEW YORK, FALL, AUGUST 16-19, 2024, copied credits, brand names, logos, watermarks, usernames, QR codes, platform marks, pseudo-text, multiple people, montage, collage, full-body action, busy environment, wide-angle distortion, fisheye, illustration, vector art, 3D render, UI mockup, gradients, glow, outline typography, stickers, frames, ornamental graphics, rainbow colors, second accent hue, excessive noise, heavy grunge, blur, illegible type.",
+  "examples": [
+    {
+      "case_name": "night-observer",
+      "values": {
+        "SUBJECT": "an androgynous night-sky field observer with a closely cropped hairstyle and an original unrecognizable face",
+        "SUBJECT_ACTION": "tilting a transparent star chart toward a narrow beam of light while looking past the camera",
+        "PRODUCT_OR_PROP": "a small transparent circular star chart held near one shoulder",
+        "LOCATION": "a minimal rooftop observatory after midnight",
+        "BACKGROUND_ELEMENTS": "a smoky mauve night sky, one soft antenna silhouette, and no visible city signage",
+        "MAIN_TEXT": "AFTERGLOW",
+        "SECONDARY_TEXT": "FIELD NOTES / 23:40 / NORTH DECK / EDITION 07",
+        "ACCENT_SYMBOL": "✦",
+        "WARDROBE_STYLE": "a sculptural silver quilted vest over a matte plum knit layer, no hood"
+      }
+    },
+    {
+      "case_name": "ceramic-maker",
+      "values": {
+        "SUBJECT": "a middle-aged ceramic artist with an original unrecognizable face and short silver hair",
+        "SUBJECT_ACTION": "holding a small cobalt-glazed bowl at collarbone height and examining its rim",
+        "PRODUCT_OR_PROP": "one hand-thrown cobalt ceramic bowl with a simple round silhouette",
+        "LOCATION": "a quiet kiln studio at dusk",
+        "BACKGROUND_ELEMENTS": "a flat grey-lavender wall and one soft rectangular kiln shadow, with no shelves of clutter",
+        "MAIN_TEXT": "VESSEL",
+        "SECONDARY_TEXT": "STUDIO INDEX / FIRING 04 / CLAY + COBALT / 18:10",
+        "ACCENT_SYMBOL": "○",
+        "WARDROBE_STYLE": "a pale clay-stained apron over a charcoal ribbed turtleneck"
+      }
+    },
+    {
+      "case_name": "sound-archivist",
+      "values": {
+        "SUBJECT": "a female sound archivist in her thirties with an original unrecognizable face and a sharp short haircut",
+        "SUBJECT_ACTION": "raising one compact chrome field microphone beside her ear in a restrained listening gesture",
+        "PRODUCT_OR_PROP": "a single compact chrome field microphone without branding",
+        "LOCATION": "a minimal acoustic archive room",
+        "BACKGROUND_ELEMENTS": "smoky violet-grey acoustic panels and one faint vertical cable line",
+        "MAIN_TEXT": "RESONANCE",
+        "SECONDARY_TEXT": "TAPE 031 / ROOM TONE / 18:20 / ARCHIVE B",
+        "ACCENT_SYMBOL": "■",
+        "WARDROBE_STYLE": "a structured ink-blue wool collar over a matte copper shirt, no technical outerwear"
+      }
+    },
+    {
+      "case_name": "alpine-botanist",
+      "values": {
+        "SUBJECT": "an older alpine botanist with an original weathered face, cropped white hair, and no resemblance to a known person",
+        "SUBJECT_ACTION": "holding a translucent specimen sleeve near the chest while turning toward the side light",
+        "PRODUCT_OR_PROP": "one pressed fern sealed in a clear archival sleeve",
+        "LOCATION": "a sparse high-altitude field laboratory",
+        "BACKGROUND_ELEMENTS": "a muted grey-violet wall, one blurred contour-map edge, and no scenic mountain panorama",
+        "MAIN_TEXT": "SPECIMEN",
+        "SECONDARY_TEXT": "ALTITUDE 1840 / SURVEY 12 / EAST RIDGE / FILE 09",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "a moss waxed-cotton field coat over a dark aubergine shirt, no hood"
+      }
+    }
+  ]
+}

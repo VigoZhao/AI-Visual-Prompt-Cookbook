@@ -1,0 +1,192 @@
+{
+  "style_name": "Mint Cyber Gadget Festival Poster Style",
+  "style_slug": "mint-cyber-gadget-festival-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A glossy C4D event-poster system built from mint-turquoise gradient fields, oversized black block typography, right-heavy floating gadget sculptures, transparent jelly bubbles, capsule icons, tiny UI badges, mascot-like plush accents, and bright commercial tech-festival lighting.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main event subject, mascot, object, or service concept",
+    "SUBJECT_ACTION": "simple staged action or event promise",
+    "PRODUCT_OR_PROP": "hero gadget, device, capsule, screen, lens, ticket, or event prop",
+    "LOCATION": "festival, pop-up, campus, market, studio, lab, or event setting",
+    "BACKGROUND_ELEMENTS": "secondary gadget cluster, bubbles, icons, labels, mascot accents, badges, or panels",
+    "MAIN_TEXT": "large block headline or event title",
+    "SECONDARY_TEXT": "short date, subtitle, callout, or microcopy",
+    "ACCENT_SYMBOL": "small icon, capsule mark, signal badge, spark, or separator",
+    "WARDROBE_STYLE": "surface, material, mascot, or styling details",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Mint, turquoise, and seafoam gradient background dominates the poster, with pale cyan glow and soft white vignette.",
+    "Large heavy black block headline sits as a primary graphic mass, usually on the left or upper-left, with compact secondary label text below.",
+    "The main 3D object cluster is right-heavy or upper-right, built from glossy tech gadgets, screens, lens-like rings, and chunky beveled hardware.",
+    "Objects use polished C4D rendering with hard plastic edges, glassy black bezels, chrome trims, translucent green shells, and luminous cyan screen details.",
+    "Transparent jelly bubbles and circular capsules float in the foreground and background, often containing tiny icons or colored mini objects.",
+    "Small HUD badges, battery icons, signal marks, live-style pills, mini labels, dotted dividers, and capsule tabs sit around the top and object cluster.",
+    "A cute plush or inflatable mascot accent may peek from the object cluster, adding soft yellow, pink, or white contrast without becoming the whole scene.",
+    "Palette balances mint and cyan as the base, deep black for typography, neon teal for screens, coral or orange for callout dots, bubblegum pink for plush accents, and small gold or yellow highlights.",
+    "Composition is dense, cropped, and commercial: typography, devices, bubbles, and badges overlap but keep a clean event-poster hierarchy.",
+    "Lighting is high-key, bright, synthetic, and glossy, with soft bloom, rim highlights, and faint product shadows instead of dark cinematic contrast.",
+    "Camera perspective is close front three-quarter product advertising view, with device forms angled in space and partially cropped at the edges.",
+    "Texture stays smooth and modern: frosted plastic, glass, molded rubber, translucent jelly, subtle paper grain, and faint geometric background panels."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate Boss Zhipin, recruitment branding, job fair messaging, the original Chinese headline, exact campaign dates, or employment-resume copy.",
+    "Do not copy the exact black Chinese title layout, the same top-left logo blocks, the 24/365 cloud mark, or the social watermark.",
+    "Do not recreate the original camera cube, projector box, live screen device, 2022 interface, or the same stacked gadget arrangement.",
+    "Do not reuse the same white-eyed plush creature, gold crown detail, pink fuzzy body, green toy hand, or exact mascot expression.",
+    "Do not copy the exact floating bubbles, small resume cards, battery/wifi/live badges in the same positions, or the orange ball on the left edge.",
+    "Do not use real brand marks, platform usernames, QR codes, app logos, watermarks, creator signatures, or copyrighted campaign identity.",
+    "Do not preserve the original story premise of an autumn recruitment festival with resume submission and student benefits.",
+    "Do not make generated samples into plain corporate UI screens, flat vector posters, realistic photography, or low-density minimalist layouts."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "C4D event advertising banner, mint cyber festival poster, glossy gadget-pop social campaign visual",
+    "composition_and_layout": "large typographic block anchors the left side; 3D gadget and mascot cluster occupies the right; bubbles, badges, icons, and small labels bridge the negative space; edges are cropped for energetic scale",
+    "subject_placement": "the hero prop or mascot-backed gadget cluster is oversized, close to the camera, angled in three-quarter view, and often crosses the center line while the headline remains readable",
+    "camera_angle_or_perspective": "front three-quarter product advertising perspective with mild low angle, overlapping depth layers, and a short spatial stage rather than a real environment",
+    "typography_style": "ultra-bold block display headline in black, compact sans-serif subcopy in black or white, rounded date pills, small UI microcopy, and dense top badge labels",
+    "color_palette_behavior": "mint and turquoise create a luminous base field; black type delivers contrast; cyan screen glow and teal plastic reinforce tech; coral, orange, pink, yellow, and gold act as small energetic accents",
+    "graphic_elements": "rounded rectangles, translucent bubbles, capsule tabs, scan lines, top HUD icons, battery and signal pictograms, tiny arrows, dotted separators, glass panels, and faint geometric grid panels",
+    "texture_and_finish": "smooth C4D plastic, black glass bezels, metallic chrome knobs, jelly translucency, soft plush fibers, subtle background grain, and glossy highlights",
+    "lighting": "bright high-key commercial lighting with soft shadows, cyan glow, rim highlights, and gentle bloom",
+    "mood": "optimistic, playful, future-facing, campus-event energy, cute technology, clean commercial maximalism"
+  },
+  "composition": {
+    "primary_structure": [
+      "Use a luminous mint-turquoise gradient poster background with faint geometric panels or rounded blocks.",
+      "Create a large black block headline as one of the strongest shapes in the composition.",
+      "Place the main glossy 3D gadget cluster opposite the headline, usually right-heavy for horizontal and upper/lower stacked for vertical.",
+      "Use transparent bubbles and capsules as depth layers crossing in front of and behind the gadget cluster.",
+      "Add small top-row or corner HUD badges, battery marks, signal marks, tiny dates, and pill labels as decorative event-interface grammar.",
+      "Include one or two soft plush or mascot accents only as contrast details, not as a copied character.",
+      "Crop some bubbles or devices at the frame edge to keep the scene energetic and banner-like.",
+      "Maintain clean hierarchy: headline first, hero gadget second, supporting badges and bubbles third.",
+      "Use compact subtitle bars, date pills, and short microcopy beneath or near the headline.",
+      "Keep the design dense but polished; every element should feel like part of one campaign poster rather than a random collage."
+    ],
+    "vertical_9x16": "Stack the block headline in the upper third or middle-left, place the hero gadget cluster through the center and lower half, and use bubbles plus badges as vertical depth rails.",
+    "horizontal_16x9": "Anchor the big headline on the left third, place the oversized gadget cluster across the right half, and distribute bubbles and HUD badges along the top and foreground edges."
+  },
+  "typography": {
+    "headline": "oversized heavy block display type in deep black, compact and stacked, with sharp rectangular rhythm and very high contrast against mint",
+    "secondary_text": "short sans-serif microcopy in small black or white pills, date bars, label chips, screen text, or top badges",
+    "text_orientation": "mostly horizontal and grid-aligned, with occasional angled labels on device screens or bubbles",
+    "text_behavior": "typography acts as graphic mass and campaign interface decoration; keep copy short and avoid brand marks, slogans from the reference, or long paragraphs"
+  },
+  "color_palette": {
+    "mint_background": "#68F1C7",
+    "seafoam_gradient": "#B8FFE8",
+    "deep_teal_shadow": "#0B645F",
+    "neon_cyan_screen": "#00F5D4",
+    "electric_green_glass": "#35F2A3",
+    "black_typography": "#111215",
+    "clean_white": "#F4FFF8",
+    "coral_orange_button": "#FF8A3D",
+    "bubblegum_pink_plush": "#FF77BE",
+    "gold_yellow_accent": "#FFD94A",
+    "soft_lavender_reflection": "#C7B7FF"
+  },
+  "image_treatment": {
+    "rendering_mode": "high-resolution C4D product-advertising render blended with poster typography and UI badge graphics",
+    "surface_texture": "glossy plastic, black glass, translucent green acrylic, frosted jelly bubbles, chrome knobs, rubber buttons, soft plush fibers, and subtle paper grain",
+    "lighting": "high-key synthetic studio light, soft bloom, cyan rim glow, glossy specular highlights, and faint grounding shadows",
+    "depth": "layered shallow product-stage depth with overlapping bubbles, foreground capsules, and cropped 3D devices",
+    "detail_density": "medium-high campaign density with large readable type, large hero devices, and many small but organized event-interface accents"
+  },
+  "design_rules": [
+    "Preserve the mint-cyan commercial event poster family before changing the subject matter.",
+    "Use a strong left-versus-right or stacked headline-versus-gadget hierarchy.",
+    "Make black block typography a dominant shape, not a small caption.",
+    "Build the hero area from glossy C4D gadgets, screens, lenses, capsules, bubbles, and translucent parts.",
+    "Use small UI badges and event-interface symbols as decorative grammar around the top and object cluster.",
+    "Keep mascot or plush details cute and secondary, never copied from the source creature.",
+    "Keep lighting bright, glossy, synthetic, and optimistic.",
+    "Change the event, text, prop, mascot, story premise, and brand identity completely from the source."
+  ],
+  "do": [
+    "Use luminous mint, seafoam, turquoise, cyan, and deep black as the main visual system.",
+    "Use oversized black stacked headline typography with compact subtitle bars.",
+    "Use glossy beveled 3D gadgets, glass screens, translucent shells, chrome knobs, and jelly bubbles.",
+    "Use small battery, signal, capsule, icon, dot, and badge motifs as generic UI decoration.",
+    "Use high-key product lighting, soft bloom, rim highlights, and clean poster shadows.",
+    "Use cropped edge objects and layered bubbles to create depth and energetic campaign scale."
+  ],
+  "avoid": [
+    "Boss Zhipin, recruitment festival, resume copy, student-job benefits, autumn dates, original Chinese headline, 24/365 logo cloud, social watermark",
+    "exact source camera cube, projector box, live display, 2022 screen, same gadget stack, same orange edge ball, same bubble contents",
+    "same white-eyed plush creature, crown detail, pink fuzzy body, green hand, or copied facial expression",
+    "watermark, username, QR code, brand logo, app logo, creator mark, real campaign identity, platform mark",
+    "flat vector art, plain corporate UI, dark sci-fi, photorealistic documentary, muted palette, minimalist poster, long paragraphs"
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished raster image in the \"Mint Cyber Gadget Festival Poster Style\". Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these style rules: luminous mint-turquoise gradient poster background, oversized heavy black block headline, compact subtitle bar, right-heavy glossy C4D gadget cluster, black glass bezels, translucent green acrylic shells, cyan glowing screens, chrome knobs, rubber buttons, frosted jelly bubbles, circular capsules, small HUD badges, battery and signal icons used generically, tiny event-interface microcopy, cropped edge objects, subtle geometric background panels, cute plush accent only as a small contrast detail, high-key commercial studio lighting, soft bloom, crisp rim highlights, polished 3D product-advertising finish, close front three-quarter product perspective, dense but clean campaign hierarchy. Important content rule: preserve the style anchors first, then change the source content completely with a new event, new subject, new prop, new headline, new microcopy, new mascot details, and new story premise. Avoid: watermark, username, QR code, platform mark, brand logo, creator signature, Boss Zhipin, recruitment festival, resume copy, autumn job fair, original Chinese headline, exact campaign dates, 24/365 cloud mark, social watermark, source camera cube, source projector box, source live screen, 2022 interface, same gadget stack, same white-eyed plush creature, gold crown, pink fuzzy body, green toy hand, same orange edge ball, flat vector poster, plain corporate UI, dark sci-fi, documentary photo, muted palette, long paragraphs.",
+  "negative_prompt": "watermark, username, QR code, platform mark, app logo, brand logo, creator signature, Boss Zhipin, recruitment festival, resume submission, student benefits, autumn job fair, original Chinese headline, exact campaign dates, 24/365 logo cloud, social watermark, source camera cube, source projector box, source live display, 2022 screen interface, same stacked gadget arrangement, white-eyed plush creature, gold crown, pink fuzzy body, green toy hand, copied mascot expression, same orange edge ball, copied bubble contents, flat vector art, plain corporate UI screen, dark sci-fi, documentary photo, muted palette, minimalist layout, long paragraphs, low-resolution render, cluttered unreadable collage",
+  "examples": [
+    {
+      "case_name": "moon-market-tech-fair",
+      "values": {
+        "SUBJECT": "a friendly mint service kiosk shaped like a half-moon market booth with a tiny yellow plush helper peeking from behind it",
+        "SUBJECT_ACTION": "announcing a weekend neighborhood technology fair",
+        "PRODUCT_OR_PROP": "a glossy modular ticket scanner pod with a cyan lens ring, black glass display, chrome side dial, and translucent green shell",
+        "LOCATION": "open-air community maker market rendered as a clean mint poster stage",
+        "BACKGROUND_ELEMENTS": "floating transparent bubbles with tiny ticket icons, signal badges, rounded date pills, coral button dots, and faint geometric panels",
+        "MAIN_TEXT": "MOON MARKET",
+        "SECONDARY_TEXT": "weekend maker fair / scan to play",
+        "ACCENT_SYMBOL": "small cyan signal capsule",
+        "WARDROBE_STYLE": "smooth mint plastic booth surfaces, soft yellow plush helper accent, teal acrylic edges, black glass panels, and chrome details",
+        "STYLE_FIDELITY_ANCHORS": "mint-turquoise gradient field, huge black block headline, glossy C4D gadget cluster, translucent bubbles, top HUD badges, cyan screen glow, coral accent dots, high-key commercial lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no recruitment, no Boss Zhipin, no resume copy, no 24/365 logo, no camera cube, no projector box, no original Chinese headline, no white-eyed crown plush"
+      }
+    },
+    {
+      "case_name": "tide-lab-open-day",
+      "values": {
+        "SUBJECT": "a rounded teal ocean research console with a small pearl-white inflatable mascot resting near its side",
+        "SUBJECT_ACTION": "inviting visitors to a playful marine science open day",
+        "PRODUCT_OR_PROP": "a floating glass sensor buoy with a large cyan circular display, chrome knob, rubber orange buttons, and translucent seafoam casing",
+        "LOCATION": "bright marine lab festival staged on a luminous turquoise poster background",
+        "BACKGROUND_ELEMENTS": "jelly bubbles, wave-shaped capsule labels, battery icons, tiny lab badges, dotted dividers, and soft lavender reflections",
+        "MAIN_TEXT": "TIDE LAB",
+        "SECONDARY_TEXT": "open day / touch the future",
+        "ACCENT_SYMBOL": "tiny wave badge",
+        "WARDROBE_STYLE": "glassy teal console, white inflatable mascot accent, orange rubber buttons, chrome trims, and frosted bubble surfaces",
+        "STYLE_FIDELITY_ANCHORS": "seafoam gradient poster, black stacked headline, right-heavy 3D gadget, glossy black bezel, transparent jelly bubbles, small HUD badges, bright cyan interface glow, polished C4D finish",
+        "SOURCE_CONTENT_TO_AVOID": "no job fair premise, no resume subtitle, no Boss or app marks, no source camera or live display, no 2022 screen, no copied mascot face"
+      }
+    },
+    {
+      "case_name": "arcade-reading-night",
+      "values": {
+        "SUBJECT": "a chunky mint e-ink jukebox for books with a soft pink bookmark mascot tucked behind the screen",
+        "SUBJECT_ACTION": "promoting a late-night library arcade event",
+        "PRODUCT_OR_PROP": "a beveled book-token vending device with cyan screen bars, black glass front, chrome speaker ring, and translucent green side panel",
+        "LOCATION": "library pop-up festival transformed into a clean mint cyber poster stage",
+        "BACKGROUND_ELEMENTS": "floating book-token bubbles, tiny wifi badges, capsule tabs, coral status lights, dotted separators, and pale rounded rectangles",
+        "MAIN_TEXT": "READ ARCADE",
+        "SECONDARY_TEXT": "night pass / stories unlocked",
+        "ACCENT_SYMBOL": "small pixel bookmark icon",
+        "WARDROBE_STYLE": "mint molded plastic, black glossy screen, pink plush bookmark accent, chrome circular trim, and teal glass edge highlights",
+        "STYLE_FIDELITY_ANCHORS": "luminous mint background, oversized black block type, glossy cyber gadget sculpture, transparent circular bubbles, capsule labels, cyan display glow, soft plush accent, high-key product lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no autumn recruitment, no resume benefit copy, no BOSS branding, no 24/365 mark, no camera cube, no same projector, no white-eyed plush creature"
+      }
+    },
+    {
+      "case_name": "solar-snack-carnival",
+      "values": {
+        "SUBJECT": "a citrus-yellow snack-energy cart with a tiny mint plush sun mascot waving from the back",
+        "SUBJECT_ACTION": "launching a playful daytime food-and-energy carnival",
+        "PRODUCT_OR_PROP": "a transparent solar drink capsule dispenser with teal screen, chrome volume dial, coral buttons, and glowing green acrylic fins",
+        "LOCATION": "outdoor creative carnival represented as a glossy mint campaign poster",
+        "BACKGROUND_ELEMENTS": "floating citrus bubbles, tiny battery labels, sun-signal badges, rounded black microcopy pills, lavender highlights, and geometric panel shadows",
+        "MAIN_TEXT": "SUN SNACKS",
+        "SECONDARY_TEXT": "fresh charge / noon carnival",
+        "ACCENT_SYMBOL": "small gold spark capsule",
+        "WARDROBE_STYLE": "yellow soft mascot detail, mint molded cart body, translucent green acrylic fins, black glass screen, rubber coral buttons, and chrome trims",
+        "STYLE_FIDELITY_ANCHORS": "mint-cyan event poster field, bold black headline, right-side C4D device cluster, transparent bubbles, HUD icon badges, neon teal screens, coral and yellow accents, polished commercial lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no recruitment campaign, no original Chinese headline, no date range from the source, no BOSS logo, no camera/projector stack, no pink crown plush, no watermark"
+      }
+    }
+  ]
+}

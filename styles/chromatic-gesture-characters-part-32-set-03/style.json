@@ -1,0 +1,178 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 32 Set 03",
+  "style_slug": "chromatic-gesture-characters-part-32-set-03",
+  "style_summary": "Part 32 of Chromatic Gesture Characters, set 3: shapes of relationships in pure abstraction: mismatched joins, shared load-bearing, blank boundaries and a loosening curl express acceptance, cooperation, boundaries and letting go. Keeps pink-coral, cobalt-emerald, near-black shadows and fine grain.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-content exclusions",
+    "MOTIF": "A nonrepresentational abstract form relationship, no recognizable object or anatomy",
+    "RELATIONSHIP": "The visible connection, load sharing, spacing or release between forms",
+    "MEANING": "Intended human meaning suggested through the relationship, not through literal symbols or labels",
+    "DESIGN_DIRECTION": "Distinct compositional gesture and shape rhythm",
+    "PALETTE_DIRECTION": "Color roles within the shared saturated ink palette",
+    "MAIN_TEXT": "The exact sole uppercase caption without punctuation",
+    "PORTRAIT_PLAN": "Independent composition intention for 9:16",
+    "LANDSCAPE_PLAN": "Independent composition intention for 16:9"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Use monumental asymmetric graphic masses built from softened wedges, flattened ovals, broad curved bands and deliberate contour cuts; exaggerated scale and economical silhouettes carry the feeling.",
+    "[CORE] Pair dominant hot pink/magenta with adjacent coral-red turns, saturated cobalt and emerald counterweights, and open off-white matte paper.",
+    "[CORE] Use near-black for concentrated weight at overlaps, inner turns and contact points rather than outlines or realistic lighting.",
+    "[CORE] Keep silhouettes crisply bounded and most surfaces flat, with localized soft dark-to-color spray shading and the specified fine print texture; no glossy sculptural render.",
+    "[CORE] One visible relationship carries each composition. Small bold black uppercase sans-serif copy sits in negative space as a subordinate editorial aside.",
+    "[FLEX] Remain nonrepresentational: accepting an unlike contour, sharing a load, keeping a shared boundary and releasing a compressed curl can suggest human relationships without depicting people, tools, architecture or biological specimens.",
+    "[FLEX] Give the four concepts different rhythms: a curved/angled joined contour, a broad shared load and two unlike supports, two facing masses with one active paper channel, and a curl opening toward release. Let negative space participate in meaning.",
+    "[FLEX] Recompose portrait and landscape independently. Preserve the decisive joining, two contacts, continuous separating channel or open curl; adapt scale, tilt, spread and placement to each ratio."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions.",
+    "Part 9 content: three-ball juggler, shoe tying, horseshoe magnet and elephant fountain; replace these concepts.",
+    "Part 10 content: rolling pin cook, percussionist, magnifying eye and chameleon; replace these concepts.",
+    "Part 11 content: squeezed citrus, roller skater, lantern carrier and pelican; replace these concepts.",
+    "Part 12 content: paper airplane release, archer, abacus and seal with ball; replace these concepts.",
+    "Part 13 content: conductor, puzzle pieces, mushroom and woodpecker; replace these concepts.",
+    "Part 14 content: zipper, weightlifting, watering a flower and kangaroo; replace these concepts.",
+    "Part 15 content: cello, sweeping broom, yo-yo and flamingo; replace these concepts.",
+    "Part 16 content: pancake flip, handbell, jump rope and whale; replace these concepts.",
+    "Part 17 content: bubble blowing, flag bearer, typewriter and pangolin; replace these concepts.",
+    "Part 18 content: boxing, ice cream cone, combing hair and sea turtle; replace these concepts.",
+    "Part 19 content: tennis, opening mail, wrench and owl; replace these concepts.",
+    "Part 20 content: coffee grinder, ribbon dancer, rubber stamp and walrus; replace these concepts.",
+    "Part 21 content: sleeping face island and boat, palm staircase, cosmic eye and bird shadow; replace these concepts.",
+    "Part 22 content: sound arcs from mouth, wind-worn empty coat, flowing clock and perfume profile; replace these concepts.",
+    "Part 23 content: feather tethering floating stone, twisted face loop, pillow embracing wedge and shared-crown profiles; replace these concepts.",
+    "Part 24 content: bowing tower and house, breathing wave, peeled dune and stream, moon sheltering window; replace these concepts.",
+    "Part 25 content: crocodile trusting a bird, caterpillar carrying a train, jellyfish sheltering a pedestrian, robot inspecting a dandelion; replace these concepts.",
+    "Part 26 content: suitcase containing mountains and river, fish crossing vertical water sheet, person walking on wall, spinning top on leaf tip; replace these concepts.",
+    "Part 27 first-batch content: balloon pinched through square ring, nearly opened flower bud, cassette ribbon ending as a leaf, palm holding a tear; replace these concepts and captions.",
+    "Part 27 second-batch content: rhinoceros with cloud horn, footprint-pip die and trail, hinged heart door, cactus with greeting palms; replace these subjects, transformations and captions.",
+    "Part 28 content: knotted pencil, faucet with upward U-turn water, supple anvil and marionette with severed wrist strings; replace these subjects, interactions and captions.",
+    "Part 29 content: seahorse protecting an empty tail pocket, compass pointer extending into a path, microphone cable forming an empty speech outline, and empty scale pan outweighing a blue sphere; replace these subjects, interactions and captions.",
+    "Part 30 content: toaster rising sun, iron smoothing a folded horizon, spoon holding a tide, bottle containing a lightning bolt; replace these subjects, interactions and captions.",
+    "Part 31 content: weighted comma perch, yielding parentheses and cube, bowing exclamation with dot, loosened woven hash; replace these symbols, interactions and captions.",
+    "Part32 first-set content: two-lobed cell with two cores, breathing leaf slit, three-node mycelium network and synapse signal transfer; replace these structures, interactions and captions.",
+    "Part32 Set02 content: mirror with escaping reflected disc, column with shadow doorway, folded sheet changing a disc into volume, and floating triangular slab above ball/pedestal; replace these objects, spatial tricks and captions.",
+    "Literal emotional icons or representations: hearts, puzzle-piece nubs, hands, faces, doors, ladders, scales, padlocks, tears, leaves, cells or familiar symbolic objects. Meaning in this set comes from abstract relationships."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part32 Set03 conceptual abstraction: preserve the reference chromatic print grammar while removing identifiable objects. Four relationships embody acceptance, cooperation, boundaries and letting go. Meaning must have visible support in geometry and space beyond the caption."
+  },
+  "composition": {
+    "hierarchy": "Read the relationship between forms first, the monumental shape rhythm second, and the exact small caption third. Keep abstraction expressive rather than a row of generic geometric icons.",
+    "negative_space": "An asymmetric inner pocket, a span between cooperative supports, a continuous separating paper channel and an opened curl are active parts of the meaning.",
+    "ratio_adaptation": "Use the applicable case plan to change spread, tilt, path and empty space, protecting the decisive relationship. Create new wide layouts instead of cropping portraits."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside subordinate to image; one or two compact lines with flexible line breaks",
+    "copy": "Render MAIN_TEXT exactly once. No added punctuation, explanations, labels, signature or brand."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Keep all imagery abstract and nonrepresentational; shape relationships rather than recognizable props or literal emotional symbols carry meaning.",
+    "Each case needs visible evidence for its intended relation: unlike joined contours, two distinct shared contacts, one continuous white boundary, or an opened curl releasing a small mass.",
+    "Do not flatten the four concepts into the same centered object-plus-floating-dot layout. Preserve their distinct silhouette rhythms and spatial gestures.",
+    "Use exact small caption once, clear of the relation-defining spaces and contacts, with no other text.",
+    "Keep decisive contacts, boundaries and open ends visible and intentional. All shape groups have useful paper margins; no accidental edge crop hiding the relation.",
+    "Keep the print palette sparse and grain fine; graphic contact shade is allowed, photorealistic materials or glossy physical sculptures are not."
+  ],
+  "do": [
+    "Use abstract geometry to suggest one human relationship per case.",
+    "Let white paper function as a pocket, shared span, boundary or release space.",
+    "Make shapes visibly interact or preserve distance; do not add decorations to imply meaning.",
+    "Recompose both ratios while preserving exact caption and semantic relation."
+  ],
+  "avoid": [
+    "Recognizable people, props, architectural passages or living specimens.",
+    "Literal emotional icons, jigsaw-piece nubs or infographic labels.",
+    "Same centered shape-and-dot composition for all cases.",
+    "Glossy 3D, realistic surface reflections, coarse distress, giant headlines or extra branding."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} abstract editorial poster in the Chromatic Gesture Characters visual system. One standalone raster artwork on edge-to-edge off-white matte paper, no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nABSTRACT MOTIF: {MOTIF}\nVISIBLE RELATIONSHIP: {RELATIONSHIP}\nINTENDED MEANING: {MEANING} This is a direction for expressive geometry, not additional text or permission to add literal symbols. Suggest the meaning through forms and negative space.\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: For 9:16 use this portrait plan: {PORTRAIT_PLAN} For 16:9 use this landscape plan: {LANDSCAPE_PLAN} Follow only the requested ratio's plan. Protect the visual relation and useful paper space.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once, no quotation marks or punctuation. Small bold black uppercase grotesk sans-serif as a quiet editorial aside, one or two compact lines in useful paper space. No other words, labels, explanations, numbers, signatures or logos.\n\nPRINT FINISH: Fine low-contrast stochastic ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and near-black forms and very faint on off-white paper. Dark grain concentrates near contacts and inside bends. Crisp silhouette edges and selective softly diffused dark-to-color spray gradients; matte print, mostly flat color, no polished 3D sculpture.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no recognizable objects, figures, anatomy, literal emotional icons, arrows or diagrams. No extra wording, punctuation, brand, signature, outer mockup frame, glossy materials, large distressed marks, decorative motion streaks or added fragments. Keep the image sparse and the abstract relationship visible.",
+  "negative_prompt": "Recognizable person, face, limbs, hand, animal, plant, leaf, cell, tool, furniture, doorway, mirror, building, folded paper sheet, pedestal, balance scale or real-world object. No heart icon, puzzle nubs, yin-yang symbol, arrows, question mark or literal punctuation body, explanatory labels, extra words, added punctuation, logos, signatures or watermark. No generic corporate abstract wallpaper, passive decoration, repeated centered icon arrangement, accidental broken contacts, outline cartoon, glossy plastic, photorealistic sculpture, coarse canvas, scratches, yellowed paper or exterior mockup frame. No copying earlier Part32 microscopic specimens or spatial object tricks.",
+  "examples": [
+    {
+      "case_name": "make-room-for-difference",
+      "values": {
+        "MOTIF": "One monumental thick hot-pink/coral curved band, an uneven almost-oval contour with a large open side. ONE cobalt angular, blunt zigzag wedge joins its two open ends and completes a single asymmetric enclosing contour. The cobalt contribution keeps its pronounced angular profile; it is not rounded into the pink curve. A narrow emerald seam or reverse marks one joint. One broad off-white irregular pocket remains inside. No puzzle nubs, arrowhead, literal object or face.",
+        "RELATIONSHIP": "The unlike cobalt shape belongs to the whole without losing its angular character. Both ends of the blue section visibly meet the two ends of the pink curved band, so they create one joined surrounding silhouette with an irregular white interior. The contour feels whole through difference, not a perfect circle or a detached blue shape sitting inside a pink container.",
+        "MEANING": "Acceptance and belonging: an unfamiliar contour can participate in a whole while keeping its own character.",
+        "DESIGN_DIRECTION": "Make incompatibility become a new shared silhouette. Emphasize the warm sweeping curve versus the cool angular interruption, with two deliberate contacts and an off-center white pocket. Avoid an ordinary pie chart, logo or assembled jigsaw icon.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red supply the main warm mass; cobalt and emerald contribute unlike cool shapes or one compact revealing reverse/seam. Near-black remains local at contact/inner turns, off-white paper stays open and meaningful. Matte fine-grained saturated ink.",
+        "MAIN_TEXT": "ROOM FOR DIFFERENCE",
+        "PORTRAIT_PLAN": "A tall leaning pink almost-oval fills center-left, with the blue angular contribution completing its open right side at different heights. Keep both blue/pink contacts and the uneven white pocket clear. Emerald reverse at one joint. Small caption upper-left paper; complete overall contour within margins.",
+        "LANDSCAPE_PLAN": "Stretch the enclosing contour into a wide asymmetric sweep across center. Pink arc begins low-left and rises, the angular blue contribution closes its right side without smoothing its corners. Broaden the off-center white pocket and show both joined ends. Small caption upper-left, all decisive contours inside paper."
+      }
+    },
+    {
+      "case_name": "carry-it-together",
+      "values": {
+        "MOTIF": "One broad hot-pink/coral flattened lenticular mass arcs across the upper part of an abstract group. Beneath it, TWO unlike cool forms support it at separated points: a cobalt bent tapered band from the left and an emerald broad curved wedge from the right. The supports are irregular expressive color shapes, not pillars, hands, chairs or architecture. Near-black contact shading is compact at both joints. No small floating ball or other objects.",
+        "RELATIONSHIP": "Both cool forms visibly TOUCH and carry the same warm mass, meeting its underside at two separated contacts. The pink mass bends slightly at these two joints; the two unlike supports lean toward each other and create a large airy off-white span below the load. No levitation, hidden third support or disconnected contact.",
+        "MEANING": "Cooperation and shared responsibility: differently shaped contributions can carry something that neither carries alone.",
+        "DESIGN_DIRECTION": "Make shared effort visible as two different supporting gestures under one warm weight. A long bowed upper silhouette, unequal cool supports and the open span between them create tension and mutual reliance. Keep it abstract, avoid a literal bridge, furniture or balancing toy.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red supply the main warm mass; cobalt and emerald contribute unlike cool shapes or one compact revealing reverse/seam. Near-black remains local at contact/inner turns, off-white paper stays open and meaningful. Matte fine-grained saturated ink.",
+        "MAIN_TEXT": "WE CARRY TOGETHER",
+        "PORTRAIT_PLAN": "Warm flattened mass stretches diagonally across upper-middle. Cobalt bent support rises from lower-left to one underside contact; emerald curved support rises from lower-right to the other. Two joints clearly visible, large open span between supports. Caption in upper-left paper; all group contours complete.",
+        "LANDSCAPE_PLAN": "Make the warm load broad and shallow across middle-upper, with the cobalt and emerald supports farther apart below its left and right thirds. Keep two visible contact deformations and a wide white span between supports. A lively asymmetrical group, not a symmetrical gateway; small caption upper-left paper."
+      }
+    },
+    {
+      "case_name": "keep-your-own-space",
+      "values": {
+        "MOTIF": "TWO monumental unequal abstract masses facing each other: a broad hot-pink/coral flowing mass on one side and a cobalt elongated counter-mass on the other. Their facing edges echo a curved S-like path but NEVER TOUCH. ONE continuous off-white channel runs between them from one open end to the other, comfortably visible at thumbnail scale. A compact emerald reverse on the outer edge of the pink form stays away from the channel. No faces, hands, yin-yang symbol or extra floating objects.",
+        "RELATIONSHIP": "The two forms come close and respond to one another's contour while remaining complete and distinct. White paper is a continuous breathing boundary, not a crack in one object; it opens visibly at both ends. No shared outline closing the channel, no color bridge or black shadow across it, no nesting one small form inside the other.",
+        "MEANING": "Healthy boundaries and coexistence: closeness can preserve a shared breathing space and each participant's identity.",
+        "DESIGN_DIRECTION": "Use reciprocal edges and an active continuous white corridor to express intimacy with autonomy. The two warm/cool bodies have unlike size and shape; their adjacency guides the eye through the empty boundary. Avoid a static symmetrical yin-yang emblem or split-screen design.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red supply the main warm mass; cobalt and emerald contribute unlike cool shapes or one compact revealing reverse/seam. Near-black remains local at contact/inner turns, off-white paper stays open and meaningful. Matte fine-grained saturated ink.",
+        "MAIN_TEXT": "CLOSE WITH ROOM",
+        "PORTRAIT_PLAN": "Place the broad warm mass on left and narrower cobalt mass on right, each leaning along a tall winding off-white channel. Both ends of the channel open to surrounding paper, and both masses have complete outer contours. Emerald reverse on outer-left edge. Tiny caption upper-left paper clear of the channel.",
+        "LANDSCAPE_PLAN": "Turn the relation into a wide diagonal: warm mass lower-left and cobalt counter-mass upper-right, with one broad curved diagonal white channel between them and open paper at each end. Give them different silhouettes and scales. Small caption upper-left outside both; channel remains visible across the wide format."
+      }
+    },
+    {
+      "case_name": "open-the-hold",
+      "values": {
+        "MOTIF": "ONE thick hot-pink/coral band changes from a compressed curled inner turn into a broad open outward sweep. The curled section has local near-black inner shade, while a compact emerald reverse appears at the released outward tip. Exactly ONE small cobalt oval lies outside the opened curl, diagonally away from it in paper. This is an irregular open curved band, not a closed ring, knot, question mark, snail or recognizable tool.",
+        "RELATIONSHIP": "The pink hold has opened: the inner turn no longer traps the blue oval. One clear white opening joins the inner pocket to surrounding paper, and the small blue form sits beyond that opening with visible white space between it and the pink band. Shape pressure releases into an expansive asymmetric sweep. No motion marks, tethers, enclosed blue dot or extra particles.",
+        "MEANING": "Letting go and making room for renewal: releasing a hold restores space without erasing the shape's continuity.",
+        "DESIGN_DIRECTION": "Use a tight-to-open contour rhythm to make release felt. The dark compressed curl transitions into a lighter extended warm sweep, while the blue oval is no longer enclosed. Open negative space is the consequence. Avoid merely a floating dot beside a generic hook or a literal punctuation glyph.",
+        "PALETTE_DIRECTION": "Hot pink and coral-red supply the main warm mass; cobalt and emerald contribute unlike cool shapes or one compact revealing reverse/seam. Near-black remains local at contact/inner turns, off-white paper stays open and meaningful. Matte fine-grained saturated ink.",
+        "MAIN_TEXT": "LET THE SPACE RETURN",
+        "PORTRAIT_PLAN": "Compressed pink turn occupies lower-left/middle and opens into an expansive sweep up-right. Small cobalt oval sits outside its mouth toward upper-left, visibly separated. Show continuous band, open inner pocket and green released reverse. Caption upper-left paper away from the blue form; full ends inside frame.",
+        "LANDSCAPE_PLAN": "Unfold the contour widely from a tight curl on left into a broad open sweep toward right. Small cobalt oval lies diagonally above the opened left pocket, beyond the mouth and separated by paper. Increase the airy open span while retaining the curl-to-sweep transition. Tiny caption upper-left; no shape clipped."
+      }
+    }
+  ]
+}

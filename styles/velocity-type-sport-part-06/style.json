@@ -1,0 +1,141 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Velocity Type Sport — Part 6",
+  "style_slug": "velocity-type-sport-part-06",
+  "style_summary": "Part 6 of Velocity Type Sport: continues the strong-perspective sports photography, giant white slanted type, near-black dark field and monochrome light haze. Rugby breakthrough, taekwondo side kick, hammer throw and skateboard air form four new spatial structures from an oval ball, near-lens foot, steel-cable metal ball and bridge-wheel board underside.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime ordered CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime source identities and content to replace",
+    "SUBJECT": "Concrete athlete, sport, action and unmarked clothing",
+    "FOCAL_DETAIL": "Physically connected near-camera contact point or equipment",
+    "DESIGN_DIRECTION": "Case design contribution and independent portrait/landscape composition",
+    "PALETTE": "Dominant hue and dark-to-light atmospheric relationship",
+    "MAIN_TEXT": "Exact large headline",
+    "SERIES_TEXT": "Exact small series label",
+    "SUPPORT_TEXT": "Exact short supporting line"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Photographic athletic action uses an extreme near-to-far scale jump: one physically connected piece of equipment or body part dominates the foreground while the athlete recedes into depth.",
+    "[CORE] Monumental white heavyweight oblique sans-serif typography cuts through the composition; the athlete occludes selected letter areas without destroying the exact headline.",
+    "[CORE] A near-black edge field opens into a luminous single-hue atmospheric band behind the action, producing sharp white-type contrast and dark sculptural human form.",
+    "[CORE] Directional photographic motion softness and colored atmospheric streaks carry the force vector while the critical contact point or equipment retains selective detail.",
+    "[FLEX] Let each sport determine its force geometry: a rugby ball cradled close to the lens with a runner receding, a bare sole thrust forward by a connected martial-arts side kick, a metal hammer sphere on one taut wire leading to a rotating athlete, or a skateboard underside and truck looming below an airborne skater. Change the subject, focal material and spatial structure while preserving the series identity.",
+    "[FLEX] Place, rotate, stagger or stretch the type around the movement; protect complete headline comprehension while allowing scale, selected edge cropping, and controlled overlap.",
+    "[FLEX] Choose one dominant hue per case, with dark and pale related tones; hues may vary across the family.",
+    "[FLEX] Recompose subject, title and negative space independently for portrait and landscape, preserving the same case concept rather than cropping the other ratio."
+  ],
+  "source_content_to_avoid": [
+    "The source Nike swoosh, Nike wordmark, JUST DO IT slogan and any recognizable sportswear brand logo.",
+    "The PEGASUS42 or PEGASUS 42 model wording and the reference advertising paragraph.",
+    "The white running shoe with a teal swoosh as a giant foreground product.",
+    "The exact front-facing male runner, lifted knee, grey long-sleeve top and black shorts combination.",
+    "The source arrangement of fragmented PEG, S42 and giant brand letters; do not trace its composition.",
+    "Part 1 content: track bicycle wheel, chalked climbing hand on rock, freestyle swimming hand, fencing blade, and the headlines BREAK AWAY, HOLD FAST, CUT THROUGH and STRIKE FIRST.",
+    "Part 2 content: raised basketball, snowboard underside, kayak paddle, boxing gloves, and the headlines RISE ABOVE, CARVE WILD, DRIVE DEEP and MAKE IMPACT.",
+    "Part 3 content: tennis racket grid, wooden gymnastics rings, speed-skating blades, recurve bow and arrow; headlines TURN THE MATCH, DEFY GRAVITY, CHASE THE LINE and STAY TRUE.",
+    "Part 4 content: wooden baseball bat, loaded barbell plate, surfboard in a wave barrel, satin rhythmic-gymnastics ribbon; headlines SWING BEYOND, RAISE THE LIMIT, RIDE THE ROAR and TRACE THE AIR.",
+    "Part 5 content: goalkeeper glove and diving save, horse and rider jumping, flexible vaulting pole, breakdancer on a supporting palm; headlines KEEP IT OUT, CLEAR THE WAY, BEND THE LIMIT and SPIN YOUR WORLD."
+  ],
+  "visual_deconstruction": {
+    "reference_observations": "The supplied portrait uses a huge near-camera shoe, a receding runner, dark green-to-mint glow, monumental slanted white type and broad foreground speed softness. Small white copy acts as a calm secondary layer. These describe the source; exact product, brand, pose and type positions are not retained.",
+    "reusable_system": "Oppose an enlarged near contact point with a receding human figure and giant planar lettering; align haze and letter force with the case-specific movement.",
+    "continuation_scope": "Part 6 continues the established identity of Parts 1 through 5, replacing the previous twenty sports, focal surfaces and copy with four new cases. Preserve the visual grammar, not prior layouts."
+  },
+  "composition": {
+    "hierarchy": "Near contact point or equipment first, athlete and movement second, monumental headline sharing the hero scale, small series label and single supporting line last.",
+    "depth": "Three overlapping planes: atmospheric field, white headline, photographic action, with selected foreground streaks passing in front.",
+    "ratio_adaptation": "Each case includes separate 9:16 and 16:9 plans. Rebalance scale and negative space rather than center-cropping."
+  },
+  "typography": {
+    "headline": "Heavy geometric grotesk, uppercase, oblique or dynamically rotated, white, monumental, exactly spelled and readable as complete words despite selected occlusion.",
+    "secondary": "Small but clearly readable white sans-serif, slightly oblique optional; restrained case series and one supporting line; no body paragraph.",
+    "copy_policy": "Render only the three exact case strings, each once; line breaks are flexible but letters and punctuation are not."
+  },
+  "color_palette": {
+    "relationship": "Near-black edges 35-50%, one luminous case hue 20-35%, white typography and lit photographic surfaces 20-35%; estimates are compositional guidance.",
+    "case_hues": [
+      "burnt orange and copper",
+      "glacial cyan",
+      "crimson and steel",
+      "electric emerald"
+    ]
+  },
+  "image_treatment": {
+    "texture": "Clean commercial photographic compositing without paper grain or halftone. Keep selective texture on a completely unprinted pebbled rugby ball, natural bare sole and plain cotton martial-arts uniform, a brushed steel hammer sphere with one fine wire, and a blank skateboard underside with cast-metal truck and polyurethane wheels. Directional softness belongs to motion peripheries and background haze; physical contact and equipment continuity remain clear. Turf debris or skate dust stays subtle and local. No artificial distressed typography or decorative particles.",
+    "lighting": "Sculptural hard/soft mixed lighting: dark athlete with bright rim and light on the near contact surface; light and haze share the case hue."
+  },
+  "design_rules": [
+    "Keep the foreground object physically connected to a coherent athlete and valid sporting action.",
+    "White lettering must function as a large spatial plane interacting with the movement.",
+    "Limit finished artwork to the three exact case text strings; do not add logos, pseudocopy or punctuation.",
+    "Maintain clean separation between sharp focal evidence and intentional directional softness.",
+    "Treat each case concept and each aspect ratio as a designed composition."
+  ],
+  "do": [
+    "Check anatomy, contact and equipment continuity at full size.",
+    "Keep the headline readable and white type dominant at thumbnail scale.",
+    "Preserve atmospheric softness and useful quiet space.",
+    "Use sport-specific force geometry to distinguish the four cases."
+  ],
+  "avoid": [
+    "Copying the source shoe, swoosh, slogan or runner pose.",
+    "Four interchangeable centered figures with only color or props changed.",
+    "Random particles, paper grain, fake film damage or decorative HUD graphics.",
+    "Overblurring the contact point, malformed hands, floating equipment or illegible headline."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished premium sports campaign poster as a {ASPECT_RATIO} full-bleed raster. The visual system is extreme near-to-far athletic photography, monumental white oblique typography and dark-to-luminous colored atmosphere. Prioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\nSubject and action: {SUBJECT}\nNear-camera focal evidence: {FOCAL_DETAIL}\nDesign intention and ratio planning: {DESIGN_DIRECTION}\nPalette: {PALETTE}\nRender exactly three text strings, each once, with no quotation marks: large headline \"{MAIN_TEXT}\"; small series label \"{SERIES_TEXT}\"; small supporting line \"{SUPPORT_TEXT}\". The headline must remain completely readable with correct letter order; choose line breaks and bounded overlap to serve the action. Keep small copy clear and comfortably inside the canvas.\nImage treatment: Clean commercial photographic compositing without paper grain or halftone. Keep selective texture on a completely unprinted pebbled rugby ball, natural bare sole and plain cotton martial-arts uniform, a brushed steel hammer sphere with one fine wire, and a blank skateboard underside with cast-metal truck and polyurethane wheels. Directional softness belongs to motion peripheries and background haze; physical contact and equipment continuity remain clear. Turf debris or skate dust stays subtle and local. No artificial distressed typography or decorative particles.\nUse dramatic sculptural lighting and physically plausible connected anatomy/equipment. Clothes and equipment are plain and unmarked: no logos, emblems, patches, numbers or decorative pseudo-lettering on clothing, rugby balls, martial-arts uniforms or belts, hammer spheres or wires, skateboard decks, trucks, wheels or shoes. No extra words or symbols.\nSource content to replace entirely:\n{SOURCE_CONTENT_TO_AVOID}\nDeliver a polished, sparse campaign image with a clear sport-specific design contribution, not a mockup on a wall.",
+  "negative_prompt": "Nike logo, swoosh, PEGASUS42, JUST DO IT, original running-shoe hero, brand marks, clothing labels, chest emblems, printed numbers, extra text, extra punctuation, watermark, QR code, duplicate limbs, fused fingers, extra toes, detached foot, disconnected equipment, fake sharpness, halftone, paper grain, random particles, busy stadium, borders, poster mockup, small timid headline, unreadable headline, generic repeated layout, disconnected rugby ball, football helmet, boxing glove, multiple hammer wires, broken hammer handle, extra skateboard, extra wheels, deck decals, prior twenty sports or prior headlines",
+  "examples": [
+    {
+      "case_name": "break-the-line",
+      "values": {
+        "SUBJECT": "An adult female rugby player in a completely plain charcoal short-sleeve jersey and dark shorts, driving forward in a low powerful run on a sparse dark rugby field. She firmly cradles one rugby ball against her near forearm and chest, with one hand cupping its leading end; her other arm drives backward naturally. No helmet or pads, no jersey numbers or markings.",
+        "FOCAL_DETAIL": "A single unprinted warm pale-tan oval rugby ball looms close to the lens in the lower foreground, showing its pebbled grip texture and clean panel seams. Its narrow pointed-oval leading end faces the viewer, while the back is visibly secured by the player's forearm and natural hand. Exactly one ball, continuous believable hand/forearm contact, fingers not fused into the ball, no printed branding or text.",
+        "DESIGN_DIRECTION": "Make the oval ball an armored leading mass on a strong forward diagonal, with the runner's shoulders and planted stride receding into copper haze. Portrait: ball low-left, torso recedes middle-right, huge white title stacked through the upper dark field. Landscape: ball dominates left foreground while connected player drives across center-right; title spans upper-left and upper-right open zones. Avoid an American-football silhouette; the bare-headed athlete and rugby-ball proportions should define this sport.",
+        "PALETTE": "Near-black warm umber, luminous burnt-orange copper haze and white typography, with warm pale-tan ball highlights and copper rim light on the runner.",
+        "MAIN_TEXT": "BREAK THE LINE",
+        "SERIES_TEXT": "RUGBY SERIES 21",
+        "SUPPORT_TEXT": "CARRY THE MOMENTUM"
+      }
+    },
+    {
+      "case_name": "strike-with-purpose",
+      "values": {
+        "SUBJECT": "An adult female taekwondo athlete in a plain white cotton dobok and a completely unmarked black belt, performing a high side kick toward the camera. Her supporting bare foot is planted firmly on a sparse dark mat; the kicking leg extends forward from a turned hip. Two arms held in a compact guard. No patches, embroidery, writing, numbers or striped trim on the uniform or belt.",
+        "FOCAL_DETAIL": "The natural bare sole of the kicking foot is very close to the lens, heel driving toward the viewer and five toes together at the far edge. The sole and ankle connect continuously through the straight kicking leg to the hip and receding torso. One kicking leg and one grounded support leg. Keep a realistic human foot, no extra toes, no shoe and no giant disconnected sole.",
+        "DESIGN_DIRECTION": "Build a forceful heel-first diagonal with the near sole as the large foreground shape, anchored by the grounded support foot and turned body farther away. Portrait: near sole fills lower-left or middle-left, kicking leg leads to athlete middle-right; monumental stacked type fills upper-left and lower-right pockets. Landscape: near sole dominates the left third, connected leg reaches to athlete at right-center, full planted stance visible; title stretches through the dark upper field. Give the white uniform sculptural grey folds so it separates from white type.",
+        "PALETTE": "Near-black blue charcoal, luminous glacial-cyan haze and bright white lettering; natural skin on the sole, white-grey cotton and a narrow cyan rim.",
+        "MAIN_TEXT": "STRIKE WITH PURPOSE",
+        "SERIES_TEXT": "KICK SERIES 22",
+        "SUPPORT_TEXT": "COMMIT TO EVERY MOVE"
+      }
+    },
+    {
+      "case_name": "gather-the-force",
+      "values": {
+        "SUBJECT": "An adult male hammer thrower in a plain charcoal sleeveless athletic top and dark shorts, rotating in a low balanced stance inside a sparse dark throwing circle before release. Both hands grip the same small triangular metal handle together, arms extended away from his torso. Exactly one hammer implement: steel sphere, one straight taut wire, one handle. No release and no detached equipment.",
+        "FOCAL_DETAIL": "The plain brushed-steel hammer sphere swings very close to the low camera in the lower-left foreground, enormous in perspective. A visible small swivel fitting on the sphere connects to one fine taut steel wire which runs continuously back to the triangular handle held securely by both hands. The sphere remains round, with a restrained crimson reflection, no numbers, lettering or studded surface.",
+        "DESIGN_DIRECTION": "Contrast a dense near metal sphere and a long thin wire with the small braced rotating athlete, producing a broad diagonal tension line. The wire must remain easy to trace against the illuminated background. Portrait: sphere occupies lower-left, wire rises diagonally toward hands and athlete upper-right/middle-right, title arranged through upper-left and right open fields. Landscape: sphere at left foreground and athlete at right-center with the full wire between them, giant headline in the wide upper dark field. Keep feet grounded in the circle and a clear two-hand handle grip.",
+        "PALETTE": "Near-black burgundy, luminous crimson haze and white typography; a silver sphere with red reflected light and restrained steel highlights.",
+        "MAIN_TEXT": "GATHER THE FORCE",
+        "SERIES_TEXT": "THROW SERIES 23",
+        "SUPPORT_TEXT": "TURN TENSION INTO POWER"
+      }
+    },
+    {
+      "case_name": "take-the-space",
+      "values": {
+        "SUBJECT": "An adult male skateboarder in a plain loose dark T-shirt, charcoal trousers and unmarked black skate shoes, floating at the peak of an ollie above a sparse dark concrete skate surface. Both feet remain visibly positioned on the upper deck of one skateboard, knees bent, arms spread naturally. The camera looks upward from below the board; no hand holds the board.",
+        "FOCAL_DETAIL": "The underside of one blank pale-wood skateboard, its near cast-metal truck and two polyurethane wheels loom close to the camera. The same deck foreshortens back toward the smaller far truck with two more wheels; four wheels total on two axles, no additional board. Plain uninterrupted deck underside without decals, lettering or logos. Keep the feet on the opposite upper deck, clearly supported by the single board.",
+        "DESIGN_DIRECTION": "Make the rigid skateboard underside a receding slab crossed by the metal truck, with the skater crouched high above it. Show distinctive truck-and-wheel mechanics, not a snowboard or bicycle. Portrait: near truck and board nose fill lower-left, deck angles upward to skater at upper-right, huge headline wraps through open upper-left and lower-right. Landscape: board underside sweeps across lower-left toward center-right beneath the athlete, title spans the upper-left and right-side negative space. Capture a coherent airborne ollie, no disconnected feet or duplicate wheels.",
+        "PALETTE": "Near-black deep green, luminous electric emerald atmosphere and pure white typography; natural pale wood, charcoal wheel rubber and cool metal truck reflections.",
+        "MAIN_TEXT": "TAKE THE SPACE",
+        "SERIES_TEXT": "SKATE SERIES 24",
+        "SUPPORT_TEXT": "MAKE ROOM FOR YOUR MOVE"
+      }
+    }
+  ]
+}

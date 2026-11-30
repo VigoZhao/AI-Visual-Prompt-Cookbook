@@ -1,0 +1,182 @@
+{
+  "style_name": "Lime Blob Doodle Poster Style",
+  "style_slug": "lime-blob-doodle-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A sparse flat poster style built from a full-bleed electric lime background, oversized black blob-like hand-drawn subjects, thick uneven marker lines, white chunky props, rough handwritten headline blocks, small vertical side text columns, irregular white speech panels, and scanned picture-book print softness.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main simplified black blob subject, mascot, object, or group",
+    "SUBJECT_ACTION": "simple frozen action or emotional beat",
+    "PRODUCT_OR_PROP": "large white prop, tool, food, sign, toy, package, or object held by the subject",
+    "LOCATION": "minimal poster setting implied by text and props, without detailed scenery",
+    "BACKGROUND_ELEMENTS": "few sparse flat marks, tiny labels, speech panels, vertical text columns, or simple white shapes",
+    "MAIN_TEXT": "short rough headline as large stacked hand-drawn letters",
+    "SECONDARY_TEXT": "short supporting phrase inside small speech panels or side text columns",
+    "ACCENT_SYMBOL": "small hand-drawn dot, dash, star, arrow, comma, sound mark, or tiny exclamation",
+    "WARDROBE_STYLE": "simple graphic styling on the subject, using mostly black silhouette with small white details",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Full-bleed electric lime green background occupying almost the entire image, with no gradient and no realistic scene depth.",
+    "Very limited palette: acid lime green, ink black, and white, with only tiny off-black or paper-soft variation from scan texture.",
+    "One oversized black rounded blob-like subject or simplified silhouette dominates the lower or central area.",
+    "Subject is drawn as stacked bulbous black shapes with minimal anatomy, no realistic face, and tiny white eye or detail marks.",
+    "Thick uneven black marker outlines with wobbling edges, rounded stroke ends, and handmade imperfections.",
+    "Large white prop or object appears as a flat chunky shape with black outline, usually held or pushed by the subject.",
+    "Big rough hand-lettered headline blocks sit apart from the subject, often stacked vertically or arranged as a poster title.",
+    "Small vertical side-text columns and irregular white speech panels act as graphic elements, not polished typography.",
+    "Sparse composition with generous empty lime space and only a few text/propping elements.",
+    "Flat front-facing poster perspective, no realistic lighting, no shadows except solid black shape mass.",
+    "Childlike picture-book / zine cover mood with naive humor and soft scanned-paper finish."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate an office commute, morning work story, attendance joke, or resignation/workplace premise.",
+    "Do not use the original Korean title, side text, speech bubble wording, publisher name, or any close translation of those phrases.",
+    "Do not depict the same black character walking while carrying a white briefcase or office bag.",
+    "Do not copy the same paired white shoes, same hunched walking pose, same two right-side speech bubbles, or same bottom publisher placement.",
+    "Do not include Aamu press, signatures, watermarks, platform marks, QR codes, usernames, logos, or brand identifiers.",
+    "Do not use realistic office props, corporate ID cards, business attire, or the source image's exact book-cover layout."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "naive hand-drawn picture-book poster, monochrome mascot doodle cover, sparse zine-like graphic poster",
+    "composition_and_layout": "full poster field of lime green; a huge black simplified subject anchors the lower center; big rough headline text occupies a separated upper or side zone; speech panels and tiny vertical text columns float around the subject with wide empty margins",
+    "subject_placement": "main subject is large, rounded, and cropped low or centered, often with feet or prop pushing toward the lower edge; the head and body are fused into blob masses rather than anatomical parts",
+    "camera_angle_or_perspective": "flat front-facing poster view; props are shown as simple flattened icons; no vanishing points, cast shadows, or spatial modeling",
+    "typography_style": "rough black handwritten block letters, thick strokes, uneven spacing, stacked title rhythm, vertical caption columns, and short speech-bubble lettering",
+    "color_palette_behavior": "acid lime background is the dominant color; black carries the subject and text; white is reserved for props, eyes, shoes, speech bubbles, and small highlights",
+    "graphic_elements": "irregular white speech boxes with black outlines, vertical text columns, simple punctuation marks, white chunky props, tiny black accent marks, and occasional small white highlights",
+    "texture_and_finish": "hand-drawn marker edges, slightly fuzzy scanned ink, imperfect fill boundaries, soft paper-poster raster finish, no glossy polish",
+    "lighting": "flat graphic contrast only; black and white shapes are fully graphic, without modeled light or realistic shading",
+    "mood": "deadpan, playful, slightly awkward, picture-book simple, poster-like, humorous without busy detail"
+  },
+  "composition": {
+    "primary_structure": [
+      "Use a single full-bleed acid lime background as the visual field.",
+      "Place one oversized black blob subject in the lower center, lower third, or central field depending on aspect ratio.",
+      "Keep the subject large enough to feel like a book-cover mascot, with rounded handmade silhouette.",
+      "Give the subject one large flat white prop or object that contrasts sharply with the black body.",
+      "Place a big rough hand-lettered headline away from the subject, usually in the upper left, upper band, or left side.",
+      "Add one or two small irregular white speech panels with black outline near the subject.",
+      "Add one narrow vertical side-text column as a graphic rhythm element.",
+      "Leave broad lime negative space between headline, subject, and speech elements.",
+      "Avoid building a detailed environment; let the prop and text imply the setting."
+    ],
+    "vertical_9x16": "Stack headline and side captions above or beside the large lower subject. Let the black silhouette occupy the lower half while preserving wide lime space around it.",
+    "horizontal_16x9": "Spread the headline into a left or top block and place the black subject on the opposite half, keeping the same sparse lime field and small speech panels."
+  },
+  "typography": {
+    "headline": "very large rough black hand-drawn letters, thick marker strokes, uneven alignment, short phrase only, often stacked into two or three chunky lines",
+    "secondary_text": "small handwritten black letters inside irregular white speech boxes or narrow side columns; text should remain short and graphic",
+    "text_orientation": "mix horizontal blocks with at least one vertical column or stacked letter rhythm when appropriate",
+    "text_behavior": "letters are image elements with wobble and imperfect spacing; avoid polished fonts, elegant type, and long paragraphs"
+  },
+  "color_palette": {
+    "electric_lime_background": "#4AD83E",
+    "ink_black": "#050505",
+    "paper_white": "#FFFFFF",
+    "soft_scan_black": "#111111",
+    "faint_paper_edge": "#F4F4F0"
+  },
+  "image_treatment": {
+    "linework": "heavy, uneven, hand-painted black marker outline with rounded stroke ends and slight wobble",
+    "fills": "solid flat black and white fills with rough handmade boundaries",
+    "texture": "subtle scanned book-cover grain, slightly fuzzy ink edges, minimal compression softness",
+    "shading": "no gradients, no realistic highlights, no 3D shadows; only graphic black-white contrast",
+    "detail_density": "low detail; a few oversized shapes and text elements carry the whole poster"
+  },
+  "design_rules": [
+    "Style fidelity depends on the acid lime field, black blob mass, white prop, rough text, and sparse poster layout appearing together.",
+    "Keep every scene simple enough to read as a children's book cover or small press poster.",
+    "Use white only for the prop, eyes, speech panels, and tiny highlights.",
+    "Use black for the main subject, headline, speech-panel outlines, and hand lettering.",
+    "Make the subject emotionally readable through pose, eyes, and prop relationship, not facial detail.",
+    "Use text as graphic composition; keep phrases short and original.",
+    "Use one dominant prop per image rather than many small objects.",
+    "Do not add scenery, perspective interiors, decorative patterns, or extra color just to create novelty."
+  ],
+  "do": [
+    "Use a full-bleed electric lime background.",
+    "Use a large rounded black doodle subject with minimal white eye or detail marks.",
+    "Use thick rough marker outlines and flat black-white shape contrast.",
+    "Use one oversized white prop or speech panel as the main counter-shape.",
+    "Use big handmade headline text and small vertical caption text as poster graphics.",
+    "Keep the mood naive, deadpan, playful, and sparse."
+  ],
+  "avoid": [
+    "office commute, work attendance, white briefcase, original Korean wording, publisher text, source speech bubbles, source title layout, same walking pose",
+    "watermark, username, creator ID, platform logo, QR code, signature, brand logo, book publisher mark",
+    "photorealism, 3D render, polished vector mascot, smooth corporate illustration, glossy gradients, cinematic lighting",
+    "dense scene detail, realistic room perspective, many props, multi-color palette, tiny paragraphs, clean typeset font",
+    "recognizable licensed characters, identifiable real people, exact copy of the reference character silhouette"
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished raster poster image in the \"Lime Blob Doodle Poster Style\". Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these style rules: full-bleed electric lime green background; very limited acid lime, black, and white palette; one oversized rounded black blob-like subject or simplified silhouette; thick uneven black marker outlines; large flat white prop or object; rough hand-lettered headline blocks; small irregular white speech panels with black handwriting; one narrow vertical side-text column when it fits; sparse negative space; flat front-facing poster perspective; subtle scanned picture-book grain. Important content rule: preserve the style anchors first, then change the original content completely with new subject action, prop, text, and premise. Avoid: watermark, username, creator ID, platform logo, QR code, signature, brand logo, publisher mark, copied source text, copied Korean phrases, office commute premise, white briefcase, original walking pose, photorealism, 3D render, polished vector art, glossy gradients, cinematic lighting, dense scenery, realistic anatomy, long paragraphs, clean corporate fonts.",
+  "negative_prompt": "watermark, username, creator ID, platform logo, QR code, signature, brand logo, publisher mark, copied source text, copied Korean phrases, office commute story, work attendance joke, white briefcase, original walking pose, source speech bubbles, exact source layout, recognizable licensed character, identifiable person, photorealism, 3D render, polished vector mascot, glossy gradient, airbrush shading, cinematic lighting, detailed realistic scene, room perspective, many props, multicolor palette, elegant typography, long paragraphs, app UI",
+  "examples": [
+    {
+      "case_name": "midnight-plant-watering",
+      "values": {
+        "SUBJECT": "a large rounded black blob gardener with tiny white crescent eyes",
+        "SUBJECT_ACTION": "carefully watering a sleepy plant after midnight",
+        "PRODUCT_OR_PROP": "an oversized white watering can and one white potted plant",
+        "LOCATION": "minimal imaginary plant corner, implied only by the prop",
+        "BACKGROUND_ELEMENTS": "one vertical side-text column, two tiny black dots, and a small white speech panel",
+        "MAIN_TEXT": "PLANT SHIFT",
+        "SECONDARY_TEXT": "still growing / keep quiet",
+        "ACCENT_SYMBOL": "small hand-drawn moon dot",
+        "WARDROBE_STYLE": "plain black blob silhouette with tiny white glove-like hands",
+        "STYLE_FIDELITY_ANCHORS": "acid lime full background, black blob mascot, white oversized prop, rough marker letters, sparse poster layout, vertical side text, white speech panel, flat scanned book texture",
+        "SOURCE_CONTENT_TO_AVOID": "no office commute, no briefcase, no Korean source text, no publisher mark, no same walking pose"
+      }
+    },
+    {
+      "case_name": "laundry-moon-fold",
+      "values": {
+        "SUBJECT": "a squat black blob helper with two tiny white oval eyes",
+        "SUBJECT_ACTION": "folding a huge soft blanket into an uneven square",
+        "PRODUCT_OR_PROP": "one oversized white blanket with thick black fold lines",
+        "LOCATION": "minimal laundry-night poster space with no machines shown",
+        "BACKGROUND_ELEMENTS": "two small irregular speech boxes and a slim vertical caption column",
+        "MAIN_TEXT": "FOLD DAY",
+        "SECONDARY_TEXT": "almost done / one more corner",
+        "ACCENT_SYMBOL": "tiny hand-drawn dash",
+        "WARDROBE_STYLE": "solid black rounded silhouette with a small white shine on one side",
+        "STYLE_FIDELITY_ANCHORS": "electric lime background, black filled rounded subject, white chunky prop, thick wobbling outlines, rough hand-lettered title, sparse negative space, flat picture-book poster, scanned ink softness",
+        "SOURCE_CONTENT_TO_AVOID": "no workplace story, no walking commute, no white office bag, no copied Korean phrases, no source publisher text"
+      }
+    },
+    {
+      "case_name": "soup-stall-stir",
+      "values": {
+        "SUBJECT": "a tall rounded black blob cook with simple white eyes",
+        "SUBJECT_ACTION": "stirring a tiny hot soup pot with serious focus",
+        "PRODUCT_OR_PROP": "a large white soup pot and a white spoon",
+        "LOCATION": "minimal night snack stand suggested only by the pot",
+        "BACKGROUND_ELEMENTS": "one white speech panel, a vertical side caption, and a few black steam marks",
+        "MAIN_TEXT": "SOUP NOW",
+        "SECONDARY_TEXT": "too hot / wait kindly",
+        "ACCENT_SYMBOL": "three black steam strokes",
+        "WARDROBE_STYLE": "black blob body with a tiny white apron patch",
+        "STYLE_FIDELITY_ANCHORS": "lime green field, black-white-only graphic treatment, oversized blob subject, thick marker outline, chunky white prop, rough big letters, sparse poster composition, naive humorous mood",
+        "SOURCE_CONTENT_TO_AVOID": "no office commute, no briefcase, no work attendance text, no Korean source title, no duplicate speech bubble layout"
+      }
+    },
+    {
+      "case_name": "tiny-train-ticket",
+      "values": {
+        "SUBJECT": "a round black blob traveler with small white eyes",
+        "SUBJECT_ACTION": "holding up a giant ticket with both hands",
+        "PRODUCT_OR_PROP": "an oversized white paper ticket with one thick black notch",
+        "LOCATION": "minimal imaginary transit poster, no train interior",
+        "BACKGROUND_ELEMENTS": "a small vertical text column, one white speech box, and a tiny arrow mark",
+        "MAIN_TEXT": "NEXT STOP",
+        "SECONDARY_TEXT": "ticket found / doors soon",
+        "ACCENT_SYMBOL": "small rough arrow",
+        "WARDROBE_STYLE": "simple black blob silhouette with white shoes changed to tiny flat ovals",
+        "STYLE_FIDELITY_ANCHORS": "acid lime backdrop, one huge black blob, white flat prop, uneven marker keyline, rough hand-lettered headline, vertical side caption, irregular speech panel, broad empty space",
+        "SOURCE_CONTENT_TO_AVOID": "no briefcase, no office-worker commute, no copied Korean writing, no publisher signature, no same hunched walking pose"
+      }
+    }
+  ]
+}

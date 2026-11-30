@@ -1,0 +1,169 @@
+{
+  "style_name": "Grainy UI Polaroid Lookbook Style",
+  "style_slug": "grainy-ui-polaroid-lookbook-style",
+  "style_version": "1.0.0",
+  "style_summary": "A vertical fashion-lookbook collage system built from a dark gritty poster field, one oversized rounded social-card frame, layered instant-photo inserts, small handwritten callouts, cool gray-blue typography, clean product cutouts, and controlled print grain.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Dark charcoal-to-black poster background with visible paper grain, faint scratches, and restrained chalk-like arrows near the edges.",
+    "A large off-white rounded-rectangle social-card frame dominates the center, with soft shadowing and a slightly tactile printed surface.",
+    "One main photographic subject breaks out of the central card, cropped large from mid-body to full-body with shoes or prop near the lower foreground.",
+    "Two or three tilted instant-photo or Polaroid-style inserts overlap the main card, using thick white borders and subtle paper shadows.",
+    "A small torn-note or label callout sits near a product cutout, with compact handwritten uppercase annotation.",
+    "Cool gray-blue typography and microcopy are used sparingly at the top, bottom, and card interface areas.",
+    "A decorative script headline anchors the lower card area, paired with tiny social-interface icon rows or dot indicators.",
+    "Photographic realism is retained inside the frames, but the overall poster is a constructed editorial collage with layered paper depth.",
+    "Palette stays mostly black, white, concrete gray, pale blue-gray, and small red accent marks, with reflective highlights reserved for props.",
+    "Layout density is high in the center and sparse at the edges, leaving a gritty black margin around the collage.",
+    "Lighting is natural street or studio daylight with muted contrast, clean faces and product surfaces, and no heavy cinematic color grade.",
+    "All texture is controlled print grain and paper wear, never uncontrolled digital noise or muddy low-resolution grit."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original young woman fashion model, her face, expression, seated pose, body silhouette, or styling.",
+    "Do not reuse the black oversized sports shirt, white socks, black shorts, or patterned cap combination.",
+    "Do not recreate metallic silver bow shoes, bowknot side markings, sunglasses in hand, or the exact footwear product story.",
+    "Do not use the original gray brick wall, yellow curb pipe, alley step, or sidewalk grate scene.",
+    "Do not copy SMILEREPUBLIC, Chic Ballet, Chinese follow/comment UI text, counts, brand marks, signatures, or watermark-like details.",
+    "Do not duplicate the exact central seated composition with two smaller photos arranged in the same positions.",
+    "Do not reproduce the original bottom brand manifesto text or any platform-specific logo.",
+    "Do not use an identifiable celebrity, influencer likeness, or distinctive real person as the subject.",
+    "Do not make the output a direct shoe advertisement unless the product, text, pose, and scene are completely changed."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Editorial fashion scrapbook poster with social-app UI framing, instant-photo collage, product-note annotation, and gritty print treatment.",
+    "composition_logic": "A central oversized phone/social-card panel holds the primary image; layered print photos and a product card partially overlap the panel, creating a dense center over a dark margin.",
+    "subject_placement": "The main figure or object is scaled large, centered to slightly low, and allowed to break the card boundary for depth.",
+    "camera_perspective": "Street-level or eye-level photography with mild wide-angle immediacy, realistic proportions, and collage-layer perspective from paper offsets.",
+    "typography_behavior": "Small uppercase sans-serif for labels, cool blue-gray logotype-style text, decorative script headline near the lower card, and compact handwritten note text.",
+    "texture_finish": "Matte paper, scuffed black grain, clean photographic inserts, soft shadows, rounded card edges, and tactile white borders."
+  },
+  "composition": {
+    "layout": "Build one dominant rounded social-card frame centered on a dark textured field, then layer instant-photo inserts and a small product callout around it.",
+    "hierarchy": "Primary subject first, photo inserts second, product or prop cutout third, microcopy and UI marks last.",
+    "spacing": "Keep the center visually busy while preserving a dark margin on all sides.",
+    "depth": "Use paper overlap, drop shadows, and cutout foreground elements for shallow collage depth without turning into 3D render."
+  },
+  "typography": {
+    "primary": "Cool gray-blue condensed uppercase sans-serif for small brand-like labels and interface headings.",
+    "secondary": "Elegant pale blue-gray script wordmark used as a decorative lower-card headline.",
+    "annotation": "Compact handwritten uppercase note text on a torn paper scrap.",
+    "rules": "Keep text short, legible, non-branded, and integrated as graphic texture rather than a full paragraph."
+  },
+  "color_palette": {
+    "dominant": "Charcoal black, off-white paper, concrete gray, muted blue-gray.",
+    "accents": "Tiny warm red UI dot or heart-like mark, pale blue detail lines, occasional chrome or glass reflection on product surfaces.",
+    "proportions": "About 45 percent dark background, 35 percent off-white paper/card, 18 percent muted photographic gray, 2 percent red or metallic accent.",
+    "avoid": "Avoid saturated rainbow palettes, neon gradients, warm beige dominance, and glossy luxury-gold treatment."
+  },
+  "photographic_direction": {
+    "rendering": "Photographic lifestyle imagery inside a constructed paper/UI collage.",
+    "lighting": "Muted natural daylight or soft studio daylight with crisp but not harsh contrast.",
+    "lens": "Slight wide-angle editorial look for immediacy, with realistic human proportions and clean product surfaces.",
+    "finish": "High-resolution collage with controlled print grain, soft paper shadows, rounded card corners, and no platform watermark."
+  },
+  "design_rules": [
+    "Use one oversized rounded social-card panel as the composition anchor.",
+    "Layer two or three tilted instant-photo frames with thick white borders over the card.",
+    "Let the main subject or hero prop break the central frame boundary for tactile depth.",
+    "Add a small torn-note callout and clean product cutout, but keep them secondary to the main subject.",
+    "Use only short non-branded text fragments, cool gray-blue labels, and one decorative script headline.",
+    "Keep black grainy margins visible so the collage does not fill the whole canvas.",
+    "Use realistic photography inside collage pieces, not illustration, 3D, vector poster art, or flat icons."
+  ],
+  "do": [
+    "Preserve the dark gritty poster background, white paper-card stack, and controlled editorial collage density.",
+    "Use off-white rounded frames, Polaroid borders, small arrows, dot indicators, and handwritten paper notes.",
+    "Keep the palette cool and muted with one or two small red or metallic accents.",
+    "Make product or prop surfaces clean and legible, especially if reflective.",
+    "Change all names, subject identity, product, scene, and UI text from the source."
+  ],
+  "avoid": [
+    "No source brand names, usernames, watermarks, platform logos, QR codes, Chinese UI copies, or original script text.",
+    "No exact seated model pose, black sports shirt outfit, silver bow shoe product, or gray brick alley reproduction.",
+    "No busy advertising flyer with price tags, sales stickers, or excessive copy.",
+    "No cartoon, anime, 3D render, vector mockup, web screenshot, or plain product packshot.",
+    "No uncontrolled dirty AI noise, illegible tiny text, distorted hands, warped faces, or muddy low-resolution grain."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Grainy UI Polaroid Lookbook Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules: Build a dark charcoal poster field with controlled paper grain, faint scratches, and a few pale hand-drawn arrows near the margins. Center one oversized off-white rounded social-card frame with soft paper shadow and subtle app-interface details, but use fictional non-platform UI marks only. Place the main photographic subject large enough to break the card boundary, then layer two or three tilted instant-photo inserts with thick white borders and realistic lifestyle photos. Add one small torn-note callout with compact handwritten uppercase annotation beside a clean product or prop cutout. Use cool gray-blue uppercase microtype at the top and bottom, a pale blue-gray decorative script headline in the lower card zone, tiny dot indicators, and one small red accent. Keep the palette mostly black, off-white, concrete gray, muted blue-gray, and restrained reflective highlights. Use realistic daylight photography inside the frames, shallow collage paper depth, rounded card corners, and clean product surfaces. Keep the intentional print texture controlled and high-resolution.\n\nAvoid: no source brand names, no platform logos, no QR codes, no watermarks, no copied UI text, no original model, no silver bow shoes, no black sports-shirt outfit, no gray brick alley recreation, no exact seated pose, no cartoon, no anime, no 3D render, no vector art, no generic phone screenshot, no dense sale flyer, no illegible tiny text, no distorted anatomy, no muddy digital noise.\n\nImportant content rule: match the reference style first, then change the source content. Use new subjects, new scene details, new props or products, and new text while preserving the style fidelity anchors.",
+  "negative_prompt": "source brand names, copied UI text, platform logos, usernames, watermarks, QR codes, identifiable real person, original model likeness, exact seated pose, black sports shirt outfit, patterned cap, white socks, metallic bow shoes, gray brick wall alley, yellow curb pipe, shoe-ad reproduction, cartoon, anime, 3D render, vector poster, web mockup screenshot, excessive sales labels, price tags, unreadable microtext, warped hands, distorted faces, muddy grain, low-resolution noise, compression artifacts",
+  "examples": [
+    {
+      "case_name": "courtyard-coffee-cart",
+      "values": {
+        "SUBJECT": "a young coffee cart owner with short copper hair",
+        "SUBJECT_ACTION": "leaning against a compact stainless coffee cart while holding a chilled glass bottle",
+        "PRODUCT_OR_PROP": "transparent glass cold-brew bottle with a silver cap and condensation",
+        "LOCATION": "quiet concrete courtyard behind a small neighborhood cafe",
+        "BACKGROUND_ELEMENTS": "painted service door, stacked milk crates, pale pavement seams, soft morning daylight",
+        "MAIN_TEXT": "SLOW ROAST",
+        "SECONDARY_TEXT": "small batch notes",
+        "ACCENT_SYMBOL": "small red dot",
+        "WARDROBE_STYLE": "cropped charcoal utility jacket, slate trousers, simple white canvas shoes",
+        "STYLE_FIDELITY_ANCHORS": "dark gritty poster field, oversized off-white rounded social-card frame, layered Polaroid inserts, cool blue-gray labels, script lower headline, torn-note callout, clean product cutout, controlled print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no original fashion model, no silver bow shoes, no black sports shirt, no gray brick alley, no source brand text, no copied Chinese UI, no seated pose"
+      }
+    },
+    {
+      "case_name": "bookshop-tote-edit",
+      "values": {
+        "SUBJECT": "an independent bookshop clerk with blunt bob hair",
+        "SUBJECT_ACTION": "sitting on a low library ladder while arranging paperback stacks",
+        "PRODUCT_OR_PROP": "translucent smoky vinyl tote bag with folded zines inside",
+        "LOCATION": "narrow secondhand bookshop aisle",
+        "BACKGROUND_ELEMENTS": "tall shelves, handwritten shelf tabs, concrete floor, window reflection strips",
+        "MAIN_TEXT": "PAPER TRAIL",
+        "SECONDARY_TEXT": "quiet shelf finds",
+        "ACCENT_SYMBOL": "pale blue arrow",
+        "WARDROBE_STYLE": "boxy navy chore coat, soft gray skirt, matte black loafers",
+        "STYLE_FIDELITY_ANCHORS": "central white app-card collage, tilted instant-photo scraps, cool gray-blue uppercase microtype, pale script headline, dark grain margin, torn paper annotation, realistic lifestyle photos, shallow paper shadows",
+        "SOURCE_CONTENT_TO_AVOID": "no original person or face, no shoe campaign, no bow footwear, no sports tee, no SMILEREPUBLIC text, no Chic Ballet text, no platform watermark"
+      }
+    },
+    {
+      "case_name": "night-courier-helmet",
+      "values": {
+        "SUBJECT": "a bicycle courier with cropped platinum hair",
+        "SUBJECT_ACTION": "standing beside a folded matte-black bike and lifting a reflective helmet",
+        "PRODUCT_OR_PROP": "mirror-finish commuter helmet with pale graphite straps",
+        "LOCATION": "covered transit platform after light rain",
+        "BACKGROUND_ELEMENTS": "wet concrete, blurred timetable board, metal railing, soft reflection puddles",
+        "MAIN_TEXT": "AFTER SHIFT",
+        "SECONDARY_TEXT": "reflective route gear",
+        "ACCENT_SYMBOL": "tiny red heart mark",
+        "WARDROBE_STYLE": "oversized charcoal rain shell, cropped work pants, clean gray trail shoes",
+        "STYLE_FIDELITY_ANCHORS": "dark textured poster border, rounded white social-card frame, large subject breaking frame, Polaroid photo inserts, handwritten callout note, cool blue-gray typography, small UI dots, restrained chrome highlight",
+        "SOURCE_CONTENT_TO_AVOID": "no seated alley fashion model, no black sports jersey, no silver bow shoe product, no original wall and curb pipe, no copied Chinese interface, no brand signature"
+      }
+    },
+    {
+      "case_name": "ceramic-studio-vase",
+      "values": {
+        "SUBJECT": "a ceramic artist with tied-back silver-streaked hair",
+        "SUBJECT_ACTION": "kneeling beside a low workbench and presenting a finished glazed piece",
+        "PRODUCT_OR_PROP": "iridescent smoke-gray ceramic vase with ribbon-like carved grooves",
+        "LOCATION": "open-air pottery studio courtyard",
+        "BACKGROUND_ELEMENTS": "kiln bricks, clay-splashed table, canvas apron hook, soft skylight",
+        "MAIN_TEXT": "GLAZE NOTES",
+        "SECONDARY_TEXT": "studio edition",
+        "ACCENT_SYMBOL": "three pale dots",
+        "WARDROBE_STYLE": "washed black apron over a pale blue shirt, rolled work trousers, simple clay-dusted shoes",
+        "STYLE_FIDELITY_ANCHORS": "gritty black background, oversized rounded white card, layered Polaroid paper frames, product-note callout, cool gray-blue sans labels, script title at bottom, realistic photography, controlled print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no fashion shoe story, no original model identity, no metallic bow shoes, no cap and sports shirt outfit, no source brand, no exact social app UI text"
+      }
+    }
+  ]
+}

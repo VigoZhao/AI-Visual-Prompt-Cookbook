@@ -1,0 +1,176 @@
+{
+  "style_name": "Candy Plastic Retro Desk Diorama Style",
+  "style_slug": "candy-plastic-retro-desk-diorama-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-saturation miniature tabletop 3D scene style built from glossy candy-plastic devices, soft toy-like props, dense desk ephemera, pixel-era nostalgia, rounded forms, and bright daylight.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main toy-like object or character",
+    "SUBJECT_ACTION": "main action or visible interaction",
+    "PRODUCT_OR_PROP": "central gadget, object, product, or tactile prop",
+    "LOCATION": "miniature tabletop environment or display setting",
+    "BACKGROUND_ELEMENTS": "secondary desk props, stickers, labels, signs, trees, containers, and small accessories",
+    "MAIN_TEXT": "large readable headline or object label",
+    "SECONDARY_TEXT": "small supporting label text or microcopy",
+    "ACCENT_SYMBOL": "small decorative symbol, sticker mark, pixel glyph, or signage icon",
+    "WARDROBE_STYLE": "material styling for characters, hands, mascots, or wearable details",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Miniature tabletop diorama with a close three-quarter product angle and shallow desk depth.",
+    "Central object is oversized, rounded, glossy, and toy-like, with thick beveled plastic edges.",
+    "Scene density is high: many small props, labels, sticky notes, tabs, containers, and desk accessories surround the hero object.",
+    "Palette uses saturated red, orange, yellow, cobalt blue, lime green, pink, white, and soft cream in bold separated blocks.",
+    "Surfaces mix glossy molded plastic, soft rubber, fuzzy fiber, paper stickers, and gentle translucent glow.",
+    "Lighting is bright window daylight with soft bloom, clean highlights, and low-contrast pastel shadows.",
+    "Typography is chunky, blocky, sticker-like, and object-integrated, with pixel-display text and tiny package labels.",
+    "Graphic grammar includes labels, slots, vents, rounded buttons, small indicator lights, barcode strips, tabs, and paper scraps.",
+    "Props are simplified and tactile, like collectible desk toys, not realistic industrial products.",
+    "Composition crops close around the tabletop, leaving a hint of window or wall depth behind the object.",
+    "Edges are smooth with soft ambient occlusion and a slightly airbrushed 3D finish.",
+    "Mood is playful retro-tech nostalgia mixed with cute stationery, vending-machine, and toy-store energy."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original red computer terminal, disk drive base, operating-system logo, or any Windows-related mark.",
+    "Do not use the source's 09:20 pixel clock, Enter key, egg on top, blue hand pressing a red button, fish book, or exact green tree placement.",
+    "Do not copy any Chinese, Japanese, English, creator signature, platform watermark, username, or platform logo from the source image.",
+    "Do not reuse the original story premise of a retro computer on a desk surrounded by identical stationery and books.",
+    "Do not reproduce the same object layout, same prop positions, same screen graphic, same sticker shapes, or same color blocking on the central device.",
+    "Do not include recognizable real brand logos, operating-system icons, QR codes, app marks, or social-media watermarks."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Whimsical high-saturation 3D toy-product diorama with retro desk-object nostalgia.",
+    "composition_logic": "One large hero object dominates the middle ground, with smaller props arranged at the front, sides, and back to create a dense collectible tabletop scene.",
+    "camera_perspective": "Close three-quarter tabletop perspective, slightly above eye level, with mild wide-angle compression and cropped edges.",
+    "shape_language": "Rounded rectangles, thick bevels, pill buttons, soft blobs, molded plastic handles, chunky toy proportions, and simplified accessory silhouettes.",
+    "material_language": "Glossy plastic, matte rubber, fuzzy fiber, paper labels, translucent glowing strips, printed stickers, and soft cloth-like small props.",
+    "lighting": "Bright diffused daylight from a nearby window, soft bloom on highlights, mild rim glow, pastel shadows, and gentle ambient occlusion.",
+    "mood": "Cheerful, nostalgic, collectible, desk-toy, retro-tech, cute, saturated, and slightly surreal."
+  },
+  "composition": {
+    "hero_scale": "The hero prop should occupy about 45 to 65 percent of the frame and feel physically present on the desk.",
+    "prop_field": "Surround the hero with 8 to 14 secondary objects, each simplified and tactile, without making the scene chaotic.",
+    "depth_layers": "Use front desk props, a central hero object, side/background containers, and a soft window or wall backdrop.",
+    "crop_behavior": "Allow edge crops on small props and background objects to make the frame feel like a photographed tabletop installation.",
+    "ratio_behavior": "For 9:16, stack the scene vertically with the hero object centered and props rising behind it. For 16:9, spread the props laterally around the hero object."
+  },
+  "typography": {
+    "primary_type": "Large blocky sans text placed on object faces, labels, signs, packaging, or buttons.",
+    "secondary_type": "Tiny sticker microcopy, package labels, pixel-display text, and short tab labels used as texture.",
+    "lettering_behavior": "Text should feel printed, molded, stickered, or displayed on an object, not floating as a flat poster overlay.",
+    "readability": "Use short clean invented words or phrases only; avoid real brands and source text."
+  },
+  "color_palette": {
+    "dominant_colors": [
+      "candy red",
+      "warm orange",
+      "sunny yellow",
+      "cobalt blue",
+      "lime green",
+      "bubblegum pink",
+      "soft cream",
+      "clean white"
+    ],
+    "palette_behavior": "Use saturated complementary color blocks with bright plastic highlights and a light neutral desk base.",
+    "contrast": "High chroma contrast between object parts, softened by pastel daylight and bloom.",
+    "usage_rule": "Keep the palette multicolor and toy-like; avoid a single-hue theme."
+  },
+  "image_treatment": {
+    "rendering_mode": "Polished 3D illustration with toy-photography framing and tactile material detail.",
+    "surface_finish": "Smooth beveled plastic, fuzzy fibers, soft rubber, sticker paper, translucent glow, and clean molded seams.",
+    "texture": "Subtle paper grain on labels, soft fiber strands on fuzzy elements, and glossy specular highlights on plastic.",
+    "focus": "Sharp hero object with slightly softer background props, preserving legible large labels."
+  },
+  "design_rules": [
+    "Build every scene as a finished miniature tabletop installation, not a poster or flat collage.",
+    "Keep one clear central toy-like object and surround it with tactile props that support the new case concept.",
+    "Integrate typography into physical objects as labels, signs, buttons, displays, stickers, and packaging.",
+    "Use saturated multicolor plastic blocks with soft daylight, gentle bloom, and rounded bevels.",
+    "Add small lights, slots, tabs, vents, paper scraps, barcode stickers, and desk accessories as recurring grammar.",
+    "Change all literal source content while preserving the close, dense, playful, retro-toy product feel."
+  ],
+  "do": [
+    "Use a dense but organized tabletop prop field.",
+    "Use rounded glossy plastic, soft rubber, fuzzy fibers, paper stickers, and simple glowing strips.",
+    "Use short invented text that fits the new subject and appears physically printed or displayed.",
+    "Use a close three-quarter camera angle and daylight from a window or bright studio desk.",
+    "Keep the hero prop cute, chunky, and collectible."
+  ],
+  "avoid": [
+    "Avoid original operating-system logos, brand marks, platform watermarks, creator signatures, usernames, and QR codes.",
+    "Avoid the original red terminal, disk drive, egg, blue hand, Enter key, 09:20 clock, fish book, and exact sticky-note layout.",
+    "Avoid flat vector art, poster-only layouts, hand-drawn doodle styles, or photorealistic industrial product photography.",
+    "Avoid dark cinematic lighting, muted palettes, horror tone, messy realism, and thin sharp machinery edges.",
+    "Avoid long text blocks or real-world trademarked product labels."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the Candy Plastic Retro Desk Diorama Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these style rules: build a miniature tabletop 3D diorama with one oversized rounded glossy plastic hero object, dense surrounding desk props, bright window daylight, soft bloom, thick beveled edges, saturated red-orange-yellow-blue-green-pink color blocks, tactile paper stickers, tiny labels, tabs, slots, vents, indicator lights, fuzzy fiber or rubber accents, and physically integrated blocky typography. For 9:16, stack props vertically and keep the hero centered; for 16:9, spread props laterally while keeping the hero dominant. Important content rule: match the visual style first, then change the source content completely with new subjects, new props, new scene details, and new text.",
+  "negative_prompt": "No Windows logo, no operating-system brand, no real brand logos, no QR code, no platform watermark, no username, no creator signature, no source text, no 09:20 clock, no Enter key, no egg on top of a computer, no blue hand pressing a red button, no fish book, no identical red terminal, no disk drive base, no flat vector poster, no photorealistic industrial product shot, no dark cinematic mood, no muted monochrome palette, no thin sharp metal machinery, no messy unreadable long text.",
+  "examples": [
+    {
+      "case_name": "pocket-weather-station",
+      "values": {
+        "SUBJECT": "a chunky toy weather station shaped like a rounded cloud console",
+        "SUBJECT_ACTION": "glowing softly while a tiny rubber cloud mascot leans against its side",
+        "PRODUCT_OR_PROP": "a plastic tabletop weather dial with pill buttons, paper forecast tabs, and a translucent rain gauge",
+        "LOCATION": "a bright desk beside a hazy window",
+        "BACKGROUND_ELEMENTS": "tiny umbrella stand, colorful sticky labels, fuzzy moss shrub, stacked note cards, bead-like indicator lights, and a small blue tray",
+        "MAIN_TEXT": "RAIN CHECK",
+        "SECONDARY_TEXT": "cloud desk kit",
+        "ACCENT_SYMBOL": "pixel raindrop",
+        "WARDROBE_STYLE": "soft rubber mascot with rounded edges and no human clothing",
+        "STYLE_FIDELITY_ANCHORS": "glossy rounded plastic hero object, dense desk props, saturated candy palette, physical labels, bright window daylight, soft bloom, fuzzy accent texture",
+        "SOURCE_CONTENT_TO_AVOID": "no computer terminal, no operating-system logo, no 09:20 clock, no egg, no blue hand, no Enter key, no fish book, no watermark"
+      }
+    },
+    {
+      "case_name": "noodle-radio-kiosk",
+      "values": {
+        "SUBJECT": "a small smiling noodle radio kiosk with a rounded speaker belly",
+        "SUBJECT_ACTION": "broadcasting music while steam-shaped rubber shapes curl upward from the top",
+        "PRODUCT_OR_PROP": "a toy radio counter with a glowing tuning slot, chunky side knob, paper menu tabs, and a noodle-cup antenna",
+        "LOCATION": "a clean cream desktop with a soft city window in the background",
+        "BACKGROUND_ELEMENTS": "mini sauce bottles, folded menu cards, blue plastic utensil holder, sticker scraps, tiny red capsules, and a fuzzy green desk plant",
+        "MAIN_TEXT": "NOODLE FM",
+        "SECONDARY_TEXT": "hot signal",
+        "ACCENT_SYMBOL": "rounded steam glyph",
+        "WARDROBE_STYLE": "toy mascot face molded into the radio shell, with rubber steam accents",
+        "STYLE_FIDELITY_ANCHORS": "toy-product 3D diorama, thick beveled plastic, dense stickered props, saturated red yellow blue green palette, window daylight, cute retro signage",
+        "SOURCE_CONTENT_TO_AVOID": "no Windows mark, no red computer, no disk drive, no egg, no blue hand, no Enter key, no exact source text or watermark"
+      }
+    },
+    {
+      "case_name": "garden-synth-console",
+      "values": {
+        "SUBJECT": "a portable garden synth console with rounded keys and plant-shaped sliders",
+        "SUBJECT_ACTION": "playing a silent melody as tiny fuzzy shrubs pulse around its sides",
+        "PRODUCT_OR_PROP": "a colorful plastic mini synthesizer with translucent light strip, soft rubber knobs, stickered labels, and chunky keyboard buttons",
+        "LOCATION": "a sunlit studio desk with a pale window ledge",
+        "BACKGROUND_ELEMENTS": "seed packet cards, tiny watering can, blue storage basket, paper tags, pill-shaped LEDs, and a pink desk lamp",
+        "MAIN_TEXT": "GROW TONE",
+        "SECONDARY_TEXT": "plant sound lab",
+        "ACCENT_SYMBOL": "pixel leaf",
+        "WARDROBE_STYLE": "no human figure, only soft rubber plant mascots and fuzzy fiber shrubs",
+        "STYLE_FIDELITY_ANCHORS": "rounded glossy plastic object, close tabletop crop, dense cute accessories, fuzzy green texture, blocky physical type, candy palette, soft daylight",
+        "SOURCE_CONTENT_TO_AVOID": "no computer screen, no operating-system logo, no clock display, no egg, no blue hand, no Enter button, no source book or watermark"
+      }
+    },
+    {
+      "case_name": "ticket-printer-luggage-desk",
+      "values": {
+        "SUBJECT": "a toy travel ticket printer shaped like a tiny suitcase station",
+        "SUBJECT_ACTION": "feeding out a pastel boarding ticket while a small rubber suitcase mascot waits nearby",
+        "PRODUCT_OR_PROP": "a rounded plastic ticket printer with glowing slot, chunky latch, paper ticket roll, sticker labels, and small indicator bulbs",
+        "LOCATION": "a bright tabletop travel-planning corner beside a soft window",
+        "BACKGROUND_ELEMENTS": "passport-like blank notebooks, toy signpost, blue tray, orange pencil holder, fuzzy round topiary, scattered tabs, and capsule-shaped desk bits",
+        "MAIN_TEXT": "GO-GO PASS",
+        "SECONDARY_TEXT": "desk departure",
+        "ACCENT_SYMBOL": "pixel arrow",
+        "WARDROBE_STYLE": "rubber suitcase mascot with molded handle and no realistic clothing",
+        "STYLE_FIDELITY_ANCHORS": "miniature product diorama, glossy candy plastic, dense stationery props, integrated labels, blocky toy type, soft daylight, rounded cute forms",
+        "SOURCE_CONTENT_TO_AVOID": "no Windows logo, no red terminal, no disk drive base, no 09:20 clock, no egg, no blue hand, no Enter key, no original text or watermark"
+      }
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "style_name": "Glossy Retro Terminal Toy 3D Style",
+  "style_slug": "glossy-retro-terminal-toy-3d-style",
+  "style_version": "1.0.0",
+  "style_summary": "A bright editorial 3D object-poster style built around a single oversized toy-like machine or product floating on a neutral gray studio field, with glossy orange-red plastics, chunky retro hardware forms, tiny technical labels, and playful cursor or sticker accents.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Single dominant 3D object cluster floating in a clean neutral gray studio background",
+    "Chunky retro hardware silhouette with rounded bevels, thick plastic rims, stacked modules, knobs, ports, and toy-like attachments",
+    "Glossy orange, tangerine, cream, red, charcoal, and warm gray palette with high saturation accents",
+    "Soft studio lighting with bright specular highlights, contact shadows, and smooth ambient occlusion under protruding parts",
+    "Three-quarter product-render perspective with the object tilted slightly upward and cropped as a heroic central icon",
+    "Oversized small typographic surfaces embedded on screens, stickers, tags, buttons, or molded blocks",
+    "Tiny interface details, switches, cable coils, antenna rods, sticker tabs, and cursor-like white graphic marks",
+    "Clean editorial poster spacing with a sparse gray background and dense detail concentrated inside the object cluster",
+    "Plastic toy material language: thick bevels, rounded corners, layered plates, inflated accessories, and soft rubber feet",
+    "Minimal decorative UI marks around the edges, never a full scenery background"
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a retro computer terminal with a keyboard and screen as the main subject",
+    "Do not reuse the original orange terminal command text, the word DECODE, or the word IGNORE",
+    "Do not include the original red megaphone-like side prop, smiley stack, coiled handset, or exact antenna placement",
+    "Do not copy the original logo, watermark, creator mark, verified badge, side copyright strip, or three-dot UI",
+    "Do not preserve the original story premise of a designer stuck choosing orange color",
+    "Do not duplicate the same front-left screen, keyboard, diagonal label, and gun-shaped red block arrangement"
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "The image behaves like a product mascot render rather than a scene. A single object cluster owns most of the frame, floats against neutral gray, and is built from many tactile toy components.",
+    "subject_placement": "The subject sits centered with a slight diagonal lean, using a heroic three-quarter angle and a dense silhouette made of protruding attachments.",
+    "camera_perspective": "Wide product-render lens with mild perspective exaggeration: front elements feel large, side components recede, and edges stay clean rather than distorted.",
+    "lighting": "Softbox studio lighting from above-left, creamy highlights on bevels, warm shadows in recesses, and clear separation from the background.",
+    "surface_language": "Glossy molded plastic, rubber keys, paper-like tags, cable coils, small metal rods, and satin labels all share rounded tactile edges.",
+    "graphic_system": "Typography appears as diegetic labels on screens, blocks, tabs, and small stickers; cursor arrows and small symbols act as physical graphic props."
+  },
+  "composition": {
+    "layout": "Center one oversized 3D subject cluster with generous negative space around it; concentrate detail inside the cluster rather than filling the background.",
+    "scale": "The subject should occupy roughly 65-85 percent of the canvas height in vertical formats and 55-75 percent of the width in horizontal formats.",
+    "depth": "Use overlapping modules, rods, labels, soft cables, and protruding buttons to create layered depth while keeping the silhouette readable.",
+    "aspect_ratio_behavior": "For 9:16, stack the object vertically and let small labels trail downward. For 16:9, widen the object and extend attachments sideways while preserving a centered poster feel."
+  },
+  "typography": {
+    "style": "Use bold condensed sans lettering for main embedded words, small monospaced or technical text on screens and labels, and tiny sticker copy as secondary texture.",
+    "placement": "Type must be physically attached to the object: printed on a screen, molded onto a block, placed on a tab, or wrapped onto a sticker label.",
+    "scale": "Main text is large enough to read as a graphic surface; secondary text is tiny and decorative but still clean.",
+    "constraints": "Avoid brand marks, creator signatures, watermarks, platform UI, and exact text from the reference."
+  },
+  "color_palette": {
+    "background": "matte neutral light gray",
+    "primary": "glossy tangerine orange and warm amber plastic",
+    "secondary": "cream, soft white, warm gray, and charcoal rubber",
+    "accent": "saturated red, coral, small cyan screen glow, and tiny black hardware marks",
+    "behavior": "Use orange as the dominant mass, cream as bevel relief, red as one or two punchy protruding accents, and gray/charcoal for recessed functional parts."
+  },
+  "image_treatment": {
+    "rendering": "High-end stylized 3D product render with toy-like proportions, not photoreal industrial design and not flat vector illustration.",
+    "materials": "Glossy plastic, satin rubber, paper sticker stock, soft cable rubber, and small brushed metal rods.",
+    "texture": "Mostly clean surfaces with subtle micro scuffs, soft edge highlights, and no heavy grunge.",
+    "background_treatment": "Plain gray studio field with minimal floating UI symbols and no environmental scenery."
+  },
+  "design_rules": [
+    "Build every image around one new subject cluster, not a literal recreation of the source terminal",
+    "Keep the visual density concentrated on bevels, knobs, labels, rods, tabs, and physical typography attached to the object",
+    "Use a clean neutral background so the glossy orange-red object reads as the entire poster",
+    "Maintain toy-like rounded proportions even when the content changes to food, transit, retail, or tool subjects",
+    "Treat text as a surface material on the object, with one strong readable word and smaller technical labels",
+    "Preserve the three-quarter floating render and soft studio shadowing in every aspect ratio"
+  ],
+  "do": [
+    "Use chunky rounded 3D modules, glossy bevels, and soft rubber details",
+    "Add one or two bold red physical accent components",
+    "Include tiny labels, switch panels, screen text, stickers, or tags as integrated object surfaces",
+    "Leave the background sparse and gray with only minimal small symbols",
+    "Make the subject feel like a collectible design toy fused with a functional gadget"
+  ],
+  "avoid": [
+    "Avoid copying the original terminal, keyboard, command prompt, logo, watermark, or exact prop layout",
+    "Avoid flat vector poster art, hand-drawn illustration, photoreal product photography, or cinematic scene backgrounds",
+    "Avoid cluttered environments, room interiors, streets, shelves, or full narrative scenes",
+    "Avoid brand names, platform logos, creator IDs, QR codes, watermarks, and signature marks",
+    "Avoid changing the palette into monochrome, dark cyberpunk, pastel kawaii, or naturalistic material colors"
+  ],
+  "prompt_template": "Create a stylized 3D editorial object poster in the Glossy Retro Terminal Toy 3D Style. Subject: {SUBJECT}. Action or functional pose: {SUBJECT_ACTION}. Main prop or attached object: {PRODUCT_OR_PROP}. Setting: {LOCATION}. Background details: {BACKGROUND_ELEMENTS}. Main embedded text: {MAIN_TEXT}. Secondary tiny label text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Styling direction: {WARDROBE_STYLE}. Aspect ratio: {ASPECT_RATIO}. Preserve these style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Avoid recreating this source content: {SOURCE_CONTENT_TO_AVOID}. Compose one oversized floating 3D object cluster on a matte light-gray studio background, three-quarter product-render perspective, glossy tangerine-orange and red molded plastic, cream bevel highlights, charcoal rubber details, soft ambient occlusion, clean specular highlights, tiny interface labels, switches, tabs, rods, cable-like pieces, and physical typography integrated into the object. Keep the background sparse, editorial, and neutral; concentrate detail inside the object cluster. Use no watermark, no creator signature, no platform UI, no QR code, and no real brand marks.",
+  "negative_prompt": "retro computer terminal, keyboard-and-screen main subject, original command prompt text, DECODE logo, IGNORE text, exact orange terminal layout, watermark, creator ID, verified badge, copyright strip, platform UI, QR code, brand logo, flat vector art, hand-drawn sketch, photoreal camera photo, dark cyberpunk room, cluttered interior, busy street scene, realistic human portrait, low-resolution, blurry text, misspelled large typography, thin fragile parts, hard black background",
+  "examples": [
+    {
+      "case_name": "juice-box-control-tower",
+      "values": {
+        "SUBJECT": "a collectible juice-box control tower with a straw antenna, rounded dispenser buttons, and stacked flavor cartridges",
+        "SUBJECT_ACTION": "tilting forward as if ready to launch a flavor selection",
+        "PRODUCT_OR_PROP": "oversized red squeeze trigger and cream paper flavor tags",
+        "LOCATION": "neutral gray product-poster studio",
+        "BACKGROUND_ELEMENTS": "two tiny plus symbols and a small cursor arrow floating near the edges",
+        "MAIN_TEXT": "PICK ONE",
+        "SECONDARY_TEXT": "flavor deck // chilled mode",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "glossy toy appliance styling with rubber buttons and molded drink-machine details",
+        "STYLE_FIDELITY_ANCHORS": "single glossy orange-red 3D toy object, neutral gray background, three-quarter product render, chunky bevels, embedded labels, rods, tabs, cable pieces, sparse editorial spacing",
+        "SOURCE_CONTENT_TO_AVOID": "no retro computer terminal, no keyboard, no command prompt, no DECODE or IGNORE text, no watermark, no smiley stack"
+      }
+    },
+    {
+      "case_name": "subway-ticket-puncher",
+      "values": {
+        "SUBJECT": "a chunky retro subway ticket puncher machine with stacked paper tickets, rubber rollers, and a tiny route screen",
+        "SUBJECT_ACTION": "feeding a long cream ticket strip downward through a rounded slot",
+        "PRODUCT_OR_PROP": "red side crank, black rubber rollers, and small metal guide rods",
+        "LOCATION": "clean gray studio poster field",
+        "BACKGROUND_ELEMENTS": "minimal white arrow cursor and three tiny dot markers at the far corner",
+        "MAIN_TEXT": "VALIDATE",
+        "SECONDARY_TEXT": "line a // transfer ok",
+        "ACCENT_SYMBOL": "→",
+        "WARDROBE_STYLE": "toy transit-machine styling with glossy orange shell and tactile ticket hardware",
+        "STYLE_FIDELITY_ANCHORS": "floating central 3D object cluster, glossy orange shell, red accent component, cream labels, charcoal rubber, tiny technical typography, soft studio shadows, sparse gray field",
+        "SOURCE_CONTENT_TO_AVOID": "no computer monitor, no keyboard, no original orange-color command text, no exact diagonal label, no creator watermark"
+      }
+    },
+    {
+      "case_name": "instant-noodle-radio",
+      "values": {
+        "SUBJECT": "a playful instant-noodle radio appliance with a domed lid, knob cluster, noodle-cable coil, and little steam antenna rods",
+        "SUBJECT_ACTION": "broadcasting a snack alert through a rounded red speaker cone",
+        "PRODUCT_OR_PROP": "cream noodle coil cable, red speaker cup, and tiny seasoning packet tabs",
+        "LOCATION": "matte neutral gray studio",
+        "BACKGROUND_ELEMENTS": "small white sparkle crosses and a tiny floating menu pointer",
+        "MAIN_TEXT": "SLURP FM",
+        "SECONDARY_TEXT": "hot signal // 03 min",
+        "ACCENT_SYMBOL": "++",
+        "WARDROBE_STYLE": "glossy collectible kitchen-gadget styling with rounded toy proportions",
+        "STYLE_FIDELITY_ANCHORS": "heroic three-quarter 3D product render, dense tactile object detail, orange-red-cream palette, integrated physical typography, toy plastic bevels, gray empty background, small UI symbols",
+        "SOURCE_CONTENT_TO_AVOID": "no terminal screen, no keyboard, no DECODE mark, no IGNORE block, no exact coiled handset, no source text"
+      }
+    },
+    {
+      "case_name": "toolbox-weather-station",
+      "values": {
+        "SUBJECT": "a compact toolbox weather station with rounded gauges, little wind vanes, stacked sensor plates, and rubber feet",
+        "SUBJECT_ACTION": "leaning forward as if measuring a sudden warm front",
+        "PRODUCT_OR_PROP": "red removable forecast handle and cream dangling calibration tag",
+        "LOCATION": "plain gray editorial product backdrop",
+        "BACKGROUND_ELEMENTS": "tiny white cross marks and a small technical dot cluster near the upper edge",
+        "MAIN_TEXT": "CHECK SKY",
+        "SECONDARY_TEXT": "sensor feed // warm front",
+        "ACCENT_SYMBOL": "•",
+        "WARDROBE_STYLE": "glossy orange field-tool toy styling with black rubber inserts and molded gauge labels",
+        "STYLE_FIDELITY_ANCHORS": "large floating toy-like 3D machine, glossy tangerine plastic, red accent piece, cream labels, tiny embedded text, chunky rounded bevels, soft shadows, neutral gray poster space",
+        "SOURCE_CONTENT_TO_AVOID": "no computer terminal, no keyboard, no command prompt, no original brand-like marks, no watermark, no replicated prop layout"
+      }
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Amber Scan Editorial",
+  "style_slug": "amber-scan-editorial",
+  "style_summary": "Warm amber photography and horizontal slit-scan smears form an analog time slice. Giant softened type and small crisp white text create two layers of focus, while thin orbit lines, faint dots and paper grain keep the experimental editorial mood restrained.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9, selected at generation time.",
+    "STYLE_FIDELITY_ANCHORS": "Joined CORE and FLEX anchors in their priority order.",
+    "SOURCE_CONTENT_TO_AVOID": "Joined exclusions that identify source content to replace.",
+    "SUBJECT": "The concrete new photographic subject and meaningful action or spatial condition.",
+    "DESIGN_DIRECTION": "The new concept and how its meaning affects form, hierarchy, scale or interaction.",
+    "MAIN_TEXT": "Exact short headline, including punctuation, for both the sharp title and its large ghost echo.",
+    "SECONDARY_TEXT": "Exact single supporting line.",
+    "PORTRAIT_PLAN": "Case-specific focal placement, text and breathing room for 9:16.",
+    "LANDSCAPE_PLAN": "Case-specific recomposition, focal placement and useful empty space for 16:9."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Fuse tactile editorial photography with selective horizontal slit-scan trails: one meaningful area stays optically legible while neighboring slices smear laterally into time echoes; retain recognizable subject geometry.",
+    "[CORE] Use a warm cream, tobacco-brown and deep espresso tonal field with one concentrated luminous amber-to-vermilion signal. Bright orange should act as a focal event rather than flood the whole image.",
+    "[CORE] Build a dual-focus typographic relationship: monumental condensed uppercase ghost lettering integrated with the photograph, plus a much smaller crisp white or warm-white bold sans-serif rendering of the same exact headline. Both retain the same spelling and punctuation.",
+    "[CORE] Preserve analog photographic softness, fine print grain and gentle halation. Thin, low-contrast geometric orbit arcs or registration rules provide a secondary precision layer.",
+    "[FLEX] Let the theme determine the viewpoint, subject scale and balance of light and dark: close tactile gesture, open suspended flight, extreme object macro or deep architectural space may each generate their own layout.",
+    "[FLEX] Place and scale the ghost word, sharp title and quiet support line to suit the content. They need not sit in the center or repeat a universal stacking pattern.",
+    "[FLEX] Use the horizontal trails to express rotation, held motion, vibration or passage; vary their extent and direction without turning the image into uniform blur.",
+    "[FLEX] Adapt each ratio as a composed poster with useful breathing room, allowing asymmetry, crop and sparse curved geometry when they strengthen its concept."
+  ],
+  "source_content_to_avoid": [
+    "The source seated male athlete with close-cropped hair and black sleeveless sportswear.",
+    "The source orange wraparound sports sunglasses and eye-level visor streak.",
+    "The source FOCUS headline, THE REST IS NOISE copy and tiny source slogan.",
+    "The source bent-knee front portrait composition and centered face/chest stack.",
+    "Any source clothing logo, swoosh, creator signature, watermark, username or platform mark."
+  ],
+  "visual_deconstruction": {
+    "source_observation": "The portrait uses a dark central body against warm pale haze, vivid orange at eye level, horizontal bands strongest to one side, a ghost headline at chest level, and faint concentric guides. These placements describe the source rather than fixed rules.",
+    "essential_relationship": "A concentrated sharp signal within a softly scanned time field; large hazy type creates atmosphere while small crisp type carries the readable message.",
+    "reinterpretation_scope": "Creative reinterpretation within the extracted visual system; each case changes subject domain, photographic scale, spatial logic and the narrative role of the horizontal scan."
+  },
+  "composition": {
+    "hierarchy": "Read the subject or concentrated orange event first, then the compact sharp headline, then the monumental ghost word, then the supporting line and faint geometry.",
+    "safe_edges": "Keep the full sharp title and supporting line clear of edges and dark/light conflicts. Large ghost type may crop deliberately while retaining a readable silhouette.",
+    "ratio_behavior": "Follow the chosen case ratio plan; preserve the concept while changing spatial relationships rather than cropping a tall poster into a wide frame."
+  },
+  "typography": {
+    "ghost": "Very large extra-condensed uppercase grotesk, softly blooming and selectively horizontally repeated, optically merged with the image rather than an opaque block.",
+    "sharp": "Compact, bold neutral sans serif in warm white, with clean edges and exact punctuation. A calm thin sans serif support line sits nearby.",
+    "copy_rules": "Render only the supplied MAIN_TEXT and SECONDARY_TEXT. MAIN_TEXT occurs once in the ghost layer and once in the sharp layer; no invented microcopy, logos or pseudo-lettering."
+  },
+  "color_palette": {
+    "cream": "#E8D5BF",
+    "tobacco": "#98745C",
+    "espresso": "#251711",
+    "amber": "#FF9A16",
+    "vermilion": "#F14B11",
+    "warm_white": "#FFF5E6",
+    "relationship": "Warm neutral field 65-80%, deep brown structure 15-25%, orange signal approximately 5-15%; white text and hairline graphics sparingly."
+  },
+  "image_treatment": {
+    "photography": "Tactile, credible photography with sculptural warm side or back light and clear subject-specific physical structure.",
+    "texture": "Fine low-to-medium-strength film grain and subtle print-screen texture across the tonal field; microtexture remains smaller than graphic elements. Soft bloom hugs bright cream and orange edges. Horizontal sliced afterimages affect selected subject edges and ghost type; maintain at least one calm resolved focal region. Avoid added scratches, coarse dirt and crunchy sharpening.",
+    "geometry": "Sparse translucent off-white orbit fragments or thin registration rules. They relate to the case action and remain subordinate; a fixed icon inventory is unnecessary."
+  },
+  "design_rules": [
+    "Each case must have a visible content-driven design contribution beyond substituting a prop or headline.",
+    "Preserve one sharp physical focal anchor while scan trails establish the neighboring time field.",
+    "Keep the small title and supporting copy legible, spelled exactly and free from ghost-layer obstruction.",
+    "Let restrained geometry follow rotation, vibration, flight or passage instead of using identical concentric rings for every subject.",
+    "Design 9:16 and 16:9 separately using the case plans, retaining shared concept and typography."
+  ],
+  "do": [
+    "Use warm analog photographic rendering and concentrated orange light to unite the series.",
+    "Give each subject a different meaningful scale, silhouette and spatial structure.",
+    "Use exact supplied copy and intentional selective distortion.",
+    "Check anatomy, physical structure, text and ratio adaptations in the actual generated files."
+  ],
+  "avoid": [
+    "A repeated front-facing portrait composition with only the prop changed.",
+    "Generic neon cyberpunk, blue RGB glitches, vector illustration or glossy plastic CGI.",
+    "Uniform blur that erases the subject, coarse scratch overlays or oversharpened grain.",
+    "Unauthorized brands, swooshes, product labels, extra slogans or unreadable invented text."
+  ],
+  "prompt_template": "Create a finished {ASPECT_RATIO} experimental photographic editorial poster in the Amber Scan Editorial visual system. It is a newly designed single raster artwork, not a poster mockup, not a collage of multiple posters.\n\nPrioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\n\nNew subject: {SUBJECT}\nConcept and design intention: {DESIGN_DIRECTION}\nUse ONLY the following exact written content, preserving spaces, spelling and punctuation: headline \"{MAIN_TEXT}\" in a monumental ghost layer and a smaller crisp bold sans-serif layer; supporting line \"{SECONDARY_TEXT}\" once. Do not invent any other words or labels.\n\nChoose only the plan matching the requested output ratio. Portrait 9:16 plan: {PORTRAIT_PLAN}\nLandscape 16:9 plan: {LANDSCAPE_PLAN}\n\nRender credible tactile photography with sculptural warm side/back illumination. Texture is fine low-to-medium-strength film grain and subtle print-screen texture across the tonal field, gentle bright-edge halation and selected horizontally sliced afterimages. Keep a calm resolved physical focal area; do not make everything blurry. Use sparse, translucent warm-white orbit fragments or registration hairlines related to the concept. Warm cream and tobacco occupy most of the frame, deep espresso supplies structure, and orange is a concentrated luminous event. Do not add distressed scratches or pseudo-text.\n\nReplace and exclude this source content:\n{SOURCE_CONTENT_TO_AVOID}\n\nAvoid generic neon cyberpunk, RGB glitches, polished CGI, diagrams, frames, mockup shadows, watermarks, brand logos, swooshes, extra text, malformed physical structure, repeated subject bodies or limbs. Keep required sharp text comfortably within the canvas and legible over its local background.",
+  "negative_prompt": "Source athlete, sports visor, FOCUS, THE REST IS NOISE, Nike swoosh, brand labels, watermarks, creator credits, invented microcopy, extra punctuation, malformed hands or wings, duplicate physical subjects, uniform smearing, coarse scratches, crunchy edges, cool neon cyberpunk, glossy CGI, vector-only graphic, poster mockup, multi-panel sheet.",
+  "examples": [
+    {
+      "case_name": "hands-of-time",
+      "values": {
+        "SUBJECT": "A close tactile view of two adult ceramicist hands shaping one tall wet terracotta vessel on a turning pottery wheel. The hands are anatomically credible and remain distinct from the clay; warm reflected light grazes the vessel rim. Face and body are outside the crop.",
+        "DESIGN_DIRECTION": "Make time visibly accumulate in the turning clay: a steady hand and clean upper rim interrupt horizontal amber slices from the spinning vessel. The large ghost word feels pulled into the wheel rotation while the sharp word remains still. The theme changes the image into an intimate hand/object composition.",
+        "MAIN_TEXT": "SPIN.",
+        "SECONDARY_TEXT": "TIME TAKES SHAPE",
+        "PORTRAIT_PLAN": "Build a vertical vessel spine through the lower two-thirds, hands entering from opposing edges at different heights. Leave cream haze in the upper third. Let the ghost word wrap visually across the lower body of the pot, with the sharp title in the upper-left calm dark/medium pocket. An incomplete orbit follows the wheel near the bottom.",
+        "LANDSCAPE_PLAN": "Enlarge the hands and vessel on the right half with a low wheel ellipse stretching laterally. Keep a generous cream-to-tobacco field on the left for the ghost word and a compact sharp title. Horizontal clay echoes cross toward the empty field without covering the clear text."
+      }
+    },
+    {
+      "case_name": "suspended-wing",
+      "values": {
+        "SUBJECT": "A single pale barn owl photographed in suspended flight against warm amber atmospheric haze, its face and nearer wing feathers resolved, broad wings asymmetrically lifted. A narrow warm-orange rim-light travels along the feather edges. No human, equipment, architecture or other birds.",
+        "DESIGN_DIRECTION": "Express the paradox of stillness inside motion: a sharply resolved owl face and airy feather fan float inside a horizontal amber time field. Give the image open luminous space and a broad diagonal living silhouette, unlike a seated portrait or object ad.",
+        "MAIN_TEXT": "STILL.",
+        "SECONDARY_TEXT": "INSIDE THE MOTION",
+        "PORTRAIT_PLAN": "Let the owl descend diagonally through the upper-middle of the frame, one wing rising toward the top left, the other reaching right. Place the large ghost word in the lower luminous/darker haze and the sharp headline offset beneath the wing; preserve spacious cream air at the edges. A single wide arc grazes the flight path.",
+        "LANDSCAPE_PLAN": "Spread the wings across the left two-thirds in a loose diagonal, keeping resolved facial details off-center left. Let amber feather echoes extend right into open haze. The ghost word occupies the right-hand atmosphere with its small sharp counterpart at a separated readable point."
+      }
+    },
+    {
+      "case_name": "resonant-core",
+      "values": {
+        "SUBJECT": "An extreme photographic macro of a single unbranded vintage loudspeaker cone: a copper-colored central dust cap, dark brown paper diaphragm, concentric corrugated surround, and a narrow grazing orange light. Show only the tactile driver geometry, without cabinet labels, controls, hands or logos.",
+        "DESIGN_DIRECTION": "Turn sound into a spatial pulse: the oversized cone is an off-axis circular landscape whose orange center stays resolved while horizontally displaced echoes radiate across one side. The typography behaves like a visual frequency, making circular physical rhythm interact with a linear time scan.",
+        "MAIN_TEXT": "PULSE.",
+        "SECONDARY_TEXT": "FEEL THE FREQUENCY",
+        "PORTRAIT_PLAN": "Crop the large speaker circle through the lower-left edges, leaving the upper-right region as deep tobacco negative space. Place the ghost word high in the upper half, with the sharp title closer to the cone center but isolated from orange glare. Echoes run across the circle into the right side. One fine contour arc follows the physical rim.",
+        "LANDSCAPE_PLAN": "Fill the left half with a dramatically cropped speaker cone and orange center, allowing the concentric surround to form large curved bands. Let thin horizontal echoes cross the middle into a calmer dark tobacco right half, where the giant ghost word and compact clear title form an asymmetrical word-field."
+      }
+    },
+    {
+      "case_name": "passage-of-light",
+      "values": {
+        "SUBJECT": "A monumental pale concrete stairway seen from a low oblique perspective inside a quiet brutalist hall. A single small distant adult figure in a plain dark coat walks upward, silhouetted against a rectangular amber opening high above. The staircase has credible continuous treads and no other people or signage.",
+        "DESIGN_DIRECTION": "Make progress legible through scale: massive architectural diagonals and a tiny figure lead toward the amber opening. Horizontal time slices dissolve one wall and selected step edges, while the stair path remains structurally clear. The typography occupies the architectural negative space rather than sitting on a face or product.",
+        "MAIN_TEXT": "ASCEND.",
+        "SECONDARY_TEXT": "MOVE TOWARD LIGHT",
+        "PORTRAIT_PLAN": "Use a steep rising stair diagonal from lower-left to upper-right, with the distant amber doorway in the upper quarter. The small silhouette is near the upper steps. Place monumental ghost lettering across the quieter lower wall, with the sharp headline offset near a landing in a readable dark pocket. Keep broad pale concrete space beside the stairs.",
+        "LANDSCAPE_PLAN": "Extend the stairway across the frame as a long low-to-high diagonal, from the lower-left toward the amber opening at the right third. Place the tiny figure near the opening. Reserve the broad left wall for ghost type and its compact sharp title; horizontal wall echoes reinforce the traversal without turning the steps into a blur."
+      }
+    }
+  ]
+}

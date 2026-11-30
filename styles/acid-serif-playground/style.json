@@ -1,0 +1,120 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Acid Serif Playground",
+  "style_slug": "acid-serif-playground",
+  "style_summary": "Grainy ground-level lifestyle action layered with monumental white serif words, electric-green calligraphic interruptions and one playful tactile symbol.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized visual language",
+    "SOURCE_CONTENT_TO_AVOID": "Original subjects and brand content to replace",
+    "SUBJECT": "People and moment",
+    "SCENE": "Environment styling and light",
+    "MAIN_TEXT": "Exact headline",
+    "LETTER_PLAY": "Specific legible typographic intervention",
+    "GRAPHIC_ACTION": "Doodle gesture and one tactile accent",
+    "DESIGN_DIRECTION": "Ratio-specific composition"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Full-bleed candid natural-color lifestyle photography uses a very low wide-angle camera, tilted perspective and a large near-lens object or limb; the scene feels like an unposed moment in motion.",
+    "[CORE] Enormous elegant white high-contrast uppercase serif words overlay the photograph in a readable multi-line editorial block, preserving thin hairlines and sharp serifs rather than heavy athletic sans-serif.",
+    "[CORE] Electric acid-green hand-drawn calligraphic strokes interact with the headline: one or two selected letters become green handwritten counterparts or are loosely traced in green, with the full wording still readable.",
+    "[CORE] Sparse acid-green motion scribbles respond to physical action, plus one small tactile inflated or clay-like green thematic object inhabits the lower photographic space with believable shading.",
+    "[CORE] Warm analog grain, imperfect candid framing and natural daylight ground the playful graphic layers; green is the only added graphic accent against white type.",
+    "[FLEX] Let the activity determine the perspective, lettering placement, handwritten glyph choice and doodle gesture; protect faces and the story-defining hand/object relationship.",
+    "[FLEX] Recompose each ratio independently. Typography may move or reflow to follow action while staying a substantial overlay, not a separate text panel."
+  ],
+  "source_content_to_avoid": [
+    "Original NEVER DONE PLAYING slogan",
+    "Nike swoosh or any recognizable brand mark",
+    "Original child with turquoise backpack and oversized branded sneakers",
+    "Original white picket fence and tipped pink drink scene"
+  ],
+  "visual_deconstruction": {
+    "hierarchy": "Low-camera foreground action and giant white serif block compete productively; bright green handwritten interruptions introduce play.",
+    "interaction": "Calligraphic glyphs enter the headline while secondary scribbles follow motion; a tactile green object contrasts with flat lines."
+  },
+  "composition": {
+    "principle": "Overlapping photographic, editorial and handwritten layers, with clear face and action anchors.",
+    "ratios": "Tall favors a looming foreground and vertically flowing slogan; wide spreads bodies and typography across a continuous scene."
+  },
+  "typography": {
+    "main": "High-contrast editorial serif capitals, large hairline strokes, clear word order.",
+    "green": "Loose fluid single-line calligraphic interventions that preserve letter identity; no extra handwritten words."
+  },
+  "color_palette": {
+    "type": "White",
+    "accent": "Electric acid green #39FF14",
+    "photo": "Warm full color, pale sky, deep natural shadows; avoid global green tint."
+  },
+  "photographic_direction": {
+    "camera": "Ground-level 20–24mm-like wide angle, slight Dutch tilt, intimate near-far perspective; anatomically sound hands and limbs.",
+    "texture": "Visible fine-to-medium film grain across photograph, mild halation and slightly softened analog detail; white type remains clean and green strokes crisp. Green tactile object has soft creases and surface sheen. No grunge borders.",
+    "lighting": "Bright lively natural daylight with coherent shadows."
+  },
+  "design_rules": [
+    "Print only the exact headline once, no secondary copy or logos.",
+    "Keep full headline readable despite selective green interventions.",
+    "Use a single small original tactile icon related to the activity, never a check mark or swoosh.",
+    "Use motion lines sparingly and tie them to actual trajectories."
+  ],
+  "do": [
+    "Let near-lens perspective convey playful participation.",
+    "Combine refined white serif and unruly green linework.",
+    "Keep key faces and functional hand-object contact clear."
+  ],
+  "avoid": [
+    "Uniform layout repeated with different clothes.",
+    "A wall of random green scribbles or additional words.",
+    "Branded symbols, flat stock-photo composition or sterile studio polish."
+  ],
+  "negative_prompt": "No logos, swooshes, watermarks, credits, extra copy, unreadable letters, sans-serif main headline, thick opaque doodles over faces, extra limbs or fingers, detached hands, duplicate tools, giant unrelated green sculptures, sterile studio background.",
+  "prompt_template": "Create a finished youthful editorial lifestyle poster, {ASPECT_RATIO}, full bleed.\n{STYLE_FIDELITY_ANCHORS}\nPhotographic moment: {SUBJECT}\nScene: {SCENE}\nHeadline exactly once: {MAIN_TEXT}\nLetter interaction: {LETTER_PLAY}\nGreen accents: {GRAPHIC_ACTION}\nComposition intention: {DESIGN_DIRECTION}\nPhotograph has warm visible fine-to-medium analog film grain, subtle halation, natural daylight, a low wide-angle tilted viewpoint. White editorial serif letters are clean, acid-green calligraphic strokes crisp. One small tactile green thematic object has material folds, shadows and scene-consistent light. Keep faces and the crucial hand/object contact visible. Only the requested words, no other text. Exclude source content: {SOURCE_CONTENT_TO_AVOID}.",
+  "examples": [
+    {
+      "case_name": "chase-the-breeze",
+      "values": {
+        "SUBJECT": "An adult woman running uphill with a handmade orange diamond kite on one taut string, laughing over her shoulder; a second adult friend farther downhill. Foreground hand holds a simple kite spool, clearly connected to the line.",
+        "SCENE": "Sunlit grassy coastal park, blue sky, wind-tossed dark hair, cream windbreaker and plum shorts, plain sneakers; no signs or logos.",
+        "MAIN_TEXT": "CHASE THE BREEZE",
+        "LETTER_PLAY": "Three flowing serif lines CHASE / THE / BREEZE. Trace only the first E of BREEZE with an exuberant thin acid-green looped handwritten E, retaining exact reading.",
+        "GRAPHIC_ACTION": "Two or three loose green wind curls follow the string trajectory. One small acid-green inflated pinwheel with four rounded blades near lower foreground, plainly an original toy, not a brand mark.",
+        "DESIGN_DIRECTION": "Tall: spool close at lower left, woman mid-right and kite high right, serif block sweeps central sky and grass without covering her face. Wide: runner right and kite above, headline stacked left-center, string links both halves."
+      }
+    },
+    {
+      "case_name": "make-a-mess",
+      "values": {
+        "SUBJECT": "Two adult friends making pottery at an outdoor table: one laughs as wet clay slips sideways, the other steadies one lopsided bowl with both hands. Near-lens clay-covered hands and the bowl are a clear focal point, fingers natural.",
+        "SCENE": "Sunny courtyard workshop, terracotta paving, cobalt apron and faded pink work shirt, buckets with no printing; daylight catches flying tiny clay droplets.",
+        "MAIN_TEXT": "MAKE A MESS",
+        "LETTER_PLAY": "Large white serif MAKE / A / MESS, the A becomes a thin loose acid-green handwritten A with two clear legs and a crossbar; all other letters remain white serif.",
+        "GRAPHIC_ACTION": "A few green looping marks follow the bowl lip and clay splash. One small original acid-green soft clay spiral coil rests near bottom table edge; no check shape.",
+        "DESIGN_DIRECTION": "Tall: low camera at table edge, large bowl low foreground, faces high right, typography across left and middle. Wide: table sweeps from lower left to right, two faces separated above, headline occupies central-left midground, keep all working hands visible."
+      }
+    },
+    {
+      "case_name": "grow-your-way",
+      "values": {
+        "SUBJECT": "An adult urban gardener kneels and lifts one terracotta pot containing a leafy young tomato plant toward a low camera; another adult behind reaches toward hanging plants. Realistic plant, visible stem and hands supporting pot.",
+        "SCENE": "Warm rooftop allotment, golden afternoon sunlight, rust-red overalls over pale tee, earthy pots, muted city in background, no printed labels.",
+        "MAIN_TEXT": "GROW YOUR WAY",
+        "LETTER_PLAY": "GROW / YOUR / WAY in huge white high-contrast serif. Replace the O in GROW with one open acid-green calligraphic oval, unmistakably an O rather than an extra doodle.",
+        "GRAPHIC_ACTION": "Three thin green sprouting curves echo plant stems and upward motion. A small acid-green inflated seed-shaped pebble with a tiny embossed leaf rests on foreground soil, original symbol with contact shadow.",
+        "DESIGN_DIRECTION": "Tall: pot dominates bottom center, gardener face upper left, foliage upper right; lettering climbs diagonally across scene while protecting face and pot grip. Wide: pot foreground left, gardener center-right, foliage opens space for headline across upper-middle, no text panel."
+      }
+    },
+    {
+      "case_name": "roll-into-today",
+      "values": {
+        "SUBJECT": "One adult roller skater gliding through a sweeping turn, one quad skate huge in foreground, the other foot planted farther back; a smiling adult friend follows well behind, bodies and wheels plausible.",
+        "SCENE": "Sunny painted outdoor roller rink, faded peach and blue ground, trees, lavender shirt and loose dark trousers, plain cream quad skates without logos.",
+        "MAIN_TEXT": "ROLL INTO TODAY",
+        "LETTER_PLAY": "ROLL / INTO / TODAY in large white elegant serif. A loose acid-green handwritten O replaces the O in INTO, with one thin flourish around its counter; all words fully legible.",
+        "GRAPHIC_ACTION": "Two thin green loops trace the skate path, a small green burst at a wheel. One small acid-green inflated four-point rounded star sits low left on the rink edge with a visible shadow; not a swoosh.",
+        "DESIGN_DIRECTION": "Tall: front skate near lower right, torso high center-left, tilted horizon; headline midframe but face and skate remain readable. Wide: skate passes from right foreground into center, skater upper right, headline broad left-center, motion marks link the path."
+      }
+    }
+  ]
+}

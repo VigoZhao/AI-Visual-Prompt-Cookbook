@@ -1,0 +1,168 @@
+{
+  "style_name": "Navy Crimson Halftone Character Dossier",
+  "style_slug": "navy-crimson-halftone-character-dossier-style",
+  "style_version": "2.1",
+  "style_summary": "A dense anime editorial dossier poster built from one large clean cel-shaded character portrait, three narrow cinematic detail panels, oversized cropped crimson display lettering, white paper-cut symbols, looping red trajectory lines, and a deep navy field packed with offset halftone printing texture.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "original adult character who anchors the dossier",
+    "SUBJECT_ACTION": "controlled action or pose repeated through the portrait and detail panels",
+    "PRODUCT_OR_PROP": "story-specific object shown in at least one detail panel",
+    "LOCATION": "setting implied through sparse graphic and panel details",
+    "BACKGROUND_ELEMENTS": "supporting environmental fragments, textures, and shapes",
+    "MAIN_TEXT": "short oversized dossier headline",
+    "SECONDARY_TEXT": "compact handwritten profile copy",
+    "ACCENT_SYMBOL": "abstract paper-cut emblem repeated across the page",
+    "WARDROBE_STYLE": "character clothing and styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal reference content that must not be recreated",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "One dominant waist-up original anime character occupies the lower center or lower-right, cropped boldly and drawn with clean cel-shaded planes.",
+    "Three tall rectangular inset panels run across the upper half and show extreme close-ups of the same character, hands, eyes, or prop.",
+    "The composition is densely layered with deliberate overlaps, cropped edges, and very little empty space while the character silhouette remains readable.",
+    "Deep ink navy covers roughly two-thirds of the page, warm off-white supports the figure and paper motifs, and vivid signal crimson supplies lettering and line accents.",
+    "The navy field carries coarse comic halftone dots, screened gradients, misregistered edges, and distressed paper speckle rather than smooth digital gradients.",
+    "Oversized condensed uppercase display lettering in signal crimson with an off-white offset edge sits behind the character and is partially hidden by panels.",
+    "Small profile copy is set as irregular white hand-lettered lines in a compact lower corner, functioning as dossier texture more than readable body text.",
+    "White torn-paper abstract emblems with rough black interior cuts repeat at corners and over image seams like pasted stickers.",
+    "A single luminous crimson trajectory line loops diagonally across the composition and passes both behind and in front of major elements.",
+    "Lighting stays graphic and restrained: flat cel color, hard-edged shadows, controlled highlights, and strong light-dark separation without photoreal rendering.",
+    "The mood is authoritative, mysterious, and editorial, combining manga character art with a tactile punk screenprint magazine insert.",
+    "All panels depict the same new character and story beat, creating a coherent visual dossier rather than an unrelated montage."
+  ],
+  "source_content_to_avoid": [
+    "Makima or any Chainsaw Man character, costume, face, name, biography, story premise, or franchise reference.",
+    "A red-haired woman with golden concentric-ring eyes, a long red braid, a white office shirt, and black neckwear.",
+    "The exact hand-over-mouth and hand-across-face gestures, sleepy eye close-up, or copied body pose from the source.",
+    "Butterflies, the source's white butterfly silhouettes, or any near-copy of those distinctive ornaments.",
+    "The word MAKIMA, the source biography paragraph, its signature-like heading, or any copied lettering.",
+    "The exact three-panel crops, panel widths, placements, crimson letterforms, or identical red-loop path from the source.",
+    "Any watermark, username, creator signature, platform logo, QR code, studio mark, or publisher identity.",
+    "Any existing recognizable anime or manga character, brand logo, trademarked uniform, or identifiable franchise prop."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Anime character dossier collaged like a punk manga magazine insert, combining polished cel illustration with analog screenprint distress.",
+    "composition_and_layout": "A lower dominant portrait is counterweighted by three upper vertical close-up panels. Huge hidden headline fragments and repeated stickers weave the layers together; nearly every edge is cropped or overlapped.",
+    "subject_placement": "The hero portrait fills roughly half the canvas and rises from the bottom edge. Insets crop tightly to facial or hand details and deliberately avoid full establishing shots.",
+    "camera_and_perspective": "Mostly orthographic editorial portraiture with eye-level or slight low-angle framing; inset panels use macro close-ups with compressed depth.",
+    "typography": "One oversized condensed block headline, offset outlined and partly obscured, paired with dense hand-drawn dossier notes in a small lower corner.",
+    "color_behavior": "Navy is the structural ground, signal crimson creates motion and emphasis, warm paper white carries the subject and stickers, and limited skin or object colors stay subordinate.",
+    "graphic_elements": "Rectangular crop windows, abstract torn-paper emblems, outlined type, scribbled profile copy, frame scuffs, halftone fields, and one looping trajectory stroke.",
+    "texture_and_finish": "Visible dot screens, worn paper edges, small flecks, offset registration, and ink breakup remain strongest in the background and lettering while faces stay clean.",
+    "lighting": "Flat editorial cel light with hard shadow shapes and a few controlled glossy highlights; no cinematic volumetric lighting.",
+    "mood_and_reference": "Confident, secretive character study with tactile zine energy and a collectible manga insert sensibility."
+  },
+  "composition": {
+    "hierarchy": "Read first as one character portrait, second as a strip of three close-up panels, third as cropped headline fragments, and last as dossier notes and small symbols.",
+    "portrait_rule": "Use one original adult character only; repeat that same identity across all panels with consistent hair, wardrobe, face, and prop.",
+    "panel_rule": "Use exactly three upper rectangular detail panels with unequal narrow widths and slight vertical offsets; do not reproduce the source panel crops.",
+    "overlap_rule": "Let the main portrait overlap the lower edges of the panels and headline. Route one crimson line across at least three depth levels.",
+    "ratio_adaptation": "For 4:5, stack the panel strip over the waist-up portrait. For 5:4, place the portrait on one side and stretch the three-panel strip across the opposite two-thirds while preserving the same hierarchy."
+  },
+  "typography": {
+    "headline": "Very short uppercase display text in tall, heavy, slightly irregular condensed letters; signal crimson fill, warm off-white offset edge, partial cropping, and at least 25 percent occlusion by art.",
+    "profile_copy": "Five to nine short uneven lines of hand-lettered white dossier notes; compact and textural, with intentional baseline wobble but no illegible nonsense blocks.",
+    "placement": "Headline occupies the middle background band. Supporting copy sits in one lower corner and never crosses the character's face.",
+    "prohibitions": "No franchise names, copied source prose, logos, signatures, clean corporate sans-serif systems, or large blocks of perfect typesetting."
+  },
+  "color_palette": {
+    "ink_navy": "#0B3358, dominant ground and shadow color, approximately 62 percent",
+    "signal_crimson": "#F33A3F, headline, trajectory line, and micro accents, approximately 18 percent",
+    "warm_paper": "#F3E9D8, figure light planes, stickers, and type edge, approximately 14 percent",
+    "skin_and_story_tones": "Muted case-specific colors, approximately 6 percent, always less saturated than the crimson accent",
+    "behavior": "Keep the page visually tri-color even when small subject colors appear; preserve strong navy-white contrast and never replace the navy with black."
+  },
+  "image_treatment": {
+    "illustration": "Crisp two-dimensional anime cel drawing with confident contour lines, restrained facial detail, hard-edged two-step shadows, and selective highlights.",
+    "print_finish": "Apply coarse halftone patterns, ink flecks, slight misregistration, and distressed edge wear to the ground, type, and stickers while keeping facial features and hands controlled.",
+    "depth": "Shallow editorial layering only; depth comes from overlap, crop, and size rather than realistic lens blur or perspective staging.",
+    "output_quality": "Poster-ready clean edges at high resolution; texture must look intentional and printed, not like compression artifacts or random noise."
+  },
+  "design_rules": [
+    "Use exactly one recurring original character across the hero portrait and all three inset panels.",
+    "Preserve the dominant navy, signal crimson, and warm paper color ratio in every case.",
+    "Keep the portrait large and the upper detail panels tightly cropped; never turn the layout into a grid of equal cards.",
+    "Place the oversized headline behind the portrait and panels so only fragments remain visible.",
+    "Repeat one abstract paper-cut emblem three or four times at different scales, never using butterflies.",
+    "Use one continuous crimson trajectory line as the principal motion device and keep other line decoration sparse.",
+    "Concentrate analog halftone distress in navy fields and type edges; protect faces from noisy texture.",
+    "Adapt by recomposing for each aspect ratio, not by rotating, stretching, or loosely cropping a single layout."
+  ],
+  "do": [
+    "Invent a distinct adult character with a consistent silhouette, wardrobe, and prop across all panels.",
+    "Use macro panel crops to reveal separate fragments of a single controlled action.",
+    "Maintain dense editorial overlap while protecting the face and core silhouette.",
+    "Let distressed print texture coexist with precise anime linework.",
+    "Use short original headline and dossier text appropriate to the new character."
+  ],
+  "avoid": [
+    "Do not recreate Makima, Chainsaw Man, the reference gestures, its butterflies, or its biography text.",
+    "Do not use photoreal people, 3D characters, painterly concept art, soft watercolor, or western superhero rendering.",
+    "Do not replace the navy-crimson-paper palette with rainbow neon, pastel gradients, or full-color scenery.",
+    "Do not use equal-size comic panels, speech balloons, sequential storytelling, or action-page speed lines.",
+    "Do not add logos, watermarks, QR codes, usernames, signatures, publisher marks, or recognizable brand assets.",
+    "Do not bury the subject under texture, illegible pseudo-text, excessive stickers, or random glitch noise."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} poster in the \"Navy Crimson Halftone Character Dossier\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nMatch the style fidelity anchors before introducing new content. Build a dense anime editorial dossier around one original adult character. Use one dominant waist-up cel-shaded portrait rising from the lower edge and exactly three unequal, narrow rectangular close-up panels across the upper region; every panel must show the same character and a different fragment of the stated action, hands, face, or prop. Preserve tight cropping, shallow editorial depth, heavy overlap, and minimal empty space, but keep the hero silhouette legible. For 4:5, stack the panel strip above the portrait. For 5:4, shift the portrait to one side and extend the panel strip across the opposite two-thirds without turning it into an equal card grid.\n\nUse a deep ink-navy ground across roughly two-thirds of the image, signal crimson for about one-fifth, warm paper white for most remaining structural shapes, and only small muted case-specific colors. Fill the navy with deliberate coarse comic halftone screens, offset printing texture, paper speckles, and distressed borders; keep the face, hands, and main prop comparatively clean. Draw the subject as crisp two-dimensional anime cel art with confident contours, restrained facial detail, hard-edged two-step shadows, and controlled highlights. Keep lighting flat and graphic with no volumetric glow or realistic lens depth.\n\nPlace very large tall condensed uppercase headline letters behind the portrait and panels, filled signal crimson with a warm-paper offset edge; crop them at the page boundary and obscure at least one quarter with artwork. Put five to nine short lines of irregular hand-lettered white profile copy in one lower corner, away from the face. Repeat the supplied accent symbol as three or four rough white torn-paper emblems with black interior cuts, at different scales and across seams. Thread one continuous luminous crimson trajectory line diagonally through at least three depth levels. Keep all lettering original and concise.\n\nAvoid any existing copyrighted character, recognizable franchise, copied face, red-haired golden-eyed office woman, long red braid, black neckwear, hand-over-mouth pose, hand-across-face pose, butterfly ornament, copied panel crop, the word MAKIMA, source biography, logos, watermarks, QR codes, signatures, publisher marks, photorealism, 3D rendering, painterly concept art, watercolor, rainbow palettes, equal comic grids, speech balloons, random glitch noise, illegible pseudo-text blocks, and texture across facial features. Important content rule: preserve the style family first, then replace the source subject, action, prop, scene, text, identity, and story premise completely.",
+  "negative_prompt": "Makima, Chainsaw Man, recognizable anime franchise character, red-haired golden-eyed office woman, long red braid, black neckwear, hand over mouth, hand across face, butterflies, copied source panel layout, copied biography, franchise title, logo, watermark, username, signature, QR code, publisher mark, photorealism, live-action portrait, 3D render, painterly concept art, watercolor, western superhero comic, rainbow neon, pastel gradient, equal panel grid, speech balloon, sequential comic page, excessive stickers, random glitch noise, compression artifacts, texture over face, unreadable pseudo-text, malformed hands, inconsistent character identity",
+  "examples": [
+    {
+      "case_name": "polar-radio-mechanic",
+      "values": {
+        "SUBJECT": "an original adult polar radio mechanic with short silver hair, cool brown skin, and a calm square-jawed face",
+        "SUBJECT_ACTION": "listening for a faint distress signal while turning a precision tuning dial",
+        "PRODUCT_OR_PROP": "a compact orange field transceiver with a telescoping antenna",
+        "LOCATION": "a remote aurora monitoring cabin",
+        "BACKGROUND_ELEMENTS": "abstract antenna geometry, tiny frequency ticks, and a sliver of frost-coated window",
+        "MAIN_TEXT": "NORTH SIGNAL",
+        "SECONDARY_TEXT": "Field log 27 / quiet bands hide distant voices / calibrate twice before dawn",
+        "ACCENT_SYMBOL": "a jagged four-point radio-wave shard",
+        "WARDROBE_STYLE": "navy insulated utility jacket with an off-white shearling collar and orange hardware"
+      }
+    },
+    {
+      "case_name": "orbital-greenhouse-botanist",
+      "values": {
+        "SUBJECT": "an original adult orbital botanist with a dark teal bob, freckles, and focused gray-green eyes",
+        "SUBJECT_ACTION": "pollinating a midnight orchid with a fine glass applicator",
+        "PRODUCT_OR_PROP": "a translucent seed capsule and slender botanical applicator",
+        "LOCATION": "a compact orbital greenhouse at artificial night",
+        "BACKGROUND_ELEMENTS": "curving irrigation tubes, leaf silhouettes, and small greenhouse index marks",
+        "MAIN_TEXT": "NIGHT BLOOM",
+        "SECONDARY_TEXT": "Cycle 08 / petals open without sunrise / record color before the lamps return",
+        "ACCENT_SYMBOL": "an angular split-petal glyph",
+        "WARDROBE_STYLE": "warm-paper lab overshirt over a graphite pressure-knit turtleneck with crimson seam tabs"
+      }
+    },
+    {
+      "case_name": "tidal-archive-courier",
+      "values": {
+        "SUBJECT": "an original adult tidal archive courier with cropped copper-brown curls, deep skin, and a watchful expression",
+        "SUBJECT_ACTION": "locking a waterproof chart cylinder before the evening tide arrives",
+        "PRODUCT_OR_PROP": "a navy cylindrical map case with brass clasps and folded coastal charts",
+        "LOCATION": "a harbor records room above a storm wall",
+        "BACKGROUND_ELEMENTS": "abstract tide-height marks, rope arcs, filing labels, and one distant beacon shape",
+        "MAIN_TEXT": "TIDE FILE",
+        "SECONDARY_TEXT": "Archive route 12 / seal every chart / return before the red buoy disappears",
+        "ACCENT_SYMBOL": "a broken compass-chevron emblem",
+        "WARDROBE_STYLE": "cream deck coat with a high collar, dark utility sash, and small crimson fastening loops"
+      }
+    },
+    {
+      "case_name": "volcanic-glass-violinist",
+      "values": {
+        "SUBJECT": "an original adult experimental violinist with close-cut black curls, pale olive skin, and intense blue eyes",
+        "SUBJECT_ACTION": "drawing one controlled note while watching a hairline fracture spread through the instrument",
+        "PRODUCT_OR_PROP": "an angular smoked-glass electric violin with a white bow",
+        "LOCATION": "an underground mineral acoustics chamber",
+        "BACKGROUND_ELEMENTS": "faceted rock silhouettes, minimal waveform bars, and reflected crimson cable arcs",
+        "MAIN_TEXT": "GLASS TONE",
+        "SECONDARY_TEXT": "Resonance test 04 / hold the note below fracture / silence is part of the score",
+        "ACCENT_SYMBOL": "an asymmetrical fractured-note shard",
+        "WARDROBE_STYLE": "structured off-white performance jacket with navy lapels and narrow crimson piping"
+      }
+    }
+  ]
+}

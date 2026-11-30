@@ -1,0 +1,187 @@
+{
+  "style_name": "Pink Anime F1 Driver Dossier Style",
+  "style_slug": "pink-anime-f1-driver-dossier-style",
+  "style_version": "2.1",
+  "style_summary": "A 2026 Formula 1 collectible-poster system pairing one current F1 single-seater with a clearly illustrated anime-cartoon likeness of its corresponding driver. Every case combines a complete low front three-quarter open-wheel car, a full-body stylized driver holding a helmet, enormous italic driver-and-chassis typography, a warm cream and hot-magenta editorial grid, a monochrome halftone driver echo, three technical detail crops, and a compact black specification card. The default series covers Mercedes W17 with Kimi Antonelli, Ferrari SF-26 with Lewis Hamilton, McLaren MCL40 with Lando Norris, and Red Bull RB22 with Max Verstappen.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "one named F1 driver represented as a clearly stylized anime-cartoon likeness rather than a photoreal portrait",
+    "SUBJECT_ACTION": "confident full-body paddock pose beside the corresponding Formula 1 car, usually holding a helmet",
+    "PRODUCT_OR_PROP": "one current Formula 1 single-seater matched to the driver, shown with simplified de-badged livery",
+    "LOCATION": "clean warm-cream studio race dossier with a shallow parc-ferme or pit-garage mood",
+    "BACKGROUND_ELEMENTS": "magenta halftone driver echo, diagonal speed bands, telemetry traces, circuit micro-lines, three F1 detail crops, specification card, and a soft ground shadow",
+    "MAIN_TEXT": "short driver surname plus chassis code headline",
+    "SECONDARY_TEXT": "short original driver and race-engineering taglines",
+    "ACCENT_SYMBOL": "car number box, checkered strip, triple slash, sector delta, steering-wheel icon, or angular chevron",
+    "WARDROBE_STYLE": "simplified sponsor-free team-color race suit and helmet treatment, illustrated rather than photoreal",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "Dense premium Formula 1 dossier hierarchy on a warm cream page with controlled outer margins and a clear top-to-bottom reading path.",
+    "One complete current-generation F1 single-seater dominates the lower-middle in a low front three-quarter view with exposed wheels, front wing, rear wing, halo, and aerodynamic floor visible.",
+    "One full-body named driver appears beside the car as a clearly non-photoreal anime-cartoon likeness, recognizable through broad facial, hair, skin-tone, race-number, and team-color cues.",
+    "Oversized extra-bold italic condensed sans typography combines the driver surname and chassis code in the upper-left using hot magenta and black.",
+    "A large monochrome hot-magenta halftone echo of the driver's cartoon portrait fills the upper-right background.",
+    "The lower section contains three bordered close-up panels for the front wing, cockpit and halo, steering wheel, sidepod, floor edge, rear suspension, or power-unit area plus a black specification card.",
+    "Slanted magenta ribbons, triple slashes, checkered micro-patterns, sector timing deltas, telemetry traces, circuit maps, tiny arrows, vertical labels, number boxes, and sparse sparkles form the graphic grammar.",
+    "Palette behavior stays roughly sixty percent warm cream, twenty percent hot pink or magenta, ten percent black and white, and ten percent team-specific accent colors.",
+    "Drivers use clean anime linework, cel shading, controlled highlights, proportionate anatomy, and a tasteful editorial caricature rather than photographic realism.",
+    "Cars use glossy semi-real commercial rendering with coherent open-wheel geometry, believable carbon fiber, slick tires, suspension, aero surfaces, cockpit, and controlled reflections.",
+    "Fine halftone dots and subtle uncoated paper grain add tactile print texture while faces, cars, typography, and telemetry remain crisp.",
+    "The mood is fast, competitive, premium, collectible, current-season, and enthusiast-focused rather than cinematic, gritty, deceptive, or documentary."
+  ],
+  "source_content_to_avoid": [
+    "The previous road-car cases, fictional anime heroines, road-car bodywork, road-car interiors, headlights, doors, four-door silhouettes, and road-car specification panels.",
+    "The earlier motorcycle cases, motorcycle riders, helmets-at-hip poses, two-wheel mechanics, and motorcycle-specific titles.",
+    "Photoreal or deceptively realistic depictions of the named drivers, fake documentary scenes, fabricated press photos, or imagery implying a real photographed event.",
+    "Exact copying of official team logos, Formula 1 logos, sponsor marks, official wordmarks, helmet sponsors, racing-series badges, or complete production liveries.",
+    "An exact tracing of prior poster layouts, character poses, panel boundaries, decorative marks, or title arrangements.",
+    "Multiple F1 cars, multiple drivers, wrong driver-car pairings, incorrect race numbers, closed-wheel road cars, missing wings, malformed suspension, duplicated wheels, or impossible open-wheel geometry.",
+    "Creator signatures, usernames, watermarks, QR codes, platform marks, app marks, or fake official certification labels."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "anime Formula 1 editorial poster, current-season driver dossier, technical single-seater key art, motorsport collectible print",
+    "composition": "The page reads from driver name and chassis code into the car-and-driver hero pairing, then a three-panel aero and cockpit inspection strip and a black race specification block. A hot-magenta halftone cartoon portrait fills the upper-right background without competing with the foreground driver.",
+    "subject_placement": "The F1 car spans roughly sixty-five to seventy-five percent of the width and sits low in a front three-quarter view. The driver stands near a front wheel or sidepod, overlaps the car slightly, remains fully visible from head to shoes, and usually holds the corresponding numbered helmet.",
+    "camera_or_perspective": "Use a low eye-level front three-quarter single-seater beauty angle emphasizing the nose, front wing, exposed front wheel, cockpit, sidepod, and rear wing while preserving the full car and all four wheels.",
+    "typography_style": "Extra-bold italic condensed sans headlines, huge driver surnames and chassis codes, compact technical grotesk labels, slanted ribbon captions, vertical side text, sector timing microtype, and race-number boxes.",
+    "color_behavior": "Warm ivory is the field; hot pink and magenta unify the series; black anchors type and specification cards; white keeps panels crisp; silver-turquoise, scarlet-white, papaya-black, or navy-red-yellow identifies each team pairing.",
+    "graphic_elements": "Checkered micro-strips, triple slashes, sector deltas, telemetry waveforms, circuit maps, steering-wheel icons, tire labels, tiny arrows, sparkles, speed bands, vertical labels, three bordered detail crops, and a black angled specification card.",
+    "texture_finish": "Crisp commercial single-seater rendering over subtle paper grain, with controlled halftone in the background portrait, clean editorial shapes, restrained carbon texture, glossy body highlights, and minimal studio shadows.",
+    "lighting": "Bright soft studio key light from upper-left, controlled reflections over the bodywork, readable carbon and suspension details, clean cel highlights on the cartoon driver, and a low soft contact shadow.",
+    "mood": "Current-season, high-performance, competitive, fashionable, technical, collectible, and rooted in Japanese motorsport-magazine culture."
+  },
+  "composition": {
+    "layout_rules": [
+      "Use exactly one current F1 car and its corresponding named driver in every case.",
+      "Reserve the upper-left for the largest driver surname and chassis-code headline.",
+      "Put a cropped magenta halftone cartoon echo of the driver behind the foreground figure in the upper-right.",
+      "Render the complete open-wheel car in a dominant low front three-quarter view across the lower-middle.",
+      "Place the full-body driver on one side, overlapping the car without hiding the nose, front wing, exposed front wheel, halo, or rear wing.",
+      "Add three close-up technical panels in a straight or slightly slanted strip near the bottom.",
+      "Anchor the lower edge with a black race specification card, a car-number box, and an original short performance phrase.",
+      "Use timing deltas, circuit lines, checkers, slashes, telemetry marks, and arrows as a repeatable information system."
+    ],
+    "vertical_4x5": "Stack the driver and chassis headline in the upper-left, halftone portrait in the upper-right, complete F1 car across the lower-middle, full-body driver near the right edge, and the three-panel technical strip plus specification card along the bottom.",
+    "horizontal_5x4": "Extend the driver and chassis headline across the upper-left and center, place the F1 car across the lower-left two-thirds, position the driver in the right third, and run the three detail panels and specification card as a compact bottom rail."
+  },
+  "typography": {
+    "headline": "Oversized extra-bold italic condensed sans combining driver surname and chassis code, usually hot magenta with black secondary emphasis.",
+    "secondary": "Small uppercase condensed grotesk for race engineering notes, sector deltas, number boxes, specification labels, and short original driver taglines.",
+    "text_rules": [
+      "Keep the largest title to the driver surname and chassis code.",
+      "Use car numbers as clear identity anchors while avoiding official logo lockups.",
+      "Use newly written technical phrases rather than copied team slogans or driver catchphrases.",
+      "Keep technical copy compact and secondary to the car and illustrated driver."
+    ]
+  },
+  "color_palette": {
+    "warm_cream": "#F7F0EC",
+    "paper_white": "#FFFDFC",
+    "signature_hot_pink": "#E95A91",
+    "deep_magenta": "#C93470",
+    "ink_black": "#161316",
+    "halftone_rose": "#EBA0BB",
+    "mercedes_silver": "#BFC4C8",
+    "mercedes_turquoise": "#22C7B8",
+    "ferrari_scarlet": "#E1282F",
+    "mclaren_papaya": "#F58020",
+    "red_bull_navy": "#172B4D",
+    "red_bull_red": "#E13A3E",
+    "signal_yellow": "#F4D03F"
+  },
+  "image_treatment": {
+    "rendering": "Hybrid key art: polished semi-real Formula 1 car rendering paired with a clearly illustrated anime-cartoon driver likeness and flat editorial graphics.",
+    "texture": "Fine paper grain, restrained halftone fields, crisp type, clean carbon surfaces, clear tire sidewalls, precise aero edges, and no heavy distress.",
+    "depth": "Shallow studio depth with a soft floor shadow; the page remains graphically flat while the car and driver project forward as cutout hero elements.",
+    "linework": "The driver uses clean tapered anime linework and cel-shadow boundaries; the car uses precise wing profiles, suspension arms, wheel geometry, halo, sidepod edges, floor details, and controlled reflections."
+  },
+  "design_rules": [
+    "Treat all four cases as one 2026 F1 collectible series rather than unrelated team posters.",
+    "Match each driver to the correct 2026 chassis and race number established in the case values.",
+    "Keep each driver recognizable through tasteful illustrated cues while staying clearly non-photoreal and non-deceptive.",
+    "Use simplified sponsor-free team-color race suits and de-badged car liveries; omit official logos and sponsor grids.",
+    "Keep hot magenta present in every case even when team colors change dramatically.",
+    "Balance material F1 car rendering with graphic anime-cartoon portraiture rather than turning both into photography or flat chibi art.",
+    "Make the detail strip relate to each car's front wing, cockpit, steering wheel, sidepod, floor, rear suspension, or power unit.",
+    "Keep the complete open-wheel silhouette readable, with exactly four wheels and coherent front and rear wings."
+  ],
+  "do": [
+    "Use one current F1 car and its corresponding named driver in each case.",
+    "Use a clearly illustrated anime-cartoon likeness, not a photoreal face.",
+    "Use the correct chassis code and race number for the selected pairing.",
+    "Use a warm cream and hot-magenta base plus simplified team accent colors.",
+    "Use a huge driver-and-chassis title, halftone portrait echo, technical panels, telemetry, and black specification card.",
+    "Keep the car mechanically coherent, complete, premium, and collectible."
+  ],
+  "avoid": [
+    "Photoreal driver portraits, deceptive news imagery, fake photographed moments, or real-event claims.",
+    "Official Formula 1 logos, exact team logos, sponsor logos, complete copied liveries, helmet sponsors, or merchandise lockups.",
+    "Prior road-car heroines, motorcycles, road-car bodywork, or unrelated fictional characters.",
+    "Multiple cars, multiple drivers, wrong pairings, wrong numbers, tiny distant cars, or cropped incomplete single-seaters.",
+    "Gritty pit-lane photography, cinematic rain scenes, crash imagery, cyberpunk neon, sparse minimalism, rough manga pages, or heavy grunge.",
+    "Malformed open-wheel geometry, covered wheels, missing wings, duplicated wheels, fused limbs, extra limbs, or a driver obscuring the car's core identity."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Pink Anime F1 Driver Dossier Style\" visual style.\n\nDriver: {SUBJECT}\nAction: {SUBJECT_ACTION}\nFormula 1 car: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nRace suit and helmet styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these literal style rules. Composition: create a dense premium Formula 1 dossier on a warm cream page; reserve the upper-left for an enormous italic driver-surname and chassis-code headline; place a monochrome hot-magenta halftone cartoon echo of the driver in the upper-right; show one complete current-generation open-wheel single-seater dominating the lower-middle in a low front three-quarter view with four coherent wheels, front wing, exposed suspension, halo, sidepods, floor, and rear wing; place one full-body clearly illustrated anime-cartoon driver beside and partly overlapping the car; finish the lower area with three bordered F1 technical close-ups and a compact black race specification card. For 4:5, use a tall stacked reading path; for 5:4, widen the same hierarchy into a compact landscape spread. Typography: use extra-bold italic condensed sans for the driver and chassis code, compact uppercase technical grotesk for annotations, timing deltas, vertical labels, thin rules, and number boxes. Color: keep roughly sixty percent warm cream, twenty percent hot pink or magenta, ten percent black and white, and ten percent team-specific accents. Texture and lighting: pair polished semi-real carbon-fiber single-seater materials with clean anime-cartoon cel shading, subtle paper grain, fine halftone dots, crisp edges, bright soft studio light, controlled body reflections, slick tires, and a low soft contact shadow. Graphic elements: use checkered micro-strips, triple slashes, circuit maps, telemetry traces, sector deltas, steering-wheel icons, small arrows, speed sparkles, diagonal bands, three inspection crops, and a black angled specification block. Keep the named driver recognizable but clearly illustrated and non-photoreal. Keep all secondary text original, short, and graphic. Render a finished premium collectible poster, not a sketch.\n\nAvoid: photoreal driver face, deceptive documentary image, fake press photo, official Formula 1 logo, exact team logo, sponsor grid, copied complete livery, helmet sponsors, prior road-car heroine, motorcycle, multiple drivers, multiple cars, wrong driver-car pairing, wrong car number, covered wheels, incomplete car silhouette, missing front or rear wing, wrong wheel count, duplicated wheel, malformed suspension, gritty pit lane, cinematic crash scene, cyberpunk neon, sparse minimalist layout, rough storyboard, watermark, username, QR code, platform mark, extra limb, or unreadable paragraph text.\n\nImportant content rule: preserve the cream-magenta typography, halftone portrait echo, technical strip, hybrid F1-car and anime-cartoon rendering, and dense editorial hierarchy while changing the driver, car, race number, suit colors, team accents, text, and technical details in each case.",
+  "negative_prompt": "photoreal driver face, hyperreal named person, deceptive news image, fake press photograph, official Formula 1 logo, official team logo, sponsor logo, complete copied livery, helmet sponsor, fake certification, prior road-car heroine, motorcycle, road car, multiple drivers, multiple F1 cars, wrong driver-car pairing, wrong race number, covered wheels, missing wing, incomplete car, duplicated wheel, wrong wheel count, malformed suspension, gritty pit lane, crash scene, cinematic rain, cyberpunk neon, sparse minimalism, rough manga page, storyboard sketch, heavy grunge, creator signature, watermark, username, QR code, platform mark, extra limb, fused limb, illegible paragraph text, low resolution, excessive noise",
+  "examples": [
+    {
+      "case_name": "kimi-antonelli-mercedes-w17",
+      "values": {
+        "SUBJECT": "a clearly stylized anime-cartoon likeness of Kimi Antonelli, a young adult Italian male Formula 1 driver with dark curly hair, youthful facial proportions, and a focused competitive expression; recognizable but explicitly non-photoreal",
+        "SUBJECT_ACTION": "standing full-body beside the front-right wheel while holding a simplified silver-black helmet marked with race number 12 under one arm",
+        "PRODUCT_OR_PROP": "a complete de-badged Mercedes W17-inspired 2026 Formula 1 single-seater in simplified silver, black, and turquoise color blocking with race number 12, exposed wheels, front and rear wings, halo, and no sponsor logos",
+        "LOCATION": "warm cream studio F1 dossier with a precise silver-arrow engineering mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone cartoon portrait of Antonelli, turquoise sector-delta bands, circuit micro-map, close-up panels of front wing, steering wheel and halo, and rear suspension, plus a black fictional hybrid-power specification card",
+        "MAIN_TEXT": "ANTONELLI W17",
+        "SECONDARY_TEXT": "NEXT GENERATION / SILVER ARROW 2026 / ATTACK THE APEX",
+        "ACCENT_SYMBOL": "number 12 box, turquoise sector delta, and triple slash",
+        "WARDROBE_STYLE": "simplified sponsor-free silver, black, and turquoise Formula 1 race suit with matching number 12 helmet; clean anime-cartoon rendering"
+      }
+    },
+    {
+      "case_name": "lewis-hamilton-ferrari-sf26",
+      "values": {
+        "SUBJECT": "a clearly stylized anime-cartoon likeness of Lewis Hamilton, an adult Black British male Formula 1 driver with braided hair tied back, neat facial hair, and a calm determined expression; recognizable but explicitly non-photoreal",
+        "SUBJECT_ACTION": "standing full-body beside the left sidepod with arms lightly folded while a simplified scarlet helmet marked race number 44 rests against his hip",
+        "PRODUCT_OR_PROP": "a complete de-badged Ferrari SF-26-inspired 2026 Formula 1 single-seater in simplified scarlet, white, and black color blocking with race number 44, exposed wheels, front and rear wings, halo, and no sponsor logos",
+        "LOCATION": "warm cream studio F1 dossier with a focused Maranello race-engineering mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone cartoon portrait of Hamilton, scarlet diagonal charge bands, braking trace, close-up panels of front wing, cockpit and halo, and rear diffuser area, plus a black fictional hybrid-power specification card",
+        "MAIN_TEXT": "HAMILTON SF-26",
+        "SECONDARY_TEXT": "SEVEN-TIME STANDARD / SCARLET CHARGE / KEEP PUSHING FORWARD",
+        "ACCENT_SYMBOL": "number 44 box, scarlet braking trace, and checkered strip",
+        "WARDROBE_STYLE": "simplified sponsor-free scarlet, white, and black Formula 1 race suit with matching number 44 helmet; clean anime-cartoon rendering"
+      }
+    },
+    {
+      "case_name": "lando-norris-mclaren-mcl40",
+      "values": {
+        "SUBJECT": "a clearly stylized anime-cartoon likeness of Lando Norris, a young adult British male Formula 1 driver with wavy brown hair, bright eyes, and a relaxed confident grin; recognizable but explicitly non-photoreal",
+        "SUBJECT_ACTION": "standing full-body beside the right front wheel while holding a simplified papaya helmet marked race number 1 at his side",
+        "PRODUCT_OR_PROP": "a complete de-badged McLaren MCL40-inspired 2026 Formula 1 single-seater in simplified papaya orange, black, and white color blocking with race number 1, exposed wheels, front and rear wings, halo, and no sponsor logos",
+        "LOCATION": "warm cream studio F1 dossier with a modern Woking performance-lab mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone cartoon portrait of Norris, papaya acceleration bands, championship-number box, close-up panels of front-wing cascade, steering wheel, and floor-edge aero, plus a black fictional hybrid-power specification card",
+        "MAIN_TEXT": "NORRIS MCL40",
+        "SECONDARY_TEXT": "WORLD CHAMPION 01 / PAPAYA PRECISION / DEFEND THE CROWN",
+        "ACCENT_SYMBOL": "number 1 championship box, papaya speed trace, and triple slash",
+        "WARDROBE_STYLE": "simplified sponsor-free papaya orange, black, and white Formula 1 race suit with matching number 1 helmet; clean anime-cartoon rendering"
+      }
+    },
+    {
+      "case_name": "max-verstappen-red-bull-rb22",
+      "values": {
+        "SUBJECT": "a clearly stylized anime-cartoon likeness of Max Verstappen, an adult Dutch male Formula 1 driver with short sandy-brown hair, blue eyes, and an intense focused expression; recognizable but explicitly non-photoreal",
+        "SUBJECT_ACTION": "standing full-body beside the left front wheel while holding a simplified navy-red helmet marked race number 3 under one arm",
+        "PRODUCT_OR_PROP": "a complete de-badged Red Bull RB22-inspired 2026 Formula 1 single-seater in simplified deep navy, red, and yellow color blocking with race number 3, exposed wheels, front and rear wings, halo, and no sponsor logos",
+        "LOCATION": "warm cream studio F1 dossier with an aggressive high-downforce engineering mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone cartoon portrait of Verstappen, navy-red attack bands, corner-entry telemetry, close-up panels of nose and front wing, cockpit controls, and rear suspension, plus a black fictional hybrid-power specification card",
+        "MAIN_TEXT": "VERSTAPPEN RB22",
+        "SECONDARY_TEXT": "FOUR-TIME STANDARD / DUTCH ATTACK / COMMIT TO THE CORNER",
+        "ACCENT_SYMBOL": "number 3 box, red-yellow corner delta, and angular chevron",
+        "WARDROBE_STYLE": "simplified sponsor-free deep navy, red, and yellow Formula 1 race suit with matching number 3 helmet; clean anime-cartoon rendering"
+      }
+    }
+  ]
+}

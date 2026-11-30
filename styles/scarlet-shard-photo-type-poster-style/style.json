@@ -1,0 +1,163 @@
+{
+  "style_name": "Scarlet Shard Photo Type Poster Style",
+  "style_slug": "scarlet-shard-photo-type-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-energy editorial poster system built from a scarlet grain field, oversized white geometric shards, cropped cyan-tinted photography, and stacked modern sans typography arranged around a central fractured aperture.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Saturated scarlet red background occupying the poster edge area with visible coarse paper grain and print noise.",
+    "Central irregular polygon photo aperture, cropped by hard white angular shards that feel like folded paper or broken poster panels.",
+    "Photographic subject treatment with cyan, teal, and green shadows plus warm skin or object highlights, not illustration or 3D rendering.",
+    "High contrast nightclub-style lighting with hard side rim light, deep blocked shadows, and slight analog blur.",
+    "Large white uppercase geometric sans typography placed vertically, stacked, and cropped at poster edges.",
+    "Small event-poster microcopy blocks in white, used as graphic texture rather than detailed reading matter.",
+    "Asymmetric composition where the central photo is interrupted by oversized white triangles and diagonal cuts.",
+    "Limited palette dominated by scarlet red, white, dark teal, cyan, black, and occasional warm cream highlights.",
+    "Flat poster hierarchy with minimal spatial depth outside the photograph and no decorative gradients.",
+    "Intentional zine/flyer imperfection: grain, slight registration roughness, hard crop edges, and compressed print texture."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate two male music performers wearing sunglasses.",
+    "Do not reuse the original nightclub venue name, artist name, date, price, reservation copy, liquor marks, or sponsor marks.",
+    "Do not copy the exact Thursday January 29 event premise or stacked text arrangement.",
+    "Do not reproduce the same facial likenesses, poses, black shirts, sunglasses pairing, or duo portrait setup.",
+    "Do not include any real brand logos, signatures, watermarks, QR codes, or creator marks.",
+    "Do not mimic the exact central aperture silhouette or the exact positions of every white shard."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Analog nightlife flyer, editorial photo collage, kinetic type poster.",
+    "composition_logic": "A strong red full-bleed field frames a central photographic cutout. White polygon shards bite into the photo and also become the dominant graphic frame. Type sits around the aperture as vertical edge labels, stacked date blocks, and compressed bottom information.",
+    "subject_placement": "The subject is medium-large inside the central cutout, partially cropped by the white shards. The subject should feel inserted into a graphic poster rather than staged in a natural scene.",
+    "perspective": "Mostly flat poster space, with the photograph carrying shallow photographic depth. Camera angle is direct to three-quarter, slightly fashion-editorial, with hard crop behavior.",
+    "texture": "Coarse print grain across both red field and photo, with soft analog blur, compressed shadows, and slight poster reproduction noise.",
+    "mood": "Nightlife, urgent, stylish, loud, underground, and promotional without relying on specific real-world brands."
+  },
+  "composition": {
+    "layout": "Use a full-bleed scarlet poster canvas. Build one large central irregular polygon aperture for the photo. Place oversized white shards across the aperture and edge areas, with some shards occluding the subject.",
+    "hierarchy": "The central photo is the focal mass, the white shards are the second focal layer, and the typography acts as perimeter architecture.",
+    "crop_rules": "Crop type and imagery aggressively at edges. Keep at least one vertical word column and one stacked headline/date block.",
+    "negative_space": "Use red negative space as active poster field; do not fill it with many small objects."
+  },
+  "typography": {
+    "primary": "Use large white uppercase geometric sans type with tight leading and clean circular forms.",
+    "secondary": "Use smaller white sans microcopy blocks in the corners and lower area.",
+    "placement": "Mix vertical reading, stacked words, and edge-cropped text. Let text become layout structure rather than caption only.",
+    "rules": "No serif type, no decorative script as the main system, no dense paragraph layout."
+  },
+  "color_palette": {
+    "background": "Dominant hot scarlet red with rough print grain.",
+    "graphic_shapes": "Pure or warm white angular shards and type.",
+    "photo_tones": "Dark teal, cyan, blue-green shadow, black clothing or object mass, and warm cream highlights.",
+    "proportions": "About half scarlet field, one third photo aperture, and the remaining area white shards and type.",
+    "avoid": "Avoid pastel palettes, rainbow gradients, beige editorial minimalism, and glossy neon effects."
+  },
+  "photographic_direction": {
+    "lighting": "Hard directional side light, teal rim light, deep contrast, slight underexposure, and nightclub editorial mood.",
+    "lens_and_crop": "Medium close crop or object close-up, direct or three-quarter angle, with subject partially hidden by graphic cutouts.",
+    "finish": "Analog flyer print, grainy scan, high contrast, slight color cast, no clean studio product render."
+  },
+  "design_rules": [
+    "Keep the red field, white shard frame, central cyan-tinted photograph, and oversized white typography visible in every output.",
+    "Use one main subject or compact subject group; do not turn the poster into a busy illustrated scene.",
+    "Make the white shards feel physically layered over the photo by covering parts of the subject and background.",
+    "Use typography as large poster architecture, including at least one vertical or rotated block.",
+    "Keep microcopy abstract and generic; it should read as event-poster texture without using real brands or the source words.",
+    "Preserve analog print grain across the whole image."
+  ],
+  "do": [
+    "Use new subjects, props, scenes, and headline text for every case.",
+    "Maintain the scarlet, white, teal, black, and warm highlight palette.",
+    "Crop type and photography boldly at the edges.",
+    "Let hard geometric shards interrupt the photograph.",
+    "Use high-contrast photographic lighting rather than flat illustration."
+  ],
+  "avoid": [
+    "No real logos, watermarks, QR codes, social handles, or sponsor marks.",
+    "No copied venue name, artist name, date, price, reservation text, or exact source wording.",
+    "No two-performer sunglasses portrait setup.",
+    "No soft minimal layout, no 3D render, no vector-only substitute, no glossy gradient poster.",
+    "No overcrowded scene full of small props, price tags, or unrelated icons."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Scarlet Shard Photo Type Poster Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules: full-bleed scarlet red poster background with coarse print grain; one large irregular central photographic aperture; oversized warm-white angular shards crossing over and cropping the photo; high-contrast cyan and teal photographic shadows with warm highlights; large white uppercase geometric sans typography used as vertical edge text, stacked headline blocks, and small corner microcopy; asymmetrical flyer composition with aggressive edge cropping; flat poster field outside the photo, no soft gradients and no decorative illustration layer.\n\nImportant content rule: match the style anchors first, then change the source content. Use the new subject, new scene, new prop, and new text supplied above. Keep the final image clean of real logos, watermarks, QR codes, creator marks, copied names, copied dates, copied prices, copied reservation details, and any two-performer sunglasses portrait setup.",
+  "negative_prompt": "Do not include real brands, sponsor marks, watermarks, QR codes, social handles, copied venue names, copied artist names, copied dates, copied prices, copied reservation text, the original two sunglasses performers, exact source layout, soft pastel palette, beige minimal editorial design, 3D render, vector-only flat art, glossy gradient background, cluttered market scene, serif headline system, or readable copyrighted logo marks.",
+  "examples": [
+    {
+      "case_name": "florist-afterhours",
+      "values": {
+        "SUBJECT": "a single after-hours florist with a sharp bob haircut",
+        "SUBJECT_ACTION": "holding a wrapped bouquet across the chest while looking past the camera",
+        "PRODUCT_OR_PROP": "silver-wrapped bouquet with dark leaves and pale flowers",
+        "LOCATION": "closed flower kiosk after midnight",
+        "BACKGROUND_ELEMENTS": "blurred metal shutters, dim cooler lights, abstract stems visible inside the photo aperture",
+        "MAIN_TEXT": "BLOOM LATE",
+        "SECONDARY_TEXT": "night window / limited drop",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "black vinyl jacket, minimal jewelry, no sunglasses",
+        "STYLE_FIDELITY_ANCHORS": "scarlet grain field, white angular shards, central cyan-tinted photo, oversized white vertical sans type, high contrast teal rim light, flyer microcopy",
+        "SOURCE_CONTENT_TO_AVOID": "no music duo, no sunglasses pair, no venue logo, no Thursday January event copy, no real sponsor marks"
+      }
+    },
+    {
+      "case_name": "noodle-nightshift",
+      "values": {
+        "SUBJECT": "a focused noodle chef",
+        "SUBJECT_ACTION": "lifting a single strand of noodles with tongs inside the central crop",
+        "PRODUCT_OR_PROP": "black ramen bowl with steam cut off by white paper shards",
+        "LOCATION": "tiny late-night counter kitchen",
+        "BACKGROUND_ELEMENTS": "teal tiled wall, stainless counter reflections, soft steam inside the photo area",
+        "MAIN_TEXT": "NIGHT BROTH",
+        "SECONDARY_TEXT": "counter opens late",
+        "ACCENT_SYMBOL": "/",
+        "WARDROBE_STYLE": "dark apron over white shirt, rolled sleeves, no logo",
+        "STYLE_FIDELITY_ANCHORS": "scarlet grain field, white angular shards, central cyan-tinted photo, oversized white vertical sans type, hard cropped text, analog flyer texture",
+        "SOURCE_CONTENT_TO_AVOID": "no nightclub names, no artist duo, no sunglasses portrait, no liquor logo, no copied source date or reservation text"
+      }
+    },
+    {
+      "case_name": "rooftop-courier",
+      "values": {
+        "SUBJECT": "a city bicycle courier",
+        "SUBJECT_ACTION": "tightening a messenger bag strap while standing near a rooftop service door",
+        "PRODUCT_OR_PROP": "matte black courier helmet held at the hip",
+        "LOCATION": "urban rooftop at blue hour",
+        "BACKGROUND_ELEMENTS": "cyan stairwell light, dark skyline fragment, safety rail cropped by the aperture",
+        "MAIN_TEXT": "FAST WINDOW",
+        "SECONDARY_TEXT": "route open / one hour only",
+        "ACCENT_SYMBOL": "x",
+        "WARDROBE_STYLE": "black technical jacket, reflective strap, fingerless gloves",
+        "STYLE_FIDELITY_ANCHORS": "scarlet grain field, white angular shards, central cyan-tinted photo, oversized white vertical sans type, teal rim light, compressed poster grain",
+        "SOURCE_CONTENT_TO_AVOID": "no performer duo, no sunglasses pairing, no venue signature, no January 29 text, no sponsor logos"
+      }
+    },
+    {
+      "case_name": "ceramic-radio",
+      "values": {
+        "SUBJECT": "a sculptural ceramic table radio",
+        "SUBJECT_ACTION": "sitting alone as a hero object with the dial facing slightly left",
+        "PRODUCT_OR_PROP": "cream ceramic radio with black knobs and a small chrome antenna",
+        "LOCATION": "dark listening room shelf",
+        "BACKGROUND_ELEMENTS": "teal wall shadow, blurred record sleeves, thin warm highlight along the radio edge",
+        "MAIN_TEXT": "STATIC HOUR",
+        "SECONDARY_TEXT": "signal test / after dark",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "not applicable; object styled with analog hi-fi mood and no human model",
+        "STYLE_FIDELITY_ANCHORS": "scarlet grain field, white angular shards, central cyan-tinted photo, oversized white vertical sans type, high contrast teal shadow, flyer microcopy",
+        "SOURCE_CONTENT_TO_AVOID": "no human music duo, no sunglasses, no club venue name, no original date block, no tequila or sponsor marks"
+      }
+    }
+  ]
+}

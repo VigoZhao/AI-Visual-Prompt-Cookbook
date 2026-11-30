@@ -1,0 +1,171 @@
+{
+  "style_name": "Riot Ink Screenprint Collage",
+  "style_slug": "riot-ink-screenprint-collage",
+  "style_version": "2.1.0",
+  "style_summary": "A raw punk-zine poster system that fuses one oversized thresholded photographic hero with a carbon-black, acid-yellow, scarlet-red, and dirty-cream spot-ink palette, a monumental lower headline band, aggressive hand-painted marks, and analog screenprint distress.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "Full-bleed, high-density poster split into an upper 70-75 percent image arena and a lower 25-30 percent oversized headline band, with almost no open negative space.",
+    "One dominant thresholded photographic hero sits slightly off-center, is tightly cropped from about the waist or chest upward, occupies roughly two-thirds of the canvas height, and overlaps the lower title zone.",
+    "Near-frontal, slightly low medium-close viewpoint with mild foreground emphasis, flattened into stacked collage planes without believable deep perspective.",
+    "Strict spot-ink palette in which carbon black and sulfur-yellow dominate, scarlet red forms the major secondary field, and dirty bone or cream is reserved for photographic highlights.",
+    "The photographic hero is separated into three or four coarse ink values with crushed black shadows, blown yellow-bone highlights, sparse scarlet tinting, and nearly absent continuous midtones.",
+    "Ultra-condensed, extremely heavy black uppercase display typography spans the lower width, uses very tight spacing, and is deliberately cropped by the canvas edges.",
+    "Small loose marker annotations and faint outlined lettering contrast with the monumental display word; secondary marks feel improvised, brief, and imperfect rather than neatly typeset.",
+    "One oversized off-center scarlet geometric field behind the hero combines with broad acid-yellow brush slashes, looping scribbles, paired horizontal rules, and hand-drawn rings.",
+    "Coarse screenprint and photocopy wear affects every layer: halftone breakup, distressed ink dropout, speckling, scratches, paper abrasion, and slight spot-color misregistration.",
+    "Harsh graphic contrast preserves a readable silhouette and decisive gesture while eliminating realistic soft light, glossy modeling, gradients, and atmospheric depth.",
+    "The finished image carries raw, defiant, handmade 1990s punk-flyer and streetwear-editorial energy with iconic scale and controlled visual aggression."
+  ],
+  "source_content_to_avoid": [
+    "Dennis Rodman or any recognizable version of his face, likeness, hairstyle, tattoos, expression, anatomy, or body silhouette.",
+    "Any recognizable NBA or Chicago Bulls player, uniform, jersey number, insignia, team mark, sports-brand mark, or basketball-celebrity tribute.",
+    "The exact upright raised-palms prayer-or-clap gesture beside the face.",
+    "The source arrangement of head, torso, tattooed forearm, and hands or the same close crop and silhouette.",
+    "The literal word RODMAN, the phrase Good Room, the small right-side note, or any other source lettering, caption, signature, or name.",
+    "The exact centered red halo disk and its precise relationship to the subject's head.",
+    "Traced or closely copied yellow brush strokes, looping marks, circles, ruled lines, splatter positions, or underdrawing.",
+    "The source jersey neckline, bleached hair, tattoos, basketball setting, arena premise, or sports-icon story.",
+    "Any creator signature, watermark, username, platform mark, QR code, logo, or identity mark."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "DIY punk-zine photo collage fused with distressed screenprint, photocopy posterization, underground gig-poster energy, and late-20th-century streetwear editorial graphics.",
+    "composition_logic": "A dense upper image field and a monumental lower headline band collide edge-to-edge. One enlarged photo cutout interrupts a large scarlet field and overlapping yellow marks.",
+    "subject_placement": "The single hero dominates the frame, sits a little off-center, is cropped by one or more edges, and partially crosses the title boundary.",
+    "camera_perspective": "Tight near-frontal medium close-up from a subtly low viewpoint; mild foreground emphasis survives, while the scene is flattened into poster layers.",
+    "typography_system": "An extra-heavy ultra-condensed uppercase word becomes a black visual mass across the yellow footer, opposed by small hand-drawn annotations, rings, and short notes in the image field.",
+    "color_behavior": "Carbon black and acid yellow control the frame, scarlet red supplies one major geometric field and scattered accents, and dirty cream appears only in the thresholded photo highlights.",
+    "graphic_grammar": "Broad looping brush slashes, paired rules, rings, tiny marker notes, spray flecks, and faint underdrawing overlap like successive paste-up and screenprint passes.",
+    "texture_finish": "Halftone breakup, photocopy thresholding, ink dropout, paper scars, speckles, abrasion, and misregistration are structural across photograph, type, and background.",
+    "lighting_mood": "Hard posterized highlights and crushed shadows replace natural lighting, producing a raw, confrontational, celebratory, handmade mood."
+  },
+  "composition": {
+    "canvas": "Use a full-bleed 4:5 or 5:4 frame with no outer margin, card, or clean border.",
+    "hierarchy": "Keep the hero first, the giant bottom headline second, the scarlet field and brush agitation third, and small marker notes last.",
+    "image_zone": "Devote about 70-75 percent of the frame to one oversized hero and an abstract graphic backdrop; keep the crop intimate and let at least one contour touch an edge.",
+    "headline_zone": "Devote about 25-30 percent of the frame to an acid-yellow lower band carrying one or two huge black words that fill and exceed its width.",
+    "depth": "Build only shallow stacked planes: background black, scarlet field, yellow marks, photo cutout, title band, and surface distress.",
+    "ratio_adaptation": "In 4:5, stack the hero above the title band; in 5:4, keep the same bottom band and shift the hero left or right while extending the scarlet field and marks laterally."
+  },
+  "typography": {
+    "display": "Ultra-condensed, ultra-heavy uppercase grotesk in carbon black, sized as an image rather than a caption, tightly spaced and cropped at the lower and side edges.",
+    "secondary": "Very short acid-yellow or dirty-cream handwritten annotations, rough outline words, small numerals, or two-to-four-word labels placed inside rings or along rules.",
+    "placement": "Main text stays inside the lower yellow band and may overlap the hero slightly; secondary text remains in the upper field and never competes with the headline.",
+    "text_rule": "Render the supplied main and secondary text verbatim, use no extra readable words, and never imitate a real brand, signature, or team mark."
+  },
+  "color_palette": {
+    "carbon_black": "#151515",
+    "sulfur_yellow": "#F1E900",
+    "signal_scarlet": "#DF302F",
+    "dirty_bone": "#D7B77A",
+    "proportions": "Use carbon black for roughly 40 percent, acid yellow for roughly 30 percent, scarlet for roughly 20 percent, and dirty cream highlights for no more than 10 percent.",
+    "behavior": "Treat all colors as opaque spot inks with uneven coverage and small registration shifts; do not introduce gradients, pastel transitions, or natural full color."
+  },
+  "image_treatment": {
+    "source_mode": "Begin with the visual logic of a single documentary photograph, then translate the subject into a coarse three-or-four-ink thresholded screenprint cutout.",
+    "tonality": "Crush shadows to black, blow highlights to sulfur-yellow or dirty cream, use red sparingly in the photo, and remove smooth midtone transitions.",
+    "lighting": "Use harsh frontal or side flash logic only to define the silhouette and gesture; remove cast-shadow realism and glossy dimensional light.",
+    "texture": "Apply irregular halftone dots, xerox grain, dry ink, paper fiber, scratches, abrasion, speckling, and slight misregistration across every printed layer.",
+    "edge_quality": "Use rough clipped contours with small ink breaks; keep the silhouette readable and avoid digitally feathered cutout edges."
+  },
+  "design_rules": [
+    "Use exactly one dominant hero subject and one decisive action or interaction.",
+    "Preserve the upper-image and lower-headline ratio in both 4:5 and 5:4 outputs.",
+    "Place one large scarlet disk, oval, rectangle, or torn geometric field behind but not perfectly centered on the hero.",
+    "Make acid-yellow brush marks large enough to cross multiple layers, but do not obscure the face, main prop, or headline.",
+    "Keep all real-world environment detail reduced to a few flat silhouettes, bars, dots, or route-like lines.",
+    "Use controlled analog damage: enough to feel printed and handled, never enough to collapse the hero silhouette or text.",
+    "Change the subject, action, prop, location, wording, and story premise in every reuse.",
+    "Keep every visible mark generic and newly invented; no logos, signatures, watermarks, or source-specific drawings."
+  ],
+  "do": [
+    "Use one oversized thresholded photo hero with an intimate crop.",
+    "Keep black, acid yellow, scarlet, and dirty cream as a disciplined spot-ink system.",
+    "Use monumental cropped type as a structural bottom band.",
+    "Let brush slashes, rings, rules, and speckles overlap like handmade print passes.",
+    "Preserve readable subject, prop, and headline silhouettes beneath the distress.",
+    "Invent new subjects, gestures, environments, text, and mark paths for every image."
+  ],
+  "avoid": [
+    "No recognizable Dennis Rodman, NBA, Chicago Bulls, basketball, athlete-tribute, jersey, tattoo, or raised-palms content from the source.",
+    "No copied source words, handwriting, signature, logo, watermark, creator ID, username, QR code, or platform mark.",
+    "No glossy 3D, clean vector polish, smooth gradients, realistic full-color skin, cinematic depth of field, or soft commercial lighting.",
+    "No pastel palette, neon rainbow, chrome, glass, clean corporate grid, refined serif, or thin minimalist typography.",
+    "No multiple competing figures, tiny distant hero, detailed literal environment, sticker-pack clutter, or unrelated decorative objects.",
+    "No random digital noise that makes the face, prop, or main headline unreadable."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} full-bleed poster in the Riot Ink Screenprint Collage style. Style fidelity anchors that must remain visible: {STYLE_FIDELITY_ANCHORS}. Source content to avoid and replace completely: {SOURCE_CONTENT_TO_AVOID}. Subject and story: portray one oversized {SUBJECT} {SUBJECT_ACTION}, interacting with {PRODUCT_OR_PROP}, in {LOCATION}; reduce {BACKGROUND_ELEMENTS} to a few flat silhouettes, bars, dots, and route-like marks. Composition: reserve the upper 70-75 percent for the near-frontal, slightly low, tightly cropped hero and the lower 25-30 percent for an acid-yellow headline band; let the hero overlap the band slightly, touch at least one frame edge, and remain the unmistakable first read. Keep perspective shallow and poster-flat. Typography: set the exact words {MAIN_TEXT} as immense carbon-black ultra-condensed uppercase grotesk lettering across the bottom band, tightly spaced and deliberately cropped by the lower and side edges. Add the exact small supporting text {SECONDARY_TEXT} once in loose marker lettering, plus one newly drawn {ACCENT_SYMBOL}; use no other readable text. Color and graphics: restrict the image to carbon black, sulfur-yellow, scarlet red, and dirty bone. Place one oversized off-center scarlet geometric field behind the hero, then add a few broad acid-yellow brush slashes, looping scribbles, paired horizontal rules, and hand-drawn rings without tracing any source mark. Image treatment and lighting: translate the subject into a coarse three-or-four-ink thresholded photographic cutout with crushed black shadows, blown yellow-bone highlights, sparse red tinting, rough clipped edges, no smooth midtones, and no realistic depth. Apply halftone breakup, photocopy grit, ink dropout, scratches, paper abrasion, speckling, and slight spot-color misregistration across every layer while keeping the face, prop, silhouette, and main text readable. Wardrobe and styling: {WARDROBE_STYLE}. Mood: raw, defiant, celebratory handmade 1990s punk-flyer and streetwear-editorial energy. Match the style fidelity lock first, then change every source-content element. No photoreal full color, glossy 3D, gradients, soft cinematic lighting, real logos, signatures, watermarks, usernames, QR codes, platform marks, or copied source lettering.",
+  "negative_prompt": "Dennis Rodman, recognizable athlete likeness, NBA player, Chicago Bulls, basketball, jersey, jersey number, tattoos matching source, bleached hairstyle matching source, upright raised palms beside face, RODMAN text, Good Room text, copied handwriting, copied brush paths, exact centered red halo, real team mark, real brand logo, signature, watermark, username, creator ID, QR code, platform logo, full-color photorealism, glossy 3D, smooth gradients, soft cinematic light, deep perspective, detailed environment, multiple competing people, tiny subject, pastel palette, rainbow neon, chrome, glass, clean corporate grid, refined serif, thin minimalist type, sticker-pack clutter, excessive digital noise, illegible headline",
+  "examples": [
+    {
+      "case_name": "city-beat-drummer",
+      "values": {
+        "SUBJECT": "older subway drummer with a weathered face",
+        "SUBJECT_ACTION": "seated behind one floor tom, twisting left while striking the drum sideways with two short mallets",
+        "PRODUCT_OR_PROP": "a battered scarlet floor tom and two plain wooden mallets",
+        "LOCATION": "an underground rail platform after midnight",
+        "BACKGROUND_ELEMENTS": "platform columns, track arrows, and abstract route dots",
+        "MAIN_TEXT": "CITY BEAT",
+        "SECONDARY_TEXT": "NIGHT SESSION 02",
+        "ACCENT_SYMBOL": "spiral",
+        "WARDROBE_STYLE": "ink-black work coat with rolled sleeves and a dirty-cream knit cap, with no logos"
+      }
+    },
+    {
+      "case_name": "full-torque-mechanic",
+      "values": {
+        "SUBJECT": "motorcycle mechanic with cropped curly hair",
+        "SUBJECT_ACTION": "crouching beside a wheel and pulling a long wrench horizontally across the frame",
+        "PRODUCT_OR_PROP": "an unbranded steel wrench and a detached black motorcycle wheel",
+        "LOCATION": "an after-hours neighborhood garage bay",
+        "BACKGROUND_ELEMENTS": "tool silhouettes, rolling-shutter lines, and flat oil-can shapes",
+        "MAIN_TEXT": "FULL TORQUE",
+        "SECONDARY_TEXT": "SHIFT 04 / OPEN LATE",
+        "ACCENT_SYMBOL": "lightning bolt",
+        "WARDROBE_STYLE": "carbon-black coveralls with one plain acid-yellow stitched patch and no branding"
+      }
+    },
+    {
+      "case_name": "hive-mind-beekeeper",
+      "values": {
+        "SUBJECT": "rooftop beekeeper behind a protective mesh veil",
+        "SUBJECT_ACTION": "turning toward the viewer while holding a honeycomb frame diagonally across the chest",
+        "PRODUCT_OR_PROP": "a rectangular wooden honeycomb frame filled with dark comb",
+        "LOCATION": "a city rooftop apiary at late afternoon",
+        "BACKGROUND_ELEMENTS": "box hives, distant building bars, and a sparse trail of bee dots",
+        "MAIN_TEXT": "HIVE MIND",
+        "SECONDARY_TEXT": "ROOFTOP BATCH 07",
+        "ACCENT_SYMBOL": "rough hexagon",
+        "WARDROBE_STYLE": "dirty-cream beekeeping suit, black gloves, and a plain veil with no markings"
+      }
+    },
+    {
+      "case_name": "open-signal-operator",
+      "values": {
+        "SUBJECT": "harbor radio operator wearing large analog headphones",
+        "SUBJECT_ACTION": "leaning over a tabletop receiver while turning one large dial",
+        "PRODUCT_OR_PROP": "a boxy unbranded shortwave radio with a blank tuning scale and coiled cable",
+        "LOCATION": "a compact harbor control room during a night watch",
+        "BACKGROUND_ELEMENTS": "port-crane silhouettes, signal arcs, and simplified map-grid lines",
+        "MAIN_TEXT": "OPEN SIGNAL",
+        "SECONDARY_TEXT": "CHANNEL 08 / ALL NIGHT",
+        "ACCENT_SYMBOL": "concentric ring",
+        "WARDROBE_STYLE": "scarlet oilskin jacket over a dark shirt and dirty-cream headphones, all unbranded"
+      }
+    }
+  ]
+}

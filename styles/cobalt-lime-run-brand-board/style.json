@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.2",
+  "style_version": "2.0",
+  "style_name": "Cobalt Lime Run Brand Board",
+  "style_slug": "cobalt-lime-run-brand-board",
+  "style_summary": "Sunny Gen-Z sports-nutrition branding in flat vector: a flat-shaded male runner with thick black hair and crisp black line work runs through an angular hand-cut paper-cutout cream wordmark on saturated cobalt or acid lime, framed by lime, cobalt and tangerine liquid splashes, long-line sparkle stars and white die-cut sticker badges.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "the athletic runner character or product carrying the scene",
+    "SUBJECT_ACTION": "the running pose or product arrangement",
+    "PRODUCT_OR_PROP": "the electrolyte-gel sachets, merch or props and their exact design",
+    "LOCATION": "the background color field or the photo setting for mockups",
+    "BACKGROUND_ELEMENTS": "splash blobs, droplets, sparkle stars and sticker badges for this frame",
+    "MAIN_TEXT": "short fictional brand wordmark",
+    "SECONDARY_TEXT": "small supporting words, labels and the tagline row",
+    "ACCENT_SYMBOL": "how the wordmark is drawn and how it interlocks with the character",
+    "WARDROBE_STYLE": "the runner's outfit and colors",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Flat vector illustration with zero gradients: solid color fills, crisp edges, and simple thick black line details only for hair, facial features, folds and shoe outlines.",
+    "Saturated five-color palette: cobalt blue, acid lime green, tangerine orange, warm cream and near-black; cobalt or lime usually fills the whole background.",
+    "One athletic male runner character drawn with crisp, clean, even-weight black line work and flat shading: flat tan-orange skin with one darker flat orange shadow tone, thick tousled black hair as one solid black shape, a focused calm face, muscular calves, a long side-profile running stride.",
+    "An angular hand-cut paper-cutout cream wordmark: heavy letters with sharp corners, flat faceted cuts instead of curves, uneven letter heights, an uneven bouncing baseline and slight tilts, like letters cut from cream paper with scissors; no outline, no bubble shapes.",
+    "The character and the wordmark overlap and interlock: part of the runner passes in front of some letters and behind others, so the character runs through the word.",
+    "Liquid splash blobs and droplet shapes in lime, cobalt and tangerine burst around the subject, flat and graphic, with round droplets flying off.",
+    "Four-point sparkle stars in cream with very long thin cream lines radiating from them, scattered as energy accents.",
+    "Round sticker badges with a thick white die-cut border and a tiny flat shadow, carrying short words or a small icon.",
+    "A small tagline row in clean bold cream caps reading \"HYDRATION • ENERGY • BALANCE\" with round bullet dots.",
+    "Mood: sunny, energetic, playful Gen-Z sports-nutrition branding; a clean brand-board finish with generous flat color space."
+  ],
+  "source_content_to_avoid": [
+    "The source brand name and wordmark, and any real sports, apparel or nutrition brand or logo (no swoosh, stripes or real marks on shoes and clothing).",
+    "The source runner's exact face, outfit and pose, and the source layout of the reference brand board.",
+    "The source packaging copy, flavor names and product shapes copied one to one.",
+    "Any watermark, platform mark, QR code or creator identity."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Flat vector brand-identity board for a sports-nutrition product, with character, packaging, merch and mockup applications.",
+    "composition": "One hero per frame on a big flat color field; the runner interlocks with the giant wordmark; splashes frame the hero.",
+    "camera": "Flat front or side view for illustrations; straight top-down for flat-lays; eye-level street photo for mockups.",
+    "typography": "Chunky bouncy hand-cut cream wordmark with uneven letter heights; small bold sans caps labels and a bullet tagline row.",
+    "color": "Cobalt blue, acid lime, tangerine, cream and near-black, flat and saturated.",
+    "graphic_elements": "Liquid splash blobs and droplets, four-point sparkle stars with long thin lines, round die-cut sticker badges.",
+    "texture_lighting": "Flat fills with no gradients; simple black line details; clean daylight only inside photo mockups.",
+    "mood": "Sunny, energetic, playful, youthful."
+  },
+  "composition": [
+    "Use one of four frame types: hero runner bursting through the giant wordmark; a real-world billboard or poster mockup; a product pack line-up; a top-down merch and sticker flat-lay.",
+    "Keep 25-40 percent flat background color visible so the palette reads strongly.",
+    "Recompose each ratio independently; in 16:9 spread the wordmark wide, in 9:16 stack the runner over the wordmark."
+  ],
+  "typography": [
+    "The wordmark LOOPA uses heavy angular hand-cut paper-cutout cream letters with sharp corners, faceted cuts, uneven heights and an uneven bouncing baseline; flat cream, no outline.",
+    "Labels are small bold clean sans caps in cream or near-black; pill labels are lime with near-black text.",
+    "The tagline row reads HYDRATION • ENERGY • BALANCE with round bullets."
+  ],
+  "color_palette": {
+    "cobalt_blue": "#1F3FD6",
+    "acid_lime": "#B5D62A",
+    "tangerine": "#F27A1E",
+    "cream": "#F3EAD8",
+    "sky_blue": "#7FB8F0",
+    "near_black": "#141414",
+    "usage": "Cobalt or lime as the main field about 50 percent, the other two brights for splashes and outfits about 35 percent, cream for type and sparkles, near-black only for lines and hair."
+  },
+  "image_treatment": [
+    "Flat vector fills with crisp edges and no gradients.",
+    "Thick black line details only where needed: hair, face, folds, shoe outlines.",
+    "Photo mockups use clean daylight photography with the flat illustration printed on the poster surface."
+  ],
+  "design_rules": [
+    "The runner and the wordmark always interlock when both are present.",
+    "Keep the runner character consistent: male, thick black hair, flat tan-orange skin, crisp black line work, lime t-shirt and near-black shorts.",
+    "Never more than one tagline row and a few short labels per frame.",
+    "Spell every word exactly as given."
+  ],
+  "do": [
+    "Use clear side-profile running poses with correct anatomy: two arms, two legs, relaxed open hands.",
+    "Let splashes and droplets fly outward for energy.",
+    "Use white die-cut borders on every sticker."
+  ],
+  "avoid": [
+    "Gradients, 3D renders, glossy plastic shading.",
+    "Real brand logos on shoes, clothes or packaging.",
+    "Muted or pastel palettes; dark moody lighting.",
+    "Dense copy, misspelled words, fists foreshortened toward the camera."
+  ],
+  "prompt_template": "Create one finished {ASPECT_RATIO} sports-nutrition brand image in the \"Cobalt Lime Run Brand Board\" visual style. Flat vector brand illustration, crisp and print-ready.\n\nStyle fidelity anchors (highest priority):\n{STYLE_FIDELITY_ANCHORS}\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProduct and props: {PRODUCT_OR_PROP}\nSetting: {LOCATION}\nGraphic elements: {BACKGROUND_ELEMENTS}\nWardrobe: {WARDROBE_STYLE}\nWordmark: the brand name is exactly \"{MAIN_TEXT}\" (five letters L-O-O-P-A), spelled correctly every time it appears; {ACCENT_SYMBOL}\nOther text: {SECONDARY_TEXT}\n\nStyle rules:\n- Composition: one clear hero (the runner, the wordmark or the products) on a big flat color field; splash blobs and sparkles frame the hero; leave flat color breathing room.\n- Typography: angular hand-cut paper-cutout cream letters with sharp corners, uneven heights and an uneven baseline for the wordmark; small clean bold sans caps for labels; every word spelled exactly as given.\n- Color: cobalt blue #1F3FD6, acid lime #B5D62A, tangerine #F27A1E, cream #F3EAD8 and near-black #141414 only; flat fills, no gradients.\n- Texture and lighting: flat vector, no shading gradients, no 3D render, no glossy highlights except simple flat cream highlight shapes; mockup photos are clean natural daylight photography.\n- Graphic elements: liquid splash blobs and droplets, four-point sparkle stars with long thin cream lines, round white die-cut sticker badges.\n- Anatomy: every person has exactly two arms, two hands, two legs and two feet, attached correctly, in a clear side-profile running pose; no fists pointed at the camera.\n\nAvoid: {SOURCE_CONTENT_TO_AVOID}; no real brand logos on shoes or clothes, no side stripes or swoosh-like curves on shoes, no gradients, no 3D render, no misspelled words, no extra text, no broken, extra or fused limbs, no watermark.\n\nImportant content rule: match the style first, then change the source content: new fictional brand LOOPA, new character, new layout and new words, while preserving every style fidelity anchor.",
+  "negative_prompt": "real brand logos, swoosh, three stripes, source brand name, gradients, 3D render, glossy plastic, muted palette, misspelled text, extra text, extra limbs, fused limbs, broken hands, extra fingers, foreshortened fist, watermark, QR code",
+  "examples": [
+    {
+      "case_name": "hero-wordmark",
+      "values": {
+        "SUBJECT": "a young adult male runner with flat tan-orange skin and one flat darker orange shadow tone, thick tousled black hair as one solid black shape, a calm focused face with a small smile, lean muscular build, drawn with crisp clean black line work, drawn large",
+        "SUBJECT_ACTION": "mid-stride in a clean side-profile sprint toward frame right: front knee lifted, back leg extended with the foot pushing off, arms bent at ninety degrees swinging naturally with relaxed open hands; exactly two arms and two legs, all limbs clearly visible and correctly attached",
+        "PRODUCT_OR_PROP": "none; the runner holds nothing",
+        "LOCATION": "a flat solid cobalt blue background filling the whole frame",
+        "BACKGROUND_ELEMENTS": "a giant lime and tangerine liquid splash bursting behind the runner with round droplets flying off; three cream four-point sparkle stars with long thin cream lines; one round white die-cut sticker badge in a corner reading \"GO!\"",
+        "MAIN_TEXT": "LOOPA",
+        "ACCENT_SYMBOL": "the wordmark is drawn as heavy angular hand-cut paper-cutout cream letters with sharp corners and flat faceted cuts (even the O letters are cut as angular faceted ovals), uneven letter heights, an uneven bouncing baseline and slight tilts; flat solid cream, no outline, no bubble or rounded letters; the wordmark is giant, spanning most of the frame width, and the runner runs through it: his head, shoulders and lime t-shirt rise above and behind the word, one bent arm swings in front of the letter L and the other arm in front of the letter A, and his legs continue below the word in a long stride; all five letters L, O, O, P, A stay fully readable: arms overlap only the edges of letters and never hide a whole letter or the inside of an O; every limb is visibly connected to the body",
+        "SECONDARY_TEXT": "a small tagline row near the bottom reading exactly \"HYDRATION • ENERGY • BALANCE\" in bold cream caps",
+        "WARDROBE_STYLE": "lime green crew-neck t-shirt, near-black running shorts with a thin cream side seam, cream socks, plain solid cream running shoes with cobalt soles, no side stripes, no swooshes, no marks"
+      }
+    },
+    {
+      "case_name": "billboard",
+      "values": {
+        "SUBJECT": "a realistic photo mockup of a large backlit poster in a city bus shelter; the poster itself contains the brand design",
+        "SUBJECT_ACTION": "the poster is split in two halves: the left half is a bright real photograph of two smiling adult runners side by side jogging in profile, one in a lime green tank top and one in a tangerine orange tank top; the right half is the flat vector illustration of three gel sachets bursting out of a cobalt blue liquid splash",
+        "PRODUCT_OR_PROP": "three LOOPA electrolyte gel sachets: tall rounded-corner pouches with a tear notch at the top, in cobalt, sky blue and tangerine, each printed with the LOOPA wordmark",
+        "LOCATION": "a sunny clean city sidewalk with a glass and steel bus shelter, soft daylight, blurred street and trees behind; no other signs or logos anywhere",
+        "BACKGROUND_ELEMENTS": "cream four-point sparkle stars with long thin cream lines and one round white die-cut sticker badge reading \"NEW\" that overlap the border between the photo half and the illustration half",
+        "MAIN_TEXT": "LOOPA",
+        "ACCENT_SYMBOL": "the wordmark is drawn as heavy angular hand-cut paper-cutout cream letters with sharp corners and flat faceted cuts (even the O letters are cut as angular faceted ovals), uneven letter heights, an uneven bouncing baseline and slight tilts; flat solid cream, no outline, no bubble or rounded letters; the wordmark sits large at the top of the illustrated right half",
+        "SECONDARY_TEXT": "a small tagline row at the bottom of the poster reading exactly \"HYDRATION • ENERGY • BALANCE\"; no other words",
+        "WARDROBE_STYLE": "the photographed runners wear plain lime and tangerine tank tops with no chest logos, black shorts, and completely plain solid-color running shoes (all white or all black) with no logos, no side stripes and no swoosh or curved side marks"
+      }
+    },
+    {
+      "case_name": "pack-trio",
+      "values": {
+        "SUBJECT": "three electrolyte gel sachets standing upright side by side, front view, drawn as flat vector packaging",
+        "SUBJECT_ACTION": "the middle sachet stands slightly higher and forward; the outer two tilt outward a little",
+        "PRODUCT_OR_PROP": "three identical tall rounded-corner pouches with a tear notch at the top, colored cobalt blue, sky blue and tangerine orange. Each pouch shows, top to bottom: the small word \"INTRA-RUN\"; a lime pill-shaped label reading \"SUPPORT\"; a small flat illustration of the male runner with thick black hair in side-profile stride that tightly overlaps the cream wordmark \"LOOPA\": his torso sits behind the top of the letters and his two legs and shoes pass in front of the letters, all limbs connected and complete; the flavor line \"LEMON LIME\"; and \"30g\" at the bottom",
+        "LOCATION": "a flat solid acid lime green background filling the whole frame",
+        "BACKGROUND_ELEMENTS": "big flat cobalt and tangerine liquid shapes and droplets swirling behind and below the sachets; two cream sparkle stars with long thin lines",
+        "MAIN_TEXT": "LOOPA",
+        "ACCENT_SYMBOL": "the wordmark is drawn as heavy angular hand-cut paper-cutout cream letters with sharp corners and flat faceted cuts (even the O letters are cut as angular faceted ovals), uneven letter heights, an uneven bouncing baseline and slight tilts; flat solid cream, no outline, no bubble or rounded letters; on each pouch the wordmark is the largest element",
+        "SECONDARY_TEXT": "on each pouch exactly: \"INTRA-RUN\", \"SUPPORT\", \"LEMON LIME\", \"30g\"; nothing else",
+        "WARDROBE_STYLE": "the tiny runner on the packs wears a lime t-shirt and near-black shorts"
+      }
+    },
+    {
+      "case_name": "sticker-sheet",
+      "values": {
+        "SUBJECT": "a top-down merch flat-lay arranged neatly on a flat cobalt blue surface",
+        "SUBJECT_ACTION": "items laid out in a loose grid with even spacing, seen straight from above",
+        "PRODUCT_OR_PROP": "a cream baseball cap with a small LOOPA patch, a cobalt and lime squeeze water bottle printed with LOOPA, a cream canvas tote bag printed with the runner character in side-profile stride and the LOOPA wordmark, and six round and blob-shaped die-cut stickers: the male runner's face with thick black hair, a lime splash, a tangerine droplet, a sparkle star, the LOOPA wordmark, and a round badge reading \"GO!\"",
+        "LOCATION": "a flat solid cobalt blue background with soft flat drop shadows under each item",
+        "BACKGROUND_ELEMENTS": "cream four-point sparkle stars with long thin cream lines between the items; small lime and tangerine droplets",
+        "MAIN_TEXT": "LOOPA",
+        "ACCENT_SYMBOL": "the wordmark is drawn as heavy angular hand-cut paper-cutout cream letters with sharp corners and flat faceted cuts (even the O letters are cut as angular faceted ovals), uneven letter heights, an uneven bouncing baseline and slight tilts; flat solid cream, no outline, no bubble or rounded letters; the wordmark appears on the cap, bottle, tote and one sticker, always spelled LOOPA",
+        "SECONDARY_TEXT": "a small tagline row along the bottom edge reading exactly \"HYDRATION • ENERGY • BALANCE\"",
+        "WARDROBE_STYLE": "on the tote the runner wears a lime t-shirt and near-black shorts"
+      }
+    }
+  ]
+}

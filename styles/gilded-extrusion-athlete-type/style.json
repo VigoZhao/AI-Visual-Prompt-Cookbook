@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.2",
+  "style_version": "2.0",
+  "style_name": "Gilded Extrusion Athlete Type",
+  "style_slug": "gilded-extrusion-athlete-type",
+  "style_summary": "Concept-led black-and-warm-metal typography treated as spatial architecture, surfaces or sequential slices with athlete photography; no fixed two-word ray burst or centered cutout.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Essential visual relationships and open structure",
+    "SOURCE_CONTENT_TO_AVOID": "Source identity and rejected template exclusions",
+    "CONCEPT": "Unique organizing idea",
+    "SCENE": "Human photographic content",
+    "WORDS": "Exact wording",
+    "LANDSCAPE": "Designed landscape arrangement",
+    "PORTRAIT": "Designed portrait arrangement"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Black typographic faces and warm gold/copper dimensional edges create strong graphic depth against white or restrained neutral space.",
+    "[CORE] Photographic athletic action meaningfully interacts with typographic structure, using believable contact, scale or overlap.",
+    "[CORE] Bold readable letter geometry contrasts with small restrained flat editorial text; clean surfaces and realistic human material.",
+    "[FLEX] Type may become a slit, arch, floor, or time-slice structure. Gold rays and a bright convergence point are optional, not required.",
+    "[FLEX] Typography/athlete scale can reverse; a tiny athlete in letter architecture and a huge close crop are both available if purposeful.",
+    "[FLEX] Layout, camera, background density and word count vary by concept; no compulsory top heading/two staggered words/centered athlete."
+  ],
+  "source_content_to_avoid": [
+    "Ada Hegerberg likeness and Norway team identity",
+    "GET ADA, HER WAY and original tagline",
+    "Nike swoosh, jersey 14, ball branding and social UI badge",
+    "Original soccer kick, near ball and exact text stack",
+    "Rejected V1 two staggered gold-extruded words with central athlete and starburst"
+  ],
+  "visual_deconstruction": {
+    "retained": "Photographic sport and black/warm-metal type in shared depth.",
+    "released": "Two enormous words separated by central athlete and converging gold fan were one source layout, not the whole style."
+  },
+  "composition": {
+    "principle": "Four distinct structures: near-black slit composition, letter arch with small performer, overhead typographic playing surface, lateral time slices.",
+    "ratios": "Rebuild structures for tall or wide field while preserving the concept."
+  },
+  "typography": {
+    "system": "Black heavy geometric letterfaces with warm metallic edges; extent of extrusion follows material role, not a universal vanishing point. Small captions in sparse neutral sans."
+  },
+  "color_palette": {
+    "system": "Black, white, warm copper/gold, modest garment accent; dense black acceptable for slit concept, no mandatory pure-gold burst."
+  },
+  "image_treatment": {
+    "finish": "Clean photographic skin/fabric and strong cutout edges; satin black faces, warm copper/gold edges, realistic controlled shadows. No ornamental laser beams or glitter."
+  },
+  "design_rules": [
+    "Each case uses a different spatial role for typography.",
+    "Gold treatment must be material, not automatic rays.",
+    "Maintain coherent athlete contact and identifiable letters.",
+    "Compare stripped-down structures before accepting set."
+  ],
+  "do": [
+    "Use dramatic scale shifts.",
+    "Let sport define spatial interaction.",
+    "Keep four concepts materially different."
+  ],
+  "avoid": [
+    "Centered athlete flanked by two massive words.",
+    "Identical gold fan behind every body.",
+    "Detached athlete pasted over unrelated 3D text."
+  ],
+  "negative_prompt": "No logos, watermark, original football player, soccer ball, GET ADA, HER WAY, Just Do It, fixed two-word burst, decorative gold rays, duplicated limbs, unreadable letters.",
+  "prompt_template": "Create one original premium campaign poster in {ASPECT_RATIO}. Essential family: {STYLE_FIDELITY_ANCHORS}. Unique design concept: {CONCEPT}. Photographic content: {SCENE}. Exact words only: {WORDS}. For 16:9: {LANDSCAPE}. For 9:16: {PORTRAIT}. This is a concept-led new composition, not a restyling of a fixed layout. Let the concept determine typography scale, human scale, background and depth. Preserve coherent anatomy, meaningful silhouette and readable wording. Exclude: {SOURCE_CONTENT_TO_AVOID}. No logos or signatures.",
+  "examples": [
+    {
+      "case_name": "fencer-lunge",
+      "values": {
+        "CONCEPT": "PRECISION IS A NARROW OPENING. The poster is dominated by one huge nearly-black typographic slab of the word EDGE with a narrow copper-lit diagonal slit through its middle. A close cropped fencing eye/face appears on one side, a foil passes through slit into white space. Tight macro composition, no full-body hero or rays.",
+        "SCENE": "Adult female fencer: intimate cropped eye/face at upper-right and gloved foil hand lower-right belong to same cropped person in ivory jacket. Thin coherent blade projects toward left through open slit. No mask or opponent.",
+        "WORDS": "EDGE / PRECISION STUDY",
+        "LANDSCAPE": "Gigantic readable EDGE spans dense black central slab, copper bevel outlines letters. One narrow diagonal white slit interrupts slab from lower-left to upper-right and carries thin foil. Face fragment only at right, small PRECISION STUDY on white top margin. Macro dramatic tension, no gold fan.",
+        "PORTRAIT": "EDGE rotated as a single 90-degree word along tall black slab; copper-edged narrow slit rises diagonally. Cropped eye upper-right, glove lower-right, continuous foil crosses slit. Slim white perimeter and tiny caption bottom."
+      }
+    },
+    {
+      "case_name": "gymnast-arch",
+      "values": {
+        "CONCEPT": "SPACE INSIDE A LETTER. One gigantic freestanding lowercase black n forms a copper-lined architectural arch. A much smaller photographic gymnast leaps through the open counter, using its negative space. Museum-like quiet white environment; no rays or second giant word.",
+        "SCENE": "Adult Black male gymnast in plain plum unitard, coherent stag leap with bent front knee and extended rear leg, small in scale relative to letter n, frozen beneath arch. Clean soft floor shadow.",
+        "WORDS": "n / MAKE ROOM",
+        "LANDSCAPE": "Single huge sculptural lowercase n occupies left/center with copper inner soffit; small leaping gymnast crosses its opening toward open right third. MAKE ROOM modest flat text on right, asymmetric architectural composition.",
+        "PORTRAIT": "Tall sculptural lowercase n occupies most page height, large luminous white counter; small gymnast crosses opening in upper-middle, long subtle shadow below. MAKE ROOM tiny near floor at bottom-left. No centered large body."
+      }
+    },
+    {
+      "case_name": "volley-block",
+      "values": {
+        "CONCEPT": "THE WORD BECOMES A COURT. Direct overhead view of one giant black word UP lying flat as a graphic playing surface on white, shallow copper sides visible at edges. A small realistic volleyball player stretches across the junction of U and P; ball casts one crisp shadow. Dimensional typography as floor, no background ray burst.",
+        "SCENE": "Adult East Asian female volleyball player in vermilion plain jersey/navy shorts, seen directly from above during a controlled reach with two arms toward cream volleyball. Correct connected limbs; small relative to black letter court.",
+        "WORDS": "UP / CLAIM THE AIR",
+        "LANDSCAPE": "Giant UP laid diagonally across white width, top black surfaces readable, thin copper edge depth. Player reaches from lower-right across P inner counter toward ball near U; tiny CLAIM THE AIR upper-left. Graphic overhead plan, not frontal cutout.",
+        "PORTRAIT": "UP spans tall field as one rotated diagonal typographic court, player small upper-right reaches into letter counter, ball and its hard shadow balance lower-left area. Tiny flat caption along outer edge."
+      }
+    },
+    {
+      "case_name": "sprint-launch",
+      "values": {
+        "CONCEPT": "SPEED AS TIME SLICES. The single word GO is sliced into a row of five thin black typographic plates with copper cut edges, offset in space like successive shutter moments. One large cropped sprinter shoulder and driving leg burst past plates at right. Horizontal timing rhythm, no fan or radiating beams.",
+        "SCENE": "Adult Latino sprinter in deep teal sleeveless top and dark shorts, dynamic coherent close crop of face/torso/near driving knee on right; no starting blocks. One person only, plates are type not duplicated body.",
+        "WORDS": "GO / EVERY SECOND",
+        "LANDSCAPE": "Five offset thin GO-shaped plates recede left-to-right in shallow depth, frontmost GO clearly readable. Athlete erupts from right edge partly cropped, strong white intervals between plates show time rhythm. EVERY SECOND tiny upper-left.",
+        "PORTRAIT": "Five GO typographic plates arranged on descending diagonal from upper-left to lower-right, separated by white slices; large face/torso enters top-right and near knee lower-right. Front GO fully legible near lower-left; no two word stack or lightburst."
+      }
+    }
+  ]
+}

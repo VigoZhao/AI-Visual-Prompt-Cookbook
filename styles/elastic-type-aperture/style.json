@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Elastic Type Aperture",
+  "style_slug": "elastic-type-aperture",
+  "style_summary": "Elastic white megatype on black opens a dynamic window around low-angle full-color street-life photography.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized visual system",
+    "SOURCE_CONTENT_TO_AVOID": "Original content to replace",
+    "SUBJECT": "People, action and foreground focal object",
+    "SCENE": "Location, wardrobe and light",
+    "MAIN_TEXT": "Exact first word",
+    "SECOND_TEXT": "Exact second word",
+    "DESIGN_DIRECTION": "Theme-specific aperture and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Enormous flat white heavy sans-serif lettering stretches around the outer edges against solid black, becoming the actual border of a central full-color photographic opening.",
+    "[CORE] Letter bodies undergo strong directional elastic distortion, broad at outer edges and tapering or bowing toward the photo; recognizable letter skeletons and exact readable words survive.",
+    "[CORE] A low-angle candid editorial photograph has strong near-far perspective, confident human presence and a foreground object or gesture; the photograph remains a connected scene.",
+    "[CORE] Crisp black-white graphic contrast surrounds bright natural-color photography; smooth solid letters, no distressed type or added decorative shapes.",
+    "[FLEX] Let each action determine the aperture silhouette and typography direction: diagonal acceleration, vertical extension, lateral counterbalance or circular reach.",
+    "[FLEX] Recompose each ratio independently; words can run across top/bottom or turn around edges as needed, preserving readable letter order and the subject focus.",
+    "[FLEX] Allow purposeful photo/type overlap at perimeter, while protecting faces and the key action; the letterforms themselves create the frame."
+  ],
+  "source_content_to_avoid": [
+    "Original two seated models by a black fence",
+    "Original branded blue-and-white sneakers and visible brand marks",
+    "Original white sports jersey and green checkerboard outfit",
+    "Source wording, logos and identical symmetric hourglass border"
+  ],
+  "visual_deconstruction": {
+    "source": "Low camera makes sneakers prominent; a color street photo is surrounded and partly overlaid by massively stretched white lettering, with black lateral wedges.",
+    "hierarchy": "Type establishes a graphic impact frame; faces and foreground action remain legible inside."
+  },
+  "composition": {
+    "principle": "One image aperture built from the actual edges of distorted letters, no independent geometric frame.",
+    "adaptation": "Wide compositions favor extended lateral motion; tall versions bring the action toward the lens and redistribute words without cropping faces."
+  },
+  "typography": {
+    "form": "Ultra-heavy uppercase grotesk, elastic anisotropic scaling and tapering with strong counters; exactly two words.",
+    "hierarchy": "Letterforms occupy roughly one third to half of the whole surface and touch outer edges."
+  },
+  "color_palette": {
+    "frame": "Solid black and white",
+    "photo": "Natural bright daylight colors with one case-specific clothing accent, no global duotone."
+  },
+  "photographic_direction": {
+    "camera": "Ground-level wide-angle editorial photography, realistic anatomy and contextual environment, near foreground accent.",
+    "texture": "Clean digital editorial image with natural fine sensor texture; smooth opaque lettering and clean sharp edges. No paper grain, halftone, fake film dirt or scratches.",
+    "light": "Hard or bright natural daylight with coherent cast shadows."
+  },
+  "design_rules": [
+    "Render only the two requested words, each once, with all letters identifiable.",
+    "The aperture edge must be made by the letterforms, never by added arrows or spikes.",
+    "Keep the key action, faces and foreground object unobstructed.",
+    "Different cases should visibly alter action and spatial flow, not just outfit color."
+  ],
+  "do": [
+    "Push graphic deformation while retaining word recognition.",
+    "Use one coherent color photographic scene.",
+    "Make subject action and letter tension reinforce each other."
+  ],
+  "avoid": [
+    "Standard straight headline above an ordinary rectangular photo.",
+    "Unrelated decorative wedges masquerading as typography.",
+    "Brand logos, extra slogans, captions or accidental duplicate letters."
+  ],
+  "negative_prompt": "No logos, watermarks, extra words, credits, plain rectangular photo with ordinary headline, unreadable scrambled letters, 3D type, shadows on type, grainy print effects, decorative arrows, extra limbs, distorted hands, duplicated balls or skateboards.",
+  "prompt_template": "Create a finished youth-culture editorial campaign poster in {ASPECT_RATIO}.\n{STYLE_FIDELITY_ANCHORS}\nPhotographic subject and action: {SUBJECT}\nScene and styling: {SCENE}\nExact words, each once: {MAIN_TEXT} / {SECOND_TEXT}. Use uppercase giant heavy white distorted sans-serif, not ordinary straight typesetting.\nSpecific design intention: {DESIGN_DIRECTION}\nLetters themselves form a dramatically stretched elastic aperture over and around ONE connected natural-color photograph. Smooth white type, solid black outer field, clean digital wide-angle photo with realistic anatomy. Faces and primary action unobstructed. No other text or brands. Exclude: {SOURCE_CONTENT_TO_AVOID}.",
+  "examples": [
+    {
+      "case_name": "ride-wide",
+      "values": {
+        "SUBJECT": "One adult woman skateboarder carving low along a shallow concrete bank, bent knees, both feet naturally planted on one unbranded skateboard; board and front wheel nearest lens.",
+        "SCENE": "Sunlit ochre concrete skate plaza, cobalt loose overshirt, dark shorts, plain cream shoes, blue sky, few plants; no logos.",
+        "MAIN_TEXT": "RIDE",
+        "SECOND_TEXT": "WIDE",
+        "DESIGN_DIRECTION": "Diagonal speed: the photographic opening sweeps from low-left foreground board to high-right rider. RIDE stretches across upper border, WIDE pulls along lower border; taper toward opposing corners. Wide: generous lateral bank. Tall: full rider rises behind close board, type wraps upper and lower ends."
+      }
+    },
+    {
+      "case_name": "court-time",
+      "values": {
+        "SUBJECT": "One adult male basketball player launching one ball upward from both hands for a jump shot, camera low near court, body fully coherent; lifted arms and ball distinct.",
+        "SCENE": "Outdoor coral and faded teal basketball court in hard midday sun, lavender sleeveless shirt and dark navy shorts, unbranded white high-tops, distant plain backboard.",
+        "MAIN_TEXT": "COURT",
+        "SECOND_TEXT": "TIME",
+        "DESIGN_DIRECTION": "Vertical lift: photo opening is a tall expanding arch following raised arms, type bows outward to make headroom for the ball. Wide: figure slightly right of center and court lines sweep left; COURT spans upper-left/top arc and TIME spans lower/right arc. Tall: body and ball vertically stacked in the opening, words strongly compressed and flared around top and bottom."
+      }
+    },
+    {
+      "case_name": "move-free",
+      "values": {
+        "SUBJECT": "Two adult street dancers counterbalancing in a frozen pose: one low side lunge reaching left, the other upright leaning right with an extended arm; bodies distinct, no contact, planted feet visible.",
+        "SCENE": "Bright sunlit pale stone plaza with blank concrete wall; rust red flowing trousers on one dancer, acid-yellow loose shirt on the other, simple unbranded sneakers.",
+        "MAIN_TEXT": "MOVE",
+        "SECOND_TEXT": "FREE",
+        "DESIGN_DIRECTION": "Opposed lateral forces in a LEVEL, non-diagonal photographic opening. MOVE runs left-to-right along the TOP and FREE left-to-right along the BOTTOM. Both words have massively tall outer letters and thinner central letters: their inner contours bow toward the central gap to create two opposed elastic arches, a pinched center and widened left/right ends. No bottom-left to top-right diagonal strip. Keep BOTH dancers complete and ALL FOUR shoes visible inside the photo opening, with clear photographic ground under feet. Wide: dancers spread left and right across the horizontal opening with opposed reaching arms. Tall: dancers at different depths within an upright oval, still with both pairs of shoes visible; MOVE forms a concave top edge and FREE a convex lower edge. Do not use a conventional straight headline."
+      }
+    },
+    {
+      "case_name": "side-b",
+      "values": {
+        "SUBJECT": "One adult record collector crouching beside an open crate, holding a single plain black vinyl record by its rim toward the low camera; face visible above disc, fingers not covering grooves.",
+        "SCENE": "Outdoor weekend record stall in sunlight, dark aubergine work jacket, pale trousers, plain blank record sleeves in crate; no printed labels, signs or logos.",
+        "MAIN_TEXT": "SIDE",
+        "SECOND_TEXT": "B",
+        "DESIGN_DIRECTION": "Circular reach: the disc is a strong near-lens circle and the white letters bend into a broad asymmetric oval aperture around the person and crate. SIDE sweeps across the top/left and an enormous readable B anchors lower/right, its counters visibly open. Wide: record foreground left, face center-right. Tall: record lower foreground, crouching subject above, letter B curls beside crate without obscuring face."
+      }
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "style_name": "Electric Gradient Lowpoly Editorial Poster Style",
+  "style_slug": "electric-gradient-lowpoly-editorial-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A sparse editorial poster system built from a rounded rectangular field, electric cobalt-to-violet gradients, a single oversized low-poly subject, a heavy black negative-space block, acid-yellow sans typography, and controlled woven print grain.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Large rounded-corner poster frame sitting on a very dark outer margin.",
+    "One dominant low-poly angular subject cropped large, built from hard triangular and trapezoid color planes.",
+    "Sparse editorial layout with large negative space and no dense background clutter.",
+    "Deep cobalt and violet field with a warm red or magenta diagonal glow crossing behind the subject.",
+    "Heavy black block shape occupying one side or lower corner as a graphic mass, not a realistic shadow.",
+    "Acid-yellow typography only, using clean geometric sans lettering with tight but readable spacing.",
+    "Tiny repeated header and footer labels placed near the poster corners and center edge.",
+    "Main headline sits in the lower third, compact and bold, with a smaller stanza-like text block above it.",
+    "Flat illustration with minimal depth, no soft modeling, no photoreal lighting, and no perspective scenery.",
+    "Visible woven paper grain and subtle print texture across every color plane, kept controlled and legible.",
+    "Crisp faceted edges with occasional thin dark accent lines on the subject.",
+    "Cool-to-warm color clash with electric blue, violet, magenta-red, black, and high-visibility yellow as the dominant palette."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a side-profile human head leaning into a shower or water stream.",
+    "Do not use the original hot-versus-cold shower or room-temperature premise.",
+    "Do not use the original text, including Sketching, 26-Oct, 2025, BUT ROOM TEMP?, or THAT'S A SIN.",
+    "Do not repeat the original poem about showers, summer blaze, winter, freezing, boiling, soul, or skin.",
+    "Do not include a shower head, bathroom fixture, water spray, towel, bathing scene, or temperature-control prop.",
+    "Do not copy the exact bowed head pose, black hair cap silhouette, long neck shape, or facial geometry.",
+    "Do not include watermarks, usernames, platform marks, QR codes, brand logos, or signatures.",
+    "Do not reconstruct the same figure placement with the same red beam entering the face from the lower left."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Graphic editorial poster, low-poly flat illustration, digital screenprint texture, sparse poetic type layout.",
+    "composition_logic": "A rounded poster container holds a large cropped subject in the upper or central area, a black geometric mass anchors one side, and small type labels repeat at top and bottom for a printed-series feeling.",
+    "subject_placement": "The subject is oversized and slightly off-center, usually cropped by the poster frame or black block, with the face or object angled diagonally into a colored light field.",
+    "perspective": "Almost no realistic camera perspective; the image is a flat poster plane with faceted illustration depth only.",
+    "typography": "Acid-yellow geometric sans type, small labels along the frame edges, compact lower-third copy, and a bold two-line headline.",
+    "color_behavior": "Electric cool ground dominates, a red-magenta glow cuts diagonally, black creates mass and contrast, and yellow type acts as the only high-chroma typography color.",
+    "texture": "Consistent woven paper grain and light print speckle sit over the entire poster, including black areas and type.",
+    "mood": "Moody, ironic, nocturnal, slightly theatrical, with a zine-editorial attitude."
+  },
+  "composition": {
+    "frame": "Use a rounded rectangular poster field with generous radius, placed over a nearly black outer canvas.",
+    "layout": "Keep the layout sparse: one dominant subject, one black mass, one diagonal warm glow, small edge labels, and one lower-third text cluster.",
+    "subject_scale": "Make the subject large enough to feel monumental, cropped or pressed against a black shape, but keep broad quiet areas of gradient visible.",
+    "negative_space": "Leave at least one large uninterrupted gradient area so the poster breathes.",
+    "aspect_ratio_behavior": "For 9:16, stack labels at top and bottom and place the headline in the lower third; for 16:9, widen the gradient field and keep the subject and black mass in a strong left-right tension."
+  },
+  "typography": {
+    "type_style": "Use only acid-yellow clean geometric sans lettering with tight, modern spacing.",
+    "hierarchy": "Small repeated labels at top and bottom; one compact body-copy block; one heavy uppercase headline.",
+    "placement": "Keep type close to the inner frame edges and lower third, never centered as a large poster title.",
+    "texture": "Type may inherit slight print grain but must stay sharp and readable.",
+    "restrictions": "No serif fonts, no script, no decorative display fonts, no random letter distortion, no platform UI text."
+  },
+  "color_palette": {
+    "dominant": [
+      "deep electric cobalt",
+      "blue-violet",
+      "near-black"
+    ],
+    "secondary": [
+      "magenta red glow",
+      "soft lavender",
+      "ultramarine shadow"
+    ],
+    "accent": [
+      "acid yellow typography"
+    ],
+    "palette_proportions": "Approximately 55 percent cobalt/violet gradient, 25 percent black mass, 15 percent faceted lavender-blue subject, and 5 percent acid-yellow text.",
+    "avoid": "Avoid pastel overall palettes, beige paper, natural daylight colors, full rainbow gradients, or realistic skin tones."
+  },
+  "image_treatment": {
+    "rendering": "Flat low-poly illustration with hard-edged facets, thin dark accent lines, and very limited shape count.",
+    "lighting": "Use a graphic diagonal red or magenta glow as a poster color plane, not a realistic light source.",
+    "texture": "Apply controlled woven paper texture and fine screenprint grain across the full image.",
+    "edge_quality": "Edges are crisp, angular, and geometric, with occasional slight color-fringe offsets at high-contrast boundaries.",
+    "depth": "Minimal depth; avoid 3D volume, realistic shadows, glossy highlights, or cinematic bokeh."
+  },
+  "design_rules": [
+    "Use one main subject only; do not build a crowded narrative scene.",
+    "Keep all objects simplified into hard polygons and large color planes.",
+    "Reserve acid yellow for typography and tiny symbols only.",
+    "Include small repeated header and footer labels, but use new wording for every case.",
+    "Make the black mass a deliberate block of negative space that intersects the subject or frame.",
+    "Keep the lower-third headline short, bold, uppercase, and ironic or declarative.",
+    "Let the warm red-magenta field create tension against the cool blue-violet background.",
+    "Moderate the print grain so it reads as intentional woven texture rather than dirty digital noise."
+  ],
+  "do": [
+    "Create a single dramatic low-poly subject with angular planes.",
+    "Use a rounded poster frame and dark surrounding margin.",
+    "Keep the composition sparse and editorial.",
+    "Use acid-yellow labels and a bold lower-third headline.",
+    "Preserve the electric cobalt, violet, magenta-red, black, and yellow palette.",
+    "Apply controlled woven paper texture across the full image."
+  ],
+  "avoid": [
+    "No photorealistic people, realistic product photography, or cinematic 3D rendering.",
+    "No shower, water-temperature, bathing, bathroom, or room-temperature jokes.",
+    "No reuse of the original text, dates, poem, face, pose, or prop.",
+    "No dense scenes with many props, price tags, signage, or background characters.",
+    "No logos, watermarks, QR codes, usernames, app marks, or brand identities.",
+    "No beige vintage poster palette, soft watercolor, airbrush gradients, or glossy neon chrome."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} raster image in the Electric Gradient Lowpoly Editorial Poster Style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these fixed style rules: use a large rounded-corner poster frame on a nearly black outer margin; keep one oversized angular low-poly subject as the dominant form; build the subject from crisp triangular and trapezoid facets in lavender, cobalt, ultramarine, and black; place a heavy black geometric negative-space block on one side or lower corner; use a deep cobalt-to-violet background with a warm red or magenta diagonal glow; use only acid-yellow clean geometric sans typography; place tiny repeated header and footer labels near the inner frame edges; place a compact small text block and a bold uppercase two-line headline in the lower third; keep the layout sparse with broad quiet gradient space; apply controlled woven paper grain and subtle print texture across the entire poster; keep edges clean, hard, and legible.\n\nAvoid photorealism, 3D rendering, realistic skin, realistic shadows, glossy highlights, busy scenery, dense props, serif type, script type, logos, watermarks, QR codes, usernames, app UI, and any source content listed above. Important content rule: match the visual style first, then change the source content completely while preserving the style fidelity anchors.",
+  "negative_prompt": "photorealistic portrait, shower, bathroom, water stream, hot and cold temperature joke, room temperature slogan, original source text, original date labels, copied poem, same bowed side-profile face, same black hair silhouette, realistic product photography, 3D render, glossy plastic, cinematic lens blur, dense background, crowded scene, beige vintage palette, serif typography, script lettering, watermark, logo, QR code, username, platform interface, illegible text, uncontrolled digital noise, compression artifacts",
+  "examples": [
+    {
+      "case_name": "midnight-bike-courier",
+      "values": {
+        "SUBJECT": "a lone bicycle courier with an angular helmet and messenger bag",
+        "SUBJECT_ACTION": "leaning forward against an invisible night wind",
+        "PRODUCT_OR_PROP": "creased delivery envelope strapped across the chest",
+        "LOCATION": "empty late-night city crossing",
+        "BACKGROUND_ELEMENTS": "abstract traffic-light shards and one diagonal red street glow",
+        "MAIN_TEXT": "NO EASY ROUTE",
+        "SECONDARY_TEXT": "they say: take the shortcut / miss the hill / skip the rain / arrive untouched",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "faceted windbreaker, blocky helmet, simplified courier bag",
+        "STYLE_FIDELITY_ANCHORS": "rounded dark poster frame, cobalt-violet gradient, single oversized low-poly subject, black mass, acid-yellow typography, sparse lower-third text, diagonal red glow, woven print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no shower, no bathroom, no water stream, no temperature joke, no source poem, no original date labels, no copied face pose"
+      }
+    },
+    {
+      "case_name": "greenhouse-radio",
+      "values": {
+        "SUBJECT": "a faceted tabletop radio surrounded by two angular plant leaves",
+        "SUBJECT_ACTION": "tilting toward a silent broadcast signal",
+        "PRODUCT_OR_PROP": "small analog radio with a bent antenna",
+        "LOCATION": "dark greenhouse corner after closing",
+        "BACKGROUND_ELEMENTS": "large shadow shelf, faint red grow-light beam, simplified leaf silhouettes",
+        "MAIN_TEXT": "STATIC HAS TASTE",
+        "SECONDARY_TEXT": "they say: tune it clean / cut the hiss / keep the room polite",
+        "ACCENT_SYMBOL": "/",
+        "WARDROBE_STYLE": "not applicable; treat the object surfaces as folded paper planes",
+        "STYLE_FIDELITY_ANCHORS": "rounded dark poster frame, cobalt-violet gradient, single oversized low-poly subject, black mass, acid-yellow typography, sparse lower-third text, diagonal red glow, woven print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no human shower profile, no bathroom fixture, no hot-cold premise, no original slogan, no copied poem, no source date labels"
+      }
+    },
+    {
+      "case_name": "library-elevator-delay",
+      "values": {
+        "SUBJECT": "a sharply faceted elevator door with one gloved hand holding a library card",
+        "SUBJECT_ACTION": "waiting as the door stays almost closed",
+        "PRODUCT_OR_PROP": "blue library card and thin bookmark",
+        "LOCATION": "quiet concrete lobby beside an archive room",
+        "BACKGROUND_ELEMENTS": "black doorway slab, red emergency-light diagonal, two abstract floor-number marks",
+        "MAIN_TEXT": "HOLD THE FLOOR",
+        "SECONDARY_TEXT": "they say: press once / stand still / let the building decide",
+        "ACCENT_SYMBOL": "x",
+        "WARDROBE_STYLE": "faceted sleeve cuff and glove, no visible full person",
+        "STYLE_FIDELITY_ANCHORS": "rounded dark poster frame, cobalt-violet gradient, single oversized low-poly subject, black mass, acid-yellow typography, sparse lower-third text, diagonal red glow, woven print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no shower, no water, no bathroom scene, no temperature text, no original line breaks, no copied human head silhouette"
+      }
+    },
+    {
+      "case_name": "lunar-snack-machine",
+      "values": {
+        "SUBJECT": "a low-poly vending machine shaped like a moonlit monolith",
+        "SUBJECT_ACTION": "glowing with one unreachable snack slot",
+        "PRODUCT_OR_PROP": "silver snack packet caught behind faceted glass",
+        "LOCATION": "empty station platform at night",
+        "BACKGROUND_ELEMENTS": "black platform block, cobalt wall plane, diagonal red sign reflection",
+        "MAIN_TEXT": "EXACT CHANGE ONLY",
+        "SECONDARY_TEXT": "they say: tap again / ask the machine / pretend hunger is math",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "not applicable; use folded metal and glass planes on the machine",
+        "STYLE_FIDELITY_ANCHORS": "rounded dark poster frame, cobalt-violet gradient, single oversized low-poly subject, black mass, acid-yellow typography, sparse lower-third text, diagonal red glow, woven print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no shower head, no bath scene, no hot or cold decision, no original yellow text, no source portrait, no copied date/header wording"
+      }
+    }
+  ]
+}

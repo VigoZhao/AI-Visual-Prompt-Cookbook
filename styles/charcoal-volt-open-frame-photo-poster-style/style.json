@@ -1,0 +1,179 @@
+{
+  "style_name": "Charcoal Volt Open-Frame Photo Poster Style",
+  "style_slug": "charcoal-volt-open-frame-photo-poster-style",
+  "style_version": "2.1.0",
+  "style_summary": "A sparse low-key photographic poster system built from a charcoal-black field, one bottom-centered subject or object, monumental volt-lime geometric typography, and a thin interrupted frame that links the image and message without visual clutter.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "Sparse commercial photo-poster composition with a strict centered axis and strong bilateral balance.",
+    "A near-black charcoal field with subtle smoky mottling, matte texture, soft vignette, and generous negative space.",
+    "Exactly one isolated photographic subject or object enters from the bottom center and occupies roughly the lower 35 to 45 percent of the canvas.",
+    "The dominant message is one short oversized headline in vivid volt-chartreuse, centered in the upper-middle field.",
+    "Primary typography is a bold clean geometric neo-grotesk with tight spacing, crisp edges, and no bevel, shadow, or dimensional effect.",
+    "Thin volt-chartreuse monoline geometry forms an interrupted open rectangle or bracket system around the headline.",
+    "A small generic abstract symbol occupies one intentional break in the linework and never resembles a real brand mark.",
+    "The photographic layer and graphic layer interlock through controlled overlap while remaining immediately legible.",
+    "Low-key straight-on photography uses deep blacks, selective warm highlights, subtle rim light, and restrained film grain.",
+    "The palette stays extremely limited: charcoal and black dominate, volt-chartreuse carries all graphic information, and natural subject tones remain subdued.",
+    "Hierarchy is immediate and uncluttered: headline first, isolated subject second, frame and tiny supporting text last.",
+    "The mood is disciplined, premium, focused, and campaign-like, with no decorative excess or busy environmental storytelling."
+  ],
+  "source_content_to_avoid": [
+    "The exact word Trained, training slogans, or close motivational variants from the source.",
+    "The Nike swoosh, Nike Pro waistband lettering, checkmark-like brand glyphs, or any real or invented logo.",
+    "The same rear-facing female athlete with long braided hair, dark sports bra, and branded performance clothing.",
+    "The exact arms-raised pose with both hands gripping or supporting the lower edge of the graphic frame.",
+    "A gym, court, workout, conditioning, competitive-sport, or athletic-achievement story premise.",
+    "The source model's identity, body silhouette, braid pattern, garment crop, and exact bottom-center crop.",
+    "The exact swoosh-above-headline arrangement, identical frame proportions, or a recognizable reconstruction of the source advertisement.",
+    "The source text hierarchy reproduced with the same words, mark, and border interruptions.",
+    "Watermarks, usernames, QR codes, platform marks, creator signatures, apparel branding, or sponsor marks."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Minimal low-key photographic campaign poster with a high-contrast neon typographic overlay.",
+    "composition_and_layout": "A strict central axis organizes a large empty charcoal field, an oversized framed headline in the upper-middle, and one photographic element rising from the bottom.",
+    "subject_placement": "The subject is isolated, centered, cropped by the bottom edge, and substantially smaller than the graphic headline so the message remains the first read.",
+    "camera_and_perspective": "Straight-on eye-level or slightly elevated camera with compressed depth, near-symmetry, and no wide-angle distortion.",
+    "typography": "One large clean geometric sans headline with tight spacing and minimal supporting copy.",
+    "color_palette_behavior": "Charcoal-black dominates; volt-chartreuse is reserved for typography and linework; warm natural highlights are confined to the photographed subject.",
+    "graphic_elements": "A thin interrupted rectangle or bracket frame, one tiny abstract center mark, and carefully controlled photo-graphic overlap.",
+    "texture_and_finish": "Matte smoky wall texture, soft vignette, restrained photo grain, crisp digital type, and crisp monoline geometry.",
+    "lighting": "Low-key directional light with selective warm edge highlights and deep shadow separation.",
+    "mood_and_cultural_reference": "Premium contemporary campaign art: disciplined, concentrated, iconic, and visually economical.",
+    "reusable_rules": "Keep one hero element, one short message, one frame system, one accent color, and extensive empty space.",
+    "things_to_avoid": "Dense copy, multiple subjects, busy scenery, glossy gradients, 3D lettering, logo imitation, or literal sports content from the reference."
+  },
+  "composition": {
+    "layout": "Use a sparse centered composition. Keep the upper field quiet, place the framed headline across the upper-middle, and let one isolated subject or object rise from the bottom center.",
+    "hierarchy": "The volt headline is the first read, the low-key photograph is the second read, and the frame, small accent symbol, and optional supporting line are tertiary.",
+    "subject_scale_and_crop": "The single subject or object occupies about 35 to 45 percent of the canvas height and is cropped only by the bottom edge; do not duplicate, tile, or collage it.",
+    "frame_system": "Build a thin open rectangle or four bracket segments around the headline. Interrupt at least one segment for a small abstract symbol and vary the gap positions and proportions from the source.",
+    "overlap": "Allow the photograph to cross or tuck just behind one lower frame segment, but never stage hands gripping the frame.",
+    "negative_space": "Preserve roughly half the image as dark, undisturbed negative space with only faint texture.",
+    "aspect_ratio_behavior": "For 4:5, stack the headline and subject vertically with tall breathing room. For 5:4, widen the frame and preserve the same centered hierarchy without adding subjects, side panels, or extra copy."
+  },
+  "typography": {
+    "primary_type": "Oversized bold geometric neo-grotesk or clean grotesk in vivid volt-chartreuse, with tight tracking and crisp flat color.",
+    "headline_behavior": "Use one short word or compact two-word phrase, centered within the open frame and rendered verbatim.",
+    "secondary_type": "Optional tiny uppercase grotesk in the same volt color, limited to one short line or code-like label.",
+    "placement": "Keep the headline in the upper-middle field and never let supporting copy compete with it.",
+    "restrictions": "No outlined letters, glow, bevel, extrusion, drop shadow, italic sports lettering, serif display type, script, distressed stencil type, or multiple competing typefaces."
+  },
+  "color_palette": {
+    "dominant": "Near-black charcoal and soot gray, approximately 80 to 90 percent of the image.",
+    "graphic_accent": "Electric volt-chartreuse around #C7FF22, used only for headline, frame, and tiny symbol.",
+    "photographic_neutrals": "Deep black, graphite, muted brown, desaturated cream, and controlled natural material tones.",
+    "highlight_behavior": "Small warm highlights on skin, wood, glass, flowers, clay, or metal may appear, but they remain subordinate to the volt graphics.",
+    "prohibited_color_behavior": "No multicolor gradients, rainbow accents, saturated blue-red split lighting, glowing neon environments, or extra brand colors."
+  },
+  "photographic_direction": {
+    "rendering": "Use realistic editorial photography rather than illustration, vector art, 3D rendering, or photomontage.",
+    "camera": "Straight-on, eye-level or slightly elevated, with normal-lens compression and a centered near-symmetrical view.",
+    "lighting": "Low-key directional studio light with deep blacks, gentle rim separation, and selective warm highlights.",
+    "background": "A nearly featureless charcoal wall or darkness with subtle smoke, mottling, or fine concrete texture.",
+    "finish": "Controlled fine grain and a soft vignette; keep type and frame sharply resolved against the photographic surface.",
+    "expression_and_gesture": "Use focused working gestures that belong to each new story and avoid triumphant, athletic, or arms-overhead posing."
+  },
+  "design_rules": [
+    "Use exactly one isolated photographic subject or object.",
+    "Use exactly one dominant short headline in volt-chartreuse.",
+    "Use one thin interrupted frame or bracket system around the headline.",
+    "Use one small generic abstract symbol that cannot be mistaken for a logo.",
+    "Keep all graphic elements in the same flat volt color.",
+    "Preserve centered balance, low layout density, and large dark negative space.",
+    "Let the subject and lower frame interact through overlap without recreating the source pose.",
+    "Keep any secondary copy to one tiny line.",
+    "Adapt the frame width and breathing room to the chosen aspect ratio without adding content.",
+    "Maintain clean commercial polish over the restrained smoky photographic grain."
+  ],
+  "do": [
+    "Keep the charcoal field dominant and visually quiet.",
+    "Make the headline the immediate first read.",
+    "Use a crisp interrupted frame with deliberate gaps and varied proportions.",
+    "Keep the new subject's action specific, grounded, and visibly different from the source.",
+    "Use selective warm rim light to separate the subject from the dark field.",
+    "Preserve the same visual economy in both 4:5 and 5:4."
+  ],
+  "avoid": [
+    "Do not use sports, training, exercise, victory, or fitness content.",
+    "Do not recreate the source person, braids, clothing, gesture, slogan, logo, or exact layout.",
+    "Do not use a swoosh, checkmark, wing, or any brand-like accent symbol.",
+    "Do not add multiple people, collage panels, product callouts, badges, stickers, charts, or long body copy.",
+    "Do not use bright scenic backgrounds, cinematic environments, volumetric neon fog, glossy gradients, lens flares, or 3D type.",
+    "Do not include watermarks, signatures, platform UI, usernames, QR codes, or logos."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} raster advertising-editorial poster in the Charcoal Volt Open-Frame Photo Poster Style. Preserve these style fidelity anchors before changing any content: {STYLE_FIDELITY_ANCHORS}. Never recreate this literal source content: {SOURCE_CONTENT_TO_AVOID}. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop or product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background details: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or styling: {WARDROBE_STYLE}. Apply these concrete style rules: use a strict centered axis on a near-black charcoal matte field with faint smoky mottling, fine grain, and a soft vignette; show exactly one realistic photographic subject or object entering from the bottom center and occupying roughly the lower 35 to 45 percent of the canvas; keep generous dark negative space; place one oversized bold geometric neo-grotesk headline in vivid flat volt-chartreuse across the upper-middle and render the requested main text verbatim; enclose the headline with a thin matching interrupted open rectangle or bracket system whose gap positions and proportions are newly composed; put one tiny generic abstract accent in a line break and ensure it does not resemble a swoosh, checkmark, wing, or logo; use any secondary text only once as a tiny uppercase line; let the photographic element subtly overlap or tuck behind the lower frame segment but never grip or support it; use straight-on eye-level or slightly elevated normal-lens photography, low-key directional light, deep blacks, selective warm rim highlights, and restrained realistic texture; keep all non-graphic subject colors muted. For 4:5, emphasize tall breathing room and vertical stacking. For 5:4, widen the frame and preserve the same centered hierarchy without adding subjects, panels, or copy. Avoid sports or training content, arms-overhead posing, rear-facing braided athletes, branded apparel, the word Trained, source slogans, swooshes, brand-like marks, exact source framing, multiple subjects, collage, dense text, busy scenery, illustration, vector-only art, 3D rendering, glossy gradients, glow, bevels, lens flare, watermarks, usernames, QR codes, platform marks, or logos. Important content rule: match the reference style first, then change the subject, action, prop, setting, text, symbol, identity, and story while preserving the style anchors.",
+  "negative_prompt": "No sports, workout, training, competition, victory, athlete, gym, court, sports bra, branded waistband, raised arms, hands gripping a frame, rear-facing braided woman, Trained text, motivational training slogan, Nike, swoosh, checkmark, wing mark, real or invented logo, exact source layout, extra people, duplicate subject, photo collage, split panels, badges, stickers, charts, product callouts, long body copy, colorful scenery, neon environment, gradient, glow, lens flare, bevel, 3D typography, illustration, vector-only art, cartoon, watermark, signature, username, QR code, platform UI, or brand mark.",
+  "examples": [
+    {
+      "case_name": "Midnight Potter",
+      "values": {
+        "SUBJECT": "an adult ceramic artist seen in quiet three-quarter profile",
+        "SUBJECT_ACTION": "shaping an asymmetric clay vessel with both hands held low at waist level",
+        "PRODUCT_OR_PROP": "a dark clay vessel on a compact pottery wheel",
+        "LOCATION": "a nearly dark ceramics studio after closing",
+        "BACKGROUND_ELEMENTS": "a barely visible charcoal wall with faint clay dust and no readable signage",
+        "MAIN_TEXT": "FORMED",
+        "SECONDARY_TEXT": "NIGHT STUDIO 04",
+        "ACCENT_SYMBOL": "a tiny open circle crossed by one short vertical line",
+        "WARDROBE_STYLE": "unbranded charcoal work shirt and dark canvas apron, softly dusted with clay"
+      }
+    },
+    {
+      "case_name": "Cellist Rehearsal",
+      "values": {
+        "SUBJECT": "a solitary adult cellist seated at the bottom center",
+        "SUBJECT_ACTION": "drawing the bow horizontally across the strings with head inclined toward the instrument",
+        "PRODUCT_OR_PROP": "an unbranded matte-wood cello and bow",
+        "LOCATION": "an empty rehearsal room at night",
+        "BACKGROUND_ELEMENTS": "near-black acoustic wall texture and a faint floor shadow, with no music-venue branding",
+        "MAIN_TEXT": "RESONATE",
+        "SECONDARY_TEXT": "ROOM 03 / TAKE 07",
+        "ACCENT_SYMBOL": "a tiny single-cycle sine-wave glyph",
+        "WARDROBE_STYLE": "minimal black concert shirt and dark trousers without labels"
+      }
+    },
+    {
+      "case_name": "Orchid Study",
+      "values": {
+        "SUBJECT": "one sculptural pale orchid plant with five irregular blossoms",
+        "SUBJECT_ACTION": "arching upward from the bottom edge as one new bud begins to open",
+        "PRODUCT_OR_PROP": "a rough unbranded charcoal ceramic planter",
+        "LOCATION": "a dark botanical study table",
+        "BACKGROUND_ELEMENTS": "soft soot-gray mottling, a trace of condensation, and no other plants",
+        "MAIN_TEXT": "UNFOLD",
+        "SECONDARY_TEXT": "SPECIMEN 07",
+        "ACCENT_SYMBOL": "a tiny abstract three-petal outline",
+        "WARDROBE_STYLE": "natural matte petals and leaves, desaturated except for restrained warm highlights"
+      }
+    },
+    {
+      "case_name": "Lantern Workshop",
+      "values": {
+        "SUBJECT": "an older craftsperson in three-quarter view at a low workbench",
+        "SUBJECT_ACTION": "polishing the glass chamber of a finished lantern with hands kept at chest level",
+        "PRODUCT_OR_PROP": "an unbranded blackened-metal storm lantern with a dim warm filament",
+        "LOCATION": "a nearly dark repair workshop",
+        "BACKGROUND_ELEMENTS": "a charcoal plaster wall, one soft bench shadow, and no visible shop signs",
+        "MAIN_TEXT": "STEADY",
+        "SECONDARY_TEXT": "WORKSHOP 12",
+        "ACCENT_SYMBOL": "a tiny four-point spark made from straight monoline strokes",
+        "WARDROBE_STYLE": "plain graphite chore coat over a black cotton shirt, no patches or labels"
+      }
+    }
+  ]
+}

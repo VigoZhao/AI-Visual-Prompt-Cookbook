@@ -1,0 +1,165 @@
+{
+  "style_name": "Acid Yellow Monument Punk Collage",
+  "style_slug": "acid-yellow-monument-punk-collage-style",
+  "style_version": "2.1",
+  "style_summary": "A dense underground-editorial poster system built from a monumental monochrome cutout, one disruptive horizontal photo splice, acid-yellow typographic attacks, technical micrographics, and rough photocopied print grain.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "the single monumental central subject",
+    "SUBJECT_ACTION": "the subject's gesture or implied action",
+    "PRODUCT_OR_PROP": "the key object integrated into the collage story",
+    "LOCATION": "the abstract or documentary setting",
+    "BACKGROUND_ELEMENTS": "supporting diagrams, marks, and environmental fragments",
+    "MAIN_TEXT": "a short original two- or three-word headline",
+    "SECONDARY_TEXT": "original utility microcopy and repeated tape wording",
+    "ACCENT_SYMBOL": "one original signal, hazard, or navigation symbol",
+    "WARDROBE_STYLE": "unbranded styling, surface material, or equipment treatment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A single oversized monochrome photographic or sculptural cutout occupies roughly half the canvas and reads as a centered monument.",
+    "One oblique or slightly skewed horizontal color-photo splice interrupts the central subject across its middle without replacing the main silhouette.",
+    "The palette is approximately 70 percent charcoal black, 20 percent chalk white and cool gray, and 10 percent electric acid yellow.",
+    "Huge jagged hand-cut display lettering overlaps the subject and is split between solid yellow fills and thin yellow outline duplicates.",
+    "Dense edge rails combine barcodes, measurement ticks, thin frames, compact utility copy, chevrons, and wireframe technical icons.",
+    "Flat collage layers and hard cut edges dominate; depth comes from overlap and crop rather than cinematic perspective.",
+    "Coarse photocopy grain, speckled paper fibers, ink distress, and slightly abraded edges unify every layer.",
+    "Lighting is stark and frontal, with crushed blacks and silvery highlights on the central monochrome subject.",
+    "The layout is busy but hierarchical: top data banner, dominant center, scattered side signals, repeated diagonal tape, and a structured footer.",
+    "The mood combines late-1990s punk zine aggression, underground music packaging, industrial warning graphics, and contemporary editorial control."
+  ],
+  "source_content_to_avoid": [
+    "Do not depict the specific classical curly-haired male marble bust or reproduce its recognizable face and torso silhouette.",
+    "Do not use fluorescent tears streaming from a statue's eyes.",
+    "Do not insert a cropped sensual mouth with a protruding tongue or finger pose across the face.",
+    "Do not use the phrase NO ONE CARES or any paraphrase that keeps the same dismissive story premise.",
+    "Do not reproduce the large fragmented wording arranged as the original phrase.",
+    "Do not use the year 2024 as a vertical side label.",
+    "Do not reproduce the exact yellow warning triangle with exclamation mark.",
+    "Do not reproduce a vertical stack of three oversized X marks.",
+    "Do not reproduce Parental Advisory or restricted-rating labels.",
+    "Do not copy the exact barcode strings, globe drawings, border geometry, creator marks, logos, or any identifiable source text."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Underground punk editorial photomontage with brutalist information graphics and photocopied zine finish.",
+    "layout_density": "High density around a clear central hierarchy; narrow breathing room appears inside the top banner and between footer modules.",
+    "subject_placement": "One very large cutout rises from the lower center and is cropped close to the canvas edges, with type and a photo splice crossing in front.",
+    "perspective": "Predominantly frontal and flattened; slight rotations and skewed strips create agitation without a deep spatial scene.",
+    "lighting": "Hard, frontal grayscale contrast with metallic white highlights, blocked shadows, and one luminous accent-color layer.",
+    "mood": "Defiant, urgent, anti-polish, youthful, and music-adjacent while remaining deliberately art-directed."
+  },
+  "composition": {
+    "hierarchy": "Build in five zones: a thin top data panel, a dominant central monument, side utility rails, diagonal repeated tape near the lower third, and a modular footer.",
+    "subject_scale": "Make the main cutout 50 to 65 percent of canvas height and allow the crop to feel intentionally oversized.",
+    "splice": "Cross the subject with one rectangular documentary photo strip, rotated no more than six degrees, occupying 18 to 25 percent of canvas height.",
+    "type_overlap": "Run the main headline diagonally or vertically through the middle-left and lower-center, alternating solid and outline letterforms.",
+    "negative_space": "Keep the background dark and active with grain, but reserve narrow gaps so the central silhouette and headline stay legible.",
+    "ratio_behavior": "For 4:5 stack the modules vertically; for 5:4 widen the top banner and footer while keeping the subject centered and the splice horizontal."
+  },
+  "typography": {
+    "display": "Custom-looking uppercase letters with irregular cut-paper angles, compressed proportions, rough edges, tight spacing, and abrupt baseline shifts.",
+    "outline_echo": "Repeat selected headline fragments as thin acid-yellow contour lettering that crosses the solid word and subject.",
+    "utility": "Use a clean narrow grotesk for compact data copy, condensed uppercase for tape text, and monospace-like numerals for indices.",
+    "behavior": "Typography behaves as both language and physical collage material; allow overlaps and partial crops but keep the short main phrase readable.",
+    "content": "All wording must be original, brief, non-branded, and unrelated to the source slogan."
+  },
+  "color_palette": {
+    "charcoal_black": "#0A0A0A",
+    "paper_white": "#F1F1EC",
+    "cool_silver": "#AEB4BA",
+    "acid_yellow": "#F4F000",
+    "distribution": "Use charcoal as the field, white and silver for the subject and information rails, and acid yellow only for the display type, splice tint, tape, and one signal symbol.",
+    "behavior": "No additional saturated hues; the horizontal photo strip may be duotoned through yellow and dirty brown-black only."
+  },
+  "photographic_direction": {
+    "main_subject": "Use an isolated archival-looking object or character cutout converted to stark monochrome, with crisp silhouette edges softened only by print distress.",
+    "insert_strip": "Use a different close documentary crop related to the case action; duotone it acid yellow and black, then paste it across the subject as a physical editorial splice.",
+    "finish": "Apply one coherent photocopy grain layer, light paper speckle, crushed shadows, and controlled edge abrasion.",
+    "camera": "Front-facing hero view or three-quarter view with minimal lens distortion; avoid cinematic depth of field and glossy advertising polish."
+  },
+  "design_rules": [
+    "Establish the central monochrome monument before adding text or micrographics.",
+    "Use exactly one dominant horizontal documentary splice per poster.",
+    "Confine saturated color to acid yellow and keep it below roughly 15 percent of the frame.",
+    "Use one short display phrase and one small family of repeated secondary wording.",
+    "Balance irregular handmade headline forms with precise technical frames, barcodes, ticks, and diagrams.",
+    "Keep all marks unbranded and generate original footer information blocks rather than imitating official rating systems.",
+    "Maintain the same density and hierarchy in both ratios; reflow modules instead of simply cropping a single composition."
+  ],
+  "do": [
+    "Do preserve the black-white-yellow ratio, flat layered cutout logic, and aggressive print texture.",
+    "Do let the headline collide with the subject while preserving an obvious reading order.",
+    "Do use meaningful case-specific micrographics such as gauges, maps, waveforms, or calibration marks.",
+    "Do keep the photo splice visibly rectangular, editorial, and distinct from the monochrome monument.",
+    "Do use original wording and neutral invented data labels."
+  ],
+  "avoid": [
+    "Avoid polished 3D rendering, smooth vector cleanliness, luxury editorial minimalism, and cinematic environments.",
+    "Avoid rainbow palettes, gradients, neon glow, soft pastel colors, and multiple competing accent hues.",
+    "Avoid more than one large subject or more than one dominant photo splice.",
+    "Avoid literal replicas of standard warning signs, music rating labels, logos, years, and source slogans.",
+    "Avoid illegible walls of text, fake platform marks, watermarks, usernames, QR codes, and signatures."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished poster in the \"Acid Yellow Monument Punk Collage\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nMatch the style fidelity anchors before interpreting the new content. Build a five-zone composition with a thin framed data banner at the top, one colossal monochrome cutout centered as a monument, narrow barcode and measurement rails along the sides, repeated diagonal acid-yellow tape near the lower third, and an original modular information footer. Interrupt the central subject with exactly one slightly skewed horizontal documentary photo splice related to the action, duotoned acid yellow and dirty black. Keep the scene flattened and constructed through hard paper-cut overlaps rather than deep perspective.\n\nSet the short main text in huge jagged uppercase hand-cut display letters that overlap the subject, mixing solid acid-yellow forms with thin yellow outline echoes. Set supporting copy in narrow white grotesk, condensed black-on-yellow tape type, and compact index numerals. Use original wording only. Keep the palette near 70 percent charcoal black, 20 percent chalk white and cool silver, and 10 percent electric acid yellow, with no other saturated hue. Apply stark frontal grayscale lighting, crushed black shadows, silvery highlights, coarse photocopy grain, paper fibers, ink abrasion, and slightly distressed edges. Add only case-relevant technical micrographics such as wireframe diagrams, ticks, chevrons, waveforms, calibration frames, or the supplied accent symbol.\n\nAvoid polished 3D rendering, smooth vector art, glossy advertising, deep cinematic space, gradients, rainbow color, soft pastel styling, multiple large subjects, multiple photo strips, standard rating labels, recognizable logos, exact warning-sign replicas, watermarks, usernames, QR codes, and source-identifying content. Important content rule: preserve the poster family's hierarchy, density, typography behavior, palette, collage grammar, and print finish while changing the source subject, action, prop, scene, text, identity, and story premise.",
+  "negative_prompt": "polished 3D render, clean vector poster, glossy commercial advertising, cinematic environment, deep depth of field, gradient, rainbow palette, pastel palette, neon glow, smooth digital surfaces, minimalist layout, multiple large subjects, multiple horizontal photo strips, classical male marble bust, fluorescent tears, sensual tongue or finger crop, dismissive source slogan, 2024 side label, standard warning triangle, triple-X stack, parental advisory label, restricted-rating label, real logo, brand mark, watermark, username, QR code, creator signature, illegible long text",
+  "examples": [
+    {
+      "case_name": "orbital-repair-signal",
+      "values": {
+        "SUBJECT": "a vintage astronaut helmet and upper torso rendered as a monumental monochrome archival cutout",
+        "SUBJECT_ACTION": "leaning forward while repairing a failed communications relay",
+        "PRODUCT_OR_PROP": "a circular radio transceiver with exposed cables and an analog frequency dial",
+        "LOCATION": "an abstract orbital maintenance bay represented through flat technical fragments",
+        "BACKGROUND_ELEMENTS": "star-map dots, calibration ticks, directional chevrons, a wireframe satellite, and narrow signal bars",
+        "MAIN_TEXT": "BEYOND SIGNAL",
+        "SECONDARY_TEXT": "CHANNEL LOST • KEEP MOVING • SECTOR 09",
+        "ACCENT_SYMBOL": "a split lightning-bolt signal glyph",
+        "WARDROBE_STYLE": "creased utility flight suit with unlabeled blank patches and scuffed hardware"
+      }
+    },
+    {
+      "case_name": "abyss-pressure-zone",
+      "values": {
+        "SUBJECT": "an antique copper deep-sea diving helmet and shoulders transformed into a towering monochrome cutout",
+        "SUBJECT_ACTION": "bracing against pressure while turning a manual oxygen valve",
+        "PRODUCT_OR_PROP": "a round pressure gauge connected to a thick ribbed air hose",
+        "LOCATION": "an abstract ocean trench rendered as black paper space",
+        "BACKGROUND_ELEMENTS": "depth contours, bubble diagrams, sonar arcs, descending numerals, and compact pressure scales",
+        "MAIN_TEXT": "PRESSURE ZONE",
+        "SECONDARY_TEXT": "DESCEND SLOW • HOLD THE LINE • DEPTH 071",
+        "ACCENT_SYMBOL": "a concentric sonar-pulse glyph",
+        "WARDROBE_STYLE": "heavy canvas dive suit with worn seams, metal clasps, and no insignia"
+      }
+    },
+    {
+      "case_name": "night-rider-service",
+      "values": {
+        "SUBJECT": "a scratched full-face motorcycle helmet mounted above armored shoulders as a monumental monochrome cutout",
+        "SUBJECT_ACTION": "tilting toward a gloved mechanic tightening the visor hinge",
+        "PRODUCT_OR_PROP": "a compact torque wrench and a circular brake rotor",
+        "LOCATION": "an abstract midnight pit garage built from flat black collage planes",
+        "BACKGROUND_ELEMENTS": "lap marks, speed ticks, a wireframe wheel, diagonal route arrows, and clipped service data",
+        "MAIN_TEXT": "RIDE THE NIGHT",
+        "SECONDARY_TEXT": "CHECK • LOCK • RUN • BAY 06",
+        "ACCENT_SYMBOL": "a broken circular speedometer glyph",
+        "WARDROBE_STYLE": "matte protective riding jacket with scuffed panels and no team branding"
+      }
+    },
+    {
+      "case_name": "raven-static-tower",
+      "values": {
+        "SUBJECT": "a large mechanical raven assembled from brushed metal plates, isolated as a monumental monochrome cutout",
+        "SUBJECT_ACTION": "perching on a radio mast while opening one articulated wing toward the signal",
+        "PRODUCT_OR_PROP": "a portable cassette receiver with a long telescoping antenna",
+        "LOCATION": "an abstract rooftop transmission station at night",
+        "BACKGROUND_ELEMENTS": "waveform fragments, wind arrows, wireframe antenna cones, frequency grids, and tiny storm coordinates",
+        "MAIN_TEXT": "AFTER STATIC",
+        "SECONDARY_TEXT": "TUNE IN • WEATHER BREAK • BAND 13",
+        "ACCENT_SYMBOL": "a fractured radio-wave glyph",
+        "WARDROBE_STYLE": "weathered aluminum feather plates with visible bolts, scratches, and no emblem"
+      }
+    }
+  ]
+}

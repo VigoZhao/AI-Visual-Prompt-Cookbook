@@ -1,0 +1,189 @@
+{
+  "style_name": "Acid Lime Cutout Zine Poster Style",
+  "style_slug": "acid-lime-cutout-zine-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A loud horizontal-or-mobile youth-collage poster style built from fluorescent acid-lime fields, black torn-paper borders, grayscale photocopy cutout subjects, rough lime-and-black sticker outlines, ripped newsprint panels, checkerboard voids, jagged starbursts, and heavy gothic-graffiti display lettering.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main cutout subject, object, performer, worker, collector, rider, maker, or scene figure",
+    "SUBJECT_ACTION": "bold pose or action that changes the source pose and story",
+    "PRODUCT_OR_PROP": "featured object, tool, product, instrument, vehicle, kit, or prop",
+    "LOCATION": "new setting or background world implied by the collage panels",
+    "BACKGROUND_ELEMENTS": "secondary torn-paper textures, type scraps, checkerboard gaps, and graphic marks",
+    "MAIN_TEXT": "large original left or right display word",
+    "SECONDARY_TEXT": "small repeated microtext, caption fragments, or side label text",
+    "ACCENT_SYMBOL": "jagged arrow, burst, sawtooth sticker, slash, star, tape tab, or marker mark",
+    "WARDROBE_STYLE": "subject styling or material treatment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Fluorescent acid-lime or chartreuse background dominates the surface, with black and white acting as hard graphic counterweights.",
+    "Black torn-paper bands, rough ripped silhouettes, and uneven handmade edges frame the composition instead of clean rectangular borders.",
+    "A large grayscale photocopy cutout subject or object sits near the center, outlined by stacked black and acid-lime keylines like a pasted sticker.",
+    "The central cutout uses manga-zine or photocopied editorial rendering: high contrast, visible grain, sketchy shadows, and hard black contour marks.",
+    "Dense collage panels sit behind and around the subject, mixing ripped newsprint microtext, white paper scraps, black voids, and checkerboard transparency patterns.",
+    "Large decorative type flanks or overlaps the subject, using gothic, graffiti, bubble, or blackletter-inspired display lettering with thick black fill and white/lime outlines.",
+    "Small pixel-like corner captions and repeated microtext blocks appear as texture, but they must be original and non-branded.",
+    "Jagged starbursts, sawtooth arrows, torn stickers, tape tabs, and spiky black shapes puncture the edges and corners.",
+    "The layout is crowded and asymmetrical, with shallow poster depth: flat collage layers plus one dominant cutout, not a realistic scene.",
+    "Palette stays restricted to acid lime, ink black, paper white, smoky gray, and occasional transparent checkerboard pattern.",
+    "The finish feels like a scanned DIY zine, screen-printed street flyer, and social banner hybrid with visible Xerox grit and rough registration."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a young woman or anime-styled girl sitting on a stool in the center.",
+    "Do not use the original low seated pose, stool prop, oversized shoes as the story focus, hoodie text, or same body silhouette.",
+    "Do not copy the visible names, creator signature, watermark-like corner labels, design credit, or any source-specific words.",
+    "Do not reference Taylor Swift, Nirvana, blue.gin, gin design, the exact blackletter words, or close variants of the source text.",
+    "Do not reproduce the same left-right text placement, exact starburst positions, same torn paper shapes, or same central character identity.",
+    "Do not include real brand marks, celebrity names, platform logos, usernames, QR codes, app chrome, or creator IDs.",
+    "Do not preserve the original story premise of a moody seated fashion figure on a stool framed by music or fan-text scraps."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "acid-lime DIY zine poster, grunge cutout banner, photocopy manga collage, streetwear social flyer, blackletter sticker composition",
+    "composition_and_layout": "A fluorescent lime field is interrupted by black torn-paper top and bottom bands. A large grayscale cutout sits forward at the center while ripped paper panels, checkerboard gaps, and display lettering crowd the left and right sides. Corners carry jagged bursts and small caption labels.",
+    "subject_placement": "The main subject is oversized, frontal, and sticker-like, usually centered or slightly off center. It overlaps background panels and text, with thick lime and black outlines separating it from the flat field.",
+    "camera_angle_or_perspective": "Poster depth is shallow and collage-based. The subject may use mild low-angle or foreshortened drawing, but the background remains flat, layered, and orthographic.",
+    "typography_style": "Blackletter, gothic graffiti, bubble script, and pixel-caption fragments coexist. Display words are thick, irregular, outlined, and ornamental; microtext is repeated as paper texture rather than long readable paragraphs.",
+    "color_palette_behavior": "Acid lime carries the field and outline glow; black supplies ripped borders, type mass, and graphic symbols; white supplies paper scraps and highlights; grayscale cutouts provide depth without adding new hue families.",
+    "graphic_elements": "torn paper rectangles, black rough bands, checkerboard transparency blocks, faux newsprint scraps, spiky stars, arrow bursts, marker slashes, lime contour lines, black stickers, and rough outlined display words",
+    "texture_and_finish": "photocopy grain, halftone shadows, scanner grit, rough paper tears, noisy ink edges, mild print misregistration, and a handmade paste-up finish",
+    "lighting": "No natural scene lighting governs the whole poster. The cutout has high-contrast grayscale shading while every graphic layer remains flat and screen-printed.",
+    "mood": "raw, noisy, youthful, mischievous, underground, zine-like, high-impact, and intentionally overprinted"
+  },
+  "composition": {
+    "primary_structure": [
+      "Begin with a full-frame acid-lime background.",
+      "Add black torn-paper bands along at least two edges, preferably top and bottom, with ragged uneven silhouettes.",
+      "Place a large grayscale photocopy cutout subject in the center or slightly off center, scaled to dominate the poster.",
+      "Wrap the cutout in thick black and acid-lime sticker outlines with rough edge wobble.",
+      "Layer ripped white paper panels, newsprint blocks, and checkerboard void patches behind the subject.",
+      "Place one large ornamental display word on each side or one dominant word that wraps around the subject.",
+      "Use jagged bursts, spiky arrows, slash marks, and torn sticker shapes in the corners.",
+      "Use small repeated microtext and pixel-caption fragments as texture only, not as long body copy.",
+      "Keep the poster dense and asymmetrical while preserving three reads: cutout subject, display text, collage texture."
+    ],
+    "vertical_9x16": "Stack the system for mobile: black torn band at top, large cutout through the middle, display lettering above and below or split on the sides, paper scraps behind the subject, and jagged bursts near the corners.",
+    "horizontal_16x9": "Use the banner logic: subject centered, display lettering flanking left and right, black torn bands across top and bottom, ripped paper panels behind the subject, and bursts or arrows cutting into the corners."
+  },
+  "typography": {
+    "headline": "large custom display words in blackletter, gothic graffiti, or bubble-script style, thick black fill, rough white interior texture, and acid-lime or white contour outlines",
+    "secondary_text": "small repeated microtext blocks on paper scraps and tiny corner captions; text should be short, original, and partly textural",
+    "text_orientation": "mix horizontal display words with tilted scraps, angled side captions, and repeated texture blocks",
+    "text_behavior": "type behaves like pasted artwork and ink texture; avoid clean UI fonts, long paragraphs, exact source wording, names, brand slogans, or watermarks"
+  },
+  "color_palette": {
+    "acid_lime": "#BFFF16",
+    "electric_chartreuse": "#D3FF24",
+    "ink_black": "#030303",
+    "paper_white": "#F5F5EC",
+    "photocopy_gray": "#7B7B76",
+    "smoky_shadow": "#2B2B2B",
+    "checker_gray": "#5C5C5C",
+    "pale_lime_edge": "#E8FF66"
+  },
+  "image_treatment": {
+    "cutout_rendering": "high-contrast grayscale photocopy or manga-editorial cutout with thick black contour marks, rough paper grain, halftone noise, and sketch-like internal shadows",
+    "linework": "heavy black lines, uneven sticker outlines, scratchy ink edges, jagged tears, and lime echo keylines",
+    "fills": "flat acid-lime field, flat black border shapes, white paper scrap panels, grayscale subject, and checkerboard void patches",
+    "texture": "visible Xerox grit, torn paper fibers, scan noise, halftone patches, repeated microtype, and rough registration",
+    "shading": "subject can have dramatic grayscale shadowing; all poster graphics stay flat with no glossy bevels or realistic cast shadows",
+    "detail_density": "dense but readable, with enough clutter to feel pasted-up while keeping the central cutout and big type legible"
+  },
+  "design_rules": [
+    "Preserve the acid-lime, black, white, and grayscale palette without adding a broad rainbow or pastel range.",
+    "Make the main cutout large, grayscale, photocopied, and separated by thick black and lime sticker outlines.",
+    "Use rough torn-paper bands and jagged collage edges as structural elements, not minor decoration.",
+    "Use ornamental gothic-graffiti display lettering as a major layer around the subject.",
+    "Keep checkerboard voids, newsprint scraps, and repeated microtext visible behind the subject.",
+    "Place starbursts, arrows, and spiky sticker marks near edges and corners to create aggressive movement.",
+    "Keep the composition flat, crowded, and poster-like instead of turning it into a realistic photographed scene.",
+    "Change the subject, prop, text, action, and story premise completely away from the source image."
+  ],
+  "do": [
+    "Use a fluorescent acid-lime field with black torn-paper framing.",
+    "Use a high-contrast grayscale photocopy cutout as the visual anchor.",
+    "Use thick black and lime sticker outlines around major cutouts.",
+    "Use ripped newsprint panels, checkerboard patches, and repeated microtext as collage texture.",
+    "Use large custom gothic-graffiti display words that flank or overlap the subject.",
+    "Use jagged bursts, arrows, slashes, and torn stickers to activate corners.",
+    "Keep the final image noisy, handmade, scanned, and screen-printed."
+  ],
+  "avoid": [
+    "seated anime girl, stool, hoodie wordmark, source shoes-as-focus, same central pose, same figure silhouette",
+    "Taylor Swift references, Nirvana references, blue.gin, gin design, copied blackletter words, exact source labels, creator signatures",
+    "watermark, username, QR code, platform logo, app interface, real brand mark, celebrity name, identifiable real person",
+    "clean corporate layout, minimalist whitespace, elegant editorial typography, polished UI, luxury fashion campaign",
+    "photorealistic full scene, 3D render, glossy bevels, soft pastel palette, smooth gradients, cinematic depth of field",
+    "long readable paragraphs, exact product packaging, neat rectangular grid, realistic shadows unifying all layers"
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished raster poster image in the Acid Lime Cutout Zine Poster Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location or implied scene: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main display text: {MAIN_TEXT}. Secondary microtext: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply the visual system first: fluorescent acid-lime field; black torn-paper top and bottom bands; large central grayscale photocopy cutout with rough manga-zine shading; thick black and acid-lime sticker outlines; ripped white newsprint panels; checkerboard void patches; large gothic-graffiti display lettering flanking or overlapping the subject; small pixel-caption fragments and repeated microtext as texture; jagged starbursts, spiky arrows, slash marks, and torn stickers near corners; restricted acid lime, black, paper white, and smoky grayscale palette; scanned Xerox grit, halftone, rough paper tears, and screen-print registration noise. Keep the composition dense, flat, asymmetrical, and poster-like. Preserve the style anchors before content novelty, then change all source content with a new subject, action, prop, text, setting, and story premise. Avoid watermarks, usernames, creator IDs, QR codes, platform logos, real brand marks, celebrity references, copied source text, copied source labels, the original seated figure, stool, hoodie wordmark, source shoes-as-focus, exact pose, exact left-right text layout, polished corporate typography, clean UI, 3D render, glossy bevels, pastel palette, and photorealistic unified scene lighting.",
+  "negative_prompt": "watermark, username, creator ID, QR code, platform logo, app chrome, real brand mark, celebrity name, copied source text, copied source label, blue.gin, gin design, Taylor Swift, Nirvana, seated anime girl, stool, hoodie wordmark, same sitting pose, source shoes as focus, exact source layout, clean corporate poster, minimalist whitespace, elegant editorial typography, polished UI, luxury campaign, photorealistic full scene, identifiable real person, 3D render, glossy bevel, smooth gradient, pastel palette, cinematic depth of field, long readable paragraphs, neat grid, realistic cast shadows over every layer",
+  "examples": [
+    {
+      "case_name": "midnight-bike-repair",
+      "values": {
+        "SUBJECT": "a grayscale photocopy courier mechanic cutout",
+        "SUBJECT_ACTION": "kneeling beside a half-folded bicycle while tightening a chain",
+        "PRODUCT_OR_PROP": "folding bicycle, wrench, and small patch kit",
+        "LOCATION": "late-night curbside repair stop implied through pasted paper scraps",
+        "BACKGROUND_ELEMENTS": "ripped repair-ticket fragments, checkerboard void panels, black torn border strips, tiny chain diagrams, and repeated microtext",
+        "MAIN_TEXT": "FIX FAST",
+        "SECONDARY_TEXT": "night shift / parts list / chain check",
+        "ACCENT_SYMBOL": "jagged lightning arrow",
+        "WARDROBE_STYLE": "baggy utility vest, work gloves, cuffed cargo pants, grayscale photocopy treatment",
+        "STYLE_FIDELITY_ANCHORS": "acid-lime field, black torn bands, central grayscale photocopy cutout, thick black and lime outlines, ripped newsprint panels, checkerboard gaps, gothic-graffiti lettering, jagged starbursts, Xerox grit",
+        "SOURCE_CONTENT_TO_AVOID": "no seated anime girl, no stool, no source hoodie word, no music fan-text scraps, no copied names, no creator signature, no exact left-right source words"
+      }
+    },
+    {
+      "case_name": "rooftop-radio-garden",
+      "values": {
+        "SUBJECT": "a grayscale photocopy rooftop radio host cutout",
+        "SUBJECT_ACTION": "leaning forward to tune a portable transmitter with one hand raised",
+        "PRODUCT_OR_PROP": "boxy radio transmitter, coiled cable, and paper antenna tags",
+        "LOCATION": "rooftop garden broadcast corner implied by collage fragments",
+        "BACKGROUND_ELEMENTS": "ripped signal maps, checkerboard window gaps, black torn paper skyline, repeated frequency microtext, and sticker tape tabs",
+        "MAIN_TEXT": "AIR WAVE",
+        "SECONDARY_TEXT": "roof signal / low power / live notes",
+        "ACCENT_SYMBOL": "spiky broadcast burst",
+        "WARDROBE_STYLE": "oversized windbreaker, fingerless gloves, loose trousers, grayscale photocopy ink shadows",
+        "STYLE_FIDELITY_ANCHORS": "fluorescent lime background, black ripped edges, large grayscale cutout, lime sticker keyline, torn newsprint blocks, checkerboard voids, blackletter-graffiti display type, corner bursts, scan grain",
+        "SOURCE_CONTENT_TO_AVOID": "no stool pose, no original character, no source text, no Taylor Swift or music brand fragments, no blue.gin or design credit, no copied star positions"
+      }
+    },
+    {
+      "case_name": "basement-tea-club",
+      "values": {
+        "SUBJECT": "a grayscale photocopy tea-club server cutout",
+        "SUBJECT_ACTION": "balancing a metal tray while stepping through a torn paper doorway",
+        "PRODUCT_OR_PROP": "small teapot, stacked cups, and stamp-like menu cards",
+        "LOCATION": "basement pop-up tea room suggested by pasted flyers and paper windows",
+        "BACKGROUND_ELEMENTS": "ripped menu scraps, checkerboard shadow blocks, torn black arches, repeated steep-time microtext, and rough tape corners",
+        "MAIN_TEXT": "STEEP CLUB",
+        "SECONDARY_TEXT": "after hours / cup count / hot pour",
+        "ACCENT_SYMBOL": "sawtooth steam sticker",
+        "WARDROBE_STYLE": "apron over bulky sweater, wide trousers, monochrome photocopy shading",
+        "STYLE_FIDELITY_ANCHORS": "acid chartreuse field, black torn-paper frame, oversized grayscale sticker cutout, thick black and lime contour, white newsprint scraps, checkerboard patches, ornate graffiti type, jagged marks, halftone Xerox texture",
+        "SOURCE_CONTENT_TO_AVOID": "no seated fashion figure, no stool, no hoodie logo, no original names, no source blackletter words, no identical central silhouette"
+      }
+    },
+    {
+      "case_name": "warehouse-tape-night",
+      "values": {
+        "SUBJECT": "a grayscale photocopy cassette archivist cutout",
+        "SUBJECT_ACTION": "standing in a wide stance while pulling tape from a cracked cassette",
+        "PRODUCT_OR_PROP": "transparent cassette, marker labels, and small storage case",
+        "LOCATION": "warehouse listening corner implied through torn flyer layers",
+        "BACKGROUND_ELEMENTS": "ripped track-list scraps, checkerboard holes, black torn ceiling band, repeated catalog microtext, and angular sticker arrows",
+        "MAIN_TEXT": "TAPE NIGHT",
+        "SECONDARY_TEXT": "rewind / lost mix / side notes",
+        "ACCENT_SYMBOL": "black sawtooth star",
+        "WARDROBE_STYLE": "boxy jacket, oversized work pants, chunky boots, grayscale scan-copy treatment",
+        "STYLE_FIDELITY_ANCHORS": "neon acid-lime field, black torn bands, central grayscale photocopy subject, stacked sticker outlines, ripped paper collage, checkerboard voids, gothic-graffiti words, spiky stars, rough print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no anime girl on stool, no hoodie wordmark, no original visible names, no Taylor Swift or Nirvana references, no design watermark, no same sitting pose"
+      }
+    }
+  ]
+}

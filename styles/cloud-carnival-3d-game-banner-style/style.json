@@ -1,0 +1,183 @@
+{
+  "style_name": "Cloud Carnival 3D Game Banner Style",
+  "style_slug": "cloud-carnival-3d-game-banner-style",
+  "style_version": "1.0.0",
+  "style_summary": "A bright mobile-game campaign key-visual style built from candy-colored cloud worlds, glossy chibi 3D mascots, floating fantasy rides, and oversized Chinese 3D headline typography. The layout uses a left-heavy block of blue-white-yellow title lettering, a right-side action cluster of round toy-like characters, soft misty sky islands, sparkles, star accents, and polished commercial lighting for a cheerful fantasy-party launch poster.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Asymmetric game-KV hierarchy: giant Chinese 3D headline mass on the left or upper-left, energetic character action on the right or lower-right, and soft cloud-world depth behind them.",
+    "Glossy chibi 3D rendering with rounded toy-like anatomy, oversized eyes, small expressive mouths, thick soft hair or plush surfaces, and bright specular highlights.",
+    "Candy sky palette dominated by aqua, cyan, sky blue, cloud white, mint green, lemon yellow, lavender, and small coral-orange accents.",
+    "Headline typography is bold, stacked, beveled, and outlined: white and electric-blue outer strokes with warm yellow fills, chunky shadowing, and sticker-like readability.",
+    "Floating fantasy environment with misty clouds, miniature islands, bridges, tiny towers, soft balloons, rails, stars, and curved ride paths fading into depth.",
+    "Diagonal action flow from lower-left toward upper-right or from headline into character cluster, with ropes, trails, bubbles, stars, and motion arcs tying the layout together.",
+    "Soft atmospheric blur around the edges, sharp central mascots, volumetric pastel clouds, small sparkles, lens-like glints, and clean high-key daylight.",
+    "Decorative star icons, rounded badges, tiny dot bursts, comet trails, and cute UI-like labels act as graphic glue but never become real logos.",
+    "The design feels like a polished Chinese mobile-game launch banner, not a flat poster, not photorealism, and not a dark cinematic scene.",
+    "Horizontal versions preserve a wide banner read with text on the left and characters on the right; vertical versions stack headline above or beside the character cluster without losing the oversized type.",
+    "Every sample must keep dense commercial key-art finishing: no sparse minimalism, no rough sketch texture, no grunge, and no plain single-character render.",
+    "The style must preserve playful fantasy-party energy while changing the literal story, cast, vehicle, wording, brand marks, and mascot identities."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original game name, source Chinese headline, source secondary copy, source date, Tencent Games mark, TiMi mark, Weibo watermark, copyright footer, or top-right logo lockup.",
+    "Do not reuse the original green hooded child-like character, duck pilot, cats hanging in the sky, grey cat, yellow floating creature, purple saucer ride, umbrella pole, lantern, or same rescue-chain action.",
+    "Do not copy the exact left title layout, exact blue banner strip, exact cloud/island placement, exact top microcopy spacing, or original logo corner composition.",
+    "Do not include recognizable real brand marks, creator handles, QR codes, platform UI, social watermark text, or copyright signatures.",
+    "Do not duplicate the story premise of a specific party-game beta launch with the same cast flying over the same pastel island world.",
+    "Do not use the exact original text colors as a brand lockup; preserve the broader blue-white-yellow beveled type behavior while changing all wording."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Glossy chibi 3D mobile-game promotional key art with oversized Chinese 3D display typography and pastel cloud-world fantasy scenery.",
+    "composition_logic": "The frame is split by a powerful typographic mass and a character-action mass. Large stacked title text dominates one side, while chibi mascots ride, fly, or swing through the opposite side. Clouds, stars, ropes, trails, and floating islands bridge the two masses.",
+    "subject_placement": "The main subject cluster should sit close to the viewer and overlap foreground mist or ride props. Secondary mascots can appear in smaller background bubbles or floating vehicles, but the main action must remain readable.",
+    "camera_perspective": "Wide-angle fantasy key-art perspective with elevated aerial depth. The viewer looks across a cloud sea toward floating islands, while the foreground vehicle or character cluster pushes diagonally toward the camera.",
+    "typography_behavior": "Huge Chinese headline lettering is the second hero: thick, bevelled, high-contrast, white and blue outline, yellow or orange filled characters, stacked in two or three punchy lines with small star accents and a short ribbon-like subtitle below.",
+    "color_behavior": "Aqua and sky blue create the base atmosphere. White cloud mist softens the edges. Lemon yellow headline fills, mint-green props, lavender ride pieces, coral accents, and small star glows create candy-like contrast.",
+    "graphic_elements": "Cloud puffs, star decals, sparkle glints, comet trails, curved path lines, bubble frames, mini floating islands, rounded badge shapes, small fictional campaign captions, and ribbon strips.",
+    "texture_and_finish": "Polished C4D-like 3D illustration with toy-plastic highlights, soft plush details, clean fog layers, depth-of-field softness, and glossy commercial game-ad sharpness.",
+    "lighting": "High-key fantasy daylight with cool sky bounce, soft rim highlights, glinting white edges, and warm yellow type glow.",
+    "mood_and_cultural_reference": "Cheerful, cute, kinetic, family-friendly mobile-game party fantasy; a bright launch banner or social campaign KV with strong Chinese display typography."
+  },
+  "composition": {
+    "layout": "Use a dense commercial banner layout with a giant stacked Chinese headline and a close chibi action cluster. Keep the typography and mascot cluster interlocked by arcs, ropes, sparkles, and cloud trails.",
+    "scale": "For 16:9, title text should occupy roughly 35-45 percent of the width and the main subject cluster 35-45 percent. For 9:16, stack the title across the top half and let the character cluster burst through the middle or lower half.",
+    "depth": "Layer the image as distant pastel islands, cloud fog, midground ride paths, sharp foreground mascots and props, then type, star accents, and glow details.",
+    "motion": "Use diagonal pulls, swinging ropes, flight trails, comet arcs, floating bubbles, and drifting mist to make the poster feel mid-adventure.",
+    "negative_space": "Keep enough softened cloud space around the title for readability, but do not allow the poster to become sparse or editorial."
+  },
+  "typography": {
+    "headline": "Oversized Chinese 3D display letters with thick white bevels, electric-blue outer outlines, yellow-orange filled characters, deep blue drop shadows, rounded corners, and energetic stacked rhythm.",
+    "secondary_text": "Short fictional campaign captions in compact sans-serif Chinese or uppercase English, usually on a blue ribbon strip, small top-line microcopy, or tiny badge.",
+    "accent_type": "Use star icons, dot bursts, small rounded speech-bubble labels, and ribbon captions as supporting type texture.",
+    "text_rule": "Use new fictional copy only. Keep the words short, promotional, and graphic. Never reuse source wording, brand names, dates, or watermark-like text."
+  },
+  "color_palette": {
+    "dominant": [
+      "sky cyan",
+      "clear aqua",
+      "cloud white",
+      "soft mint",
+      "pastel lavender"
+    ],
+    "accents": [
+      "lemon yellow",
+      "warm orange",
+      "coral red",
+      "toy purple",
+      "star gold"
+    ],
+    "behavior": "Maintain a mostly cool blue and white cloud atmosphere, then make the headline and small star graphics pop with yellow-orange warmth. Keep character colors candy-bright but balanced against the blue sky field."
+  },
+  "image_treatment": {
+    "medium": "High-resolution glossy 3D illustration with chibi game-character rendering and polished campaign-poster compositing.",
+    "materials": "Soft plush, smooth toy plastic, glossy enamel eyes, translucent bubble glows, matte cloud fog, and shiny bevelled typography.",
+    "lighting": "Clean high-key daylight, cool sky reflections, soft rim highlights, and warm glints on type edges and props.",
+    "finish": "Commercial mobile-game key art: crisp center, softly blurred edges, pastel volumetric cloud depth, sparkles, no analog paper texture."
+  },
+  "design_rules": [
+    "Build each image as a finished game launch banner or poster, not a concept sketch or isolated character render.",
+    "Use a giant Chinese 3D headline as a primary graphic object and keep it readable at thumbnail size.",
+    "Use one new chibi hero cluster with toy-like 3D materials, expressive faces, and an action prop or ride that is not from the source.",
+    "Place the action in a floating cloud-world environment with soft islands, stars, bubbles, trails, and misty depth.",
+    "Preserve the blue-white-yellow typographic energy, pastel fantasy lighting, and dense social-campaign polish.",
+    "Change all literal content: subject, ride, prop, text, story premise, logo placement, and secondary copy.",
+    "Use fictional microcopy only and avoid all watermark, platform, company, or product identity marks.",
+    "For vertical output, adapt the layout without shrinking the headline into a small caption; the type remains a hero element."
+  ],
+  "do": [
+    "Use glossy chibi 3D mascots, pastel cloud islands, floating ride props, sparkle stars, and large Chinese 3D headline lettering.",
+    "Use a cool aqua-blue atmosphere with lemon-yellow headline accents and clean white bevels.",
+    "Use diagonal action, ropes, trails, bubbles, and mist to connect the character cluster with the title.",
+    "Use fictional campaign copy, fictional fantasy activities, and new non-source mascot identities.",
+    "Make each sample feel like polished mobile-game key art ready for a banner or social launch poster."
+  ],
+  "avoid": [
+    "Do not copy the original characters, duck, cats, green hood, purple saucer, umbrella pole, lantern, chain pose, exact game text, logo, watermark, or date.",
+    "Do not use real brand marks, platform UI, QR codes, creator handles, copyright lines, app-store badges, or source-like lockups.",
+    "Do not shift into flat vector art, anime cel shading, photoreal fantasy, dark sci-fi, paper collage, grunge zine, or minimal editorial layout.",
+    "Do not make the headline small, thin, monochrome, purely Latin, or detached from the character action.",
+    "Do not overcrowd the scene with so many unrelated props that the title and main character cluster become unreadable."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished mobile-game campaign key visual in the Cloud Carnival 3D Game Banner Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop or product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these visual rules: asymmetrical Chinese mobile-game KV layout; giant stacked Chinese 3D headline with thick white bevels, electric-blue outlines, lemon-yellow or orange fills, deep blue shadows, and tiny star accents; glossy chibi 3D mascots with rounded toy-like anatomy, oversized eyes, expressive faces, plush or smooth plastic materials, and bright catchlights; pastel cloud-world background with aqua sky, cyan sea-of-clouds, floating miniature islands, soft mist, bridges, balloons, bubbles, sparkles, and curved ride trails; diagonal action flow from text to character cluster; clean high-key daylight, volumetric fog, glinting edges, polished commercial game-ad finish. Important content rule: preserve the style anchors first, then change the content completely from the source. Use only fictional copy and no recognizable brand, no platform mark, no watermark, no QR code, no source text, no source character, no copied flying saucer, and no original logo layout.",
+  "negative_prompt": "original game title, source Chinese headline, source secondary copy, Tencent Games mark, TiMi mark, Weibo watermark, copyright footer, source logo, real company logo, platform UI, QR code, creator handle, green hooded child, duck pilot, cats hanging in sky, grey cat, yellow floating creature, purple saucer ride, umbrella pole, lantern, chain rescue pose, copied date, copied top-right lockup, copied blue subtitle strip, exact source composition, flat vector poster, anime cel art, photoreal fantasy render, dark sci-fi mood, grunge paper collage, minimal editorial layout, tiny headline, thin typography, pure Latin-only headline, cluttered unreadable scene, horror, weapons, realistic violence",
+  "examples": [
+    {
+      "case_name": "solar-kite-squirrel-parade",
+      "values": {
+        "SUBJECT": "a cheerful chibi flying-squirrel courier with cloud-white fur, glossy blue eyes, and tiny gold goggles",
+        "SUBJECT_ACTION": "swooping from a ribbon-shaped solar kite while tossing glowing invitation cards into the cloud wind",
+        "PRODUCT_OR_PROP": "a lemon-yellow solar kite with rounded star charms and a tiny mailbox basket",
+        "LOCATION": "a pastel sky carnival above floating garden islands",
+        "BACKGROUND_ELEMENTS": "mint bridges, tiny balloon towers, soft cloud puffs, bubble frames, comet trails, star glints, distant toy castles",
+        "MAIN_TEXT": "云上开跑",
+        "SECONDARY_TEXT": "sky carnival test / invite hour",
+        "ACCENT_SYMBOL": "★",
+        "WARDROBE_STYLE": "mini pilot goggles, soft mint scarf, rounded toy-plush body, clean fantasy courier styling",
+        "STYLE_FIDELITY_ANCHORS": "giant blue-white-yellow Chinese 3D headline, glossy chibi 3D mascot, aqua cloud-world depth, diagonal flying action, star accents, pastel mist, polished mobile-game launch banner finish",
+        "SOURCE_CONTENT_TO_AVOID": "no source game title, no green hooded character, no duck pilot, no cats, no purple saucer, no umbrella pole, no original text, no Tencent or TiMi marks, no Weibo watermark"
+      }
+    },
+    {
+      "case_name": "rainbow-capsule-otter-rally",
+      "values": {
+        "SUBJECT": "two round chibi otter inventors with pearl goggles, soft brown plush texture, and oversized excited eyes",
+        "SUBJECT_ACTION": "piloting a transparent rainbow capsule through a spiral of cloud bubbles and waving tiny signal flags",
+        "PRODUCT_OR_PROP": "a clear bubble capsule with candy-colored fins and a glowing compass dashboard",
+        "LOCATION": "a floating bubble transit hub in a bright cloud ocean",
+        "BACKGROUND_ELEMENTS": "curved rail paths, tiny cloud stations, lavender balloons, star decals, cyan fog, soft toy buildings, sparkling bubble rings",
+        "MAIN_TEXT": "彩虹出发",
+        "SECONDARY_TEXT": "bubble rally / soft launch day",
+        "ACCENT_SYMBOL": "✦",
+        "WARDROBE_STYLE": "pearl goggles, small teal utility capes, plush toy surfaces, candy invention-team styling",
+        "STYLE_FIDELITY_ANCHORS": "left-heavy oversized Chinese 3D title, right-side chibi action cluster, glossy toy rendering, blue aqua cloud palette, lemon-yellow accents, floating islands, mist, sparkles, commercial game-ad polish",
+        "SOURCE_CONTENT_TO_AVOID": "no copied headline, no source logo, no purple saucer ride, no duck, no green hood, no hanging cats, no chain rescue action, no copyright footer, no platform watermark"
+      }
+    },
+    {
+      "case_name": "moon-mallow-bunny-delivery",
+      "values": {
+        "SUBJECT": "a tiny moon-white chibi bunny baker with pink cheeks, glossy eyes, and a soft marshmallow hat",
+        "SUBJECT_ACTION": "launching from a floating pastry cart as star-shaped marshmallows burst around the headline",
+        "PRODUCT_OR_PROP": "a pastel lavender pastry cart with moon wheels and a glowing sugar-lantern sign",
+        "LOCATION": "a high cloud bakery plaza with miniature floating terraces",
+        "BACKGROUND_ELEMENTS": "cotton-candy clouds, tiny bridge arches, distant cake towers, soft cyan mist, yellow star candy, bubble halos, light trails",
+        "MAIN_TEXT": "甜星配送",
+        "SECONDARY_TEXT": "mallow flight / cloud bakery",
+        "ACCENT_SYMBOL": "✩",
+        "WARDROBE_STYLE": "marshmallow baker hat, mint apron cape, rounded plush-toy finish, cheerful fantasy-service styling",
+        "STYLE_FIDELITY_ANCHORS": "bold beveled Chinese display type, blue-white-yellow title treatment, glossy chibi 3D character, floating cloud island scene, diagonal action, sparkles, misty pastel game banner lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no original party-game wording, no source date, no Tencent or TiMi mark, no green dinosaur-like hood, no duck companion, no cat faces, no copied saucer or umbrella pole, no watermark"
+      }
+    },
+    {
+      "case_name": "coral-bus-parakeet-expedition",
+      "values": {
+        "SUBJECT": "a bright chibi parakeet conductor with round cheeks, glossy bead eyes, and a tiny star-shaped whistle",
+        "SUBJECT_ACTION": "steering a coral-shaped cloud bus around the edge of a floating island while passengers cheer from bubble windows",
+        "PRODUCT_OR_PROP": "a coral-pink cloud bus with purple fins, star headlights, and transparent bubble windows",
+        "LOCATION": "a breezy sky-island route above a turquoise cloud lagoon",
+        "BACKGROUND_ELEMENTS": "floating route signs, tiny green islands, pastel towers, soft waterfall clouds, sparkles, comet tracks, balloon buoys",
+        "MAIN_TEXT": "云巴启航",
+        "SECONDARY_TEXT": "island route / party pass",
+        "ACCENT_SYMBOL": "☆",
+        "WARDROBE_STYLE": "mini conductor cap, mint bow tie, glossy toy feathers, cheerful fantasy transit styling",
+        "STYLE_FIDELITY_ANCHORS": "polished Chinese mobile-game KV, huge outlined 3D headline, cute right-side 3D mascot ride, sky-blue cloud sea, lemon star accents, floating islands, soft depth haze, dense commercial layout",
+        "SOURCE_CONTENT_TO_AVOID": "no source cast, no duck pilot, no grey cat, no yellow floating creature, no purple saucer, no chain pose, no original logo corner, no exact subtitle strip, no social watermark"
+      }
+    }
+  ]
+}

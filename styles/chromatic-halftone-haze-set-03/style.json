@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Halftone Haze — Part 3",
+  "style_slug": "chromatic-halftone-haze-set-03",
+  "style_summary": "Part 3 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK halftone dots, near-black photo silhouettes, milky soft-focus giant type and sharp black text, with a flying raven, a vintage phone handset, a metal ribbon and an erupting volcano forming FORM STUDY 09 to 12.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized CORE and FLEX visual rules injected at runtime",
+    "SOURCE_CONTENT_TO_AVOID": "Source identity and narrative exclusions injected at runtime",
+    "SUBJECT": "Concrete photographic subject and its relevant physical form",
+    "MAIN_TEXT": "Exact large white title; preserve spelling and word order",
+    "SECONDARY_TEXT": "Exact small sharp black supporting line",
+    "META_TEXT": "Exact small black study identifier",
+    "DESIGN_DIRECTION": "How the new content affects visual hierarchy and interaction",
+    "PALETTE_DIRECTION": "Case-specific ink relationships inside the shared family",
+    "PORTRAIT_DIRECTION": "Composition plan for 9:16",
+    "LANDSCAPE_DIRECTION": "Composition plan for 16:9"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] High-contrast photographic forms and the hot field are rebuilt from dense, REGULAR ordered CMYK circular halftone dot lattices and visible rosettes. Dots form repeated angled rows, never random film grain; near-black masses and cream highlights preserve the photograph.",
+    "[CORE] Oversized milky-white grotesk words are a separate continuous optical layer with smooth Gaussian defocus and an airbrushed halo. Their soft continuous white edges overlap the dot-screen subject; compact black typography remains razor sharp.",
+    "[CORE] The color relationship is a hot yellow-to-red printed field against black/cream tonal photography, with cyan and magenta registration fringes creating chromatic vibration.",
+    "[CORE] Typography and photographic silhouette collide into one forceful editorial poster; hierarchy remains legible despite selective overlap and optical interference.",
+    "[FLEX] Let subject geometry motivate title arrangement, scale rhythm and empty space; rows, offset words, arcs and interrupted spans are options rather than a fixed source layout.",
+    "[FLEX] Choose a photographic crop and perspective suited to the new case while keeping the same editorial family: a flying bird, a suspended telephone receiver, folded reflective metal or a geological eruption.",
+    "[FLEX] Vary warm field proportions and ink density within the shared CMYK family; keep haze light and black editorial text crisp.",
+    "[FLEX] A slender unprinted cream edge and a small perpendicular metadata line may frame the work where useful; recompose both aspect ratios deliberately."
+  ],
+  "source_content_to_avoid": [
+    "The source woman, her face, long dark hair and collared shirt portrait.",
+    "The original anti-distraction story and the words No, distractions and distraction.",
+    "The original date 25/07/2025 and poster numbering.",
+    "The exact centered head crop, fragmented source lettering arrangement and original creator or platform marks.",
+    "The Part 1 trumpet, leaping dancer, calla lily and spiral staircase, and their exact headlines.",
+    "The Part 2 breaking wave, pomegranate, motorcycle helmet and sand dunes, and their exact headlines.",
+    "Any source creator marks, product branding, printed device labels, signage or watermarks."
+  ],
+  "visual_deconstruction": {
+    "source_observation": "Part 2 combines large photographic silhouettes screened in hot CMYK dots, smooth defocused white words, sharp compact black copy and a narrow clean cream edge. The varied subjects and independently composed ratios establish the series identity.",
+    "transfer_scope": "Faithful continuation of the established Part 1 and Part 2 visual system with four new subject domains, fresh exact copy and deliberately adapted compositions.",
+    "hierarchy": "First large silhouette and hazy white words; then sharp black semantic anchor; finally small study metadata.",
+    "contrast": "Chromatic printed grain versus diffuse lettering, large tonal masses versus fine dot frequency, crowded intersections versus one breathing region."
+  },
+  "composition": {
+    "system": "One dominant photographic subject; oversized type embedded into its geometry, a compact secondary anchor, restrained margin metadata. No uniform case template.",
+    "portrait": "Use each case PORTRAIT_DIRECTION, keeping meaningful openings and required words visible.",
+    "landscape": "Recompose using each LANDSCAPE_DIRECTION rather than crop or stretch the portrait.",
+    "safe_edges": "Keep all exact wording and relevant anatomy inside a slender cream print edge. Subject surfaces may crop deliberately."
+  },
+  "color_palette": {
+    "base": [
+      "lemon yellow #FFE948",
+      "vermilion #E8392D",
+      "warm cream #F7F4DD",
+      "near black #09090A"
+    ],
+    "separation_accents": [
+      "cyan #00ABD4",
+      "magenta #E7278A"
+    ],
+    "relationship": "Hot printed field and cream lights against near-black mass; CMY fringes remain visibly part of the halftone process, with case-specific warm balance."
+  },
+  "image_treatment": "Use regular CMYK halftone screen lattices with uniform circular dot centers aligned in angled rows, varying dot coverage with tonal value, rosettes and subtle channel registration offsets. At normal viewing distance dots are individually visible, roughly 0.4–0.7 percent of the short edge. This is ordered offset-print screening on clean cream paper, not random grain, stipple, noise or vintage weathering. The photograph and colored ground are screened. The white title is a separate continuous-tone layer with smooth Gaussian defocus of 1.5–2.2 percent of the short edge and a broad milky halo; no granular or distressed white letter edges. Black supporting type and metadata remain sharply resolved. Do not blur the dot layer or sharpen the white layer.",
+  "design_rules": [
+    "Use exactly the three supplied text strings; retain spelling, case and punctuation without invented additions.",
+    "Choose title arrangement as part of the case concept, preserving reading order and full-word recognition even at overlaps.",
+    "Keep at least one clear tonal region behind the white title and a high-contrast region beneath black editorial copy.",
+    "Preserve realistic subject anatomy or physical construction before applying optical print treatment.",
+    "Recompose horizontal and vertical versions with the same case concept and visual system."
+  ],
+  "do": [
+    "Treat the photographic crop as an active design decision.",
+    "Preserve intentional white haze and legible sharp black copy simultaneously.",
+    "Make each subject shape visibly influence the lettering and empty space."
+  ],
+  "avoid": [
+    "Interchangeable centered subject with identical two-row title across all cases.",
+    "Random grain or dry stipple replacing ordered CMYK dot lattices; granular white letter edges or simulated vintage paper damage.",
+    "Clean vector headline edges, neon outline lettering or unreadable white fog.",
+    "Unrequested brands, logos, watermarks, QR codes or invented metadata."
+  ],
+  "prompt_template": "Rendering priority: white title glyphs are a CLEAN CONTINUOUS-TONE layer with obvious smooth Gaussian camera defocus and a broad translucent milky halo. Their interiors and edges contain no spray speckles, dry stipple or distress. Only the photograph and colored field carry sharply focused ordered CMYK circles and rosettes; small black text stays sharp. Maintain the same visual family across the series.\nUse case: stylized-concept. Create one finished experimental editorial poster as a {ASPECT_RATIO} raster image. It is flat poster artwork, with a narrow clean unprinted cream paper edge, not a photographed mockup. Visual system and priority rules:\n{STYLE_FIDELITY_ANCHORS}\nPhotographic subject: {SUBJECT}\nDesign intention: {DESIGN_DIRECTION}\nPalette: {PALETTE_DIRECTION}\nExact visible text, with no extra words or punctuation: large milky-white title \"{MAIN_TEXT}\"; compact sharp black supporting text \"{SECONDARY_TEXT}\"; small black metadata \"{META_TEXT}\". Use bold grotesk typography with tight editorial tracking. The title may split only at word boundaries and must keep readable word order. Supporting text is much smaller and may wrap naturally. Place supporting text and metadata on bright printed regions so both remain crisp solid BLACK, never reversed white.\nSelect the composition for the requested ratio. If 9:16: {PORTRAIT_DIRECTION} If 16:9: {LANDSCAPE_DIRECTION}\nPrint treatment: Use regular CMYK halftone screen lattices with uniform circular dot centers aligned in angled rows, varying dot coverage with tonal value, rosettes and subtle channel registration offsets. At normal viewing distance dots are individually visible, roughly 0.4–0.7 percent of the short edge. This is ordered offset-print screening on clean cream paper, not random grain, stipple, noise or vintage weathering. The photograph and colored ground are screened. The white title is a separate continuous-tone layer with smooth Gaussian defocus of 1.5–2.2 percent of the short edge and a broad milky halo; no granular or distressed white letter edges. Black supporting type and metadata remain sharply resolved. Do not blur the dot layer or sharpen the white layer.\nSource content exclusions:\n{SOURCE_CONTENT_TO_AVOID}\nMake one strong image with a dominant silhouette, optical tension and purposeful empty space. No brands, watermarks, decorative UI, quotation marks, unrequested text, fake glyphs or generic central-poster template. No frame outside the thin paper edge. Preserve credible subject construction and clean anatomy. Render only this case and this ratio, never a contact sheet.",
+  "negative_prompt": "Random film grain, stochastic stippling, vintage yellowing, distressed dry-brush white title, hard outlined title, smooth unscreened photography, blurred supporting copy, unreadable title, clipped required lettering, copied source portrait or source text, generic repeated composition, added slogans, fake glyphs, logos, watermarks, mockup perspective, broken anatomy or impossible architecture.",
+  "examples": [
+    {
+      "case_name": "wild-air",
+      "values": {
+        "SUBJECT": "A single anatomically credible black raven banking in flight, photographed in three-quarter view, one head with one robust beak, two continuous feathered wings extending from the shoulder girdle and a single fanned tail; natural overlapping primary feathers and plausible joints. No flock, props or detached feather decorations.",
+        "MAIN_TEXT": "WILD AIR",
+        "SECONDARY_TEXT": "nothing holds still",
+        "META_TEXT": "FORM STUDY 09",
+        "DESIGN_DIRECTION": "Let the asymmetric bank of the wings create a rising diagonal and an open pocket of sky for lettering. A living airborne silhouette, not a centered specimen. Keep the head and wing attachments readable.",
+        "PALETTE_DIRECTION": "Lemon-yellow sky around the wing tips, a vermilion sweep through the lower sky, black plumage with cream and cyan-magenta screened edge detail.",
+        "PORTRAIT_DIRECTION": "Raven dominates the upper-right and center in a rising diagonal, wings at different heights, completely readable head. Stack WILD and AIR at staggered left and lower positions, with a wing crossing between the two words; sharp supporting line in an open warm sky pocket.",
+        "LANDSCAPE_DIRECTION": "Use a large bird across the right two thirds with extended wings spanning the broad field; the fanned tail sweeps toward the lower center. A bold two-word white block on the left responds to the wing edge. Keep black supporting text in the bright lower-left sky."
+      }
+    },
+    {
+      "case_name": "last-call",
+      "values": {
+        "SUBJECT": "One unbranded vintage black Bakelite telephone HANDSET only, hanging diagonally in midair. Its two rounded earpiece and mouthpiece cups connect through one continuous curved grip. A single plausible coiled black telephone cord attaches to one end and hangs freely, no telephone base, no dial, no buttons, no person or hand.",
+        "MAIN_TEXT": "LAST CALL",
+        "SECONDARY_TEXT": "stay on the line",
+        "META_TEXT": "FORM STUDY 10",
+        "DESIGN_DIRECTION": "Use suspension and the dangling spiral cord to imply an interrupted conversation. The hard black handset and looping cord cut across the soft typography, with generous warm empty space.",
+        "PALETTE_DIRECTION": "Vermilion-dominant background with a yellow glowing central channel; near-black glossy handset, small cream specular edges, cyan-magenta screening fringes.",
+        "PORTRAIT_DIRECTION": "Tilt the handset from upper-left to middle-right; one coiled cord descends in a loose S through the lower portion. LAST sits broad near the top and CALL is offset in the lower half, cord passing through the gap without obscuring either word.",
+        "LANDSCAPE_DIRECTION": "Set the handset on a strong lower-left to upper-right diagonal across the left half, and the cord swings in a low arc toward the right. Put LAST CALL in one broad or staggered block across the upper-right warm field. Keep both physical cup ends and the attachment clear."
+      }
+    },
+    {
+      "case_name": "liquid-steel",
+      "values": {
+        "SUBJECT": "One wide thin polished stainless-steel ribbon folded into a sculptural open S-curve, like a curling strip of sheet metal. It has consistent thickness, continuous surfaces, specular cream highlights, near-black reflections and a few credible fold ridges. No liquid splash, no tools, no hands, no product logo.",
+        "MAIN_TEXT": "LIQUID STEEL",
+        "SECONDARY_TEXT": "bend the ordinary",
+        "META_TEXT": "FORM STUDY 11",
+        "DESIGN_DIRECTION": "Make a normally rigid industrial material feel fluid through one sweeping continuous fold. White haze lettering threads through the negative spaces of the metal ribbon while the crisp silhouette reveals physical continuity.",
+        "PALETTE_DIRECTION": "Nearly equal yellow and vermilion fields split by the S-curve; silver is translated into black and cream with subtle cyan/magenta halftone reflections.",
+        "PORTRAIT_DIRECTION": "A tall sinuous metal ribbon traverses the central column, with an open curl near the top and a wide diagonal fold lower down. Offset LIQUID to upper-left and STEEL to lower-right, at different scales, with only selective edge overlap.",
+        "LANDSCAPE_DIRECTION": "A broad horizontal S-fold stretches from the bottom-left into the top-right, with two open warm negative-space pockets. Place LIQUID in the upper-left pocket and STEEL lower-right. Keep the fold transitions and continuous strip legible."
+      }
+    },
+    {
+      "case_name": "deep-heat",
+      "values": {
+        "SUBJECT": "A distant active volcano at dusk, a massive dark conical mountain anchored across the lower field, a single physically plausible eruption column emerging from the summit vent and rising into a huge rolling ash plume; a restrained incandescent lava glow at the crater. No people, buildings, lightning, multiple vents or infographic labels.",
+        "MAIN_TEXT": "DEEP HEAT",
+        "SECONDARY_TEXT": "pressure becomes motion",
+        "META_TEXT": "FORM STUDY 12",
+        "DESIGN_DIRECTION": "Express stored pressure becoming an upward column. Let the vertical ash shape interrupt broad white lettering; preserve a clear silhouette of the summit, and contrast vast empty hot sky against the dense plume.",
+        "PALETTE_DIRECTION": "Vermilion sky dominates with lemon-yellow heat near the summit and lower horizon, near-black mountain and ash shadows, cream-lit ash rims within CMYK dots.",
+        "PORTRAIT_DIRECTION": "Mountain occupies the bottom quarter, plume climbs asymmetrically through the upper center. DEEP spans the upper sky and HEAT sits in the middle-lower warm opening just above the summit, with readable words and selective plume overlap; black supporting copy in an open bright sky strip.",
+        "LANDSCAPE_DIRECTION": "Use the mountain ridge as a low horizon, with a tall billowing plume concentrated on the right half and broad hot sky left. Stack DEEP HEAT at large scale on the left; place supporting copy and metadata on bright sky with clear black contrast."
+      }
+    }
+  ],
+  "typography": {
+    "display": "Oversized bold grotesk in milky white, diffused airbrush edges; full words remain recognizable.",
+    "secondary": "Sharp dense black grotesk, tightly tracked and compact, wrapping only at natural word boundaries.",
+    "metadata": "Small crisp black study identifier; may rotate 90 degrees when that assists the composition.",
+    "interaction": "Title follows thematic geometry, selectively overlaps subject and avoids obscuring key openings or anatomy."
+  }
+}

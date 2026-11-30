@@ -1,0 +1,172 @@
+{
+  "style_name": "Emerald Splash Blockbuster Ad Poster Style",
+  "style_slug": "emerald-splash-blockbuster-ad-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-energy commercial product-ad poster style built from saturated emerald green, giant white extruded block typography, a diagonal glossy hero product, frozen transparent splash effects, and bold condensed italic headline typography.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Saturated monochrome emerald field dominates roughly 70 percent of the image.",
+    "Oversized white extruded block letters sit behind or around the subject as dimensional architecture.",
+    "The main subject is a large diagonal hero object, cropped close and placed near center.",
+    "Transparent high-speed splash, foam, droplets, or shard effects cut across the foreground.",
+    "Typography is bold, condensed, italic, white, and stacked into punchy headline blocks.",
+    "Lighting feels like a polished studio product shoot with hard highlights and crisp shadows.",
+    "Depth combines real-product photography with graphic 3D letterforms.",
+    "Layout density is high, with little empty space but a clear subject hierarchy.",
+    "Accent color is minimal and punchy, never replacing the green-white system.",
+    "The overall mood is a glossy new-product launch advertisement."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a lemon-lime soda can, carbonated soft drink campaign, or zero-sugar beverage premise.",
+    "Do not use Sprite, Coca-Cola, Zero Sugar, 355ml, NEW, or the original Korean headline text.",
+    "Do not reproduce the exact giant Z/E/R/O letter arrangement or the same can angle.",
+    "Do not include the original brand marks, logo styling, watermarks, legal microcopy, or signature marks.",
+    "Do not make the sample about soda, lemon-lime flavor, or the exact splash-over-can story."
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "A saturated green background is layered with giant white 3D letters, then a single diagonal hero product is thrown forward through transparent splash effects.",
+    "subject_placement": "The hero object sits near the center third, cropped large, tilted diagonally, and partially overlapping foreground splash and background type.",
+    "camera_perspective": "Commercial product-ad perspective with close-up scale, slight wide-angle energy, and a low-to-mid viewing angle.",
+    "typography_behavior": "White condensed italic headline text stacks tightly while the largest letters behave like physical stage blocks.",
+    "texture_and_motion": "Glossy product retouching, hard-edged 3D type shadows, frozen droplets, water sheets, foam, and crisp specular highlights.",
+    "mood": "Fresh, loud, premium, kinetic, and launch-oriented."
+  },
+  "composition": {
+    "layout": "Dense poster layout with a large central diagonal object, giant dimensional background type, and foreground splash crossing the frame.",
+    "hierarchy": "Emerald field first, white type architecture second, hero product third, splash motion fourth, headline blocks fifth.",
+    "cropping": "Close crop with the object and type occasionally pushing beyond the image edges.",
+    "negative_space": "Minimal empty space; clarity comes from scale contrast and color discipline rather than openness."
+  },
+  "typography": {
+    "primary": "Huge white extruded block letters, bold condensed sans-serif, italic or slanted, with green side shadows.",
+    "headline": "Short all-caps launch copy in heavy condensed italic white type, stacked and angled.",
+    "secondary": "Small supporting text is sparse, generic, and clean; avoid legal microcopy and watermarks.",
+    "placement": "Headlines sit top-left, lower-right, or wrapped around the hero object to reinforce the diagonal axis."
+  },
+  "color_palette": {
+    "dominant": [
+      "deep emerald green",
+      "bright commercial green",
+      "shadow green"
+    ],
+    "contrast": [
+      "pure white",
+      "cool off-white",
+      "pale mint"
+    ],
+    "splash_neutrals": [
+      "transparent cyan",
+      "silver",
+      "soft gray"
+    ],
+    "accent": [
+      "small yellow",
+      "electric lime",
+      "tiny metallic silver"
+    ],
+    "palette_behavior": "Keep the palette mostly green and white; use only one tiny accent so the image stays disciplined and commercial."
+  },
+  "image_treatment": {
+    "rendering_mode": "Photoreal commercial product retouching combined with graphic 3D typography.",
+    "lighting": "High-speed flash feel, hard glossy highlights, crisp shadows, and clean studio contrast.",
+    "surface": "Glossy, tactile product surfaces with visible condensation, mist, foam, or reflective droplets when relevant.",
+    "effects": "Transparent water sheets, droplets, foam, shards, or mist frozen in motion across multiple depth layers."
+  },
+  "design_rules": [
+    "Use one hero object only; the poster should not become a multi-object scene.",
+    "Make the white 3D typography large enough to act as physical architecture.",
+    "Keep the hero object diagonal, glossy, and close-up.",
+    "Let splash or particle effects overlap both the object and the background letters.",
+    "Use condensed italic white headline text and keep the copy short.",
+    "Maintain the emerald-white palette with only a tiny accent color.",
+    "Preserve commercial product-ad polish and avoid handmade collage textures."
+  ],
+  "do": [
+    "Preserve the emerald-and-white product-ad color discipline.",
+    "Use large extruded typography as a set piece.",
+    "Keep the hero object central, diagonal, glossy, and close-up.",
+    "Freeze splash, droplets, foam, or shards in front of the type.",
+    "Use short launch-style headlines that are clearly different from the reference."
+  ],
+  "avoid": [
+    "Do not reuse the soda can, lemon-lime story, zero-sugar claim, or brand marks.",
+    "Do not turn the poster into a flat illustration, zine collage, comic page, or lifestyle scene.",
+    "Do not add many small props that weaken the central-product hierarchy.",
+    "Do not use visible watermarks, platform logos, QR codes, legal text, or creator signatures.",
+    "Do not overuse colors outside the green-white system."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} high-energy commercial product launch poster in the Emerald Splash Blockbuster Ad Poster style. Preserve these style anchors: saturated emerald green field dominating the image; oversized white extruded block-letter architecture behind the subject; one large diagonal glossy hero object cropped close near center; transparent high-speed splash, foam, droplets, or shard effects across the foreground; bold condensed italic white stacked headline typography; polished studio product lighting with hard highlights and crisp shadows; high-density layout with minimal empty space; one tiny yellow, silver, or electric-lime accent only. Replace all source content. Do not recreate the source content: no soda can, no lemon-lime beverage campaign, no zero-sugar premise, no Sprite or Coca-Cola marks, no original Korean slogans, no 355ml can, no exact Z/E/R/O layout, no watermarks or legal microcopy. New content: {SUBJECT} is {SUBJECT_ACTION} with {PRODUCT_OR_PROP} in {LOCATION}. Background details: {BACKGROUND_ELEMENTS}. Main headline text: {MAIN_TEXT}. Secondary supporting text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Styling direction: {WARDROBE_STYLE}. Make the typography feel like massive white 3D set pieces with green side shadows, while the headline copy remains legible and clearly different from the source. Use photoreal commercial product retouching, transparent frozen liquid or particle motion, glossy reflections, crisp contrast, and a fresh kinetic launch-ad mood.",
+  "negative_prompt": "soda can, lemon-lime drink, carbonated beverage campaign, zero sugar claim, Sprite, Coca-Cola, 355ml, Korean slogan, original brand mark, copied Z E R O letter layout, exact source composition, watermark, QR code, platform logo, creator signature, legal microcopy, flat vector art, scrapbook collage, manga panel, grunge poster, beige palette, many small props, messy unreadable typography, low-resolution render",
+  "examples": [
+    {
+      "case_name": "frozen-yogurt-splash",
+      "values": {
+        "SUBJECT": "a glossy frozen yogurt cup with a silver spoon",
+        "SUBJECT_ACTION": "bursting upward through icy water sheets and mist",
+        "PRODUCT_OR_PROP": "a white frozen yogurt cup with emerald label bands and a tiny yellow seal",
+        "LOCATION": "a clean studio product-ad space",
+        "BACKGROUND_ELEMENTS": "giant white block letters spelling COOL as abstract 3D shapes, green side shadows, floating ice shards",
+        "MAIN_TEXT": "COOL SNAP",
+        "SECONDARY_TEXT": "fresh chill / creamy blast",
+        "ACCENT_SYMBOL": "small yellow circular seal",
+        "WARDROBE_STYLE": "no people, glossy packaged dessert styling"
+      }
+    },
+    {
+      "case_name": "storm-runner-shoe",
+      "values": {
+        "SUBJECT": "a waterproof trail running shoe",
+        "SUBJECT_ACTION": "slicing diagonally through a burst of rain and spray",
+        "PRODUCT_OR_PROP": "an emerald and white technical sneaker with reflective silver laces",
+        "LOCATION": "a studio launch poster environment",
+        "BACKGROUND_ELEMENTS": "huge white extruded RUN letters, rain droplets, shallow puddle splash, green shadow planes",
+        "MAIN_TEXT": "STORM RUN",
+        "SECONDARY_TEXT": "grip / speed / dry stride",
+        "ACCENT_SYMBOL": "electric-lime arrow tab",
+        "WARDROBE_STYLE": "no model, pure product-performance styling"
+      }
+    },
+    {
+      "case_name": "morning-spark-toothbrush",
+      "values": {
+        "SUBJECT": "a sleek electric toothbrush",
+        "SUBJECT_ACTION": "launching forward through white foam and clear water arcs",
+        "PRODUCT_OR_PROP": "a glossy emerald electric toothbrush with chrome ring detail",
+        "LOCATION": "a bright studio hygiene-product poster set",
+        "BACKGROUND_ELEMENTS": "oversized white 3D block letters spelling SPARK as cropped abstract forms, foam bubbles, mint mist",
+        "MAIN_TEXT": "MORNING SPARK",
+        "SECONDARY_TEXT": "clean rush / bright start",
+        "ACCENT_SYMBOL": "tiny silver starburst",
+        "WARDROBE_STYLE": "no people, clean premium bathroom-product styling"
+      }
+    },
+    {
+      "case_name": "wave-ready-action-camera",
+      "values": {
+        "SUBJECT": "a compact action camera",
+        "SUBJECT_ACTION": "popping out of an ocean spray burst at a dramatic diagonal",
+        "PRODUCT_OR_PROP": "a rugged white action camera with emerald rubber trim and a black lens",
+        "LOCATION": "a controlled studio surf-ad poster space",
+        "BACKGROUND_ELEMENTS": "massive white 3D block letters spelling WAVE as cropped set pieces, transparent water sheets, green shadow blocks",
+        "MAIN_TEXT": "WAVE READY",
+        "SECONDARY_TEXT": "shoot fast / splash proof",
+        "ACCENT_SYMBOL": "small yellow record dot",
+        "WARDROBE_STYLE": "no people, rugged outdoor tech product styling"
+      }
+    }
+  ]
+}

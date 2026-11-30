@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Blue Veil Editorial",
+  "style_slug": "blue-veil-editorial",
+  "style_summary": "Ice-blue monochrome photography seen through granular hammered glass: intimate clear apertures interrupt diffused midnight-blue masses, while compact white hand-cut lettering gives the image an underground editorial voice.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "Canvas aspect ratio: 9:16 or 16:9.",
+    "STYLE_FIDELITY_ANCHORS": "Priority-ordered CORE and FLEX rules injected from the canonical anchor list.",
+    "SOURCE_CONTENT_TO_AVOID": "Source-specific identity, pose, wording and marks to replace.",
+    "SUBJECT": "Concrete new photographic subject and its observable physical qualities.",
+    "DESIGN_DIRECTION": "The idea expressed by subject scale, glass transparency and spatial interaction.",
+    "RATIO_DIRECTION": "Separate portrait and landscape composition plans; follow only the matching ratio.",
+    "MAIN_TEXT": "Exact sole headline, with capitalization preserved and no added punctuation."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build a full-bleed photographic image seen through a continuous near-camera pebbled or hammered frosted-glass plane, with selectively clearer organic apertures revealing meaningful subject details.",
+    "[CORE] Use a tightly unified cold blue tonal family: near-black navy shadows, saturated cobalt midtones and icy blue-white highlights. Preserve bold light-dark masses beneath the textured veil.",
+    "[CORE] Contrast the crisp small-scale foreground glass relief with softly diffused areas behind it and a few focused photographic details. The texture must feel optical and tactile, not digital noise.",
+    "[CORE] Add one clear white custom hand-cut or brush-carved uppercase headline, compact and weighty, with irregular sharp terminals, uneven widths and readable counters; keep a sparse image-first hierarchy.",
+    "[FLEX] Shape the clear and opaque regions in response to the case idea: a curve, slit, opening or refractive fold should reveal or obscure something meaningful rather than act as a generic filter.",
+    "[FLEX] Change subject category, viewpoint, crop and apparent scale freely; macro detail, sculptural still life and spatial depth can all belong to this family.",
+    "[FLEX] Let the subject's contours determine title placement, line breaks and negative space. Recompose for each ratio without repeating a fixed bottom-centered title layout.",
+    "[FLEX] Vary the balance of pale ice and dense navy across cases while remaining unmistakably blue; use restrained optical bloom where physically motivated."
+  ],
+  "source_content_to_avoid": [
+    "The source young person's recognizable face, black straight fringe and frontal cheek-squeezing pose.",
+    "The repeated fingers framing and pulling the cheeks and mouth in the source.",
+    "The word FROSTED and its distinctive exact letter construction.",
+    "The original centered face plus bottom-centered single-word arrangement as a mandatory layout.",
+    "Any source creator identity, watermark, platform mark, QR code or brand logo."
+  ],
+  "visual_deconstruction": "The source is a tightly cropped frontal portrait with fingers compressing the cheeks. A textured translucent layer breaks the image into rippled granules while localized smoother paths reveal the eyes, lips and hands. Pale upper corners oppose dense navy hair and lower clothing. Saturated cool grading links skin and backdrop, and a short irregular white word anchors the bottom. The portable system is tactile optical obstruction plus selective intimacy and bold white handmade type; face identity, pose, exact word and placement are replaceable content.",
+  "composition": "One continuous immersive image with no framing device, panels or mockup. Each case uses one strong subject-to-glass interaction and one quiet title zone. Keep the glass plane optically coherent across the canvas while allowing broad clear regions. Portrait builds vertical tension; landscape establishes lateral relationships and its own crop, rather than expanding or mechanically cropping the portrait.",
+  "typography": "A custom uppercase wordmark-like headline in white: substantial strokes, hand-cut wedge ends, irregular yet intentional widths and organic joins. Readable letters and open counters outrank novelty. The headline is the sole text and appears exactly once, with no punctuation or reflected text copy. Avoid generic sans-serif, elegant serif and thin script. Title size and line break follow the case; keep all letters inside safe edges.",
+  "color_palette": {
+    "base": [
+      "#031B32 midnight navy",
+      "#07559B deep cobalt",
+      "#3598E4 glacial blue",
+      "#A9D8F5 pale ice",
+      "#F2F8FC frost white"
+    ],
+    "relationship": "Monochrome cold blue duotone with substantial navy anchors and luminous ice highlights. White title remains distinct from the lightest image region.",
+    "proportions": "The photograph occupies nearly all the canvas. Dense dark subject masses and light glass areas vary by composition; lettering occupies a compact minority of the image."
+  },
+  "image_treatment": "A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine high-frequency blue-white and navy micro-ridges. Medium-to-strong visibility across opaque regions, softer refraction around organically varying clear regions, no artificial uniform overlay. The subject behind the glass retains photographic anatomy or object geometry, locally focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports, rather than substitutes for, the glass. Keep the headline crisp and unaffected. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.",
+  "design_rules": [
+    "Use one exact instance of MAIN_TEXT and no other readable words, symbols, labels or logo.",
+    "Give each theme a specific relationship between its focal feature and the glass transparency.",
+    "Keep important contours and headline legible while allowing intentional optical ambiguity in peripheral imagery.",
+    "Use lighting and real depth to distinguish front glass from the subject behind it.",
+    "Adapt subject scale, clear aperture and title zone separately for each ratio.",
+    "Keep the four compositions visibly distinct through structure and interaction, rather than color shifts alone."
+  ],
+  "do": [
+    "Preserve blue-black density and ice-white luminosity together.",
+    "Inspect exact wording, physical geometry, natural anatomy and fine glass relief.",
+    "Use the clear region as a storytelling device and reserve useful space for the title.",
+    "Make the landscape counterpart a deliberate composition of the same concept."
+  ],
+  "avoid": [
+    "Do not copy the source person, cheek-pulling gesture or FROSTED lettering.",
+    "Do not turn every case into a centered close-up with a bottom caption.",
+    "Do not replace hammered glass with snow, rain, cracked glass, pixel noise or flat blur.",
+    "Do not add brands, secondary copy, technical diagrams, frames or ornamental UI."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished {ASPECT_RATIO} full-bleed raster editorial poster in the Blue Veil Editorial style. The image is the poster itself, not a framed print or mockup.\n\nPrioritized visual system:\n{STYLE_FIDELITY_ANCHORS}\n\nNew photographic subject: {SUBJECT}\nDesign intention: {DESIGN_DIRECTION}\nRatio-specific composition: {RATIO_DIRECTION}\n\nThe only text is exactly \"{MAIN_TEXT}\". Print it once in white custom hand-cut uppercase lettering with substantial strokes, irregular wedge terminals and readable open counters. Quotation marks are delimiters and must not be printed. Choose spacing and line breaks that support the composition. No other text, punctuation, numbers, reflected text, logos or marks.\n\nMaterial and photographic treatment: A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine blue-white and navy micro-ridges. Texture has medium-to-strong visibility across opaque regions and softer refraction around organically varying clear regions; it is not an artificial uniform overlay. The subject behind it has real photographic anatomy or geometry, local focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports the glass. Keep the headline crisp. Use near-black navy, deep cobalt, glacial blue, pale ice and white only, with convincing depth and light-dark contrast. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.\n\nReplace source content: {SOURCE_CONTENT_TO_AVOID}\n\nFollow only the composition plan for {ASPECT_RATIO}. Convey the theme through the glass interaction and subject arrangement. Keep important focal features and all title letters intact within the frame. Exclude generic typefaces, missing or extra letters, added copy, brand marks, watermarks, UI, cards, borders, malformed anatomy, impossible object geometry, plastic CGI appearance, unrelated props, flat noise filters, global blur and excessive sharpening.",
+  "negative_prompt": "source face or fringe, cheek pulling, FROSTED, copied source layout, extra text, extra punctuation, reflected duplicate text, missing letters, generic sans-serif, delicate serif, brand marks, logo, watermark, QR code, UI, frame, product label, snowflakes, ice crystals, condensation droplets, cracked glass, digital static, heavy grunge, plastic CGI, impossible anatomy, impossible object geometry, rainbow colors, warm orange light, global blur, oversharpening",
+  "examples": [
+    {
+      "case_name": "listening-aperture",
+      "values": {
+        "SUBJECT": "An anonymous adult with dark skin and a closely shaved head, photographed in extreme side-profile detail. A sculptural ear and the back curve of the jaw dominate; the face turns away, with no frontal eyes or mouth and no hands or jewelry. Cold side light describes the natural ear cartilage and neck.",
+        "DESIGN_DIRECTION": "Make listening feel like a private opening through a barrier. A single broad curved clearer region in the glass curls around the ear's shape and expands outward into a cloudy empty field. Its refractive edge echoes the ear without adding drawn rings. Contrast intimate sharp cartilage with the heavily pebbled blue plane.",
+        "RATIO_DIRECTION": "For 9:16, crop the head and neck into the right two thirds, with the ear above center; the broad clearing opens toward the lower-left shadow where LISTEN sits diagonally balanced but horizontally readable. For 16:9, enlarge the ear near the right third, keep the jaw extending out of the bottom right, let the clear optical curve sweep left into a generous dark field, and set LISTEN large in the left third.",
+        "MAIN_TEXT": "LISTEN"
+      }
+    },
+    {
+      "case_name": "soft-resonance",
+      "values": {
+        "SUBJECT": "One unbranded pair of sculptural brushed-chrome over-ear headphones with thick midnight-blue cushioned oval earcups, a believable continuous curved headband and a single slender cable. The headphones hang freely behind glass, with no stand, person, labels or product branding.",
+        "DESIGN_DIRECTION": "Use the headphones' empty headband opening as an acoustic chamber: an oval region of clearer glass reveals the hollow center and one earcup, while the other recedes under dense frost. The single cable curves into surrounding negative space like a quiet physical echo. Show mechanical plausibility rather than a decorative assemblage.",
+        "RATIO_DIRECTION": "For 9:16, suspend the headphones obliquely in the upper two thirds; the cable descends in a loose restrained curve, with RESONANCE as a broad compact single line in the dark lower area. For 16:9, place the tilted headphones off-center left, use the cable to extend gently toward the right, and balance RESONANCE as a large single line in the upper-right dark field.",
+        "MAIN_TEXT": "RESONANCE"
+      }
+    },
+    {
+      "case_name": "night-unfurling",
+      "values": {
+        "SUBJECT": "A real white calla lily photographed at monumental macro scale, its single unfurling trumpet petal rendered icy blue by cold light. Show the graceful curled rim and slender inner spadix, with a dark stem disappearing into the shadow. No vase, bouquet, people or insects.",
+        "DESIGN_DIRECTION": "Make the clear region in the frosted glass behave like an unfurling petal: a broad asymmetric curved slit reveals the bright rolled rim and intimate inner flower, while the rest dissolves into granular navy. The image should feel alive and slowly opening, with the botanical curve organizing both the visibility and the title.",
+        "RATIO_DIRECTION": "For 9:16, let the flower rise diagonally from the lower left toward the upper-right quadrant and leave a deep blue pocket at upper left for NIGHT BLOOM on two readable lines. For 16:9, enlarge the flower sideways across the right two thirds, with the pale curled rim sweeping toward center, and give the two-line NIGHT BLOOM title a quiet dark left third.",
+        "MAIN_TEXT": "NIGHT BLOOM"
+      }
+    },
+    {
+      "case_name": "quiet-ascent",
+      "values": {
+        "SUBJECT": "An empty modernist spiral stairwell photographed from below, with a continuous pale concrete helical balustrade, dark blue undersides, believable wedge steps and a small luminous circular skylight. No people, signs, furniture, rails added at random or decorative objects.",
+        "DESIGN_DIRECTION": "Turn the glass barrier into a spatial threshold. An irregular curling clearer opening follows the staircase's upward movement toward the skylight; frosted foreground areas swallow the outer architecture. The visible spiral and depth, rather than an isolated object, create a silent pull inward.",
+        "RATIO_DIRECTION": "For 9:16, use an ascending S-like helical view, with the skylight high and slightly right of center, a heavy navy stair underside below, and QUIET HOURS on two lines in a lower-left shadow pocket. For 16:9, move the receding spiral and skylight into the left half, extend the dark underside laterally into the right half, and place two-line QUIET HOURS in that right-side shadow.",
+        "MAIN_TEXT": "QUIET HOURS"
+      }
+    }
+  ]
+}

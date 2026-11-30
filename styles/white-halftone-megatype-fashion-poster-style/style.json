@@ -1,0 +1,182 @@
+{
+  "style_name": "White Halftone Megatype Fashion Poster",
+  "style_slug": "white-halftone-megatype-fashion-poster-style",
+  "style_version": "2.1.0",
+  "style_summary": "A high-key fashion and culture poster system that combines a mostly white halftone stage, one monumental ultra-condensed black headline, pale gray typographic echoes in perspective, precise event microcopy, and a full-body editorial subject interacting with an oversized sculptural prop in one cool muted accent color.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main fashion, performance, art, or culture subject",
+    "SUBJECT_ACTION": "specific pose, gesture, or movement through the poster stage",
+    "PRODUCT_OR_PROP": "oversized sculptural object or material form that creates the dominant foreground mass",
+    "LOCATION": "bright minimal stage, gallery, atrium, pavilion, or abstract event set",
+    "BACKGROUND_ELEMENTS": "pale typographic echoes, geometric perspective lines, ghosted imagery, and sparse spatial details",
+    "MAIN_TEXT": "invented monumental headline of one or two short words",
+    "SECONDARY_TEXT": "invented event details and microcopy",
+    "ACCENT_SYMBOL": "thin rule, vertical bar, outlined symbol, or tiny geometric divider",
+    "WARDROBE_STYLE": "editorial wardrobe direction that avoids the source outfit",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A chalk-white and fog-gray high-key poster field with abundant breathing room and no dark scenic background.",
+    "One monumental ultra-condensed black uppercase headline dominates the middle-to-lower field and behaves like architecture.",
+    "Pale gray outline or repeated echoes of the main typography extend off the edges and continue into a shallow perspective floor.",
+    "One sharply cut full-body editorial subject overlaps the headline near the center-right or lower center.",
+    "One oversized sculptural prop forms a sweeping foreground mass, usually entering from the left or lower edge and partially obscuring the headline.",
+    "The layout uses a strict event-poster hierarchy: tiny upper lockup and straplines, a compact information cluster, letterspaced labels, thin rules, then the giant headline.",
+    "Black, white, and cool gray occupy at least four-fifths of the image, with one dusty cool accent color confined mainly to wardrobe and the hero prop.",
+    "High-key photographic lighting produces crisp cutout edges, soft floor shadows, restrained skin tones, and readable material texture.",
+    "Fine halftone or dither dots veil pale background imagery and gray type without degrading the sharp black headline or the main subject.",
+    "Flat typography is layered against shallow one-point stage geometry, creating depth without becoming a cinematic environment.",
+    "Small grotesk and narrow serif microtype remain sparse, aligned to clean columns, and separated by hairline rules or a single vertical bar.",
+    "The mood is fashion-forward, rhythmic, graphic, and slightly surreal, like an experimental music or design event campaign."
+  ],
+  "source_content_to_avoid": [
+    "Do not use the EMPIRE name, emblem, logo construction, venue identity, or any visually similar brand lockup.",
+    "Do not use DJ NAZIRA, WOBBLE, the date 19th April, Sunday 8PM, reservation number, Dubai address, or any source wording.",
+    "Do not recreate the same young woman, face, ponytail, side-bending posture, body silhouette, or profile orientation.",
+    "Do not use a pale blue denim crop top, baggy jeans, denim leg warmers, pointed denim shoes, or the same all-denim styling.",
+    "Do not recreate the enormous folded denim garment or fabric object, the matching denim handbag, or the same prop-and-model interaction.",
+    "Do not duplicate the exact centered logo, upper-left and upper-right taglines, right-side date stack, or the exact WOBBLE headline layout.",
+    "Do not reproduce the original nightclub event premise, reservation callout, Mirage Tower location, or portrait-story arrangement.",
+    "Do not include real event brands, watermarks, creator IDs, signatures, QR codes, social handles, or platform marks."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "A polished experimental fashion-event poster that fuses studio photography, ultra-condensed display typography, Swiss-like event information, monochrome halftone printing, and surreal product-scale staging.",
+    "composition_logic": "The poster is vertically tiered: a quiet upper information field, a central band of labels and monumental type, and a lower photographic stage. The subject and giant prop cut through all three layers to bind the design.",
+    "subject_placement": "A single full-body figure occupies the center-right or lower center, while the oversized prop creates a heavier counterweight from the left or lower edge.",
+    "camera_perspective": "Near eye-level editorial photography with a subtly low camera and shallow one-point floor geometry; the set feels graphic and frontal rather than cinematic.",
+    "typography_behavior": "A black ultra-condensed square-shouldered headline provides maximum mass. Small sans and narrow serif type supply fine event details, while pale gray repeats or outlines of the headline form atmospheric architecture.",
+    "color_behavior": "The field is overwhelmingly white, soft gray, and black. A single washed cool accent gives the subject and prop tactile presence without turning the poster colorful.",
+    "graphic_elements": "Hairline rules, spaced capitals, one vertical separator, pale mirrored letterforms, ghosted background portraits or silhouettes, and radial or converging floor lines.",
+    "texture_and_finish": "Fine halftone dots, lightly screened grayscale photography, crisp cutout foreground photography, and visible textile, paper, botanical, translucent, or inflatable material texture.",
+    "lighting_and_mood": "Bright even studio light with soft contact shadows creates an airy, futuristic, fashion-forward event atmosphere."
+  },
+  "composition": [
+    "Keep the upper quarter mostly open, using only a small invented lockup, two short straplines, and one compact information cluster.",
+    "Place one giant ultra-condensed headline across the central band and allow the subject and prop to mask portions of its letters.",
+    "Balance a large foreground prop mass on the left or lower edge with the full-body subject near center-right.",
+    "Echo the headline in pale gray behind the subject or extend it into floor perspective, but keep those echoes subordinate.",
+    "Use thin horizontal rules and letterspaced labels to connect small information blocks across the width.",
+    "Adapt the hierarchy to both 4:5 and 5:4 while preserving the same quiet-top, megatype-middle, staged-subject-lower relationship.",
+    "Limit the scene to one subject, one hero prop, one major headline, and a few precise information elements."
+  ],
+  "typography": {
+    "headline": "Use one or two short invented words in black ultra-condensed uppercase display lettering with tall vertical strokes, squared shoulders, tight spacing, and near-architectural scale.",
+    "microcopy": "Use small clean grotesk and narrow serif text in black, with restrained tracking and a clear information grid.",
+    "labels": "Use tiny widely spaced capitals above or across the headline, connected with hairline rules and a single vertical divider.",
+    "background_type": "Repeat or outline selected headline letters in very pale gray, partially cropped by the canvas and distorted only through simple stage perspective.",
+    "text_safety": "Keep all names and event details invented; avoid real brands, logos, venue names, phone numbers, or trademark-like emblems."
+  },
+  "color_palette": {
+    "dominant": [
+      "chalk white",
+      "fog gray",
+      "carbon black"
+    ],
+    "accent_options": [
+      "dusty cobalt blue",
+      "pale sage green",
+      "soft mineral violet",
+      "muted icy cyan"
+    ],
+    "supporting": [
+      "neutral skin tones",
+      "soft silver gray",
+      "subtle material highlights"
+    ],
+    "behavior": "White and gray carry most of the stage, black establishes typographic weight, and exactly one muted cool accent family is used per image for the subject and hero prop."
+  },
+  "photographic_direction": {
+    "rendering_mode": "Clean full-body fashion editorial photography integrated with typographic poster graphics.",
+    "camera": "Frontal near-eye-level or subtly low camera, moderate lens, minimal distortion, with the complete figure readable against the white set.",
+    "lighting": "High-key diffused studio lighting with soft grounded shadows, controlled highlights, and no dramatic color cast.",
+    "subject_finish": "Sharp cutout-like edges, natural anatomy, confident editorial pose, and tactile rendering of the oversized material prop.",
+    "print_finish": "Apply fine gray halftone screening to the pale background and ghost imagery while keeping the foreground subject, accent material, and black type crisp."
+  },
+  "design_rules": [
+    "Preserve the white halftone stage, monumental black megatype, pale perspective echoes, sparse event microcopy, and surreal oversized prop in every sample.",
+    "Use one cool muted accent family per image and keep at least eighty percent of the composition monochrome.",
+    "Let subject and prop obscure part of the headline so typography, photography, and depth are visibly integrated.",
+    "Keep the upper information field precise and quiet; never replace it with dense magazine cover lines or retail badges.",
+    "Change the subject identity, movement, prop material, location, headline, microcopy, and event premise for every case.",
+    "Use invented text and neutral abstract symbols instead of logos or copied brand marks.",
+    "Maintain clean photographic realism in the subject and prop rather than switching to illustration, 3D cartoon, or zine collage."
+  ],
+  "do": [
+    "Use a single full-body fashion, performance, or design-culture subject with a confident readable silhouette.",
+    "Pair the subject with one enormous paper, botanical, translucent, inflatable, or architectural soft-form prop.",
+    "Keep giant black type legible in fragments even when it is overlapped by the subject and prop.",
+    "Use halftone only as a controlled print veil on pale secondary layers.",
+    "Invent concise event copy that supports the poster hierarchy without imitating a real campaign."
+  ],
+  "avoid": [
+    "The source person, denim outfit, denim handbag, giant folded denim object, EMPIRE mark, DJ name, WOBBLE title, date, address, or reservation text.",
+    "Dense nightclub photography, dark club interiors, neon gradients, colored spotlights, smoke, crowds, or DJ equipment.",
+    "Busy editorial cover lines, price stickers, product grids, decorative frames, torn-paper collage, or comic effects.",
+    "Rounded bubble headlines, cursive scripts, ordinary geometric sans headlines, or type that lacks ultra-condensed vertical mass.",
+    "Flat vector figures, glossy 3D characters, painterly illustration, low-resolution blur, harsh noise, or distorted anatomy.",
+    "Watermarks, creator marks, usernames, QR codes, social media UI, real logos, or brand-identifiable symbols."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} high-key fashion and culture event poster in the White Halftone Megatype Fashion Poster style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Oversized sculptural prop: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Wardrobe and styling: {WARDROBE_STYLE}. Main headline: \"{MAIN_TEXT}\". Supporting event copy: \"{SECONDARY_TEXT}\". Accent symbol: {ACCENT_SYMBOL}. Preserve these style fidelity anchors above all else: {STYLE_FIDELITY_ANCHORS}. Explicitly avoid this literal source content: {SOURCE_CONTENT_TO_AVOID}. Build a chalk-white and fog-gray high-key stage with abundant breathing room. Place one monumental black ultra-condensed square-shouldered uppercase headline across the middle-to-lower field; let the subject and hero prop obscure portions of the letters. Add very pale gray outline or repeated headline echoes behind the subject and continue selected letterforms or converging lines into a shallow perspective floor. Arrange a quiet upper information field with a tiny invented serif lockup, two short straplines, a compact right-side information cluster, letterspaced labels, hairline rules, and no real logo. Keep black, white, and gray at least eighty percent of the image, using exactly one dusty cool accent family mainly on the wardrobe and oversized prop. Photograph one complete full-body editorial subject from a frontal near-eye-level or subtly low viewpoint with crisp cutout edges, natural anatomy, high-key diffused studio light, soft floor shadows, and tactile material detail. Apply fine gray halftone screening only to pale background typography and ghost imagery while keeping the black headline, subject, and prop sharp. The finished image must feel sparse, rhythmic, fashion-forward, typographic, and slightly surreal, not like a dark club photo or a retail advertisement. Use invented text only and no real brands, watermarks, QR codes, social handles, or copied identity marks. Important content rule: match the style fidelity anchors first, then change the subject, action, prop, location, headline, microcopy, and story premise.",
+  "negative_prompt": "EMPIRE, DJ NAZIRA, WOBBLE, 19th April, Sunday 8PM, Dubai, Mirage Tower, reservation phone number, copied nightclub event copy, exact source logo, exact source woman, ponytail profile pose, pale blue denim crop top, baggy denim jeans, denim leg warmers, pointed denim shoes, giant folded denim garment, denim handbag, copied source layout, real event logos, recognizable brand marks, watermarks, usernames, creator IDs, QR codes, social media UI, dark nightclub, DJ booth, crowd, neon gradient, colored smoke, concert lasers, dense magazine cover lines, retail price badges, torn-paper collage, comic illustration, flat vector person, glossy 3D cartoon, painterly rendering, excessive text, rounded bubble type, cursive headline, heavy grunge, coarse destructive noise, low resolution, blur, distorted anatomy, extra limbs, malformed hands.",
+  "examples": [
+    {
+      "case_name": "paper-wave-dancer",
+      "values": {
+        "SUBJECT": "an androgynous contemporary dancer with short dark hair",
+        "SUBJECT_ACTION": "stepping sideways through a folded paper wave while one arm guides its upper edge",
+        "PRODUCT_OR_PROP": "an enormous dusty cobalt pleated paper ribbon that rises from the lower left and arcs behind the dancer",
+        "LOCATION": "a seamless white performance gallery with a shallow perspective floor",
+        "BACKGROUND_ELEMENTS": "pale repeated letter outlines, a screened ghost silhouette in the upper corner, and thin converging floor lines",
+        "MAIN_TEXT": "FOLDLINE",
+        "SECONDARY_TEXT": "MOVEMENT STUDY 02 / 21:00 / NORTH HALL",
+        "ACCENT_SYMBOL": "one thin vertical black bar",
+        "WARDROBE_STYLE": "white and dusty cobalt technical dance layers with matte fabric, no denim"
+      }
+    },
+    {
+      "case_name": "botanical-arc-performer",
+      "values": {
+        "SUBJECT": "a male movement artist with a shaved head and calm profile",
+        "SUBJECT_ACTION": "walking forward as a giant curled leaf installation sweeps over one shoulder",
+        "PRODUCT_OR_PROP": "a colossal pale sage sculptural leaf with ribbed botanical texture and a broad curling edge",
+        "LOCATION": "a bright abstract conservatory stage stripped to white architectural planes",
+        "BACKGROUND_ELEMENTS": "fog-gray typographic echoes, faint botanical shadow shapes, and radial floor bands",
+        "MAIN_TEXT": "VERDANT",
+        "SECONDARY_TEXT": "LIVING FORM / EDITION 04 / EAST ATRIUM",
+        "ACCENT_SYMBOL": "a small outlined circle and hairline rule",
+        "WARDROBE_STYLE": "pale sage sleeveless tailoring over an ivory fitted base with clean soft footwear"
+      }
+    },
+    {
+      "case_name": "inflatable-loop-designer",
+      "values": {
+        "SUBJECT": "a silver-haired female installation designer",
+        "SUBJECT_ACTION": "leaning back inside an oversized inflatable loop while holding a small material swatch card",
+        "PRODUCT_OR_PROP": "a giant soft mineral-violet inflatable ring with matte seams and a flattened sculptural base",
+        "LOCATION": "a white design-festival pavilion rendered as a minimal graphic stage",
+        "BACKGROUND_ELEMENTS": "cropped pale letterforms, one screened profile silhouette, and a light-gray perspective grid",
+        "MAIN_TEXT": "SOFTFORM",
+        "SECONDARY_TEXT": "MATERIAL FUTURES / ROOM 06 / OPEN LATE",
+        "ACCENT_SYMBOL": "two short parallel hairlines",
+        "WARDROBE_STYLE": "ivory sculptural tunic and mineral-violet fitted trousers with clean flat boots"
+      }
+    },
+    {
+      "case_name": "acrylic-sail-stylist",
+      "values": {
+        "SUBJECT": "a young nonbinary fashion stylist with close-cropped copper hair",
+        "SUBJECT_ACTION": "crossing the stage while a translucent curved sail pivots around the body",
+        "PRODUCT_OR_PROP": "an enormous icy-cyan translucent acrylic sail with a soft frosted surface and sweeping triangular curve",
+        "LOCATION": "a minimal white experimental fashion forum with a reflective matte floor",
+        "BACKGROUND_ELEMENTS": "pale mirrored headline outlines, a ghosted head-and-shoulders crop, and wide converging white floor rays",
+        "MAIN_TEXT": "REFRACT",
+        "SECONDARY_TEXT": "LIGHT OBJECTS / SESSION 08 / FORUM WEST",
+        "ACCENT_SYMBOL": "one narrow outlined diamond",
+        "WARDROBE_STYLE": "black sleeveless tailored vest over icy-cyan wide trousers and understated silver footwear"
+      }
+    }
+  ]
+}

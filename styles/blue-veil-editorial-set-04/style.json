@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Blue Veil Editorial — Part 4",
+  "style_slug": "blue-veil-editorial-set-04",
+  "style_summary": "Part 4 of Blue Veil Editorial preserves icy monochrome hammered glass and bold white hand-cut type through a taut rope knot, a slow milk pour, a pale moth and a high diving platform over dark water.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "Canvas aspect ratio: 9:16 or 16:9.",
+    "STYLE_FIDELITY_ANCHORS": "Priority-ordered CORE and FLEX rules injected from the canonical anchor list.",
+    "SOURCE_CONTENT_TO_AVOID": "Source-specific identity, pose, wording and marks to replace.",
+    "SUBJECT": "Concrete new photographic subject and its observable physical qualities.",
+    "DESIGN_DIRECTION": "The idea expressed by subject scale, glass transparency and spatial interaction.",
+    "RATIO_DIRECTION": "Separate portrait and landscape composition plans; follow only the matching ratio.",
+    "MAIN_TEXT": "Exact sole headline, with capitalization preserved and no added punctuation."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build a full-bleed photographic image seen through a continuous near-camera pebbled or hammered frosted-glass plane, with selectively clearer organic apertures revealing meaningful subject details.",
+    "[CORE] Use a tightly unified cold blue tonal family: near-black navy shadows, saturated cobalt midtones and icy blue-white highlights. Preserve bold light-dark masses beneath the textured veil.",
+    "[CORE] Contrast the crisp small-scale foreground glass relief with softly diffused areas behind it and a few focused photographic details. The texture must feel optical and tactile, not digital noise.",
+    "[CORE] Add one clear white custom hand-cut or brush-carved uppercase headline, compact and weighty, with irregular sharp terminals, uneven widths and readable counters; keep a sparse image-first hierarchy.",
+    "[FLEX] Shape the clear and opaque regions in response to the case idea: a curve, slit, opening or refractive fold should reveal or obscure something meaningful rather than act as a generic filter.",
+    "[FLEX] Change subject category, viewpoint, crop and apparent scale freely; macro detail, sculptural still life and spatial depth can all belong to this family.",
+    "[FLEX] Let the subject's contours determine title placement, line breaks and negative space. Recompose for each ratio without repeating a fixed bottom-centered title layout.",
+    "[FLEX] Vary the balance of pale ice and dense navy across cases while remaining unmistakably blue; use restrained optical bloom where physically motivated."
+  ],
+  "source_content_to_avoid": [
+    "The source young person's recognizable face, black straight fringe and frontal cheek-squeezing pose.",
+    "The repeated fingers framing and pulling the cheeks and mouth in the source.",
+    "The word FROSTED and its distinctive exact letter construction.",
+    "The original centered face plus bottom-centered single-word arrangement as a mandatory layout.",
+    "Any source creator identity, watermark, platform mark, QR code or brand logo.",
+    "The Part 1 subjects and wording: close ear portrait / LISTEN, headphones / RESONANCE, calla lily / NIGHT BLOOM, spiral stairwell / QUIET HOURS.",
+    "The Part 2 subjects and wording: leaping dancer / LET GO, jellyfish / DRIFT, zipper / UNFASTEN, mountain panorama / FAR AWAY.",
+    "The Part 3 subjects and wording: horse / UNTAMED, peeled lemon / BITTER SWEET, origami crane / PAPER SKY, passenger train / LAST TRAIN."
+  ],
+  "visual_deconstruction": "The source is a tightly cropped frontal portrait with fingers compressing the cheeks. A textured translucent layer breaks the image into rippled granules while localized smoother paths reveal the eyes, lips and hands. Pale upper corners oppose dense navy hair and lower clothing. Saturated cool grading links skin and backdrop, and a short irregular white word anchors the bottom. The portable system is tactile optical obstruction plus selective intimacy and bold white handmade type; face identity, pose, exact word and placement are replaceable content.",
+  "composition": "One continuous immersive image with no framing device, panels or mockup. Each case uses one strong subject-to-glass interaction and one quiet title zone. Keep the glass plane optically coherent across the canvas while allowing broad clear regions. Portrait builds vertical tension; landscape establishes lateral relationships and its own crop, rather than expanding or mechanically cropping the portrait.",
+  "typography": "A custom uppercase wordmark-like headline in white: substantial strokes, hand-cut wedge ends, irregular yet intentional widths and organic joins. Readable letters and open counters outrank novelty. The headline is the sole text and appears exactly once, with no punctuation or reflected text copy. Avoid generic sans-serif, elegant serif and thin script. Title size and line break follow the case; keep all letters inside safe edges.",
+  "color_palette": {
+    "base": [
+      "#031B32 midnight navy",
+      "#07559B deep cobalt",
+      "#3598E4 glacial blue",
+      "#A9D8F5 pale ice",
+      "#F2F8FC frost white"
+    ],
+    "relationship": "Monochrome cold blue duotone with substantial navy anchors and luminous ice highlights. White title remains distinct from the lightest image region.",
+    "proportions": "The photograph occupies nearly all the canvas. Dense dark subject masses and light glass areas vary by composition; lettering occupies a compact minority of the image."
+  },
+  "image_treatment": "A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine high-frequency blue-white and navy micro-ridges. Medium-to-strong visibility across opaque regions, softer refraction around organically varying clear regions, no artificial uniform overlay. The subject behind the glass retains photographic anatomy or object geometry, locally focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports, rather than substitutes for, the glass. Keep the headline crisp and unaffected. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.",
+  "design_rules": [
+    "Use one exact instance of MAIN_TEXT and no other readable words, symbols, labels or logo.",
+    "Give each theme a specific relationship between its focal feature and the glass transparency.",
+    "Keep important contours and headline legible while allowing intentional optical ambiguity in peripheral imagery.",
+    "Use lighting and real depth to distinguish front glass from the subject behind it.",
+    "Adapt subject scale, clear aperture and title zone separately for each ratio.",
+    "Keep the four compositions visibly distinct through structure and interaction, rather than color shifts alone."
+  ],
+  "do": [
+    "Preserve blue-black density and ice-white luminosity together.",
+    "Inspect exact wording, physical geometry, natural anatomy and fine glass relief.",
+    "Use the clear region as a storytelling device and reserve useful space for the title.",
+    "Make the landscape counterpart a deliberate composition of the same concept."
+  ],
+  "avoid": [
+    "Do not copy the source person, cheek-pulling gesture or FROSTED lettering.",
+    "Do not turn every case into a centered close-up with a bottom caption.",
+    "Do not replace hammered glass with snow, rain, cracked glass, pixel noise or flat blur.",
+    "Do not add brands, secondary copy, technical diagrams, frames or ornamental UI."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished {ASPECT_RATIO} full-bleed raster editorial poster in the Blue Veil Editorial style. The image is the poster itself, not a framed print or mockup.\n\nPrioritized visual system:\n{STYLE_FIDELITY_ANCHORS}\n\nNew photographic subject: {SUBJECT}\nDesign intention: {DESIGN_DIRECTION}\nRatio-specific composition: {RATIO_DIRECTION}\n\nThe only text is exactly \"{MAIN_TEXT}\". Print it once in white custom hand-cut uppercase lettering with substantial strokes, irregular wedge terminals and readable open counters. Quotation marks are delimiters and must not be printed. Choose spacing and line breaks that support the composition. No other text, punctuation, numbers, reflected text, logos or marks.\n\nMaterial and photographic treatment: A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine blue-white and navy micro-ridges. Texture has medium-to-strong visibility across opaque regions and softer refraction around organically varying clear regions; it is not an artificial uniform overlay. The subject behind it has real photographic anatomy or geometry, local focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports the glass. Keep the headline crisp. Use near-black navy, deep cobalt, glacial blue, pale ice and white only, with convincing depth and light-dark contrast. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.\n\nReplace source content: {SOURCE_CONTENT_TO_AVOID}\n\nFollow only the composition plan for {ASPECT_RATIO}. Convey the theme through the glass interaction and subject arrangement. Keep important focal features and all title letters intact within the frame. Exclude generic typefaces, missing or extra letters, added copy, brand marks, watermarks, UI, cards, borders, malformed anatomy, impossible object geometry, plastic CGI appearance, unrelated props, flat noise filters, global blur and excessive sharpening.",
+  "negative_prompt": "source face or fringe, cheek pulling, FROSTED, copied source layout, extra text, extra punctuation, reflected duplicate text, missing letters, generic sans-serif, delicate serif, brand marks, logo, watermark, QR code, UI, frame, product label, snowflakes, ice crystals, condensation droplets, cracked glass, digital static, heavy grunge, plastic CGI, impossible anatomy, impossible object geometry, rainbow colors, warm orange light, global blur, oversharpening",
+  "examples": [
+    {
+      "case_name": "tension-in-fiber",
+      "values": {
+        "SUBJECT": "A real thick pale cotton rope tied into one compact overhand knot, photographed in tactile macro detail. One continuous rope enters from one direction and exits the knot in the opposite direction under gentle tension. Its twisted strands and small loose fibers are visibly natural, with believable over-under crossings and a dense dark pocket inside the knot. Cold blue monochrome lighting; no hands, hooks, metal hardware or additional ropes.",
+        "DESIGN_DIRECTION": "Make connection visible through pressure: a narrow clearer channel in the glass follows the taut rope, widening around the knot's compressed fiber structure. Contrast dry matte cotton against shiny hard pebbled glass. The central dark pocket and the tension of the entering rope organize the poster; the knot is a physical interaction rather than a decorative loop.",
+        "RATIO_DIRECTION": "For 9:16, let the taut rope cross diagonally from upper left to lower right, with the whole knot above center and a quiet dark lower-left pocket for HOLD FAST on two lines. The long rope ends may continue beyond the frame, but the knot itself must be fully visible. For 16:9, run the rope broadly from left to right with the enlarged knot on the left third, and put HOLD FAST on two lines in the upper-right navy space clear of the rope. Keep the crossings readable.",
+        "MAIN_TEXT": "HOLD FAST"
+      }
+    },
+    {
+      "case_name": "quiet-pour",
+      "values": {
+        "SUBJECT": "A real photographic close-up of a slender continuous stream of white milk descending into a simple unbranded midnight-blue ceramic bowl. Show the open elliptical rim, the pale liquid surface and a small smooth circular depression with gentle concentric ripples exactly where the stream meets the milk. The stream enters from outside the top of the frame; the pouring container is not shown. No hands, spoon, coffee art, labels, separate droplets or large splash crown.",
+        "DESIGN_DIRECTION": "Make the moment of contact the clear focal event. A vertical clearer slit in the glass follows the descending milk stream and broadens around its meeting point with the bowl. Frost veils the peripheral ceramic rim, while smooth liquid and soft ceramic contrast with the granular front plane. Express slowness through a restrained uninterrupted stream and settled surface rather than explosive motion.",
+        "RATIO_DIRECTION": "For 9:16, let the stream descend slightly right of center into the bowl occupying the lower-middle area; leave a navy upper-left region for SLOW POUR on two lines and keep the contact point free of lettering. For 16:9, show the bowl as a large low ellipse across the left and middle, with the milk stream entering near the left third; place SLOW POUR on two lines in the dark right third. The bowl base and peripheral rim may be cropped, but the contact point and the curve of its open mouth must remain clear.",
+        "MAIN_TEXT": "SLOW POUR"
+      }
+    },
+    {
+      "case_name": "nocturnal-wings",
+      "values": {
+        "SUBJECT": "One pale silk moth photographed as a living insect at close range, wings open in a calm resting position. Show a fuzzy thorax, a small natural head, two feathery antennae, and four softly scalloped wings with fine powdery scale texture and subtle darker markings. The moth is illuminated by cold blue light against deep navy darkness. No specimen pins, labels, plants, hands, additional insects or fantasy glow.",
+        "DESIGN_DIRECTION": "Let two broad fan-shaped clearer regions reveal the moth's wings, joined by a narrow opening around its delicate body. Rounded glass relief contrasts with the fine wing scales and feathered antennae. Preserve a slightly oblique photographic viewpoint and a soft asymmetry of light so the image feels like a nocturnal encounter rather than a flat scientific diagram.",
+        "RATIO_DIRECTION": "For 9:16, place the complete moth with its open wings in the upper-middle area, slightly tilted, and reserve a dark lower-right field for AFTER DARK on two lines. Leave visible glass margin around all wing tips and antennae, keeping total wingspan below 80% of the image width. For 16:9, put the whole moth in the left half, slightly angled upward, with open wing tips and both antennae safely within the frame; give AFTER DARK a quiet dark right third in two lines. Keep the moth large enough for its wing texture to matter.",
+        "MAIN_TEXT": "AFTER DARK"
+      }
+    },
+    {
+      "case_name": "above-the-water",
+      "values": {
+        "SUBJECT": "A real architectural photograph of one unoccupied pale concrete diving platform projecting over a deep indoor swimming pool, viewed from a high side position at a steep oblique angle. The platform is a substantial cantilever slab with a crisp rectangular tip and a shaded underside, attached to a support outside the crop. Far below lies still dark-blue water with faint cold reflections and a narrow visible tiled pool edge. No people, lane numbers, safety signs, printed markings, ladders, loose objects or extra platforms.",
+        "DESIGN_DIRECTION": "Use a tapering diagonal corridor of clearer glass to connect the near platform tip to the dark water far below. The platform creates a strong hard geometric mass, the water supplies depth and quiet, and foreground pebbled glass obscures much of the room. Preserve the sensation of height without turning the structure into impossible floating architecture or a flat cutout.",
+        "RATIO_DIRECTION": "For 9:16, let the platform enter from the upper-left edge and project toward the center, with its entire rectangular tip visible and the deep pool descending through the lower half. Place DEEP END in two lines within a dark lower-left glass pocket away from the platform tip. For 16:9, bring the platform in from the left foreground, pointing diagonally toward the center; let the dark pool and reflected light open across the right half, with DEEP END on two lines in the upper-right dark glass area. Use oblique depth rather than a centered frontal pool view.",
+        "MAIN_TEXT": "DEEP END"
+      }
+    }
+  ]
+}

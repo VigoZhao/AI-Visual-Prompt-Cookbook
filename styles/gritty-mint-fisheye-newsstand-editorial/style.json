@@ -1,0 +1,168 @@
+{
+  "style_name": "Gritty Mint Fisheye Newsstand Editorial",
+  "style_slug": "gritty-mint-fisheye-newsstand-editorial",
+  "style_version": "2.1",
+  "style_summary": "A late-1960s to early-1970s counterculture magazine-cover system built from an oversized cream display masthead, a dominant circular fisheye documentary photograph, mint-green reflective surfaces, compressed angled black captions, a red rubber-stamp accent, and rough newsprint grain.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "the central documentary subject",
+    "SUBJECT_ACTION": "a candid, hands-on action",
+    "PRODUCT_OR_PROP": "the key object interacting with the subject",
+    "LOCATION": "the enclosed everyday environment",
+    "BACKGROUND_ELEMENTS": "linear lights and contextual details that bend through the fisheye view",
+    "MAIN_TEXT": "the oversized cream masthead word",
+    "SECONDARY_TEXT": "the short angled editorial caption and tiny issue line",
+    "ACCENT_SYMBOL": "the red stamped badge wording or symbol",
+    "WARDROBE_STYLE": "period-neutral tactile clothing with one cool blue or teal layer",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Oversized warm-ivory high-contrast display-serif masthead spans the upper edge, cropped hard by the frame and treated as image architecture rather than a polite title",
+    "One dominant circular or near-circular fisheye photograph occupies roughly two-thirds of the cover and overlaps the masthead zone",
+    "A candid waist-up subject sits low inside the lens bubble, photographed from counter height with strong barrel distortion and close foreground scale",
+    "The setting is an enclosed everyday interior whose ceiling strips, counters, rails, or shelving bend toward the circular perimeter",
+    "Near-black charcoal border and deep olive shadows carry most of the frame, offset by a broad mint or seafoam reflective foreground plane",
+    "Editorial copy uses condensed black all-caps type set on a diagonal across the mint foreground, with tight leading and urgent newsstand energy",
+    "A small vermilion-red oval rubber-stamp badge clips the lower-right edge and provides the only hot accent color",
+    "Photographic rendering feels like scanned offset print: coarse paper tooth, visible halftone, muted inks, slight color misregistration, dust, and softened detail",
+    "Lighting comes from harsh overhead fluorescent strips, producing greenish highlights, deep under-eye or under-object shadows, and uneven documentary contrast",
+    "The overall mood is irreverent, intimate, urban, and pre-digital, like an inexpensive underground culture magazine found on a 1970s newsstand"
+  ],
+  "source_content_to_avoid": [
+    "The original young dark-haired man seated at a counter and holding a drink near his mouth",
+    "The original bar, diner, train-car, or similarly narrow green counter setting with the same pose and viewpoint",
+    "The original publication masthead, issue date, beauty-and-romance headline, and exclusive-picture badge wording",
+    "The original blue jacket, wristbands, facial expression, hairstyle, and recognizable body silhouette",
+    "The exact green tabletop geometry, tattooed wall motif, ceiling arrangement, and circular crop placement from the source",
+    "Any copied brand mark, magazine identity, logo, signature, watermark, creator name, or platform mark",
+    "A story about drinking, pop fashion, beauty romance, celebrity access, or exclusive personality pictures"
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Vintage underground culture magazine cover combining documentary flash photography with expressive display typography and hand-assembled print graphics.",
+    "composition_and_layout": "A cropped masthead fills the top band; below and partly behind it sits a huge circular fisheye window. The subject anchors the lower-middle, an oblique caption crosses the bright foreground, and a clipped badge closes the lower-right corner.",
+    "subject_placement": "One person, waist-up or chest-up, positioned below center and interacting with a nearby object rather than posing directly for the camera.",
+    "camera_and_perspective": "Very close circular fisheye at counter height, with exaggerated foreground, curved ceiling lines, darkened edges, and compressed room depth.",
+    "typography": "Cream high-contrast retro display serif for the masthead; condensed black all-caps for the angled caption; tiny cyan issue text; distressed red block lettering inside an oval stamp.",
+    "palette": "Charcoal black and warm ivory dominate, with faded mint or seafoam as the photographic color field, dusty denim blue on the subject, murky olive shadows, and one vermilion accent.",
+    "graphic_elements": "Circular lens mask, thick geometric border fragments, diagonal headline block, tiny issue notation, and one clipped oval stamp.",
+    "texture_and_finish": "Aged uncoated paper, offset halftone, dust, softened registration, crushed blacks, faded dye, and mild edge wear.",
+    "lighting": "Cold fluorescent practicals inside a dim room, with directional strips visible in frame and a slightly underexposed documentary exposure.",
+    "mood": "Candid, rebellious, witty, intimate, and culturally specific without becoming polished nostalgia advertising."
+  },
+  "composition": {
+    "hierarchy": "Read in three beats: monumental masthead, circular documentary moment, then angled caption plus red badge.",
+    "portrait_9x16": "Crop the masthead aggressively across the upper 22-28 percent; place the circular fisheye slightly below center with its diameter near the canvas width; keep the stamp partly clipped at the lower-right edge.",
+    "landscape_16x9": "Stretch the masthead across the top third, place the fisheye disc left-of-center at about 55-65 percent of canvas height, and let the mint foreground sweep toward the right where the caption and clipped stamp sit.",
+    "density": "Dense but controlled: one subject, one prop, one location, one masthead, one caption block, one badge. No secondary collage panels.",
+    "crop_behavior": "Hard-crop type and badge at the outer frame while keeping the subject face, hands, and main prop readable inside the fisheye circle."
+  },
+  "typography": {
+    "masthead": "Very large warm-ivory high-contrast display serif with bulbous curves, tight spacing, uneven vintage letterfit, and substantial cropping; render MAIN_TEXT verbatim.",
+    "caption": "Tall condensed black uppercase, slightly distressed and slanted 10-18 degrees, stacked in two or three tight lines across the mint plane; include the short caption portion of SECONDARY_TEXT verbatim.",
+    "microcopy": "Tiny cyan-blue condensed uppercase issue notation tucked into a quiet pocket of the masthead; include the issue-line portion of SECONDARY_TEXT verbatim.",
+    "badge": "Vermilion-red uppercase condensed lettering inside a rough oval double-line rubber stamp; render ACCENT_SYMBOL verbatim.",
+    "behavior": "Type is integrated with the print composition and can crop at the canvas edge, but it must remain intentional, legible, and free of extra invented words."
+  },
+  "color_palette": {
+    "charcoal_ink": "#181615",
+    "warm_paper": "#E8E1D5",
+    "oxidized_mint": "#79D7B3",
+    "deep_olive": "#29382D",
+    "dusty_denim": "#4E8195",
+    "issue_cyan": "#3296A8",
+    "stamp_vermilion": "#D94B3F",
+    "behavior": "Keep roughly 45 percent charcoal and dark olive, 25 percent warm ivory, 20 percent mint, 8 percent denim or contextual cool color, and no more than 2 percent vermilion."
+  },
+  "photographic_direction": {
+    "capture": "Candid editorial photography through an extreme circular fisheye lens from counter or work-surface height; subject mid-action, close enough for mild facial and hand distortion.",
+    "environment": "An ordinary enclosed workplace or hobby space with strong linear architecture that visibly bows around the lens perimeter.",
+    "light": "Overhead fluorescent practicals, green-biased reflective spill, hard local highlights, and deep imperfect shadows.",
+    "finish": "Simulate a second-generation scan of inexpensive offset newsprint while retaining clear faces, hands, props, and intended typography."
+  },
+  "design_rules": [
+    "Treat the giant cream masthead and circular fisheye photograph as the two dominant shapes in every composition",
+    "Keep the subject candid and physically engaged with exactly one principal prop",
+    "Use a mint reflective surface as the visual bridge between the photograph and the diagonal black caption",
+    "Reserve vermilion for one small clipped stamp and cyan for one tiny issue notation",
+    "Maintain visible fluorescent lines and architectural curvature inside the lens bubble",
+    "Apply coherent newsprint aging across photography, typography, border, and badge rather than adding isolated digital noise",
+    "Adapt the circle, type crop, caption angle, and stamp position responsively between 9:16 and 16:9"
+  ],
+  "do": [
+    "Preserve the bold three-part hierarchy and strong ratio between masthead, lens bubble, and small supporting graphics",
+    "Keep the palette ink-limited, faded, and slightly dirty while protecting the mint-versus-charcoal contrast",
+    "Use observable barrel distortion and a close documentary viewpoint instead of a generic wide-angle portrait",
+    "Render only the supplied masthead, caption, issue line, and badge copy with no extra brand language",
+    "Let crop, imperfect registration, and paper grain make the cover feel mechanically printed and handled"
+  ],
+  "avoid": [
+    "No clean modern magazine grid, glossy fashion retouching, luxury art direction, or contemporary app-like typography",
+    "No cinematic widescreen still, shallow-depth-of-field glamour portrait, studio product shot, 3D render, or illustration",
+    "No rainbow palette, gradients, neon glow, pristine white background, or more than one hot accent color",
+    "No busy collage, multiple circular photos, sticker swarm, extra people, dense price tags, or decorative clutter",
+    "No recreation of the source person, drinking gesture, green counter story, publication name, slogans, badge copy, or distinctive identity marks",
+    "No watermarks, usernames, platform logos, QR codes, signatures, or accidental gibberish text"
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished vintage magazine-cover image in the \"Gritty Mint Fisheye Newsstand Editorial\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: render \"{MAIN_TEXT}\" verbatim as the monumental masthead\nSecondary text: render \"{SECONDARY_TEXT}\" verbatim as a short angled caption plus tiny issue notation\nAccent symbol: render \"{ACCENT_SYMBOL}\" verbatim inside the red oval stamp\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these concrete style rules. Build the layout from two dominant shapes: an enormous cropped warm-ivory high-contrast display-serif masthead across the top and one large circular fisheye documentary photograph beneath and partly overlapping it. Keep the composition dense but controlled, with one candid waist-up subject low in the lens bubble, photographed from work-surface height while physically interacting with one main prop. Use extreme barrel distortion so ceiling lights, counters, rails, shelving, or pipes bow around the circular perimeter. Let a broad oxidized-mint reflective foreground plane cut across the lower photograph. Place a short stack of tall condensed black uppercase copy diagonally on that mint plane, add tiny cyan issue text in a quiet masthead pocket, and clip one small vermilion oval rubber-stamp badge at an outer corner. For 9:16, let the fisheye circle nearly span the width below the masthead; for 16:9, shift the circle left-of-center and extend the mint plane toward the caption on the right. Use a limited charcoal, warm-ivory, faded mint, deep-olive, dusty-denim, tiny-cyan, and tiny-vermilion palette. Light the room with visible cold fluorescent strips, green-biased spill, hard local highlights, and imperfect deep shadows. Finish everything as a scanned offset print on aged uncoated stock: coarse halftone, paper tooth, crushed blacks, faded inks, slight misregistration, dust, and softened photographic detail, while keeping face, hands, prop, and intended words readable.\n\nAvoid clean modern grids, glossy retouching, polished nostalgia advertising, cinematic stills, shallow depth of field, studio lighting, multiple panels, multiple people, sticker clutter, gradients, neon glow, 3D rendering, illustration, extra invented text, gibberish, logos, signatures, usernames, QR codes, or watermarks. Important content rule: match the style fidelity anchors first, then change the source content completely through new subjects, actions, props, locations, copy, and story premise.",
+  "negative_prompt": "clean contemporary magazine design, modern sans-serif masthead, glossy coated stock, luxury fashion editorial, cinematic color grade, shallow depth of field, studio portrait, flat illustration, comic drawing, 3D render, gradient, neon glow, rainbow palette, multiple photo panels, multiple people, sticker swarm, clutter, symmetrical product ad, original person, original drinking action, original counter scene, original magazine name, copied slogans, copied badge copy, celebrity likeness, recognizable brand, logo, signature, username, platform mark, QR code, watermark, gibberish, misspelled supplied text",
+  "examples": [
+    {
+      "case_name": "after-hours-florist",
+      "values": {
+        "SUBJECT": "a middle-aged florist with cropped silver hair",
+        "SUBJECT_ACTION": "binding a tall bouquet with twine while glancing toward the stems",
+        "PRODUCT_OR_PROP": "a dramatic bundle of long-stemmed dahlias",
+        "LOCATION": "a narrow wholesale flower cooler after closing time",
+        "BACKGROUND_ELEMENTS": "bowed fluorescent tubes, galvanized buckets, condensation, stacked paper sleeves, and curved cooler rails",
+        "MAIN_TEXT": "BLOOM",
+        "SECONDARY_TEXT": "AFTER MIDNIGHT / ISSUE 07",
+        "ACCENT_SYMBOL": "FRESH CUTS",
+        "WARDROBE_STYLE": "faded indigo work coat over a cream knit shirt, practical and unstyled"
+      }
+    },
+    {
+      "case_name": "laundromat-bike-fix",
+      "values": {
+        "SUBJECT": "a young bicycle courier with short curls",
+        "SUBJECT_ACTION": "tightening a wheel hub with a small wrench on the folding counter",
+        "PRODUCT_OR_PROP": "a detached chrome bicycle wheel",
+        "LOCATION": "an all-night neighborhood laundromat",
+        "BACKGROUND_ELEMENTS": "curved rows of washer doors, overhead tube lights, vending-machine edges, and a tiled floor",
+        "MAIN_TEXT": "PATCH",
+        "SECONDARY_TEXT": "SPIN CYCLE FIX / VOL. 12",
+        "ACCENT_SYMBOL": "ROAD TESTED",
+        "WARDROBE_STYLE": "weathered teal windbreaker, charcoal tee, and fingerless repair gloves"
+      }
+    },
+    {
+      "case_name": "kiln-room-ceramicist",
+      "values": {
+        "SUBJECT": "an older ceramicist with round glasses",
+        "SUBJECT_ACTION": "brushing glaze around the rim of a bowl with steady hands",
+        "PRODUCT_OR_PROP": "a wide stoneware bowl and a glaze brush",
+        "LOCATION": "a compact community pottery kiln room",
+        "BACKGROUND_ELEMENTS": "bending ventilation ducts, fluorescent strips, kiln dials, shelves of bisque ware, and glaze jars",
+        "MAIN_TEXT": "CLAY",
+        "SECONDARY_TEXT": "HEAT MAKES FORM / NO. 04",
+        "ACCENT_SYMBOL": "ONE OF ONE",
+        "WARDROBE_STYLE": "dusty blue chore jacket and clay-marked canvas apron"
+      }
+    },
+    {
+      "case_name": "rooftop-stargazer",
+      "values": {
+        "SUBJECT": "a woman astronomer with a blunt bob haircut",
+        "SUBJECT_ACTION": "adjusting the focus ring while checking a handwritten star chart",
+        "PRODUCT_OR_PROP": "a compact brass-and-black telescope",
+        "LOCATION": "a covered rooftop observatory work bay before dawn",
+        "BACKGROUND_ELEMENTS": "curved utility pipes, long safety lights, fogged windows, coiled cable, and a distant indigo skyline",
+        "MAIN_TEXT": "ORBIT",
+        "SECONDARY_TEXT": "BEFORE SUNRISE / FIELD 09",
+        "ACCENT_SYMBOL": "CLEAR SKIES",
+        "WARDROBE_STYLE": "faded sea-blue field parka over a dark ribbed sweater"
+      }
+    }
+  ]
+}

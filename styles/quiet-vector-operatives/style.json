@@ -1,0 +1,155 @@
+{
+  "schema_version": "2.2",
+  "style_name": "Quiet Vector Operatives",
+  "style_slug": "quiet-vector-operatives",
+  "style_summary": "Cold-toned cinematic character dossiers: large quiet fields, strong contours, restrained technical typography and local 3D-to-ink-line conversion. Four sources fused, keeping high tension with low global noise.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined CORE and FLEX anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Joined excluded source identities",
+    "SUBJECT": "Original sci-fi humanoid character and action",
+    "MAIN_TEXT": "Exact display title",
+    "SECONDARY_TEXT": "Exact unit identifier",
+    "DESIGN_DIRECTION": "Narrative, ink device, light and spatial composition",
+    "RATIO_PLAN": "Separate portrait and landscape arrangements"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Original sci-fi humanoid character key art with cinematic 3D material depth and one dominant focal hierarchy (R4+R2).",
+    "[CORE] A powerful dark or sculpted silhouette interlocks with display type at a clean optical-registration edge (R1).",
+    "[CORE] Use upright condensed grotesk display letters with sparse Swiss grotesk technical captions (R3+R2).",
+    "[CORE] Retain 35–45% calm blue-grey, chalk or dark field; use selective ember rim light rather than full-frame visual noise (R2+R4).",
+    "[CORE] Convert only 6–12% of the image into expressive black ink linework on one equipment or motion region, never a repeated inset face (R3).",
+    "[CORE] Keep clean rendered surfaces and crisp typographic edges outside the local ink region; generate tension with depth, crop and occlusion (R4+R1).",
+    "[FLEX] Change title direction, relative scale, figure placement and calm-field location to serve each character and aspect ratio.",
+    "[FLEX] Vary the ink region shape and function; acid yellow is optional and limited to a small accent, not a repeated panel."
+  ],
+  "source_content_to_avoid": [
+    "MAGIK blonde winged fighter, spike costume and emblem",
+    "RX-0 Gundam head, horn silhouette, names and wireframe copies",
+    "Pragmata father/child pair, names, CAPCOM and black border label arrangement",
+    "Escalator woman, pink gun, HUNTING and all original logos",
+    "Any inset portrait repeated across cases or inherited full-frame grain"
+  ],
+  "visual_deconstruction": {
+    "genre": "Original science-fiction character key-art dossiers",
+    "grammar": "Monumental silhouette, technical hierarchy, cinematic depth, condensed display and localized ink gesture.",
+    "signature": {
+      "source": "Winged central fighter; symmetric mecha specification poster; acid ink duo with border labels; escalator beauty with logo stack.",
+      "transformation": "Replace repetitive framing and separate inset portraits with an optical-registration seam: one small part of the rendered action changes medium into ink, taking a new silhouette and position in every case."
+    },
+    "fusion": {
+      "genre_hero": "R1+R2+R4: original human or humanoid operative",
+      "palette": "R2 cool blue/graphite/chalk, R1 ember accent, R3 optional acid accent under 5%",
+      "render_finish": "R4 clean cinematic materials; R3 ink confined to 6–12%, maximum 15%",
+      "type": "R1/R3 upright condensed grotesk plus R2 Swiss microtext; omit R4 logos/scripts",
+      "layout_layering": "R1 silhouette occlusion and R4 spatial diagonal, tempered by R2 quiet fields",
+      "secondary": "R3 object/action ink treatment, R2 sparse technical ticks; no face inset",
+      "energy": "Own target, never sum the references: calm field >=35%, 2–3 planes, high spatial tension and low global disorder"
+    },
+    "energy": {
+      "density": "55–65% active maximum; 35–45% visibly calm surface, not merely empty gaps between widgets",
+      "layering": "2–3 planes; at least one convincing type/hero or ink/hero overlap",
+      "disorder": "Low globally; local ink line character only over 6–12% target and <=15% surface. No global grit.",
+      "tension": "High from silhouette, scale, perspective and type occlusion; essential.",
+      "essential": [
+        "calm field minimum 35%",
+        "cinematic depth",
+        "high spatial/type tension",
+        "local ink conversion without full-image grit"
+      ]
+    }
+  },
+  "composition": {
+    "principle": "One active cluster balances one uninterrupted calm zone; quiet can be flat colour or nearly uniform shadow.",
+    "ratios": "Recompose each ratio from its case plan, never crop the portrait to landscape.",
+    "density": "Avoid framing every side; keep technical marks to one or two small clusters."
+  },
+  "typography": {
+    "display": "Upright condensed grotesk, solid and selectively outlined; readable exact main title.",
+    "support": "Small Swiss grotesk unit identifier; optional texture captions and numerals may be abstract.",
+    "tiering": "MAIN_TEXT and SECONDARY_TEXT exact; tiny technical material is texture text."
+  },
+  "color_palette": {
+    "base": [
+      "#AABCCB",
+      "#18232C",
+      "#E9E8DC"
+    ],
+    "accents": [
+      "#C34431",
+      "#CFD631"
+    ],
+    "usage": "Cool base dominates; ember light local; acid optional under 5%."
+  },
+  "image_treatment": {
+    "render": "Clean cinematic stylized 3D skin, ceramic, satin metal and fabric; selective red rim and soft cool fill.",
+    "texture": "Black crosshatched drawing only within one non-face equipment/motion region, 6–12% target and 15% maximum. Fine expressive line variation local; no pagewide grain, scratches, stained paper or uniform speckle.",
+    "optical_transition": "Crisp registration edge between actual rendered object and its drawn continuation; not a second portrait."
+  },
+  "design_rules": [
+    "Keep a character as the focal subject in every case.",
+    "Reserve >=35% genuine calm field.",
+    "Primary title and identifier must match case values exactly.",
+    "Give every case a different ink device and different scale/camera.",
+    "Adapt composition separately for each ratio.",
+    "Rough ink must stay local and not spread over background or typography."
+  ],
+  "do": [
+    "Use scale and light to create energy.",
+    "Let title and character overlap selectively with readable text.",
+    "Leave one substantial uninterrupted calm field.",
+    "Treat local ink as part of the narrative."
+  ],
+  "avoid": [
+    "Repeated yellow rectangular face inset.",
+    "Full-frame grit or scrapbook framing.",
+    "Reference identities, costumes, wording and logos.",
+    "Four interchangeable centered portraits."
+  ],
+  "prompt_template": "Create one finished {ASPECT_RATIO} sci-fi character dossier poster. Cool cinematic 3D materials meet upright condensed display type and a small expressive ink conversion. The image has one charged focal cluster and a substantial calm field.\n{STYLE_FIDELITY_ANCHORS}\nCharacter: {SUBJECT}\nArt direction: {DESIGN_DIRECTION}\nRatio composition: {RATIO_PLAN}\nPrimary title exactly \"{MAIN_TEXT}\"; identifier exactly \"{SECONDARY_TEXT}\". Small technical captions may act as texture text. Make the registration seam feel designed into the action, with convincing foreground/background depth.\nExclude source content: {SOURCE_CONTENT_TO_AVOID}\nAvoid repetitive boxed insets, full-frame grain, border clutter, logos and copied source layouts.",
+  "negative_prompt": "Global grit, dirty paper, uniform speckle, yellow inset face, repeated panel recipe, cluttered borders, copied characters, source logos, illegible primary title, malformed anatomy, generic slogan layout.",
+  "examples": [
+    {
+      "case_name": "tidal-locksmith",
+      "values": {
+        "SUBJECT": "Older female salvage locksmith with cropped white curls, broad weathered face and graphite ribbed pressure suit, seen in strong side profile turning a huge crescent pressure key.",
+        "MAIN_TEXT": "TIDAL",
+        "SECONDARY_TEXT": "07",
+        "DESIGN_DIRECTION": "Blue-grey empty pressure chamber; ceramic key catches ember rim. The key passes in front of one edge of the title. Its lower crescent turns into black hand-ink crosshatching on pale blue, covering about 8% of frame; no yellow panel. Face and key form a single active cluster.",
+        "RATIO_PLAN": "9:16: waist-up side profile in lower-right, title tall on left, top third calm. 16:9: profile and turning key occupy right half, title sits left-middle with generous uninterrupted upper-left field."
+      }
+    },
+    {
+      "case_name": "kite-runner",
+      "values": {
+        "SUBJECT": "Adult dark-skinned male aerial courier in a pale aerodynamic coat and articulated prosthetic lower legs, caught in a long horizontal vault between two widely separated anchor pylons.",
+        "MAIN_TEXT": "KITE",
+        "SECONDARY_TEXT": "12",
+        "DESIGN_DIRECTION": "Full-body figure small against immense clean blue sky, cinematic low-angle perspective. Broad display title intersects the jump trajectory. A nonrectangular black ink airflow wake extends one coat tail over roughly 8% of the frame, with a tiny acid edge. No boxed graphic.",
+        "RATIO_PLAN": "9:16: figure crosses upper-middle diagonal, large KITE across lower third, open sky above. 16:9: figure traverses right-middle while title occupies left foreground; pylons clip lower corners; upper half mostly calm sky."
+      }
+    },
+    {
+      "case_name": "choir-engine",
+      "values": {
+        "SUBJECT": "Original humanoid acoustic android with smooth off-white ceramic cheek, copper ear resonator and one recessed amber eye; a narrow ribbed throat organ replaces the human neck.",
+        "MAIN_TEXT": "CHOIR",
+        "SECONDARY_TEXT": "03",
+        "DESIGN_DIRECTION": "Bold extreme macro with much of head outside frame; huge sculptural cheek contrasts against pure graphite negative space. A curved section of the throat resonator converts to black ink sectional lines on chalk, about 10% of frame. Red rim on copper; no horns, no gun, no yellow. Title visually anchors the face crop.",
+        "RATIO_PLAN": "9:16: massive face enters from upper-right; clean dark left third and lower-left pocket hold complete narrow vertical title read top-to-bottom as one rotated word. 16:9: massive face fragment at left, right 40% dark calm, complete CHOIR low across the seam with slight ceramic overlap but all letters recognizable."
+      }
+    },
+    {
+      "case_name": "gravity-clerk",
+      "values": {
+        "SUBJECT": "Older female orbital archivist with a long silver braid and sculptural charcoal uniform, floating sideways with knees gently folded and head tilted down in a weightless circular vault.",
+        "MAIN_TEXT": "NULL",
+        "SECONDARY_TEXT": "09",
+        "DESIGN_DIRECTION": "Wide scene, pale chalk chamber and a single recessed circular portal. A fan of physical memory cards slips from one glove and becomes ink-drawn cards, only 8% of frame with one tiny acid tab. Level typography opposes the curved drifting body; cool shadows and ember side light.",
+        "RATIO_PLAN": "9:16: curved floating figure occupies upper-right, portal clipped at right, NULL horizontal lower-left; lower quarter clean chalk. 16:9: figure arcs from middle toward upper-right, portal only a partial curve, NULL low-left, large clean chalk void between title and body."
+      }
+    }
+  ],
+  "style_version": "1.0"
+}

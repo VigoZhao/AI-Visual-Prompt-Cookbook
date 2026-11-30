@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 9",
+  "style_slug": "chromatic-gesture-characters-part-09",
+  "style_summary": "Part 9 of Chromatic Gesture Characters: juggling balls, tying shoelaces, magnetism and an elephant spraying water.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-specific content exclusions",
+    "SUBJECT": "New character identity and a small number of theme-bearing objects",
+    "ACTION": "Readable physical interaction and emotional expression",
+    "DESIGN_DIRECTION": "The case concept and its visible contribution to hierarchy and silhouette",
+    "PALETTE_DIRECTION": "Roles of saturated colors within the shared chromatic system",
+    "MAIN_TEXT": "Only visible wording, exact uppercase spelling without added punctuation",
+    "PORTRAIT_PLAN": "Composition intention for the 9:16 image",
+    "LANDSCAPE_PLAN": "Composition intention for the 16:9 image"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build a monumental, asymmetric character silhouette from few interlocking circles, flattened capsules, wedges, tapered limbs and large flowing contour cuts; enlarge anatomy according to the emotional gesture.",
+    "[CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing.",
+    "[CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground.",
+    "[CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic.",
+    "[CORE] Let the character-object interaction carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space.",
+    "[FLEX] Change pose, gaze, crop, size relationships and title location to make the action legible; a full body, profile crop, enclosing gesture or reclining arrangement are equally valid.",
+    "[FLEX] Use an airborne juggling arc, oversized tied shoe, horseshoe magnet, or elephant trunk fountain to transform silhouette and negative space; background stays sparse.",
+    "[FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part 9 continuation with four new subjects replacing thirty-two preceding concepts. Airborne arc, knot contact, magnetic gap, trunk fountain."
+  },
+  "composition": {
+    "hierarchy": "Gesture silhouette first, face/object relationship second, small caption third. Keep visual complexity low.",
+    "negative_space": "Use paper gaps to separate limbs and objects and to carry the caption; no decorative panel framing.",
+    "ratio_adaptation": "Use the applicable case plan. Portrait may stack or climb; landscape may unfold or stretch. Do not crop a finished portrait to fill the landscape."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside, approximately 4 to 7 percent of image height as a complete text block, subordinate to the illustration",
+    "copy": "Render MAIN_TEXT verbatim once. Line breaks are flexible; no additional punctuation, byline, labels or fabricated logo."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Each case must turn its action into a distinct silhouette and meaningful negative-space relationship.",
+    "Keep limb and hand anatomy intentionally simplified but physically readable; no accidental extra appendages.",
+    "Objects must participate in the gesture at an expressive scale instead of floating as accessories.",
+    "Keep the exact short caption clearly readable with generous separation from the focal face and object.",
+    "Produce a full-bleed artwork on off-white paper, without a framed mockup or photographic scene.",
+    "Keep color count controlled and reduce background detail to marks necessary for the case."
+  ],
+  "do": [
+    "Use large asymmetric masses with small facial marks.",
+    "Use white gaps as structural parts of the gesture.",
+    "Recompose both ratios deliberately.",
+    "Keep texture integrated with ink and preserve clean silhouette contours."
+  ],
+  "avoid": [
+    "Copying the source character, angry pose, steam icons or signature.",
+    "Photorealistic people, shiny toy renderings, generic cute mascots or outlined cartoons.",
+    "Huge headline typography, dense labels, decorative stars and extra logos.",
+    "Four identical centered seated poses with different accessories."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} editorial character poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nACTION AND EMOTION: {ACTION}\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: if 9:16, follow this portrait direction: {PORTRAIT_PLAN} If 16:9, follow this landscape direction: {LANDSCAPE_PLAN} Use only the plan appropriate to the requested ratio. Make a coherent single image with natural paper margins.\n\nTEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. Flexible line breaks in a meaningful empty pocket. No other text or logo.\n\nPRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no additional words, signatures, logos, watermark, angry source character, steam puffs, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, coarse canvas weave, oversized headline or gratuitous decoration.",
+  "negative_prompt": "Source angry man, steam puffs, original caption, creator oval stamp, copied identity, watermark, logo, extra text, punctuation, extra limbs, disconnected grips, glossy 3D toy, photorealism, outlined cartoon, coarse weave, distress scratches, huge headline, clutter, frames, poster mockup; no previous saxophone, pear, umbrella, book, dough, bicycle, dog walker, camera, topiary, diver, chess knight or box-stack concepts. No pottery wheel, kite, accordion or stretching cat. No tea pouring, needle thread, bowling or snail. No paint roller, padlock/key, tightrope or toucan. No origami, headphones, canoe or crab. No folding fan, telescope, hourglass or curled fox.",
+  "examples": [
+    {
+      "case_name": "keep-it-moving",
+      "values": {
+        "SUBJECT": "An adult juggler with tiny pink face, cropped black hair, emerald shirt, cobalt trousers and two oversized hot-pink curved arms. Exactly three balls: two cobalt and one emerald.",
+        "ACTION": "Two open palms alternately toss three balls in a readable airborne arch; face looks up with a small smile. No motion trails or extra balls.",
+        "DESIGN_DIRECTION": "The enormous arms form an open bowl under three spaced circular balls. Strong scale contrast between tiny head and muscular soft forearms.",
+        "PALETTE_DIRECTION": "Pink arms with coral turns, green shirt, blue trousers, two blue balls and one green ball, black hair on offwhite.",
+        "MAIN_TEXT": "KEEP IT MOVING",
+        "PORTRAIT_PLAN": "Stack the three separated balls in a tall arch above the tiny face, palms rise on both sides, bent legs anchor lower area. Small caption in upper side gap.",
+        "LANDSCAPE_PLAN": "Spread the balls in a broad low arc with arms reaching to either side and small face under middle ball. Caption in quiet left upper paper."
+      }
+    },
+    {
+      "case_name": "one-step-ready",
+      "values": {
+        "SUBJECT": "One adult bending to tie a single enormous cobalt sneaker, with small pink profile face, black hair, emerald clothing and two large pink hands. The sneaker has a plain offwhite sole and emerald laces, without logos.",
+        "ACTION": "Both hands tighten the two loops of one simple bow knot on the shoe tongue. One clearly readable sneaker dominates; the other leg may disappear behind the body.",
+        "DESIGN_DIRECTION": "A giant rounded shoe becomes a landscape beneath the bent figure; green bow loops and pink hands create the small focal connection. No lace maze or extra footwear.",
+        "PALETTE_DIRECTION": "Cobalt shoe, offwhite sole, emerald clothes and laces, pink hands with coral, black reduced hair and face.",
+        "MAIN_TEXT": "ONE STEP READY",
+        "PORTRAIT_PLAN": "Shoe occupies lower half, torso folds above it in a tall arch, two hands converge on bow at center. Caption above shoulder.",
+        "LANDSCAPE_PLAN": "Long shoe spans lower width, bent figure offset left above heel, hands meet over tongue at center-right, caption in upper-right paper."
+      }
+    },
+    {
+      "case_name": "draw-good-things",
+      "values": {
+        "SUBJECT": "A curious adult with tiny pink face, black hair, emerald sleeves and two huge pink hands holding one monumental cobalt horseshoe magnet. Its two flat tips are emerald. One simple black steel hexagonal nut floats between the tips.",
+        "ACTION": "Both hands firmly grip the rounded bottom of the U magnet while its two open tips point upward. Single nut is suspended in the central gap; person watches it. No sparks, field lines or extra hardware.",
+        "DESIGN_DIRECTION": "The open U-shaped void is the hero, framed by heavy blue arms of the magnet and pink gripping hands. Treat attraction as a quiet impossible visual metaphor.",
+        "PALETTE_DIRECTION": "Cobalt magnet, emerald end caps and sleeves, hot-pink hands with coral turns, black nut/hair/face, offwhite paper through central void.",
+        "MAIN_TEXT": "DRAW GOOD THINGS",
+        "PORTRAIT_PLAN": "U magnet rises through upper middle, single black hex nut with white center hole in gap, face peeks beside one lower side, hands at base. Caption upper side.",
+        "LANDSCAPE_PLAN": "Magnet sits at right-center upright, figure leans from left with two arms around base, open gap and nut fully visible, caption left top."
+      }
+    },
+    {
+      "case_name": "make-a-splash",
+      "values": {
+        "SUBJECT": "One monumental stylized elephant with a huge hot-pink round body and head, one oversized emerald ear, four simplified cobalt legs, black tiny eye and one long pink trunk curving upward.",
+        "ACTION": "Elephant raises its single connected trunk and sprays one simple cobalt water arc ending in three large blue droplets. No tusks, landscape, pool or second animal.",
+        "DESIGN_DIRECTION": "The trunk and water form a high arch over the large rounded body, with generous paper inside the arch. One broad ear is a graphic counterweight. Keep elephant anatomy simplified and coherent.",
+        "PALETTE_DIRECTION": "Hot-pink body and trunk shifting coral at bends, emerald ear, cobalt four legs and water, black eye and tail accent, offwhite paper.",
+        "MAIN_TEXT": "MAKE A SPLASH",
+        "PORTRAIT_PLAN": "Elephant body fills lower area, trunk sweeps upward along one side, blue water arc curves over head. Small caption within upper open paper, all four feet identifiable.",
+        "LANDSCAPE_PLAN": "Broad side-view body on left, trunk curls up at right and blue water arcs back over it, four short legs below; caption in open upper-left pocket."
+      }
+    }
+  ]
+}

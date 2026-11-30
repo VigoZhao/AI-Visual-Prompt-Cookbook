@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Oxblood Halftone Manifesto",
+  "style_slug": "oxblood-halftone-manifesto",
+  "style_summary": "A manifesto-style editorial poster in oxblood and gray-white: coarse halftone photography runs across a modular grid, ultra-narrow tall type creates tension with white space, and worn paper folds give a physical print feel.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Priority-ordered CORE and FLEX visual anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Original content excluded from the new image",
+    "SUBJECT": "Specific photographic subject and action or physical structure",
+    "MAIN_TEXT": "Exact uppercase headline, each word appears once",
+    "SECONDARY_TEXT": "Exact short supporting sentence",
+    "ISSUE_NUMBER": "Exact two-digit editorial number",
+    "DESIGN_DIRECTION": "Theme-driven graphic interaction with ratio-specific composition"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Use only deep oxblood red ink and pale cool-gray paper; photographic tonal variation comes from ink density, not extra colors.",
+    "[CORE] A high-contrast photographic subject rendered in clearly visible coarse halftone dots is the focal anchor; preserve recognizable silhouette and tactile detail.",
+    "[CORE] Pale rectangular panel fields separated by narrow red gutters establish an editorial grid; the photographic subject crosses panel boundaries to create foreground depth.",
+    "[CORE] Extremely tall condensed uppercase sans-serif headline lettering creates monumental scale; compact readable sans-serif supporting copy supplies a strong scale contrast.",
+    "[CORE] Printed-paper tactility includes restrained folds and abrasion plus irregular ink loss, while body copy remains legible.",
+    "[FLEX] Recompose the panel count, proportions, voids, and headline breaks to express each theme; no mandatory three-by-three grid or original title location.",
+    "[FLEX] Change photographic distance and spatial logic between a full-body gesture, cropped material interaction, architectural perspective, and botanical still life.",
+    "[FLEX] One simple ink gesture may echo the subject's movement or structure; choose its shape and location for a purpose, or omit it when the subject carries the composition."
+  ],
+  "source_content_to_avoid": [
+    "Do not depict the original hunched person hiding their face, long coat, or original person's identity.",
+    "Do not reuse EGO, FUELS THE ARTIST, or the original paragraph about creative identity and risk.",
+    "Do not reproduce the original 25 09 26 date stack.",
+    "Do not trace the reference layout or copy its exact asterisk placement.",
+    "Do not introduce creator marks, brands, platform logos, watermarks, or QR codes."
+  ],
+  "visual_deconstruction": {
+    "hierarchy": "Large narrow letters and a large dot-screen subject share the primary hierarchy. Small editorial copy and number occupy quiet grid compartments.",
+    "depth": "One photographic cutout crosses the flat panel scaffolding; no realistic poster mockup or environmental scene behind the printed design.",
+    "mood": "Raw, assertive, thoughtful independent art publication."
+  },
+  "composition": {
+    "system": "Modular pale panels, red gutters, an uninterrupted subject silhouette, and a carefully reserved headline field.",
+    "portrait": "Use vertical cadence, deliberate edge crops, and a headline zone that does not conceal the identifying subject detail.",
+    "landscape": "Rebuild panel widths and distribute subject and headline across the wide field; maintain the case's visual idea without cropping a portrait layout."
+  },
+  "typography": {
+    "headline": "Ultra-condensed heavy tall sans serif, upright, clean readable glyphs, pale on red or red on pale. Each headline word exactly once.",
+    "support": "Short sentence in bold readable sans serif with comfortable line spacing. No decorative pseudo-text.",
+    "number": "Small condensed two-digit editorial number, visually subordinate."
+  },
+  "color_palette": {
+    "ink": "#740B0D deep oxblood",
+    "paper": "#D3D2CF pale cool gray",
+    "balance": "Red edge field and shadows occupy roughly half the surface; pale panel area varies with the composition. No pure-black ink or accent colors."
+  },
+  "image_treatment": "Coarse round and slightly irregular dot-screen marks in photographic midtones, dense red shadow shapes and pale highlights. Mid-strength fine paper grain across the page, sparse larger edge scuffs and two or three faint fold creases. Texture may break photo edges and large letter interiors slightly, but must not erase small text or turn the subject into random noise. Photographic form uses directional sculptural light translated entirely into two-color print.",
+  "design_rules": [
+    "Make the theme affect the relationship among subject, panel structure, and headline.",
+    "Keep the exact headline, supporting sentence, and editorial number; add no other wording or punctuation.",
+    "Give text its own clear local contrast and keep identifying photographic details readable.",
+    "Treat the result as a flat finished poster filling the canvas, with no surrounding wall or frame.",
+    "Adapt subject scale, gutters, and whitespace separately for each ratio."
+  ],
+  "do": [
+    "Keep coarse ink dots and pale paper visible at viewing size.",
+    "Let the subject meaning determine graphic interaction.",
+    "Use quiet compartments for exact supporting text."
+  ],
+  "avoid": [
+    "Avoid smooth grayscale photos or glossy full-color rendering.",
+    "Avoid interchangeable centered subject layouts across all cases.",
+    "Avoid crowding text with folds, symbols, or photographic detail."
+  ],
+  "prompt_template": "Create one finished editorial art poster, aspect ratio {ASPECT_RATIO}. Visual identity: Oxblood Halftone Manifesto. Follow these priority anchors: {STYLE_FIDELITY_ANCHORS}\nNew photographic content: {SUBJECT}\nDesign intention and ratio adaptation: {DESIGN_DIRECTION}\nExact visible text, and no other wording: headline \"{MAIN_TEXT}\"; supporting sentence \"{SECONDARY_TEXT}\"; editorial number \"{ISSUE_NUMBER}\". Render each headline word once, legibly; line breaks are free. Monumental ultra-condensed upright sans-serif headline contrasts with a small bold sans-serif sentence.\nImage treatment: coarse irregular dot-screen photographic midtones, dense red shadows and pale highlights; moderate fine paper grain, sparse edge scuffs and faint fold creases. Keep this restrained paper damage away from small-copy legibility. Directional sculptural photographic lighting translated into oxblood and pale gray. Fill the canvas with the flat poster artwork.\nContent exclusions: {SOURCE_CONTENT_TO_AVOID}\nAvoid full color, pure-black third ink, glossy gradients, smooth untextured vector subjects, tiny unreadable text, extra words, spelling changes, repeated headline words, frames, mockup walls, unintended logos and watermarks.",
+  "negative_prompt": "Extra colors, pure-black third ink, glossy gradients, smooth continuous-tone photography without dot screen, pseudo-text, misspelled or repeated headline words, extra captions, copied face-covering pose, original source slogans, brands, watermark, QR code, wall mockup, picture frame, anatomical errors, illegible silhouettes.",
+  "examples": [
+    {
+      "case_name": "move-beyond",
+      "values": {
+        "SUBJECT": "A real adult contemporary dancer photographed full body in a suspended lateral leap, one knee bent and the other leg extending outward, two arms open asymmetrically. Simple unbranded rehearsal clothes; face visible in profile, no face-covering gesture.",
+        "MAIN_TEXT": "MOVE BEYOND",
+        "SECONDARY_TEXT": "Let the body redraw the limits.",
+        "ISSUE_NUMBER": "01",
+        "DESIGN_DIRECTION": "The leap crosses a deliberate gap in the panel grid, turning the empty red gap into a limit being crossed. Portrait: diagonal body traverses the middle while MOVE and BEYOND establish vertical rhythm in distinct clear zones. Landscape: a long lateral leap crosses a wider negative-space interval; balance an expansive word block against the dancer. Keep head, hands and feet legible. A short directional ink stroke may reinforce the flight, without fake extra limbs."
+      }
+    },
+    {
+      "case_name": "shape-by-hand",
+      "values": {
+        "SUBJECT": "Extreme close-up of two real clay-covered adult hands shaping a broad wet clay vessel on a pottery wheel, with readable finger pressure and thick ridged clay. The vessel and hands dominate; no face or full person.",
+        "MAIN_TEXT": "SHAPE BY HAND",
+        "SECONDARY_TEXT": "Every mark remembers a touch.",
+        "ISSUE_NUMBER": "02",
+        "DESIGN_DIRECTION": "Contrast a curved compressed clay silhouette with a rigid rectilinear scaffold; fingertips overlap one grid seam, and a single circular ink arc can echo the wheel. Portrait: big cropped vessel occupies the lower mass, hands enter from the sides, tall headline forms an upper architectural crown. Landscape: hands and clay fill one broad half while the three headline words form a bold narrow column beside them. Keep the vessel opening, fingers and text distinct."
+      }
+    },
+    {
+      "case_name": "rise-through",
+      "values": {
+        "SUBJECT": "A dramatic upward photographic view of a bare Brutalist concrete stair flight and angular landing, sharply visible steps, solid parapets and hard directional shadows. Empty architecture with no people, no railings, no windows containing signage.",
+        "MAIN_TEXT": "RISE THROUGH",
+        "SECONDARY_TEXT": "Find a way above the ordinary.",
+        "ISSUE_NUMBER": "03",
+        "DESIGN_DIRECTION": "Make the stair's ascending diagonal interrupt the orthogonal panel grid, connecting negative space below to a pale open area above. The design is architectural perspective rather than a cutout person. Portrait: the staircase thrusts upward from the bottom, with stacked headline alongside the ascent. Landscape: the diagonal travels across the wide field with headline masses counterbalancing opposite ends; preserve the visible sequence of steps and leave a calm sentence compartment."
+      }
+    },
+    {
+      "case_name": "grow-wild",
+      "values": {
+        "SUBJECT": "A photographic botanical still life of three large open calla lilies, their sculptural curled petals and slender curved stems rising from one rough irregular stone at the base. Show the large negative spaces between stems. No vase, no hands, no human subject.",
+        "MAIN_TEXT": "GROW WILD",
+        "SECONDARY_TEXT": "Life refuses a perfect grid.",
+        "ISSUE_NUMBER": "04",
+        "DESIGN_DIRECTION": "The curved stems escape the orderly pale compartments, and the flower heads break across grid junctions. Keep generous red air around the stems so the organic rhythm challenges the rigid panels. Portrait: flowers rise through a tall scaffold with headline low beside the stone. Landscape: let stems sweep sideways through a broad grid, separate the flower grouping from a tall headline on the other side. Coarse halftone must preserve the calla petals' folded shape."
+      }
+    }
+  ]
+}

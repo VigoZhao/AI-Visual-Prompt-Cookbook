@@ -1,0 +1,141 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Amber Scan Editorial — Part 3",
+  "style_slug": "amber-scan-editorial-part-03",
+  "style_summary": "Part 3 of Amber Scan Editorial: a jellyfish in a sunken swimming pool, a night sky pulled open, a shadow that grows into a tree and a cassette tape that stretches into a road, exploring displaced space, opened borders, projected identity and paths of memory.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9, selected at generation time.",
+    "STYLE_FIDELITY_ANCHORS": "Joined CORE and FLEX anchors in their priority order.",
+    "SOURCE_CONTENT_TO_AVOID": "Joined exclusions that identify source content to replace.",
+    "SUBJECT": "The concrete new photographic subject and meaningful action or spatial condition.",
+    "DESIGN_DIRECTION": "The new concept and how its meaning affects form, hierarchy, scale or interaction.",
+    "MAIN_TEXT": "Exact short headline, including punctuation, for both the sharp title and its large ghost echo.",
+    "SECONDARY_TEXT": "Exact single supporting line.",
+    "PORTRAIT_PLAN": "Case-specific focal placement, text and breathing room for 9:16.",
+    "LANDSCAPE_PLAN": "Case-specific recomposition, focal placement and useful empty space for 16:9."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Fuse tactile editorial photography with selective horizontal slit-scan trails: one meaningful area stays optically legible while neighboring slices smear laterally into time echoes; retain recognizable subject geometry.",
+    "[CORE] Use a warm cream, tobacco-brown and deep espresso tonal field with one concentrated luminous amber-to-vermilion signal. Bright orange should act as a focal event rather than flood the whole image.",
+    "[CORE] Build a dual-focus typographic relationship: monumental condensed uppercase ghost lettering integrated with the photograph, plus a much smaller crisp white or warm-white bold sans-serif rendering of the same exact headline. Both retain the same spelling and punctuation.",
+    "[CORE] Preserve analog photographic softness, fine print grain and gentle halation. Thin, low-contrast geometric orbit arcs or registration rules provide a secondary precision layer.",
+    "[FLEX] Discover a new image structure through an impossible spatial relationship: an organic drifter inside submerged architecture, a tangible zip opening the night, a human casting the shadow of a tree, or an analog tape becoming a road. Keep materials convincing and vary viewing distance, perspective and subject occupancy.",
+    "[FLEX] Place and scale the ghost word, sharp title and quiet support line to suit the content. They need not sit in the center or repeat a universal stacking pattern.",
+    "[FLEX] Use horizontal time slices to articulate the subject relationship: waterborne drift against rigid architecture, light leaking across an opened seam, a shadow separating from its source, or magnetic memory streaming into distance. One strong resolved focal anchor must remain.",
+    "[FLEX] Adapt each ratio as a composed poster with useful breathing room, allowing asymmetry, crop and sparse curved geometry when they strengthen its concept."
+  ],
+  "source_content_to_avoid": [
+    "The source seated male athlete with close-cropped hair and black sleeveless sportswear.",
+    "The source orange wraparound sports sunglasses and eye-level visor streak.",
+    "The source FOCUS headline, THE REST IS NOISE copy and tiny source slogan.",
+    "The source bent-knee front portrait composition and centered face/chest stack.",
+    "Any source clothing logo, swoosh, creator signature, watermark, username or platform mark.",
+    "Part 1 pottery wheel and ceramicist hands, barn owl flight, circular speaker cone, and brutalist staircase leading to a bright doorway.",
+    "Part 1 headlines SPIN., STILL., PULSE., ASCEND. and all of their associated supporting copy.",
+    "The first Part 2 set: aerial salt river, opened pomegranate, dancer behind gauze, optical prism and orange refracted beam.",
+    "Previous Part 2 headlines TRACE., OPEN., VEIL., BEND. and their supporting lines.",
+    "The second Part 2 set: stone carried inside a soap bubble, sand wave and sailboat, sewing needle stitching a cloud, charred book with mushrooms.",
+    "Previous second-set headlines LIFT., TIDE., MEND., AFTER. and their supporting lines."
+  ],
+  "visual_deconstruction": {
+    "source_observation": "The portrait uses a dark central body against warm pale haze, vivid orange at eye level, horizontal bands strongest to one side, a ghost headline at chest level, and faint concentric guides. These placements describe the source rather than fixed rules.",
+    "essential_relationship": "A concentrated sharp signal within a softly scanned time field; large hazy type creates atmosphere while small crisp type carries the readable message.",
+    "reinterpretation_scope": "User-requested Part 3 continuation with new content and broad creativity inside the established visual grammar. Four new cases and eight paired-ratio raster images; preserve every previous package.",
+    "series_observation": "Both earlier sets use fine warm film texture, precise white short copy, immense translucent compressed ghost headlines, localized orange scans, and thin arcs. Those relationships persist while previous subjects are excluded."
+  },
+  "composition": {
+    "hierarchy": "Read the subject or concentrated orange event first, then the compact sharp headline, then the monumental ghost word, then the supporting line and faint geometry.",
+    "safe_edges": "Keep the full sharp title and supporting line clear of edges and dark/light conflicts. Large ghost type may crop deliberately while retaining a readable silhouette.",
+    "ratio_behavior": "Follow the chosen case ratio plan; preserve the concept while changing spatial relationships rather than cropping a tall poster into a wide frame."
+  },
+  "typography": {
+    "ghost": "Very large extra-condensed uppercase grotesk, softly blooming and selectively horizontally repeated, optically merged with the image rather than an opaque block.",
+    "sharp": "Compact, bold neutral sans serif in warm white, with clean edges and exact punctuation. A calm thin sans serif support line sits nearby.",
+    "copy_rules": "Render only the supplied MAIN_TEXT and SECONDARY_TEXT. MAIN_TEXT occurs once in the ghost layer and once in the sharp layer; no invented microcopy, logos or pseudo-lettering."
+  },
+  "color_palette": {
+    "cream": "#E8D5BF",
+    "tobacco": "#98745C",
+    "espresso": "#251711",
+    "amber": "#FF9A16",
+    "vermilion": "#F14B11",
+    "warm_white": "#FFF5E6",
+    "relationship": "Warm neutral field 65-80%, deep brown structure 15-25%, orange signal approximately 5-15%; white text and hairline graphics sparingly."
+  },
+  "image_treatment": {
+    "photography": "Convincing staged photographic realism for every material, with sculptural warm light and subtle imperfections; the scene relationship may be deliberately surreal, without becoming polished CGI or illustration.",
+    "texture": "Fine low-to-medium-strength film grain and subtle print-screen texture across the tonal field; microtexture remains smaller than graphic elements. Soft bloom hugs bright cream and orange edges. Horizontal sliced afterimages affect selected subject edges and ghost type; maintain at least one calm resolved focal region. Avoid added scratches, coarse dirt and crunchy sharpening.",
+    "geometry": "Sparse translucent off-white orbit fragments or thin registration rules. They relate to the case action and remain subordinate; a fixed icon inventory is unnecessary."
+  },
+  "design_rules": [
+    "Each case must have a visible content-driven design contribution beyond substituting a prop or headline.",
+    "Preserve one sharp physical focal anchor while scan trails establish the neighboring time field.",
+    "Keep the small title and supporting copy legible, spelled exactly and free from ghost-layer obstruction.",
+    "Let hairline geometry quietly respond to architectural depth, a zip opening, the reach of a shadow, or a winding tape-road; do not use an identical centered ring in every case.",
+    "Design 9:16 and 16:9 separately using the case plans, retaining shared concept and typography."
+  ],
+  "do": [
+    "Use warm analog photographic rendering and concentrated orange light to unite the series.",
+    "Give each subject a different meaningful scale, silhouette and spatial structure.",
+    "Use exact supplied copy and intentional selective distortion.",
+    "Check anatomy, physical structure, text and ratio adaptations in the actual generated files."
+  ],
+  "avoid": [
+    "A repeated front-facing portrait composition with only the prop changed.",
+    "Generic neon cyberpunk, blue RGB glitches, vector illustration or glossy plastic CGI.",
+    "Uniform blur that erases the subject, coarse scratch overlays or oversharpened grain.",
+    "Unauthorized brands, swooshes, product labels, extra slogans or unreadable invented text.",
+    "Part 1 subject substitutions using identical object-on-one-side and headline-on-the-other layouts across every new case.",
+    "Explaining surreal images with extra diagrams, arrows, labels, excessive props or blue fantasy lighting."
+  ],
+  "prompt_template": "Create a finished {ASPECT_RATIO} experimental photographic editorial poster in the Amber Scan Editorial Part 3 visual system. This set uses surreal photographic metaphors: impossible relationships are deliberate, but each material must look physically tactile and each object must have coherent structure. Extend a coherent warm scanned photographic series through a radically new creative angle. It is a newly designed single raster artwork, not a poster mockup, not a collage of multiple posters.\n\nPrioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\n\nNew subject: {SUBJECT}\nConcept and design intention: {DESIGN_DIRECTION}\nUse ONLY the following exact written content, preserving spaces, spelling and punctuation: headline \"{MAIN_TEXT}\" in a monumental ghost layer and a smaller crisp bold sans-serif layer; supporting line \"{SECONDARY_TEXT}\" once. Do not invent any other words or labels.\n\nChoose only the plan matching the requested output ratio. Portrait 9:16 plan: {PORTRAIT_PLAN}\nLandscape 16:9 plan: {LANDSCAPE_PLAN}\n\nRender credible tactile staged photography with sculptural warm side/back illumination. Texture is fine low-to-medium-strength film grain and subtle print-screen texture across the tonal field, gentle bright-edge halation and selected horizontally sliced afterimages. Keep a calm resolved physical focal area; do not make everything blurry. Use sparse, translucent warm-white orbit fragments or registration hairlines related to the concept. Warm cream and tobacco occupy most of the frame, deep espresso supplies structure, and orange is a concentrated luminous event. Do not add distressed scratches or pseudo-text.\n\nReplace and exclude this source content:\n{SOURCE_CONTENT_TO_AVOID}\n\nAvoid generic neon cyberpunk, RGB glitches, polished CGI, diagrams, frames, mockup shadows, watermarks, brand logos, swooshes, extra text, malformed physical structure, repeated subject bodies or limbs. Keep required sharp text comfortably within the canvas and legible over its local background.",
+  "negative_prompt": "Source athlete, sports visor, FOCUS, THE REST IS NOISE, Nike swoosh, brand labels, watermarks, creator credits, invented microcopy, extra punctuation, malformed hands or wings, duplicate physical subjects, uniform smearing, coarse scratches, crunchy edges, cool neon cyberpunk, glossy CGI, vector-only graphic, poster mockup, multi-panel sheet.",
+  "examples": [
+    {
+      "case_name": "the-sunken-swimming-pool",
+      "values": {
+        "SUBJECT": "A single luminous pale-amber jellyfish drifting inside a completely submerged abandoned indoor swimming pool. Credible cream ceramic tiles, tobacco-dark lane markings, a pool edge and tall structural columns recede through suspended underwater dust; the entire scene is underwater with no dry floor or surface reflection dividing the scene. The jellyfish has one translucent bell with softly glowing amber internal folds and slender trailing tentacles, lit like a living chandelier. No people, fish, other jellyfish, signage, lettering on tiles, blue water or visible electrical light fixture.",
+        "DESIGN_DIRECTION": "Exchange the scale and purpose of a room: a pool becomes a silent underwater hall and a jellyfish becomes its chandelier. Rigid rectilinear tile perspective contrasts with translucent organic suspension. Selected tentacle edges drift into horizontal amber time slices while one bell edge stays crisp. Build spatial depth and quiet atmosphere, not a generic isolated creature portrait.",
+        "MAIN_TEXT": "DRIFT.",
+        "SECONDARY_TEXT": "ROOM FOR THE UNKNOWN",
+        "PORTRAIT_PLAN": "Look diagonally upward from low near the tiled pool floor. The single jellyfish hangs in the upper-middle, with tentacles descending into the central depth. Dark pool wall geometry recedes left and right; leave a calm darker lower field for the monumental translucent ghost word. Place the small clear headline and support line on a quiet upper-left shadowed wall, clear of the bell. Use faint geometry aligned with the pool's perspective.",
+        "LANDSCAPE_PLAN": "Look along the pool's long axis from near a corner, with a strongly receding tiled floor and columns spanning the scene. Keep the luminous jellyfish left of center at a moderate scale, leaving visible architecture around it. Tentacle scan trails move laterally toward a dark right wall where the large ghost word integrates with the depth. Place the compact clear headline low near the left pool-floor shadow."
+      }
+    },
+    {
+      "case_name": "unzipping-the-night",
+      "values": {
+        "SUBJECT": "A macro-surreal photograph of one long antique-brass zipper embedded in a vast dark espresso textile surface that reads as a quiet night sky, with only a sparse scattering of tiny pale star-like pinpoints. The zipper is partly open, revealing luminous warm-cream dawn light within a long tapered opening. A single coherent brass slider with a simple unbranded pull tab sits where the two rows of teeth converge. The zipper teeth attach plausibly to fabric edges. No hands, planets, clouds, rainbow, multiple sliders, printed numbers or labels.",
+        "DESIGN_DIRECTION": "Make the night a boundary that can be opened. The tangible brass teeth and woven cloth establish photographic material reality while the glowing opening suggests another day behind the sky. Horizontal amber scan slices leak outward across a few selected teeth and ghost-letter edges. The open seam itself organizes the image, avoiding the appearance of a catalog product shot.",
+        "MAIN_TEXT": "DAWN.",
+        "SECONDARY_TEXT": "ANOTHER DAY WITHIN",
+        "PORTRAIT_PLAN": "Run the open zipper from the upper-left area down toward a single slider near the lower-right third, so a long pale triangular opening cuts through the dark sky-cloth. Cropped rows of metal teeth create strong depth from the close foreground into distance. Let the giant translucent ghost word occupy the dark upper-right field and place its small white counterpart on a calmer lower-left cloth area. Keep the opening visibly brighter than the stars.",
+        "LANDSCAPE_PLAN": "The open zipper sweeps diagonally across the wide frame from upper left to a single slider near the right third. A broad tapered cream opening is framed by two rows of teeth; closed teeth continue from the slider to the lower-right edge. Place the large ghost word across the dark lower-left textile field, lightly crossed by amber slices, and the clear small title in a separated dark upper-right pocket. Preserve legible zipper construction."
+      }
+    },
+    {
+      "case_name": "the-shape-we-carry",
+      "values": {
+        "SUBJECT": "A high oblique overhead photograph of one small adult person standing still on an otherwise empty warm-cream concrete plaza, dressed in a plain dark coat and trousers. Instead of the person's expected silhouette, the long attached shadow transforms continuously from their feet into the branching silhouette of a mature leafless tree across the pavement. There is no physical tree anywhere in the scene and no second person. The feet-to-shadow attachment remains clear. Low amber sunlight grazes one pavement edge; no buildings, props, footprints, letters painted on the ground or extra objects.",
+        "DESIGN_DIRECTION": "Turn identity into a projection larger than the body. A quiet small human anchors an enormous branching tree-shadow that occupies most of the composition. The concrete stays flat and tactile; the surrealism lives only in the mismatch between person and shadow. Fine horizontal scans gently displace outer shadow branches and ghost letters but leave the foot attachment and trunk continuous.",
+        "MAIN_TEXT": "BECOME.",
+        "SECONDARY_TEXT": "MORE THAN YOUR SHAPE",
+        "PORTRAIT_PLAN": "From high overhead, place the small person near the lower-left quarter, with the continuous attached shadow-trunk growing diagonally toward the upper-right and branches fanning across the upper two-thirds. Make the tree recognizable entirely as a cast shadow, never a real tree. The giant low-opacity ghost word spans a quiet lower-middle pavement region, while the small white title sits over a dark part of the shadow near the upper-left branch region. Keep the human small.",
+        "LANDSCAPE_PLAN": "Use a steep oblique overhead view with the person at the left fifth, and the trunk shadow stretching horizontally toward the right before branching across most of the frame. The broad pavement field remains unbroken. Let monumental ghost lettering cross the lower cream area without hiding the foot connection; position clear white title on a stable dark trunk segment near the center-left. Scan only peripheral branches."
+      }
+    },
+    {
+      "case_name": "a-road-through-memory",
+      "values": {
+        "SUBJECT": "An unbranded vintage black audio cassette resting on a warm tobacco tabletop in the near foreground, with coherent twin reel windows and no printed label or text. One continuous length of dark magnetic tape emerges from it and gradually widens into a winding miniature asphalt road stretching away into cream atmospheric haze. A single tiny amber-lit car far along the road establishes the scale transition. The ribbon visibly changes from thin shiny magnetic film near the cassette into matte paved surface farther away. No people, road signs, second cassette, loose tangled loops, labels, traffic, buildings or road lettering.",
+        "DESIGN_DIRECTION": "Make memory a place that can be travelled. The cassette is a tactile foreground anchor and the uninterrupted tape-road produces a long vanishing journey. Warm scan echoes strip off the cassette's edge and selected ribbon bends like remembered frames, while the connector from tape to road stays coherent. The ghost word follows the depth field as an atmospheric typographic layer, with clear copy kept nearby but separate.",
+        "MAIN_TEXT": "REPLAY.",
+        "SECONDARY_TEXT": "MEMORY HAS A ROAD",
+        "PORTRAIT_PLAN": "Look low over the tabletop, with the cassette angled large in the lower-left foreground and the single tape-road rising in a winding S-curve toward a tiny amber car in the distant upper-right haze. Preserve the visible ribbon exit from the cassette. Set the giant ghost word in the upper cream-to-brown atmosphere behind the receding road, and place the small white headline and supporting copy in a quiet dark lower-right patch.",
+        "LANDSCAPE_PLAN": "Angle the cassette in the left foreground, letting its continuous tape-road sweep through the middle in a wide curve and recede toward the right horizon, with one tiny warm headlight point from the distant car. Keep the tape-to-road transformation visible at the near curve. Let the oversized translucent ghost word inhabit the far haze above the road, and anchor the compact white headline in the darker lower-middle tabletop region."
+      }
+    }
+  ]
+}

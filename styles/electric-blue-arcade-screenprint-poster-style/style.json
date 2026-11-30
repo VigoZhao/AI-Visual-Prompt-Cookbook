@@ -1,0 +1,164 @@
+{
+  "style_name": "Electric Blue Arcade Screenprint Poster Style",
+  "style_slug": "electric-blue-arcade-screenprint-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A high-energy flat comic poster system with deep ultramarine backgrounds, acid-lime perspective streaks, distressed hot-red headline type, oversized first-person foreground props, thick red line art, off-white highlight masses, and rough screenprint grain.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "new central person, object, or mascot for the poster scene",
+    "SUBJECT_ACTION": "specific energetic action the central subject is performing",
+    "PRODUCT_OR_PROP": "new oversized foreground item or visual anchor that is not a game controller",
+    "LOCATION": "new setting rendered as flat blue architectural panels",
+    "BACKGROUND_ELEMENTS": "secondary panels, rails, marks, and small scene details",
+    "MAIN_TEXT": "new short top headline in distressed block capitals",
+    "SECONDARY_TEXT": "tiny supporting microtext used as print texture",
+    "ACCENT_SYMBOL": "generic separator mark, spark, bolt, star, arrow, or dot cluster",
+    "WARDROBE_STYLE": "clothing, styling, or material treatment for the subject",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible in every generated sample",
+    "SOURCE_CONTENT_TO_AVOID": "literal reference content that each generated sample must not recreate",
+    "ASPECT_RATIO": "target frame shape, either 9:16 vertical or 16:9 horizontal"
+  },
+  "style_fidelity_anchors": [
+    "Deep ultramarine and cobalt background panels with minimal tonal depth.",
+    "Acid-lime radial speed lines and dashed perspective rails converging toward a central vanishing point.",
+    "Huge arched all-caps headline at the top, hot red fill, white keyline, rough chipped edges.",
+    "Limited screenprint palette: deep blue, cobalt, hot red, pale pink, off-white, and acid lime.",
+    "Thick hot-red keyline drawing, flat fills, and almost no realistic shading.",
+    "Oversized first-person foreground object occupying the lower third to half of the frame.",
+    "Smaller midground action subject positioned under or in front of the headline.",
+    "Comic-book motion marks, dots, sparks, splatters, and short impact strokes.",
+    "Visible grain, rough ink speckle, and slight print misregistration.",
+    "Dense kinetic layout that stays graphic and readable, not realistic or photographic."
+  ],
+  "source_content_to_avoid": [
+    "The word ENTERTAINMENT or any close substitute.",
+    "Game controller, joysticks, numbered buttons, or handheld gaming prop.",
+    "Astronaut, space-suit runner, ghost enemies, fireballs, or the same chase premise.",
+    "Literal blue arcade tunnel or exact game-screen scene.",
+    "Exact two-thumbs-on-controller grip, source silhouettes, or prop anatomy.",
+    "Creator signature, watermark, brand mark, platform logo, or QR code."
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "A three-band poster: dominant top headline, smaller action subject in the midground, and oversized first-person foreground prop filling the lower band.",
+    "perspective": "Forced fisheye-like first-person crop with radial lime lines and flat blue panels creating a central vanishing point.",
+    "rendering": "Flat 2D comic illustration with screenprint grain, rough ink edges, and slight registration wobble.",
+    "texture": "Speckles, chipped type, noisy ink fields, red splatter, and off-white flecks on blue.",
+    "mood": "Loud, urgent, playful, graphic, and arcade-adjacent without copying the original gaming content."
+  },
+  "composition": {
+    "foreground": "A large off-white or pale object fills the bottom third to half of the frame, outlined in hot red and cropped by the frame edge.",
+    "midground": "A smaller active figure or subject sits near center, partially framed by motion streaks and headline pressure.",
+    "background": "Deep blue structural panels, simplified corridor or room geometry, and acid-lime rails that generate speed and depth.",
+    "headline_zone": "The top third is reserved for huge distressed red display type with a white outline.",
+    "density": "Dense, kinetic, and graphic, but with large readable shape masses."
+  },
+  "typography": {
+    "main_type": "Huge red all-caps display lettering, arched or tilted, rough screenprint edges, white keyline, inconsistent baseline.",
+    "secondary_type": "Tiny stamped microtext used as texture, never as a logo or watermark.",
+    "placement": "Main headline dominates the upper third and can overlap background energy lines.",
+    "texture": "Chipped ink, small missing bites, uneven outline, and slight registration shift."
+  },
+  "color_palette": {
+    "deep_ultramarine": "#061548",
+    "cobalt_panel_blue": "#123A8F",
+    "hot_red": "#F40645",
+    "pale_pink": "#F6A1AD",
+    "off_white": "#F4FBF8",
+    "acid_lime": "#C8FF1C",
+    "usage": "Blue dominates the field, red drives type and line art, off-white holds the foreground prop, lime creates motion, and pink warms skin or secondary fills."
+  },
+  "image_treatment": {
+    "medium": "Flat 2D screenprint comic poster illustration.",
+    "linework": "Thick hot-red outlines with roughened edges and simplified interior marks.",
+    "lighting": "High-contrast graphic lighting with flat fills instead of natural shadows.",
+    "finish": "Riso-like grain, ink speckles, chipped edges, and slight color misregistration.",
+    "depth": "Created through scale, crop, and perspective rays, not through realistic shading."
+  },
+  "design_rules": [
+    "Preserve the top headline, central action subject, lower oversized foreground prop, and lime radial energy in every composition.",
+    "Keep the palette limited to deep blues, hot red, pale pink, off-white, and acid lime.",
+    "Use flat comic shapes and rough screenprint texture rather than polished vector or realistic rendering.",
+    "Change the content-level subject, prop, text, setting, and story premise for every generated case.",
+    "Use the foreground prop as a dramatic first-person crop but never as a game controller."
+  ],
+  "do": [
+    "Use hot-red distressed block type with a white keyline.",
+    "Use acid-lime rails, sparks, dots, and directional streaks.",
+    "Use oversized foreground crops and smaller midground action subjects.",
+    "Use rough ink grain, speckles, chipped outlines, and limited flat color."
+  ],
+  "avoid": [
+    "Do not create photorealistic, glossy 3D, airbrushed, cinematic, or clean vector imagery.",
+    "Do not recreate the game controller, astronaut, ghosts, exact tunnel, or source title.",
+    "Do not include watermarks, usernames, QR codes, platform marks, brand marks, or creator signatures.",
+    "Do not make the image sparse, pastel, minimalist, corporate, or low-energy."
+  ],
+  "prompt_template": "Create a new poster illustration in Electric Blue Arcade Screenprint Poster Style for {ASPECT_RATIO}. Style fidelity comes first. Preserve these anchors: {STYLE_FIDELITY_ANCHORS}. Avoid this source content: {SOURCE_CONTENT_TO_AVOID}. New content: {SUBJECT} is {SUBJECT_ACTION} with {PRODUCT_OR_PROP} in {LOCATION}. Include {BACKGROUND_ELEMENTS}. Put the new main headline text {MAIN_TEXT} across the top in huge distressed hot-red all-caps lettering with a rough white keyline and chipped screenprint edges. Add small secondary microtext {SECONDARY_TEXT} only as tiny texture, not as a logo. Use {ACCENT_SYMBOL} as generic motion accents. Wardrobe or material styling: {WARDROBE_STYLE}. Composition: oversized off-white foreground prop cropped across the lower third to half of the frame, smaller active subject in the center, deep ultramarine and cobalt flat background panels, acid-lime radial speed lines and dashed perspective rails converging behind the subject, hot-red keyline drawing, pale-pink warm fills, red splatter, off-white speckles, rough riso grain, slight print misregistration, high-contrast flat 2D comic poster energy, no realistic shading.",
+  "negative_prompt": "Do not use photorealism, 3D rendering, glossy gradients, polished vector-logo cleanliness, corporate branding, clean app UI, platform marks, watermarks, usernames, QR codes, exact source title text, game controller, joysticks, numbered buttons, handheld gaming prop, astronaut, space suit, ghost enemies, fireballs, literal arcade tunnel, or the same chase story. Avoid beige palettes, soft pastels, smooth airbrush, realistic lighting, stock-photo composition, and dense realistic clutter.",
+  "examples": [
+    {
+      "case_name": "midnight-snack-run",
+      "values": {
+        "SUBJECT": "a late-night kitchen runner in chunky sneakers",
+        "SUBJECT_ACTION": "vaulting across a prep counter while reaching for a glowing order ticket",
+        "PRODUCT_OR_PROP": "an oversized off-white takeout tray with red-outlined sauce cups and metal tongs",
+        "LOCATION": "a deep-blue after-hours kitchen corridor",
+        "BACKGROUND_ELEMENTS": "flat tiled wall panels, steam ribbons, lime perspective rails, red sauce splatters, off-white dust speckles",
+        "MAIN_TEXT": "MIDNIGHT SNACK",
+        "SECONDARY_TEXT": "order up",
+        "ACCENT_SYMBOL": "electric spark bolts and dot clusters",
+        "WARDROBE_STYLE": "short apron, rolled sleeves, simple cap, pale-pink skin fills, hot-red line detail",
+        "STYLE_FIDELITY_ANCHORS": "deep blue panel field, acid-lime radial rails, huge red chipped headline, off-white foreground mass, thick red keylines, flat screenprint grain",
+        "SOURCE_CONTENT_TO_AVOID": "no entertainment title, no controller, no astronaut, no ghosts, no arcade tunnel, no gaming chase"
+      }
+    },
+    {
+      "case_name": "rooftop-courier-sprint",
+      "values": {
+        "SUBJECT": "a city courier with a tilted helmet visor",
+        "SUBJECT_ACTION": "leaping between flat rooftop panels toward a bright delivery marker",
+        "PRODUCT_OR_PROP": "an oversized off-white delivery satchel clasp and strap cropped in the foreground",
+        "LOCATION": "a cobalt rooftop route between tall blocky buildings",
+        "BACKGROUND_ELEMENTS": "lime antenna lines, dashed flight-path rails, red stamp marks, small window rectangles, white speckles",
+        "MAIN_TEXT": "FAST DROP",
+        "SECONDARY_TEXT": "route 24",
+        "ACCENT_SYMBOL": "arrow bursts and tiny lightning separators",
+        "WARDROBE_STYLE": "streetwear jacket, padded gloves, compact helmet, pale-pink face fill, red contour lines",
+        "STYLE_FIDELITY_ANCHORS": "forced first-person crop, deep blue architecture, acid-lime motion streaks, hot-red distressed type, thick red line art, riso ink noise",
+        "SOURCE_CONTENT_TO_AVOID": "no entertainment title, no controller, no joysticks, no astronaut suit, no ghosts, no fireballs"
+      }
+    },
+    {
+      "case_name": "library-night-quest",
+      "values": {
+        "SUBJECT": "a focused student with wind-tossed hair",
+        "SUBJECT_ACTION": "sliding along a library ladder toward a glowing index card",
+        "PRODUCT_OR_PROP": "an oversized off-white open book and library card cropped across the foreground",
+        "LOCATION": "a dark blue night library aisle",
+        "BACKGROUND_ELEMENTS": "flat shelf towers, lime catalog rails, red bookmark splatters, dashed perspective lines, white dust flecks",
+        "MAIN_TEXT": "QUIET QUEST",
+        "SECONDARY_TEXT": "page rush",
+        "ACCENT_SYMBOL": "star ticks and short dash marks",
+        "WARDROBE_STYLE": "simple sweater, rolled cuffs, round glasses, pale-pink skin fill, hot-red sketch lines",
+        "STYLE_FIDELITY_ANCHORS": "arched red headline, off-white foreground prop, small central action subject, blue flat panels, lime vanishing lines, gritty print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no entertainment title, no game controller, no numbered buttons, no astronaut, no ghosts, no arcade play scene"
+      }
+    },
+    {
+      "case_name": "lab-signal-rush",
+      "values": {
+        "SUBJECT": "a field technician with a compact headset",
+        "SUBJECT_ACTION": "ducking under a burst of signal beams while tuning a handheld receiver",
+        "PRODUCT_OR_PROP": "an oversized off-white scanner panel with red outlined knobs and meter slots",
+        "LOCATION": "an underground signal lab made of deep-blue wall slabs",
+        "BACKGROUND_ELEMENTS": "acid-lime waveform rails, cobalt equipment blocks, red warning flecks, dashed calibration lines, white speckle stars",
+        "MAIN_TEXT": "SIGNAL RUN",
+        "SECONDARY_TEXT": "tune fast",
+        "ACCENT_SYMBOL": "pulse circles and zigzag sparks",
+        "WARDROBE_STYLE": "utility vest, cuffed gloves, pale-pink face and hands, hot-red technical contour lines",
+        "STYLE_FIDELITY_ANCHORS": "ultramarine background, lime radial beams, distressed red top type, foreground off-white device, thick red outlines, flat comic screenprint",
+        "SOURCE_CONTENT_TO_AVOID": "no entertainment title, no gamepad, no joystick, no astronaut, no ghost enemies, no literal arcade tunnel"
+      }
+    }
+  ]
+}

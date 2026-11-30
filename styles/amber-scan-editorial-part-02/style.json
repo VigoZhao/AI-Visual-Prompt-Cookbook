@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Amber Scan Editorial — Part 2",
+  "style_slug": "amber-scan-editorial-part-02",
+  "style_summary": "Part 2 of Amber Scan Editorial: continues the warm amber photography, local horizontal time slices, giant translucent headlines and crisp short titles, with new content built from landforms, the inside of a fruit, dance behind a veil and refracted light.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9, selected at generation time.",
+    "STYLE_FIDELITY_ANCHORS": "Joined CORE and FLEX anchors in their priority order.",
+    "SOURCE_CONTENT_TO_AVOID": "Joined exclusions that identify source content to replace.",
+    "SUBJECT": "The concrete new photographic subject and meaningful action or spatial condition.",
+    "DESIGN_DIRECTION": "The new concept and how its meaning affects form, hierarchy, scale or interaction.",
+    "MAIN_TEXT": "Exact short headline, including punctuation, for both the sharp title and its large ghost echo.",
+    "SECONDARY_TEXT": "Exact single supporting line.",
+    "PORTRAIT_PLAN": "Case-specific focal placement, text and breathing room for 9:16.",
+    "LANDSCAPE_PLAN": "Case-specific recomposition, focal placement and useful empty space for 16:9."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Fuse tactile editorial photography with selective horizontal slit-scan trails: one meaningful area stays optically legible while neighboring slices smear laterally into time echoes; retain recognizable subject geometry.",
+    "[CORE] Use a warm cream, tobacco-brown and deep espresso tonal field with one concentrated luminous amber-to-vermilion signal. Bright orange should act as a focal event rather than flood the whole image.",
+    "[CORE] Build a dual-focus typographic relationship: monumental condensed uppercase ghost lettering integrated with the photograph, plus a much smaller crisp white or warm-white bold sans-serif rendering of the same exact headline. Both retain the same spelling and punctuation.",
+    "[CORE] Preserve analog photographic softness, fine print grain and gentle halation. Thin, low-contrast geometric orbit arcs or registration rules provide a secondary precision layer.",
+    "[FLEX] Let a new viewpoint create a new image structure: all-over aerial branching terrain, an immersive organic fissure, translucent fabric hiding a human gesture, or a small refractive object casting an outsized light field. Vary subject occupancy radically while preserving the same photographic grammar.",
+    "[FLEX] Place and scale the ghost word, sharp title and quiet support line to suit the content. They need not sit in the center or repeat a universal stacking pattern.",
+    "[FLEX] Give the horizontal trails a theme-specific role: eroded memory, released internal energy, a delayed silhouette, or displaced refraction. The trails may cross, truncate or drift from the physical structure while leaving its focal signal resolved.",
+    "[FLEX] Adapt each ratio as a composed poster with useful breathing room, allowing asymmetry, crop and sparse curved geometry when they strengthen its concept."
+  ],
+  "source_content_to_avoid": [
+    "The source seated male athlete with close-cropped hair and black sleeveless sportswear.",
+    "The source orange wraparound sports sunglasses and eye-level visor streak.",
+    "The source FOCUS headline, THE REST IS NOISE copy and tiny source slogan.",
+    "The source bent-knee front portrait composition and centered face/chest stack.",
+    "Any source clothing logo, swoosh, creator signature, watermark, username or platform mark.",
+    "Part 1 pottery wheel and ceramicist hands, barn owl flight, circular speaker cone, and brutalist staircase leading to a bright doorway.",
+    "Part 1 headlines SPIN., STILL., PULSE., ASCEND. and all of their associated supporting copy."
+  ],
+  "visual_deconstruction": {
+    "source_observation": "The portrait uses a dark central body against warm pale haze, vivid orange at eye level, horizontal bands strongest to one side, a ghost headline at chest level, and faint concentric guides. These placements describe the source rather than fixed rules.",
+    "essential_relationship": "A concentrated sharp signal within a softly scanned time field; large hazy type creates atmosphere while small crisp type carries the readable message.",
+    "reinterpretation_scope": "User-requested Part 2 series continuation with completely different creative angles. Retain the four CORE style relationships; change subject domain, viewing direction, spatial logic, scale, and the semantic role of the scan.",
+    "series_observation": "Part 1 established tactile warm photographs, localized orange horizontal trails, fine geometric arcs and monumental translucent condensed words contrasted with small clear titles. Its particular subjects and object/text placements do not define the series."
+  },
+  "composition": {
+    "hierarchy": "Read the subject or concentrated orange event first, then the compact sharp headline, then the monumental ghost word, then the supporting line and faint geometry.",
+    "safe_edges": "Keep the full sharp title and supporting line clear of edges and dark/light conflicts. Large ghost type may crop deliberately while retaining a readable silhouette.",
+    "ratio_behavior": "Follow the chosen case ratio plan; preserve the concept while changing spatial relationships rather than cropping a tall poster into a wide frame."
+  },
+  "typography": {
+    "ghost": "Very large extra-condensed uppercase grotesk, softly blooming and selectively horizontally repeated, optically merged with the image rather than an opaque block.",
+    "sharp": "Compact, bold neutral sans serif in warm white, with clean edges and exact punctuation. A calm thin sans serif support line sits nearby.",
+    "copy_rules": "Render only the supplied MAIN_TEXT and SECONDARY_TEXT. MAIN_TEXT occurs once in the ghost layer and once in the sharp layer; no invented microcopy, logos or pseudo-lettering."
+  },
+  "color_palette": {
+    "cream": "#E8D5BF",
+    "tobacco": "#98745C",
+    "espresso": "#251711",
+    "amber": "#FF9A16",
+    "vermilion": "#F14B11",
+    "warm_white": "#FFF5E6",
+    "relationship": "Warm neutral field 65-80%, deep brown structure 15-25%, orange signal approximately 5-15%; white text and hairline graphics sparingly."
+  },
+  "image_treatment": {
+    "photography": "Tactile, credible photography with sculptural warm side or back light and clear subject-specific physical structure.",
+    "texture": "Fine low-to-medium-strength film grain and subtle print-screen texture across the tonal field; microtexture remains smaller than graphic elements. Soft bloom hugs bright cream and orange edges. Horizontal sliced afterimages affect selected subject edges and ghost type; maintain at least one calm resolved focal region. Avoid added scratches, coarse dirt and crunchy sharpening.",
+    "geometry": "Sparse translucent off-white orbit fragments or thin registration rules. They relate to the case action and remain subordinate; a fixed icon inventory is unnecessary."
+  },
+  "design_rules": [
+    "Each case must have a visible content-driven design contribution beyond substituting a prop or headline.",
+    "Preserve one sharp physical focal anchor while scan trails establish the neighboring time field.",
+    "Keep the small title and supporting copy legible, spelled exactly and free from ghost-layer obstruction.",
+    "Let faint geometry respond to branching terrain, an organic opening, a fabric fold or refraction; do not impose identical circles on all four images.",
+    "Design 9:16 and 16:9 separately using the case plans, retaining shared concept and typography."
+  ],
+  "do": [
+    "Use warm analog photographic rendering and concentrated orange light to unite the series.",
+    "Give each subject a different meaningful scale, silhouette and spatial structure.",
+    "Use exact supplied copy and intentional selective distortion.",
+    "Check anatomy, physical structure, text and ratio adaptations in the actual generated files."
+  ],
+  "avoid": [
+    "A repeated front-facing portrait composition with only the prop changed.",
+    "Generic neon cyberpunk, blue RGB glitches, vector illustration or glossy plastic CGI.",
+    "Uniform blur that erases the subject, coarse scratch overlays or oversharpened grain.",
+    "Unauthorized brands, swooshes, product labels, extra slogans or unreadable invented text.",
+    "Part 1 subject substitutions using identical object-on-one-side and headline-on-the-other layouts across every new case."
+  ],
+  "prompt_template": "Create a finished {ASPECT_RATIO} experimental photographic editorial poster in the Amber Scan Editorial Part 2 visual system. Extend a coherent warm scanned photographic series through a radically new creative angle. It is a newly designed single raster artwork, not a poster mockup, not a collage of multiple posters.\n\nPrioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\n\nNew subject: {SUBJECT}\nConcept and design intention: {DESIGN_DIRECTION}\nUse ONLY the following exact written content, preserving spaces, spelling and punctuation: headline \"{MAIN_TEXT}\" in a monumental ghost layer and a smaller crisp bold sans-serif layer; supporting line \"{SECONDARY_TEXT}\" once. Do not invent any other words or labels.\n\nChoose only the plan matching the requested output ratio. Portrait 9:16 plan: {PORTRAIT_PLAN}\nLandscape 16:9 plan: {LANDSCAPE_PLAN}\n\nRender credible tactile photography with sculptural warm side/back illumination. Texture is fine low-to-medium-strength film grain and subtle print-screen texture across the tonal field, gentle bright-edge halation and selected horizontally sliced afterimages. Keep a calm resolved physical focal area; do not make everything blurry. Use sparse, translucent warm-white orbit fragments or registration hairlines related to the concept. Warm cream and tobacco occupy most of the frame, deep espresso supplies structure, and orange is a concentrated luminous event. Do not add distressed scratches or pseudo-text.\n\nReplace and exclude this source content:\n{SOURCE_CONTENT_TO_AVOID}\n\nAvoid generic neon cyberpunk, RGB glitches, polished CGI, diagrams, frames, mockup shadows, watermarks, brand logos, swooshes, extra text, malformed physical structure, repeated subject bodies or limbs. Keep required sharp text comfortably within the canvas and legible over its local background.",
+  "negative_prompt": "Source athlete, sports visor, FOCUS, THE REST IS NOISE, Nike swoosh, brand labels, watermarks, creator credits, invented microcopy, extra punctuation, malformed hands or wings, duplicate physical subjects, uniform smearing, coarse scratches, crunchy edges, cool neon cyberpunk, glossy CGI, vector-only graphic, poster mockup, multi-panel sheet.",
+  "examples": [
+    {
+      "case_name": "river-memory",
+      "values": {
+        "SUBJECT": "A true straight-down aerial photograph of a branching tidal river across a vast pale salt flat, with narrow dark-tobacco channels cutting through cream mineral crust and one amber-orange sun reflection caught in a central branch. Real granular salt and silt textures establish geographical scale. No horizon, sky, buildings, vehicles, people or invented map labels.",
+        "DESIGN_DIRECTION": "Treat the landscape as a memory written by water. The river's dendritic branches become an all-over organic graphic structure rather than a centered product silhouette. Selective horizontal slices pull fine channel edges into temporal echoes. Preserve topographic credibility and broad quiet pale areas; integrate the ghost word as an atmospheric layer over the terrain.",
+        "MAIN_TEXT": "TRACE.",
+        "SECONDARY_TEXT": "WATER WRITES MEMORY",
+        "PORTRAIT_PLAN": "Let the river trunk descend from upper left through a branching middle toward the lower right. Keep the image a strict top-down, flat all-over landscape with no horizon. Set the monumental ghost word across the lower-middle mineral field, allowing channels to interrupt portions, while the small warm-white title and support line occupy a naturally dark silt pocket in the upper right. Thin registration segments echo surveying without adding labels.",
+        "LANDSCAPE_PLAN": "Run the river trunk horizontally across the lower half with fine branches reaching into the upper cream flats, preserving the straight-down view. Let the giant ghost word span a quiet central salt field and let the small clear headline inhabit a dark lower-left sediment patch. The broad branching terrain should fill the frame rather than become one object beside an empty text panel."
+      }
+    },
+    {
+      "case_name": "inside-the-fruit",
+      "values": {
+        "SUBJECT": "An extreme macro photograph looking into the jagged opened fissure of a ripe pomegranate: two irregular torn rind edges enter from opposing upper and side edges, packed translucent amber-vermilion arils and delicate cream membranes recede into a dark crevice. Only cropped interior fragments are visible, never a whole round fruit or symmetrical circular half. Two or three dislodged arils catch sharp side light at the fissure edge; no hands, utensils, packaging or liquid splash.",
+        "DESIGN_DIRECTION": "Make hidden abundance feel like a geological discovery inside a fruit. The irregular opening, layered membranes and faceted seeds create a close immersive canyon of warm organic material. A few selected aril edges release fine horizontal orange echoes into the dark fissure. The ghost word traverses the seam between the two fragments; the compact title anchors the open cavity.",
+        "MAIN_TEXT": "OPEN.",
+        "SECONDARY_TEXT": "MORE LIVES INSIDE",
+        "PORTRAIT_PLAN": "Two jagged macro rind fragments descend from top left and middle right, leaving a deep oblique black-brown fissure between them. Place the ghost word across the lower transition from seeds into shadow; tuck the clear headline and supporting line inside a calm dark pocket near the upper center. The irregular fissure and visibly translucent seeds, rather than a circular fruit outline, must structure the frame.",
+        "LANDSCAPE_PLAN": "Use a very close low oblique view along a long horizontal fruit fissure. Irregular rind ridges enter from upper left and lower right, framing a dark central channel of light-catching seeds. Extend the ghost word across the shadowed central opening, and place its clear counterpart offset left below that opening. Keep the image immersive edge-to-edge rather than a whole fruit beside text."
+      }
+    },
+    {
+      "case_name": "body-behind-air",
+      "values": {
+        "SUBJECT": "One adult contemporary dancer seen only as a soft full-body shadow silhouette behind a large suspended translucent ivory gauze sheet. The dancer wears an opaque loose jumpsuit; one arm reaches upward and the other extends sideways, both legs belong to the single coherent body. Wind pulls the gauze into one broad sculptural S-curve, with a deep amber backlight at one edge and dark tobacco studio space behind. No visible facial detail, no exposed body, no stage equipment.",
+        "DESIGN_DIRECTION": "Let the subject be felt through its absence: the cloth is the sharp material, the human gesture is a delayed shadow behind it. Fine horizontal time slices gently displace only the silhouette's outer edge and one amber fabric fold. Large ghost letters are optically veiled by the cloth while the small clear title floats over a stable shadowed fold. The emotional action is revealing and concealing rather than speed.",
+        "MAIN_TEXT": "VEIL.",
+        "SECONDARY_TEXT": "PRESENCE WITHOUT FORM",
+        "PORTRAIT_PLAN": "Suspend a long gauze S-curve from upper right to lower left, with a small full-body dancer silhouette behind the upper-middle section. Show fabric material and empty surrounding studio space, avoiding a tight frontal human portrait. Set the ghost word low behind the cloth's wider turn, and its small clear counterpart in a darker fold near the lower-right region. Sparse curved hairlines follow the air movement.",
+        "LANDSCAPE_PLAN": "Let the gauze sweep from the lower-left foreground to the upper-right background as a wide diagonal fabric wave. The complete small silhouette remains behind the central-left translucent area. Put the ghost word partially behind the cloth's rightward tail and the compact clear headline in a calm lower dark region. The winding fabric should connect the whole canvas rather than split it into a portrait and a text panel."
+      }
+    },
+    {
+      "case_name": "light-changes-course",
+      "values": {
+        "SUBJECT": "A small clear triangular optical prism photographed close to table level on a matte warm-cream surface, sitting inside a soft espresso-brown cast shadow. A single narrow amber light ribbon enters the glass, visibly changes direction at a facet, and exits as a broad orange luminous band grazing across the surface. No full rainbow spectrum, duplicate prisms, hands, laboratory hardware, labels or packaging.",
+        "DESIGN_DIRECTION": "Make a small transparent object cause a large compositional change. The refracted orange ribbon cuts through a huge translucent ghost word and subtly offsets just the intersected letter slices while every letter remains readable. Most of the image is quiet cream atmosphere; the prism is a precise small focal anchor, not an oversized product. Horizontal trails are extensions of the refracted light and displaced word, demonstrating the series through optics.",
+        "MAIN_TEXT": "BEND.",
+        "SECONDARY_TEXT": "LIGHT FINDS A WAY",
+        "PORTRAIT_PLAN": "Place the small prism near the lower third, occupying about one fifth of frame width. One luminous orange beam reaches into it from the left and exits on an oblique course toward the upper right. Use a very large low-opacity brown ghost word across the upper cream field, intersected by a few horizontal amber scan slices. The small warm-white headline and supporting line sit within the real broad soft dark cast shadow near the bottom. Keep abundant cream negative space.",
+        "LANDSCAPE_PLAN": "Place the small prism slightly left of center at low table-level perspective, preserving abundant warm-cream space. A narrow incoming orange beam from the left turns through the prism into an oblique broad band toward the far right. The giant low-opacity ghost word occupies the upper-middle negative space and is selectively sliced at the light intersection; the small white headline sits lower left in the dark cast shadow. The beam, rather than object size, organizes the wide canvas."
+      }
+    }
+  ]
+}

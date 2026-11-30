@@ -1,0 +1,110 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0",
+  "style_name": "Blue Veil Editorial — Part 2",
+  "style_slug": "blue-veil-editorial-set-02",
+  "style_summary": "Part 2 of Blue Veil Editorial: the same icy monochrome hammered glass and white hand-cut typography, applied to bodily release, marine suspension, mechanical disclosure and distant landscape.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "Canvas aspect ratio: 9:16 or 16:9.",
+    "STYLE_FIDELITY_ANCHORS": "Priority-ordered CORE and FLEX rules injected from the canonical anchor list.",
+    "SOURCE_CONTENT_TO_AVOID": "Source-specific identity, pose, wording and marks to replace.",
+    "SUBJECT": "Concrete new photographic subject and its observable physical qualities.",
+    "DESIGN_DIRECTION": "The idea expressed by subject scale, glass transparency and spatial interaction.",
+    "RATIO_DIRECTION": "Separate portrait and landscape composition plans; follow only the matching ratio.",
+    "MAIN_TEXT": "Exact sole headline, with capitalization preserved and no added punctuation."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build a full-bleed photographic image seen through a continuous near-camera pebbled or hammered frosted-glass plane, with selectively clearer organic apertures revealing meaningful subject details.",
+    "[CORE] Use a tightly unified cold blue tonal family: near-black navy shadows, saturated cobalt midtones and icy blue-white highlights. Preserve bold light-dark masses beneath the textured veil.",
+    "[CORE] Contrast the crisp small-scale foreground glass relief with softly diffused areas behind it and a few focused photographic details. The texture must feel optical and tactile, not digital noise.",
+    "[CORE] Add one clear white custom hand-cut or brush-carved uppercase headline, compact and weighty, with irregular sharp terminals, uneven widths and readable counters; keep a sparse image-first hierarchy.",
+    "[FLEX] Shape the clear and opaque regions in response to the case idea: a curve, slit, opening or refractive fold should reveal or obscure something meaningful rather than act as a generic filter.",
+    "[FLEX] Change subject category, viewpoint, crop and apparent scale freely; macro detail, sculptural still life and spatial depth can all belong to this family.",
+    "[FLEX] Let the subject's contours determine title placement, line breaks and negative space. Recompose for each ratio without repeating a fixed bottom-centered title layout.",
+    "[FLEX] Vary the balance of pale ice and dense navy across cases while remaining unmistakably blue; use restrained optical bloom where physically motivated."
+  ],
+  "source_content_to_avoid": [
+    "The source young person's recognizable face, black straight fringe and frontal cheek-squeezing pose.",
+    "The repeated fingers framing and pulling the cheeks and mouth in the source.",
+    "The word FROSTED and its distinctive exact letter construction.",
+    "The original centered face plus bottom-centered single-word arrangement as a mandatory layout.",
+    "Any source creator identity, watermark, platform mark, QR code or brand logo.",
+    "The Part 1 subjects and wording: close ear portrait / LISTEN, headphones / RESONANCE, calla lily / NIGHT BLOOM, spiral stairwell / QUIET HOURS."
+  ],
+  "visual_deconstruction": "The source is a tightly cropped frontal portrait with fingers compressing the cheeks. A textured translucent layer breaks the image into rippled granules while localized smoother paths reveal the eyes, lips and hands. Pale upper corners oppose dense navy hair and lower clothing. Saturated cool grading links skin and backdrop, and a short irregular white word anchors the bottom. The portable system is tactile optical obstruction plus selective intimacy and bold white handmade type; face identity, pose, exact word and placement are replaceable content.",
+  "composition": "One continuous immersive image with no framing device, panels or mockup. Each case uses one strong subject-to-glass interaction and one quiet title zone. Keep the glass plane optically coherent across the canvas while allowing broad clear regions. Portrait builds vertical tension; landscape establishes lateral relationships and its own crop, rather than expanding or mechanically cropping the portrait.",
+  "typography": "A custom uppercase wordmark-like headline in white: substantial strokes, hand-cut wedge ends, irregular yet intentional widths and organic joins. Readable letters and open counters outrank novelty. The headline is the sole text and appears exactly once, with no punctuation or reflected text copy. Avoid generic sans-serif, elegant serif and thin script. Title size and line break follow the case; keep all letters inside safe edges.",
+  "color_palette": {
+    "base": [
+      "#031B32 midnight navy",
+      "#07559B deep cobalt",
+      "#3598E4 glacial blue",
+      "#A9D8F5 pale ice",
+      "#F2F8FC frost white"
+    ],
+    "relationship": "Monochrome cold blue duotone with substantial navy anchors and luminous ice highlights. White title remains distinct from the lightest image region.",
+    "proportions": "The photograph occupies nearly all the canvas. Dense dark subject masses and light glass areas vary by composition; lettering occupies a compact minority of the image."
+  },
+  "image_treatment": "A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine high-frequency blue-white and navy micro-ridges. Medium-to-strong visibility across opaque regions, softer refraction around organically varying clear regions, no artificial uniform overlay. The subject behind the glass retains photographic anatomy or object geometry, locally focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports, rather than substitutes for, the glass. Keep the headline crisp and unaffected. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.",
+  "design_rules": [
+    "Use one exact instance of MAIN_TEXT and no other readable words, symbols, labels or logo.",
+    "Give each theme a specific relationship between its focal feature and the glass transparency.",
+    "Keep important contours and headline legible while allowing intentional optical ambiguity in peripheral imagery.",
+    "Use lighting and real depth to distinguish front glass from the subject behind it.",
+    "Adapt subject scale, clear aperture and title zone separately for each ratio.",
+    "Keep the four compositions visibly distinct through structure and interaction, rather than color shifts alone."
+  ],
+  "do": [
+    "Preserve blue-black density and ice-white luminosity together.",
+    "Inspect exact wording, physical geometry, natural anatomy and fine glass relief.",
+    "Use the clear region as a storytelling device and reserve useful space for the title.",
+    "Make the landscape counterpart a deliberate composition of the same concept."
+  ],
+  "avoid": [
+    "Do not copy the source person, cheek-pulling gesture or FROSTED lettering.",
+    "Do not turn every case into a centered close-up with a bottom caption.",
+    "Do not replace hammered glass with snow, rain, cracked glass, pixel noise or flat blur.",
+    "Do not add brands, secondary copy, technical diagrams, frames or ornamental UI."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished {ASPECT_RATIO} full-bleed raster editorial poster in the Blue Veil Editorial style. The image is the poster itself, not a framed print or mockup.\n\nPrioritized visual system:\n{STYLE_FIDELITY_ANCHORS}\n\nNew photographic subject: {SUBJECT}\nDesign intention: {DESIGN_DIRECTION}\nRatio-specific composition: {RATIO_DIRECTION}\n\nThe only text is exactly \"{MAIN_TEXT}\". Print it once in white custom hand-cut uppercase lettering with substantial strokes, irregular wedge terminals and readable open counters. Quotation marks are delimiters and must not be printed. Choose spacing and line breaks that support the composition. No other text, punctuation, numbers, reflected text, logos or marks.\n\nMaterial and photographic treatment: A physically convincing hammered-glass or pebbled-frost surface fills the foreground, with dense sub-millimeter irregular relief rendered as fine blue-white and navy micro-ridges. Texture has medium-to-strong visibility across opaque regions and softer refraction around organically varying clear regions; it is not an artificial uniform overlay. The subject behind it has real photographic anatomy or geometry, local focused detail and deliberate optical diffusion elsewhere. Limited fine photographic grain supports the glass. Keep the headline crisp. Use near-black navy, deep cobalt, glacial blue, pale ice and white only, with convincing depth and light-dark contrast. No snowflakes, ice crystals, condensation beads, shattering, broad scratches or heavy grunge.\n\nReplace source content: {SOURCE_CONTENT_TO_AVOID}\n\nFollow only the composition plan for {ASPECT_RATIO}. Convey the theme through the glass interaction and subject arrangement. Keep important focal features and all title letters intact within the frame. Exclude generic typefaces, missing or extra letters, added copy, brand marks, watermarks, UI, cards, borders, malformed anatomy, impossible object geometry, plastic CGI appearance, unrelated props, flat noise filters, global blur and excessive sharpening.",
+  "negative_prompt": "source face or fringe, cheek pulling, FROSTED, copied source layout, extra text, extra punctuation, reflected duplicate text, missing letters, generic sans-serif, delicate serif, brand marks, logo, watermark, QR code, UI, frame, product label, snowflakes, ice crystals, condensation droplets, cracked glass, digital static, heavy grunge, plastic CGI, impossible anatomy, impossible object geometry, rainbow colors, warm orange light, global blur, oversharpening",
+  "examples": [
+    {
+      "case_name": "body-in-release",
+      "values": {
+        "SUBJECT": "One anonymous adult contemporary dancer, fully clothed in a plain fitted midnight-blue long-sleeved unitard, captured in a graceful airborne split leap. Show the entire human figure, with two arms and two legs, anatomically credible joints, pointed bare feet and a small turned-away face. One arm reaches overhead and the other extends sideways; the legs form an expressive open diagonal. No props, jewelry, logos or trailing cloth.",
+        "DESIGN_DIRECTION": "Let a broad diagonal region of clearer glass reveal the airborne body while pebbled frosting veils the margins of the leap. The dancer's outstretched limbs push the visibility outward, expressing release through a physical barrier. Retain photographic movement and tangible skin/fabric detail. The body is the structure: avoid a centered standing fashion pose or tiny figure in a giant empty window.",
+        "RATIO_DIRECTION": "For 9:16, the whole dancer rises diagonally through the middle and lower-right field, with a strong navy pocket at upper left for LET GO in two compact lines; preserve space around the raised hand and both feet. For 16:9, spread the leap from lower left toward upper middle across the left two thirds, keep the entire anatomy inside the frame, and put LET GO on two lines in a quiet dark right third.",
+        "MAIN_TEXT": "LET GO"
+      }
+    },
+    {
+      "case_name": "pelagic-drift",
+      "values": {
+        "SUBJECT": "One real translucent moon jellyfish drifting in dark open water, photographed close enough to see the delicate rim, radial canals, four softly visible horseshoe gonads and short fine marginal tentacles. A few gently folded oral arms hang beneath the bell. Natural pale bluish translucency, no face or fantasy glow, no fish, no aquarium equipment.",
+        "DESIGN_DIRECTION": "Use a broad soft-edged clearer region that expands around the jellyfish bell and narrows along its hanging oral arms. Make the foreground glass distinctly solid and pebbled while the living subject feels suspended and weightless. The luminous bell and its trailing anatomy form a floating comma rather than a centered circular product frame.",
+        "RATIO_DIRECTION": "For 9:16, place the bell off-center high on the left, tilted in three-quarter view, with oral arms drifting diagonally down toward the right; reserve lower-left navy space for DRIFT. For 16:9, float the tilted bell near the right third and let its oral arms trail diagonally toward the lower middle, leaving a generous dark left field for DRIFT. Keep the whole bell and meaningful trails in frame.",
+        "MAIN_TEXT": "DRIFT"
+      }
+    },
+    {
+      "case_name": "unfastened-surface",
+      "values": {
+        "SUBJECT": "An extreme editorial macro photograph of a partially opened unbranded brushed-chrome zipper sewn into heavy midnight-blue technical fabric. Two correctly meshing rows of rectangular metal teeth converge at one realistic metal slider with one simple pull tab. Above the slider the opened fabric forms a deep narrow V; below it the closed teeth continue as one connected row. No person, printed tag or product logo.",
+        "DESIGN_DIRECTION": "Make disclosure structural: the opening in the glass follows the zipper's parted V, exposing the slider and a run of teeth while hiding much of the fabric. Use the contrast of hard interlocking metal, matte woven cloth and pebbled optical glass. The dark slit is a strong graphic shape, with a crisp physical junction where the zipper opens. No floating teeth or duplicated sliders.",
+        "RATIO_DIRECTION": "For 9:16, use an enlarged diagonal zipper running from lower left toward upper right, with the slider just below center and opened fabric arms diverging upward; place UNFASTEN as a compact single-line white title in a dark lower-right region clear of the teeth. For 16:9, enlarge the junction on the left of center, send the opened rows toward the upper left and upper middle, extend the closed zipper diagonally to the lower right, and put UNFASTEN in the dark upper-right region.",
+        "MAIN_TEXT": "UNFASTEN"
+      }
+    },
+    {
+      "case_name": "distant-weather",
+      "values": {
+        "SUBJECT": "A real photographic mountain landscape seen from a high overlook: a dark jagged basalt ridge in the near distance, two smaller layered ridgelines receding into dense pale blue valley fog, and a narrow cold luminous horizon under dark cloud. No snow, buildings, paths, people, trees in the foreground or celestial fantasy objects.",
+        "DESIGN_DIRECTION": "Use a long irregular horizontal band of clearer glass to reveal the distant ridgeline, while heavy pebbled glass closes in above and below. Contrast tactile foreground obstruction with immense atmospheric depth. The ridge and fog stretch beyond the clear region and soften through the glass, so the opening feels continuous rather than a cutout photograph pasted into a hole.",
+        "RATIO_DIRECTION": "For 9:16, place the serrated horizon slightly above the middle, with receding fog layers descending into the frame and a dense navy lower field for FAR AWAY on two compact lines near lower left. For 16:9, stretch the mountain-and-fog panorama across the middle band of the entire width, make the darkest ridge strongest on the left and open the distant valley toward the right; place FAR AWAY on two lines in a quiet dark upper-right glass area above the horizon.",
+        "MAIN_TEXT": "FAR AWAY"
+      }
+    }
+  ]
+}

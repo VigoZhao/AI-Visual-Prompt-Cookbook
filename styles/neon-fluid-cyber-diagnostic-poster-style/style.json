@@ -1,0 +1,178 @@
+{
+  "style_name": "Neon Fluid Cyber Diagnostic Poster",
+  "style_slug": "neon-fluid-cyber-diagnostic-poster-style",
+  "style_version": "2.1.0",
+  "style_summary": "A dense retro-futurist technical dossier poster system combining a nearly monochrome industrial photograph, one liquid-spectrum internal glow, monumental cropped square typography, circular material magnifiers, circuit-line annotations, diagnostic panels, and distressed photocopy grain.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "The central machine, instrument, vessel, artifact, or non-source organic object",
+    "SUBJECT_ACTION": "The visible operation, transformation, scan, or mechanical event",
+    "PRODUCT_OR_PROP": "The key device, chamber, sample, component, or technical prop",
+    "LOCATION": "The industrial, scientific, field, or archival setting",
+    "BACKGROUND_ELEMENTS": "Supporting diagrams, cropped type, material details, and diagnostic modules",
+    "MAIN_TEXT": "The short monumental two-part headline",
+    "SECONDARY_TEXT": "Concise diagnostic statements, labels, counters, and footer note",
+    "ACCENT_SYMBOL": "A compact system glyph, warning token, or abstract instrument mark",
+    "WARDROBE_STYLE": "The surface, casing, protective material, or styling treatment of the subject",
+    "STYLE_FIDELITY_ANCHORS": "Observable visual traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that the generated image must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A near-black charcoal upper field transitions into a pale silver-gray lower field, creating a severe two-zone poster ground with no conventional scenic background.",
+    "One monumental central photographic subject fills roughly two-thirds of the frame and is cropped by the bottom and side edges rather than floating as a small product shot.",
+    "The subject is rendered mostly in black, white, graphite, and polished metal, while one exposed internal chamber carries the only saturated liquid-spectrum accent in hot yellow, coral, magenta, cyan, and deep teal.",
+    "A thick horizontal material or energy band cuts across the central subject near the upper-middle area, producing an intentional visual interruption and strong left-to-right motion.",
+    "Oversized white geometric sans-serif headline fragments sit behind the subject at the top and across the lower middle, with letters cropped by the canvas and occluded by photography.",
+    "Three to four thin white circular magnifier windows reveal macro perforation, mesh, brushed metal, or porous material textures at different scales.",
+    "Fine right-angle connector lines, terminal dots, bracket frames, calibration bars, barcode-like ticks, and small diagnostic panels form a dense but disciplined technical-annotation grammar.",
+    "Small uppercase monospaced copy uses generous tracking, short line lengths, and modular alignment to nearby rules rather than long paragraphs.",
+    "Depth is shallow and poster-like: photoreal material rendering is flattened by hard crops, graphic overlays, white keylines, and 2.5D occlusion instead of cinematic scenery.",
+    "The entire image carries a tactile analog finish of distressed photocopy grain, sprayed toner, faint scratches, edge wear, halftone stipple, and slightly softened white ink.",
+    "Lighting is cold and high-contrast with metallic rim highlights, deep crushed shadows, and one luminous translucent inner core; the mood is clinical, ominous, and emotionally charged without becoming horror."
+  ],
+  "source_content_to_avoid": [
+    "The source's female-coded chrome humanoid, face, lips, eyes, hood, head silhouette, anatomical neck, and exact frontal portrait crop.",
+    "The source's melted rainbow visor or forehead band, its exact shape, placement, color flow, and face-covering function.",
+    "The exact phrases NOT JUST CHROME, THEY BUILT HER WITH PRECISION, IT'S A MESSAGE, IT'S NOT A MALFUNCTION, ONLY 8% OF HER CODE, FEEL UPLOAD, ERROR SOFTHEART, GLITCH GONE, and the version 3.1 footer.",
+    "The source story about an engineered woman, emotional code, malfunction, obedience, operation, observation, glitches, tears, or software becoming human.",
+    "The exact circular magnifier positions, exact connector-line routing, exact information-box silhouettes, exact calibration-bar placement, and pixel-for-pixel layout.",
+    "The source's specific facial mesh, perforated skin, chrome anatomy, white hood material, and close-up body fragments.",
+    "Any copied brand, film, game, album, campaign, character, logo, watermark, username, signature, QR code, platform mark, or creator identity.",
+    "Any readable source text, pseudo-quotation, replicated type arrangement, or distinctive identity mark from the reference."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Retro-futurist cybernetic editorial poster, speculative engineering dossier, industrial photomontage, and distressed technical zine.",
+    "composition_and_layout": "A dense full-bleed vertical or horizontal poster with a dark upper zone, pale lower zone, one huge central cutout subject, monumental headline fragments behind it, circular macro insets over it, and small annotations occupying the remaining seams.",
+    "subject_placement": "The hero object is centered or slightly offset, extremely large, and cropped at multiple edges. Its most luminous internal feature sits near the optical center while a transverse band creates the main directional gesture.",
+    "camera_or_perspective": "A frontal or slight three-quarter industrial product portrait uses a normal-to-short-telephoto viewpoint. Macro detail circles simulate inspection optics, while the overall depth remains shallow and graphic.",
+    "typography_style": "Monumental geometric square sans-serif capitals are cropped and partially hidden; secondary copy is narrow uppercase monospaced text with wide tracking; labels, counters, brackets, and calibration marks behave like printed engineering notation.",
+    "color_palette_behavior": "Approximately 82 percent charcoal, black, silver, and off-white; 12 percent pale gray ground; and no more than 6 percent saturated liquid-spectrum color concentrated inside one core or channel.",
+    "graphic_elements": "Thin orthogonal circuits, terminal dots, outlined panels, circular macro windows, short arrows, barcodes, segmented meters, bracketed tokens, perforation patterns, and one custom system glyph.",
+    "texture_and_finish": "Rough photocopy grain, toner spray, weathered paper, light halftone, scuffed white ink, faint chromatic misregistration around the accent, and restrained edge softness.",
+    "lighting": "Cold hard studio lighting with narrow metallic highlights, deep black cavities, matte gray surfaces, and a single emissive translucent inner material.",
+    "mood_and_cultural_reference": "Clinical speculative technology mixed with late-1990s cyber-industrial editorial design, experimental music packaging, and an emotional laboratory report.",
+    "reusable_design_rules": "Keep the central oversized object, grayscale-to-neon ratio, one transverse interruption, monumental occluded type, three or four inspection circles, orthogonal annotation network, two-zone ground, and distressed print finish. Change the object, operation, setting, diagrams, copy, and exact layout in every case.",
+    "things_to_avoid": "No ordinary sci-fi movie poster, no clean software UI, no purple-blue vaporwave field, no small centered product on empty space, no rainbow everywhere, no anime character, and no direct humanoid recreation."
+  },
+  "composition": {
+    "primary_structure": "Use a two-zone background and one oversized central cutout subject. Place the brightest internal core near the visual center and send one horizontal material, light, or scan band through the subject.",
+    "hierarchy": "First read: monumental cropped headline and luminous core. Second read: grayscale subject silhouette and circular magnifiers. Third read: diagnostic panels, monospaced copy, calibration bars, and footer circuitry.",
+    "density": "Maintain high information density across roughly 80 percent of the canvas, but preserve several narrow breathing channels so the microcopy and line network remain intentional rather than chaotic.",
+    "crop_and_scale": "Crop the hero at the bottom and at least one side. Crop headline letters at the top or lateral edge. Let one circular magnifier cross a subject edge and another occupy the pale lower zone.",
+    "responsive_layout": "For 4:5, build a strong vertical spine with the hero centered and headline fragments at top and lower middle. For 5:4, offset the hero to one side, widen the transverse band, and use the opposite side for stacked diagnostic panels and two circular magnifiers."
+  },
+  "typography": {
+    "display": "Use huge uppercase geometric square sans-serif lettering with wide block construction, slight blur or toner erosion, extreme cropping, and partial occlusion behind the hero. Keep the main text to two short words or two stacked fragments.",
+    "supporting": "Use uppercase monospaced or narrow technical sans-serif text with generous tracking, concise sentences, and deliberate line breaks. Keep all readable copy short enough to render cleanly.",
+    "microcopy": "Use a few two-to-five-word labels, compact counters, version-like tokens, and one footer statement; prefer real specified copy over meaningless filler.",
+    "alignment": "Align text to connector lines, panel edges, circles, and the two-zone boundary. Vary exact placement between cases while maintaining an engineering-grid logic.",
+    "avoid": "Avoid serif display faces, soft rounded consumer-tech fonts, handwritten scripts, dense paragraphs, conventional centered title cards, illegible pseudo-text, and exact source wording."
+  },
+  "color_palette": {
+    "charcoal_black": "#111517",
+    "graphite": "#2B3032",
+    "oxidized_silver": "#A8ACAA",
+    "paper_white": "#E7E8E4",
+    "hot_yellow": "#FFD93D",
+    "coral_orange": "#FF7048",
+    "signal_magenta": "#FF3D88",
+    "electric_cyan": "#27C7D9",
+    "deep_teal": "#063F4A",
+    "usage": "Keep grayscale dominant. Restrict the five-color spectrum to one translucent internal channel, sample, or core plus very minor registration fringes; do not distribute it across the whole poster."
+  },
+  "image_treatment": {
+    "rendering_mode": "Photoreal industrial material study integrated into a graphic editorial poster, with convincing metal, glass, ceramic, rubber, ice, fabric, or biological textures.",
+    "subject_surface": "Use cold monochrome surfaces with visible seams, perforations, brushed panels, pores, fasteners, and deep cavities. Give the selected case one credible internal section or transparent chamber.",
+    "accent_material": "The color accent behaves like translucent gel, thermal fluid, mineral light, bioluminescent matter, or refracted energy inside the object; it should feel physical rather than painted on.",
+    "print_finish": "Flatten the photoreal image with photocopy grain, sprayed toner, halftone stipple, scuffed white ink, faint scratches, restrained chromatic misregistration, and slight edge wear.",
+    "clarity": "Keep the hero silhouette, luminous core, circles, and headline readable at thumbnail size; preserve fine detail without adding uncontrolled digital noise."
+  },
+  "design_rules": [
+    "Build the main phrase as two oversized fragments placed behind the subject and crop at least one letter at the canvas edge.",
+    "Use three or four white-outlined circular magnifiers with genuinely different macro textures and scales; do not merely duplicate the same crop.",
+    "Route one primary orthogonal line network across the top or side and one secondary network through the lower zone; end key lines with filled dots and connect them to concise labels or panels.",
+    "Include one irregular outlined information panel, one pair of segmented meters, and one barcode or tick column, adapting their location to the aspect ratio.",
+    "Use exactly one principal saturated core or channel; all remaining graphic elements stay white, gray, or black.",
+    "Invent a fresh machine, instrument, natural specimen, operation, technical story, and copy for each render; do not use a humanoid face or the source malfunction narrative."
+  ],
+  "do": [
+    "Make the grayscale hero enormous and tactile, with believable industrial or natural material detail.",
+    "Preserve the dark-top and pale-bottom field split, but vary the split height and exact edge.",
+    "Use one physical liquid-spectrum core as the sole saturated focal point.",
+    "Let cropped monumental letters, circles, and line work overlap the subject through clear 2.5D occlusion.",
+    "Use short readable technical copy supplied by the case instead of filler paragraphs.",
+    "Distress the entire poster with controlled photocopy and toner texture while retaining sharp focal detail.",
+    "Create a genuinely responsive 4:5 and 5:4 composition rather than cropping one layout."
+  ],
+  "avoid": [
+    "Do not recreate the source humanoid, face, visor, hood, anatomy, pose, story, or any source phrase.",
+    "Do not spread rainbow gradients across the background, typography, or every panel.",
+    "Do not turn the result into a conventional cinematic sci-fi key art poster, game character sheet, or clean dashboard UI.",
+    "Do not use glossy floating holograms, blue-purple neon fog, starscapes, lens flares, laser beams, or excessive bloom.",
+    "Do not place a small product in a clean empty center or reduce the annotation system to a few decorative lines.",
+    "Do not use rounded app cards, emoji, common interface icons, stock HUD circles, or illegible data walls.",
+    "Do not include logos, brands, watermarks, usernames, QR codes, signatures, or platform identity.",
+    "Do not introduce malformed machinery, impossible reflections, duplicate components, muddy text, low resolution, blur, or uncontrolled speckle."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"neon-fluid-cyber-diagnostic-poster\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nSurface/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: create a full-bleed two-zone ground with a charcoal-black upper field and a pale silver-gray lower field. Make one photoreal grayscale hero object fill roughly two-thirds of the canvas and crop it at the bottom and at least one side. Place one translucent liquid-spectrum internal core near the optical center and send one thick horizontal material, energy, or scan band across the upper-middle of the subject. For 4:5, use a centered vertical spine with headline fragments at the top and lower middle. For 5:4, offset the hero, widen the transverse band, and stack diagnostic panels on the opposite side.\n- Typography: place two monumental uppercase geometric square-sans headline fragments behind the subject, severely crop their outer letters, soften them with subtle toner erosion, and occlude them with photography. Set the supplied supporting copy in small readable uppercase monospaced text with wide tracking, short lines, and modular alignment to rules and panels.\n- Color: keep approximately 94 percent of the image charcoal, black, silver, pale gray, and off-white. Confine hot yellow, coral, magenta, cyan, and deep teal to one translucent physical core or channel, with only tiny registration fringes elsewhere.\n- Texture and lighting: use cold high-contrast industrial studio light, narrow metallic rim highlights, crushed black cavities, matte pale surfaces, and one emissive internal material. Flatten the image with controlled distressed photocopy grain, sprayed toner, faint scratches, halftone stipple, scuffed white ink, and slight edge wear while keeping the main subject sharply resolved.\n- Graphic elements: add three or four thin white circular magnifier windows showing distinct macro perforation, mesh, brushed-metal, porous, or crystalline textures. Route fine orthogonal connector lines with filled terminal dots into an irregular outlined diagnostic panel, segmented meters, barcode-like ticks, bracket tokens, and the supplied accent glyph. Keep the system dense, precise, and adapted to the chosen aspect ratio.\n\nAvoid: a female-coded or male-coded chrome humanoid portrait; face-covering rainbow visor; source hood, anatomy, face, text, malfunction story, and exact layout; rainbow background; purple-blue cyberpunk fog; cinematic movie key art; anime; game character sheet; clean dashboard UI; rounded app cards; glossy holograms; stock HUD rings; starscape; lens flare; lasers; excessive bloom; 3D metallic headline; long pseudo-text; logos; brands; watermarks; usernames; signatures; QR codes; platform marks; low resolution; blur; malformed objects; duplicate parts; impossible reflections; uncontrolled noise.\n\nImportant content rule: match the dense grayscale technical-poster hierarchy first, then create a completely new subject, operation, environment, component, diagrams, copy, and story while preserving the observable style fidelity anchors.",
+  "negative_prompt": "chrome humanoid, android woman, android man, robotic face, human lips, human eyes, hooded robot, rainbow visor, forehead melt, NOT JUST CHROME, IT'S A MESSAGE, IT'S NOT A MALFUNCTION, ONLY 8%, FEEL UPLOAD, ERROR SOFTHEART, GLITCH GONE, engineered emotion story, obedience directives, exact source text, exact source circles, exact source panel routing, pixel-for-pixel source layout, copied character, copied campaign, rainbow background, purple-blue cyberpunk fog, cinematic sci-fi movie poster, anime, game character sheet, clean dashboard UI, rounded app cards, glossy hologram, stock HUD, starfield, lens flare, laser, sparks, smoke, excessive bloom, 3D metallic text, illegible pseudo-text, logo, brand mark, watermark, username, signature, QR code, platform mark, malformed machinery, duplicate component, impossible reflection, low resolution, blur, muddy detail, excessive noise",
+  "examples": [
+    {
+      "case_name": "lunar-seed-vault",
+      "values": {
+        "SUBJECT": "a monumental non-humanoid lunar seed-vault pod with a split ceramic shell, black mechanical ribs, and a transparent germination chamber",
+        "SUBJECT_ACTION": "opening its layered shell while a living seed sample circulates through a luminous nutrient channel",
+        "PRODUCT_OR_PROP": "a faceted seed capsule suspended inside translucent spectral germination gel",
+        "LOCATION": "an underground lunar botany archive with no windows and no readable institutional branding",
+        "BACKGROUND_ELEMENTS": "macro circles of ceramic pores, woven insulation, brushed titanium, and seed-cell texture; orthogonal archive circuitry; a segmented viability meter; an irregular sample record panel; barcode-like ticks",
+        "MAIN_TEXT": "SEED / WAKE",
+        "SECONDARY_TEXT": "ARCHIVE 07 / VIABILITY RISING / DORMANCY ENDS HERE / SAMPLE L-42",
+        "ACCENT_SYMBOL": "a geometric sprout glyph built from one vertical stem and two angular leaves",
+        "WARDROBE_STYLE": "matte bone-white ceramic armor, graphite ribs, black seals, oxidized silver fasteners, and one clear inner chamber"
+      }
+    },
+    {
+      "case_name": "deep-sea-bathysphere",
+      "values": {
+        "SUBJECT": "a huge unmanned deep-sea bathysphere with a ribbed pressure hull, asymmetrical viewing port, and exposed ballast mechanisms",
+        "SUBJECT_ACTION": "performing a pressure purge while bioluminescent mineral fluid streams through an external recovery loop",
+        "PRODUCT_OR_PROP": "a sealed abyssal mineral sample held in a thick circular glass chamber",
+        "LOCATION": "a black ocean-trench recovery bay rendered as an abstract technical field rather than a scenic underwater view",
+        "BACKGROUND_ELEMENTS": "macro circles of pressure mesh, salt-pitted steel, rubber gasket, and mineral crystal; depth-line circuitry; pressure bars; a specimen status panel; vertical calibration ticks",
+        "MAIN_TEXT": "DEPTH / SIGNAL",
+        "SECONDARY_TEXT": "TRENCH 11 / PRESSURE STABLE / THE DARK RETURNS DATA / CORE A-19",
+        "ACCENT_SYMBOL": "a compact sonar glyph made from a filled dot and three squared wave brackets",
+        "WARDROBE_STYLE": "crushed-black pressure steel, frosted silver plating, rough rubber seals, pale ceramic ballast, and thick optical glass"
+      }
+    },
+    {
+      "case_name": "volcanic-survey-drone",
+      "values": {
+        "SUBJECT": "a large non-humanoid volcanic survey drone with a triangular graphite chassis, folded sampling arms, heat shielding, and a cutaway thermal reservoir",
+        "SUBJECT_ACTION": "locking into a basalt sample while a molten-spectrum thermal map pulses across its cooling channel",
+        "PRODUCT_OR_PROP": "a jagged obsidian core clamped inside a transparent heat-analysis cartridge",
+        "LOCATION": "a remote geothermal field station reduced to black structural fragments and pale ash planes",
+        "BACKGROUND_ELEMENTS": "macro circles of carbon weave, perforated heat shield, cooled basalt, and ceramic foam; angular circuit routes; thermal bars; an irregular hazard record; dense tick columns",
+        "MAIN_TEXT": "HEAT / MEMORY",
+        "SECONDARY_TEXT": "VENT 04 / SHELL COOLING / STONE KEEPS THE EVENT / CORE V-88",
+        "ACCENT_SYMBOL": "an abstract caldera glyph formed by a broken hexagon around a central dot",
+        "WARDROBE_STYLE": "graphite carbon panels, pale refractory ceramic, brushed titanium joints, black sensor glass, and one transparent thermal channel"
+      }
+    },
+    {
+      "case_name": "polar-weather-beacon",
+      "values": {
+        "SUBJECT": "a towering autonomous polar weather beacon with stacked instrument drums, wind-cut armor plates, and a transparent atmospheric analysis column",
+        "SUBJECT_ACTION": "shedding a shell of ice while condensed aurora particles spiral through its internal sensing tube",
+        "PRODUCT_OR_PROP": "a cylindrical atmospheric sampler containing luminous charged ice crystals",
+        "LOCATION": "an isolated polar monitoring platform abstracted into pale snow planes and a charcoal storm field",
+        "BACKGROUND_ELEMENTS": "macro circles of ice crystal, perforated aluminum, woven heater mesh, and frost-scarred glass; branching telemetry lines; wind meters; an irregular climate panel; grouped terminal dots",
+        "MAIN_TEXT": "STORM / LISTENS",
+        "SECONDARY_TEXT": "LAT 82 / WIND SHIFT / ICE HOLDS A FORECAST / ARRAY P-31",
+        "ACCENT_SYMBOL": "a minimal weather glyph combining a square spiral with four directional ticks",
+        "WARDROBE_STYLE": "frosted aluminum drums, paper-white ice armor, black instrument cavities, dark woven heater bands, and one clear analysis tube"
+      }
+    }
+  ]
+}

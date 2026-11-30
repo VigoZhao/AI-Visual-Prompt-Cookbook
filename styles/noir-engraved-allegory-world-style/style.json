@@ -1,0 +1,173 @@
+{
+  "style_name": "Noir Engraved Allegory World Style",
+  "style_slug": "noir-engraved-allegory-world-style",
+  "style_version": "1.0.0",
+  "style_summary": "A monochrome allegorical engraving system built from a near-black field, one monumental foreground form, tiny narrative architecture or artifacts, and a radiant central object rendered with dense cross-hatching, stipple halos, scratch marks, and 19th-century editorial print drama.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "the main symbolic object, vessel, figure, artifact, or natural form anchoring the allegory",
+    "SUBJECT_ACTION": "the symbolic action or state, such as opening, sheltering, revealing, emitting light, or being examined",
+    "PRODUCT_OR_PROP": "the secondary object, tool, relic, product, or miniature artifact inside the scene",
+    "LOCATION": "the symbolic environment or staged setting around the central object",
+    "BACKGROUND_ELEMENTS": "small buildings, trees, stars, rays, smoke, labels, diagrams, or secondary silhouettes that support the allegory",
+    "MAIN_TEXT": "optional engraved caption, usually no visible text",
+    "SECONDARY_TEXT": "optional tiny maker's note or micro caption, usually no visible text",
+    "ACCENT_SYMBOL": "small engraved accent mark, ray, star, cross, spark, circle, or no visible accent",
+    "WARDROBE_STYLE": "styling direction for any people or figures, or surface/material styling for non-human subjects",
+    "STYLE_FIDELITY_ANCHORS": "observable engraving traits that must remain visible in every output",
+    "SOURCE_CONTENT_TO_AVOID": "literal reference content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Strict black-and-white engraving palette with no added color, sepia wash, or modern gradient tint.",
+    "Near-black background dominates the frame, with the subject emerging from darkness through white etched highlights.",
+    "One oversized foreground form anchors the lower or side portion of the composition and dwarfs the miniature scene elements.",
+    "A bright central object or opening creates a white halo, stippled radiation, and strong chiaroscuro contrast.",
+    "Linework is dense and tactile: cross-hatching, parallel contour lines, stippling, scratched highlights, and uneven ink texture.",
+    "Miniature architectural, botanical, mechanical, or astronomical details sit inside the main form and read like a moral allegory.",
+    "Perspective feels hand-drawn and theatrical, with exaggerated scale relationships rather than photographic realism.",
+    "The composition uses a large dark vignette, luminous center, and finely engraved edge detail instead of flat poster shapes.",
+    "Textures are rough, archival, and print-based: wood engraving, steel engraving, scratchboard, and old newspaper reproduction.",
+    "The mood is solemn, mysterious, civic, cosmic, and philosophical rather than cute, glossy, or decorative.",
+    "Any text is absent or tiny and engraved; no big headline system, no clean modern typography.",
+    "The image should look like a historical black-and-white allegorical plate newly invented for different content."
+  ],
+  "source_content_to_avoid": [
+    "The exact giant human hand or palm holding the scene.",
+    "A floating Earth, world globe, map of continents, or planet being held.",
+    "The original miniature school or church-like buildings arranged on a hand.",
+    "The same story premise of humanity, education, or civilization literally resting in a giant hand.",
+    "The original exact horizontal composition with an arm entering from the left and fingers on the right.",
+    "Any copied signature, watermark, creator mark, plate number, caption, or source identity.",
+    "A direct recreation of the reference's globe-and-hand symbol with only small object substitutions.",
+    "Modern logo marks, platform UI, QR codes, app icons, or clean vector poster framing."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "black-and-white allegorical engraving, scratchboard editorial illustration, woodcut civic fantasy, cosmic symbolic print plate",
+    "composition_logic": "The image is organized as a theatrical revelation: a monumental foreground form occupies the lower or side foreground, while a luminous miniature world or symbolic artifact glows near the center. Deep black space frames the whole scene and makes the white engraved details feel discovered rather than lit by ordinary light.",
+    "subject_placement": "The main form should be large, close, and partly cropped. Miniature elements cluster on or inside it. The brightest object sits close to the visual center or upper center, surrounded by stippled rays and dark falloff.",
+    "camera_perspective": "Use a low oblique illustrative viewpoint with impossible scale, as if an engraved plate were staging a mythic object on a dark table or in cosmic darkness.",
+    "texture": "The reference depends on layered hatch marks, scratches, tiny white flecks, stipple gradients, ink pooling, rubbed black paper, and etched contour lines.",
+    "mood": "Solemn, symbolic, old-world, philosophical, cosmic, civic, and slightly ominous."
+  },
+  "composition": {
+    "layout": "Use one dominant oversized form in the foreground, one luminous symbolic center, and clusters of miniature details that remain secondary. Preserve broad areas of black negative space and avoid filling the entire frame with equal detail.",
+    "aspect_ratio_behavior": "For 16:9, use a wide plate with the massive form sweeping from one side across the lower third and the luminous symbol slightly above center. For 9:16, stack the monumental form in the lower half and let the glowing symbolic object rise vertically through dark space.",
+    "subject_scale": "The main subject should feel enormous compared with tiny buildings, instruments, plants, or figures. Small details must remain readable but never overpower the central symbol.",
+    "depth": "Use engraved depth from value contrast and line density rather than photographic blur; foreground marks are larger and rougher, distant details are finer and lighter."
+  },
+  "typography": {
+    "font_style": "No main typography is required. If text appears, it should be tiny etched serif plate text, handwritten plate notation, or a very small engraved caption.",
+    "case_and_spacing": "Keep all text sparse, small, monochrome, and subordinate to the image.",
+    "placement": "Place optional captions near an edge or on a tiny plaque, never as a poster headline.",
+    "text_amount": "Use no visible text by default. Do not create modern slogans, labels, UI text, or large titles.",
+    "material_texture": "Any letters should look cut or scratched into the same black-and-white print surface."
+  },
+  "color_palette": {
+    "ink_black": "#030303",
+    "soot_black": "#0C0C0C",
+    "engraved_gray": "#5F5F5A",
+    "paper_white": "#F2F0E7",
+    "hot_white_highlight": "#FFFFFF"
+  },
+  "image_treatment": {
+    "rendering_mode": "Historical black-and-white engraving, woodcut, steel engraving, and scratchboard illustration; never color photography, vector art, 3D rendering, or smooth digital painting.",
+    "lighting": "A single overexposed white center or opening throws stippled rays into surrounding darkness; all other forms are described by hatched highlights and deep shadow.",
+    "line_quality": "Use irregular hand-made line weight, dense cross-hatching, contour hatching, stipple clouds, scraped white cuts, and slightly imperfect ink edges.",
+    "finish": "Archival print finish with grain, dust, pressure marks, and rough black field texture."
+  },
+  "design_rules": [
+    "Keep the entire image monochrome and print-based, with black ink and white engraved marks.",
+    "Build each scene around one monumental symbolic object and a smaller luminous world or artifact inside it.",
+    "Use dense hatch lines and stipple radiation to model light, texture, and depth.",
+    "Preserve a dark vignette and a central glow so the image reads as a revelation in darkness.",
+    "Make miniature elements detailed but subordinate; they should support the allegory without turning into a busy city map.",
+    "Use impossible scale and symbolic staging rather than realistic camera perspective.",
+    "Change the content, object, setting, and story premise for every generated sample.",
+    "Avoid modern graphic systems, clean flat shapes, colored accents, product-ad lighting, and decorative poster typography."
+  ],
+  "do": [
+    "Use scratchboard, wood engraving, steel engraving, and old newspaper plate texture.",
+    "Use a monumental foreground object that shelters or reveals tiny symbolic details.",
+    "Use a bright central glow with stippled rays and black atmospheric falloff.",
+    "Use cross-hatching, contour lines, rough ink grain, and scratched highlights.",
+    "Make the image solemn, allegorical, cosmic, and archival.",
+    "Invent new symbolic subjects that are not a hand holding the Earth."
+  ],
+  "avoid": [
+    "Do not recreate the giant hand, palm, arm, fingers, Earth globe, continents, or original miniature civic scene.",
+    "Do not use color, sepia tint, neon, duotone, gradient orbs, smooth digital painting, glossy 3D, or photographic realism.",
+    "Do not add big poster typography, modern sans-serif type, social media UI, logos, QR codes, watermarks, or signatures.",
+    "Do not make the scene cute, cartoonish, anime, fantasy-game-like, or clean vector-based.",
+    "Do not overcrowd every corner with equal-detail scenery; keep the dark field and central light hierarchy.",
+    "Do not use the original exact wide arm-left/fingers-right composition."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} black-and-white allegorical engraving in the Noir Engraved Allegory World Style. Style fidelity lock: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. New subject: {SUBJECT}. Action or state: {SUBJECT_ACTION}. Secondary prop or symbolic artifact: {PRODUCT_OR_PROP}. Location or staged setting: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Styling or surface treatment: {WARDROBE_STYLE}. Composition rules: one monumental foreground form, a luminous central object or opening, miniature symbolic details, broad near-black negative space, dark vignette, theatrical impossible scale, and a solemn historical plate mood. If the aspect ratio is 16:9, make a wide engraved plate with the massive form sweeping across the lower third or one side, the bright symbolic center above the middle, and deep black space around it. If the aspect ratio is 9:16, stack the scene vertically with the massive form in the lower half, the glowing symbol rising through the center, and black space above and around it. Rendering rules: strict monochrome only, dense cross-hatching, contour hatching, stippled halo, scratched white highlights, rough ink texture, old wood engraving and steel engraving finish, no smooth digital gradients, no color. Typography rule: {MAIN_TEXT}; {SECONDARY_TEXT}; if text is requested, make it tiny engraved plate notation only, never a headline. Accent: {ACCENT_SYMBOL}. Match the engraving style first while changing the content completely.",
+  "negative_prompt": "giant human hand, palm holding object, arm entering frame, fingers framing a world, Earth globe, map continents, world map sphere, school buildings on a hand, church steeple on a hand, same source composition, signature, watermark, creator mark, logo, QR code, social media UI, big headline typography, clean modern poster, color, sepia, duotone, neon, gradient orb, smooth digital painting, photorealism, 3D render, vector illustration, anime, comic book color, cute mascot, fantasy game concept art, glossy product ad, flat icon style, cluttered full-frame city map, low-detail sketch",
+  "examples": [
+    {
+      "case_name": "lunar-seed-archive",
+      "values": {
+        "SUBJECT": "a cracked obsidian seed pod the size of a small hill",
+        "SUBJECT_ACTION": "opening to reveal a glowing lunar seed archive inside",
+        "PRODUCT_OR_PROP": "tiny shelves of seed vials, a crescent measuring instrument, and a single bright sprout",
+        "LOCATION": "a dark symbolic garden floor under a moonless sky",
+        "BACKGROUND_ELEMENTS": "distant etched grasses, tiny ladder silhouettes, stippled moon rays, floating dust, and black empty space",
+        "MAIN_TEXT": "no visible text",
+        "SECONDARY_TEXT": "no visible secondary text",
+        "ACCENT_SYMBOL": "small engraved star sparks around the glowing sprout",
+        "WARDROBE_STYLE": "rough shell texture with bark-like hatching, glass vials drawn as tiny white cuts, no human figures",
+        "STYLE_FIDELITY_ANCHORS": "strict black-and-white engraving, near-black field, huge foreground form, luminous center, stipple halo, dense cross-hatching, miniature symbolic architecture, solemn archival mood",
+        "SOURCE_CONTENT_TO_AVOID": "no giant hand, no palm, no Earth globe, no continents, no miniature school or church buildings, no copied arm-left composition, no signature"
+      }
+    },
+    {
+      "case_name": "clockwork-harbor-compass",
+      "values": {
+        "SUBJECT": "a massive open compass case with worn metal hinges",
+        "SUBJECT_ACTION": "sheltering a miniature night harbor around a radiant compass needle",
+        "PRODUCT_OR_PROP": "tiny sailboats, a small lighthouse lens, gear teeth, and a bright magnetic needle",
+        "LOCATION": "a black tabletop that dissolves into cosmic darkness",
+        "BACKGROUND_ELEMENTS": "etched waves, tiny dock posts, curved navigation lines, stippled light rays, and far black sky",
+        "MAIN_TEXT": "no visible text",
+        "SECONDARY_TEXT": "no visible secondary text",
+        "ACCENT_SYMBOL": "thin engraved radial bearing marks",
+        "WARDROBE_STYLE": "aged metal surfaces drawn with contour hatching and scratched white edge highlights",
+        "STYLE_FIDELITY_ANCHORS": "black-and-white allegorical plate, enormous foreground object, tiny detailed world, central white glow, heavy vignette, hand-made hatching, stipple radiation, old newspaper engraving texture",
+        "SOURCE_CONTENT_TO_AVOID": "no hand holding anything, no globe or planet, no map of Earth, no civic school scene, no source watermark, no duplicate reference premise"
+      }
+    },
+    {
+      "case_name": "midnight-lantern-observatory",
+      "values": {
+        "SUBJECT": "an oversized cracked glass lantern standing in darkness",
+        "SUBJECT_ACTION": "casting light over a tiny observatory built inside its glass chamber",
+        "PRODUCT_OR_PROP": "a small telescope, spiral stairs, star charts, and a white-hot lantern core",
+        "LOCATION": "an empty black astronomical stage",
+        "BACKGROUND_ELEMENTS": "pinpoint stars, engraved smoke curls, ladder silhouettes, stippled halo, and soft scratched rays",
+        "MAIN_TEXT": "no visible text",
+        "SECONDARY_TEXT": "no visible secondary text",
+        "ACCENT_SYMBOL": "small circular star marks near the lantern crown",
+        "WARDROBE_STYLE": "cracked glass, soot, brass ribs, and tiny masonry rendered only with hatching and stipple",
+        "STYLE_FIDELITY_ANCHORS": "strict monochrome scratchboard, deep black negative space, central luminous object, miniature architecture, dense etched linework, theatrical impossible scale, solemn cosmic allegory",
+        "SOURCE_CONTENT_TO_AVOID": "no giant palm, no arm, no Earth sphere, no continents, no buildings resting on fingers, no copied school-church arrangement"
+      }
+    },
+    {
+      "case_name": "orchid-theater-constellation",
+      "values": {
+        "SUBJECT": "a giant black orchid bloom opened like a small theater",
+        "SUBJECT_ACTION": "revealing a constellation rehearsal stage glowing inside the petals",
+        "PRODUCT_OR_PROP": "tiny paper actors, threadlike star rigging, a small proscenium arch, and one bright stage lamp",
+        "LOCATION": "a dark botanical void with no visible ground",
+        "BACKGROUND_ELEMENTS": "curved petal shadows, pinprick stars, stipple clouds, scratched beams, and tiny silhouetted ropes",
+        "MAIN_TEXT": "no visible text",
+        "SECONDARY_TEXT": "no visible secondary text",
+        "ACCENT_SYMBOL": "fine starbursts above the miniature stage",
+        "WARDROBE_STYLE": "velvety petals rendered with rough contour lines, tiny stage details in white ink cuts, no modern clothing",
+        "STYLE_FIDELITY_ANCHORS": "black-and-white wood engraving, oversized foreground vessel, tiny symbolic scene, radiant center, cross-hatched shadows, stippled halo, dark vignette, old allegorical plate mood",
+        "SOURCE_CONTENT_TO_AVOID": "no hand, no world globe, no map continents, no miniature city on a palm, no exact wide reference layout, no signature or watermark"
+      }
+    }
+  ]
+}

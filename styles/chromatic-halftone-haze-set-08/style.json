@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Halftone Haze — Part 8",
+  "style_slug": "chromatic-halftone-haze-set-08",
+  "style_summary": "Part 8 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK dots, creamy soft-focus headlines and sharp black text, with a cactus, cargo parachute, tuning fork and mushroom forming FORM STUDY 29-32.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized CORE and FLEX visual rules injected at runtime",
+    "SOURCE_CONTENT_TO_AVOID": "Source identity and narrative exclusions injected at runtime",
+    "SUBJECT": "Concrete photographic subject and its relevant physical form",
+    "MAIN_TEXT": "Exact large white title; preserve spelling and word order",
+    "SECONDARY_TEXT": "Exact small sharp black supporting line",
+    "META_TEXT": "Exact small black study identifier",
+    "DESIGN_DIRECTION": "How the new content affects visual hierarchy and interaction",
+    "PALETTE_DIRECTION": "Case-specific ink relationships inside the shared family",
+    "PORTRAIT_DIRECTION": "Composition plan for 9:16",
+    "LANDSCAPE_DIRECTION": "Composition plan for 16:9"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] High-contrast photographic forms and the hot field are rebuilt from dense, REGULAR ordered CMYK circular halftone dot lattices and visible rosettes. Dots form repeated angled rows, never random film grain; near-black masses and cream highlights preserve the photograph.",
+    "[CORE] Oversized milky-white grotesk words are a separate continuous optical layer with smooth Gaussian defocus and an airbrushed halo. Their soft continuous white edges overlap the dot-screen subject; compact black typography remains razor sharp.",
+    "[CORE] The color relationship is a hot yellow-to-red printed field against black/cream tonal photography, with cyan and magenta registration fringes creating chromatic vibration.",
+    "[CORE] Typography and photographic silhouette collide into one forceful editorial poster; hierarchy remains legible despite selective overlap and optical interference.",
+    "[FLEX] Let subject geometry motivate title arrangement, scale rhythm and empty space; rows, offset words, arcs and interrupted spans are options rather than a fixed source layout.",
+    "[FLEX] Adapt scale and composition to cactus spines, an airborne cargo parachute, a metal tuning fork and mushroom gills.",
+    "[FLEX] Vary warm field proportions and ink density within the shared CMYK family; keep haze light and black editorial text crisp.",
+    "[FLEX] A slender unprinted cream edge and a small perpendicular metadata line may frame the work where useful; recompose both aspect ratios deliberately."
+  ],
+  "source_content_to_avoid": [
+    "The source woman, her face, long dark hair and collared shirt portrait.",
+    "The original anti-distraction story and the words No, distractions and distraction.",
+    "The original date 25/07/2025 and poster numbering.",
+    "The exact centered head crop, fragmented source lettering arrangement and original creator or platform marks.",
+    "The Part 1 trumpet, leaping dancer, calla lily and spiral staircase, and their exact headlines.",
+    "The Part 2 breaking wave, pomegranate, motorcycle helmet and sand dunes, and their exact headlines.",
+    "The Part 3 raven, telephone receiver, reflective steel ribbon and volcanic eruption, and their exact headlines.",
+    "The Part 4 jellyfish, boxing glove, vinyl record and cantilevered concrete structure, and their exact headlines.",
+    "The Part 5 fern fiddlehead, hourglass, broadcast microphone and cable-car gondola, and their exact headlines.",
+    "The Part 6 chess knight, honeycomb, burning match and sailboat, and their exact headlines.",
+    "The Part 7 ice cube, zipper, radio telescope and origami crane, and their exact headlines.",
+    "Any source creator marks, product branding, printed device labels, signage or watermarks."
+  ],
+  "visual_deconstruction": {
+    "source_observation": "Part 7 uses hot ordered CMYK dots, dark photographic forms, independent white optical haze, sharp black copy and thin cream border.",
+    "transfer_scope": "Faithful continuation of Parts 1–7 with four new subjects and exact copy, both ratios independently composed.",
+    "hierarchy": "First large silhouette and hazy white words; then sharp black semantic anchor; finally small study metadata.",
+    "contrast": "Chromatic printed grain versus diffuse lettering, large tonal masses versus fine dot frequency, crowded intersections versus one breathing region."
+  },
+  "composition": {
+    "system": "One dominant photographic subject; oversized type embedded into its geometry, a compact secondary anchor, restrained margin metadata. No uniform case template.",
+    "portrait": "Use each case PORTRAIT_DIRECTION, keeping meaningful openings and required words visible.",
+    "landscape": "Recompose using each LANDSCAPE_DIRECTION rather than crop or stretch the portrait.",
+    "safe_edges": "Keep all exact wording and relevant anatomy inside a slender cream print edge. Subject surfaces may crop deliberately."
+  },
+  "color_palette": {
+    "base": [
+      "lemon yellow #FFE948",
+      "vermilion #E8392D",
+      "warm cream #F7F4DD",
+      "near black #09090A"
+    ],
+    "separation_accents": [
+      "cyan #00ABD4",
+      "magenta #E7278A"
+    ],
+    "relationship": "Hot printed field and cream lights against near-black mass; CMY fringes remain visibly part of the halftone process, with case-specific warm balance."
+  },
+  "image_treatment": "Use regular CMYK halftone screen lattices with uniform circular dot centers aligned in angled rows, varying dot coverage with tonal value, rosettes and subtle channel registration offsets. At normal viewing distance dots are individually visible, roughly 0.4–0.7 percent of the short edge. This is ordered offset-print screening on clean cream paper, not random grain, stipple, noise or vintage weathering. The photograph and colored ground are screened. The white title is a separate continuous-tone layer with smooth Gaussian defocus of 1.5–2.2 percent of the short edge and a broad milky halo; no granular or distressed white letter edges. Black supporting type and metadata remain sharply resolved. Do not blur the dot layer or sharpen the white layer.",
+  "design_rules": [
+    "Use exactly the three supplied text strings; retain spelling, case and punctuation without invented additions.",
+    "Choose title arrangement as part of the case concept, preserving reading order and full-word recognition even at overlaps.",
+    "Keep at least one clear tonal region behind the white title and a high-contrast region beneath black editorial copy.",
+    "Preserve realistic subject anatomy or physical construction before applying optical print treatment.",
+    "Recompose horizontal and vertical versions with the same case concept and visual system."
+  ],
+  "do": [
+    "Treat the photographic crop as an active design decision.",
+    "Preserve intentional white haze and legible sharp black copy simultaneously.",
+    "Make each subject shape visibly influence the lettering and empty space."
+  ],
+  "avoid": [
+    "Interchangeable centered subject with identical two-row title across all cases.",
+    "Random grain or dry stipple replacing ordered CMYK dot lattices; granular white letter edges or simulated vintage paper damage.",
+    "Clean vector headline edges, neon outline lettering or unreadable white fog.",
+    "Unrequested brands, logos, watermarks, QR codes or invented metadata."
+  ],
+  "prompt_template": "Rendering priority: white title glyphs are a CLEAN CONTINUOUS-TONE layer with obvious smooth Gaussian camera defocus and a broad translucent milky halo. Their interiors and edges contain no spray speckles, dry stipple or distress. Only the photograph and colored field carry sharply focused ordered CMYK circles and rosettes; small black text stays sharp. Maintain the same visual family across the series.\nUse case: stylized-concept. Create one finished experimental editorial poster as a {ASPECT_RATIO} raster image. It is flat poster artwork, with a narrow clean unprinted cream paper edge, not a photographed mockup. Visual system and priority rules:\n{STYLE_FIDELITY_ANCHORS}\nPhotographic subject: {SUBJECT}\nDesign intention: {DESIGN_DIRECTION}\nPalette: {PALETTE_DIRECTION}\nExact visible text, with no extra words or punctuation: large milky-white title \"{MAIN_TEXT}\"; compact sharp black supporting text \"{SECONDARY_TEXT}\"; small black metadata \"{META_TEXT}\". Use bold grotesk typography with tight editorial tracking. The title may split only at word boundaries and must keep readable word order. Supporting text is much smaller and may wrap naturally. Place supporting text and metadata on bright printed regions so both remain crisp solid BLACK, never reversed white.\nSelect the composition for the requested ratio. If 9:16: {PORTRAIT_DIRECTION} If 16:9: {LANDSCAPE_DIRECTION}\nPrint treatment: Use regular CMYK halftone screen lattices with uniform circular dot centers aligned in angled rows, varying dot coverage with tonal value, rosettes and subtle channel registration offsets. At normal viewing distance dots are individually visible, roughly 0.4–0.7 percent of the short edge. This is ordered offset-print screening on clean cream paper, not random grain, stipple, noise or vintage weathering. The photograph and colored ground are screened. The white title is a separate continuous-tone layer with smooth Gaussian defocus of 1.5–2.2 percent of the short edge and a broad milky halo; no granular or distressed white letter edges. Black supporting type and metadata remain sharply resolved. Do not blur the dot layer or sharpen the white layer.\nSource content exclusions:\n{SOURCE_CONTENT_TO_AVOID}\nMake one strong image with a dominant silhouette, optical tension and purposeful empty space. No brands, watermarks, decorative UI, quotation marks, unrequested text, fake glyphs or generic central-poster template. No frame outside the thin paper edge. Preserve credible subject construction and clean anatomy. Render only this case and this ratio, never a contact sheet.",
+  "negative_prompt": "Random film grain, stochastic stippling, vintage yellowing, distressed dry-brush white title, hard outlined title, smooth unscreened photography, blurred supporting copy, unreadable title, clipped required lettering, copied source portrait or source text, generic repeated composition, added slogans, fake glyphs, logos, watermarks, mockup perspective, broken anatomy or impossible architecture.",
+  "examples": [
+    {
+      "case_name": "soft-armor",
+      "values": {
+        "SUBJECT": "One close photographic crop of a thick oval prickly pear cactus pad, its curved fleshy edge and organized clusters of thin pointed spines in clear relief. Single pad without flowers, pot, hands, fruit or extra objects.",
+        "MAIN_TEXT": "SOFT ARMOR",
+        "SECONDARY_TEXT": "strength has many textures",
+        "META_TEXT": "FORM STUDY 29",
+        "DESIGN_DIRECTION": "Make spiny texture contrast with smooth white optical haze; the curved pad edge defines an asymmetrical title pocket.",
+        "PALETTE_DIRECTION": "Yellow and cream pad highlights, near-black shadow side and spines, vermilion background with CMY fringes.",
+        "PORTRAIT_DIRECTION": "Cactus pad fills right two thirds, rising from bottom and curving at top. SOFT in upper-left pocket, ARMOR across bottom, supporting copy left-middle. Keep distinct spine clusters visible.",
+        "LANDSCAPE_DIRECTION": "Cactus pad cropped huge on left half with curved edge facing right. SOFT ARMOR staggered in warm field right, black copy beneath."
+      }
+    },
+    {
+      "case_name": "slow-fall",
+      "values": {
+        "SUBJECT": "One inflated round cargo parachute photographed in distant open sky. Continuous domed fabric canopy with radial sewn gores, evenly attached suspension lines converging through risers to one small plain rectangular cargo crate hanging directly beneath. No people, logos, markings, secondary parachutes, ground or aircraft.",
+        "MAIN_TEXT": "SLOW FALL",
+        "SECONDARY_TEXT": "let the air carry you",
+        "META_TEXT": "FORM STUDY 30",
+        "DESIGN_DIRECTION": "Use the broad curved canopy and fine converging lines against ample sky; one tiny cargo box establishes immense scale.",
+        "PALETTE_DIRECTION": "Cream canopy with near-black folded shadows, yellow sky transitioning to vermilion, CMY print fringes.",
+        "PORTRAIT_DIRECTION": "Canopy centered high-middle, box low-middle with readable continuous lines. SLOW across top and FALL at lower-left, black copy in bright right-middle sky.",
+        "LANDSCAPE_DIRECTION": "Canopy and suspended box occupy right half with full rigging visible. SLOW FALL large on left, copy below; leave large sky intervals."
+      }
+    },
+    {
+      "case_name": "still-ring",
+      "values": {
+        "SUBJECT": "One unbranded polished steel tuning fork, two straight equal parallel prongs joined by a single smooth U-shaped root and one short centered handle. Photographic macro, complete tip pair and uninterrupted metal construction, no hands, labels, sound-wave graphics or duplicate fork.",
+        "MAIN_TEXT": "STILL RING",
+        "SECONDARY_TEXT": "feel what you cannot see",
+        "META_TEXT": "FORM STUDY 31",
+        "DESIGN_DIRECTION": "Turn a slender utilitarian metal object into a bold abstract silhouette, using the empty gap between prongs as strong negative space.",
+        "PALETTE_DIRECTION": "Near-black reflective steel, sharp cream edge glints and cyan-magenta offsets on red field with one yellow light pocket.",
+        "PORTRAIT_DIRECTION": "Fork tilted slightly from bottom-left handle toward upper-right twin tips. STILL upper-left and RING across lower-right, leaving two tips and U junction readable.",
+        "LANDSCAPE_DIRECTION": "Fork runs diagonally from lower-left handle to upper-center twin tips, title STILL RING in right half; maintain separation between parallel prongs and clear U root."
+      }
+    },
+    {
+      "case_name": "under-story",
+      "values": {
+        "SUBJECT": "One large mushroom seen from a very low angle, broad umbrella cap underside with coherent radial gills converging toward a single continuous central stem. Cap edge gently wavy, cream flesh with dark gill recesses. No other mushrooms, hands, soil debris, insects or decorative eyes.",
+        "MAIN_TEXT": "UNDER STORY",
+        "SECONDARY_TEXT": "a hidden world unfolds",
+        "META_TEXT": "FORM STUDY 32",
+        "DESIGN_DIRECTION": "Treat the mushroom underside as a vast natural ceiling; radiating gills contrast with ordered print dots and soft oversized lettering.",
+        "PALETTE_DIRECTION": "Cream gill ridges and near-black radial recesses, vermilion sky-like ground with yellow pool below cap.",
+        "PORTRAIT_DIRECTION": "Umbrella cap fills upper-middle width and stem descends toward bottom, leaving top margin for UNDER and lower-right for STORY. Supporting copy sits lower-left on yellow.",
+        "LANDSCAPE_DIRECTION": "Huge cap overhangs from upper-left, stem anchored left-of-center; UNDER STORY occupies right warm field. Show the radial gills and their coherent stem junction."
+      }
+    }
+  ],
+  "typography": {
+    "display": "Oversized bold grotesk in milky white, diffused airbrush edges; full words remain recognizable.",
+    "secondary": "Sharp dense black grotesk, tightly tracked and compact, wrapping only at natural word boundaries.",
+    "metadata": "Small crisp black study identifier; may rotate 90 degrees when that assists the composition.",
+    "interaction": "Title follows thematic geometry, selectively overlaps subject and avoids obscuring key openings or anatomy."
+  }
+}

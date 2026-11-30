@@ -1,0 +1,185 @@
+{
+  "style_name": "Pink Anime Performance Car Spec Poster Style",
+  "style_slug": "pink-anime-performance-car-spec-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A collectible performance-car dossier poster system pairing one aspirational enthusiast car with one original adult anime heroine. Every poster combines a glossy low front three-quarter vehicle view, a full-body cel-shaded character, enormous italic model-code typography, a warm cream and hot-magenta editorial grid, a monochrome halftone character echo, three vehicle-detail crops, and a compact black specification card. The four-case series spans an Italian hybrid supercar, a German luxury fastback, a boxy V8 performance SUV, and a Japanese twin-turbo icon while preserving one coherent visual grammar.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "one original adult anime automotive muse, engineer, owner, or performance-car enthusiast",
+    "SUBJECT_ACTION": "confident full-body pose and interaction beside the featured car",
+    "PRODUCT_OR_PROP": "one specific aspirational performance car or clearly described de-badged automotive archetype",
+    "LOCATION": "clean warm-cream studio poster stage with a shallow premium paddock, showroom, or tuning-lab mood",
+    "BACKGROUND_ELEMENTS": "magenta halftone character echo, diagonal speed bands, checkered micro-patterns, three car detail crops, specification card, slanted labels, and a soft ground shadow",
+    "MAIN_TEXT": "short original vehicle model code or campaign headline",
+    "SECONDARY_TEXT": "short original performance tagline and compact fictional technical labels",
+    "ACCENT_SYMBOL": "checkered strip, triple slash, speed spark, racing number, telemetry icon, or angular chevron",
+    "WARDROBE_STYLE": "original automotive fashion coordinated with the car accent color, with no copied character costume or brand marks",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "Dense premium automotive dossier hierarchy on a warm cream page with controlled negative space around the outer margins.",
+    "One hero performance car dominates the lower-middle in a dramatic low front three-quarter view, with the complete body silhouette and all four wheels coherent.",
+    "One full-body original cel-shaded adult anime heroine stands beside and overlaps the car, creating a polished character-and-machine key-art silhouette.",
+    "Oversized extra-bold italic condensed sans model-code typography occupies the upper-left in hot magenta and black with tight tracking.",
+    "A large monochrome hot-magenta halftone echo of the heroine sits behind the foreground figure as a cropped editorial portrait layer.",
+    "The lower section contains three bordered close-up panels for headlamp, cockpit, engine, aero, wheel, exhaust, or tail details plus a compact black specification card.",
+    "Slanted magenta ribbons, triple slashes, checkered micro-patterns, tiny arrows, vertical labels, racing-number boxes, telemetry marks, and sparse four-point sparkles form the graphic grammar.",
+    "Palette behavior stays roughly sixty-five percent warm cream, twenty percent hot pink or magenta, ten percent black and white, and five percent vehicle-specific accent color.",
+    "Characters use clean anime linework, bright cel shading, controlled highlights, long fashion proportions, expressive original faces, and coherent hands and limbs.",
+    "Cars use glossy semi-real commercial rendering with crisp panel gaps, convincing glass, tires, wheels, lamps, and body reflections.",
+    "Fine halftone dots and subtle uncoated paper grain add tactile editorial texture while the hero vehicle and character remain clean and sharp.",
+    "The mood is aspirational, masculine-leaning, technical, collectible, stylish, and enthusiast-focused rather than cinematic, gritty, or documentary."
+  ],
+  "source_content_to_avoid": [
+    "Any motorcycle, motorcycle rider, helmet-at-hip pose, paddock stand, two-wheel specification panel, or motorcycle-specific mechanical detail from the previous example series.",
+    "The previous ROSSA V4, H2 VORTEX, RR 1000, and R1 BLUE SHIFT titles, characters, outfits, poses, color assignments, and detail-strip content.",
+    "The original source poster's pink Mercedes-AMG GT3, racing number, sponsor graphics, team identity, grille, rear wing, character, umbrella, and slogans.",
+    "An exact tracing of either prior poster's panel dimensions, title placement, character silhouette, crop boundaries, or decorative marks.",
+    "Any copied manufacturer badge, vehicle logo, racing team logo, sponsor mark, creator signature, username, watermark, QR code, or platform mark.",
+    "Multiple cars, cropped-off vehicle silhouettes, malformed wheel counts, impossible body panels, duplicated characters, or unrelated cinematic scenery."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "anime automotive editorial poster, premium performance-car dossier, technical product key art, character-and-machine collectible print",
+    "composition": "The page reads from identity and enormous vehicle code into a large car-and-character hero pairing, then a three-panel mechanical inspection strip and a black technical-data block. A hot-magenta halftone portrait fills the upper-right background without competing with the foreground figure.",
+    "subject_placement": "The car spans roughly sixty to seventy percent of the width and sits low in a front three-quarter view. The heroine stands near the front fender, door, or rear quarter, overlaps the vehicle slightly, and remains fully visible from head to shoes.",
+    "camera_or_perspective": "Use a low eye-level front three-quarter automotive beauty angle that emphasizes stance, nose, wheels, and shoulder line while preserving the complete car. Keep verticals clean and avoid extreme fisheye distortion.",
+    "typography_style": "Extra-bold italic condensed sans headlines, huge alphanumeric vehicle codes, compact technical grotesk labels, slanted ribbon captions, vertical side text, micro uppercase annotations, and an optional brush-italic closing phrase.",
+    "color_behavior": "Warm ivory is the field; hot pink and magenta define the series identity; black anchors type and specifications; white keeps panels crisp; one controlled vehicle-specific color distinguishes each case.",
+    "graphic_elements": "Checkered micro-strips, triple diagonal slashes, racing-number boxes, arrows, sparkles, speed bands, telemetry traces, vertical labels, thin rules, three bordered detail crops, and a black angled specification block.",
+    "texture_finish": "Crisp commercial vehicle rendering over subtle paper grain, with controlled halftone in the background portrait, clean editorial shapes, precise body highlights, convincing glass, and minimal soft shadows.",
+    "lighting": "Bright soft studio key light from upper-left, long controlled reflections over body panels, readable lamp and wheel details, gentle contact shadow under the car and character, and no environmental drama.",
+    "mood": "Aspirational, premium, energetic, technical, fashionable, collectible, and rooted in Japanese enthusiast-magazine and racing-poster culture."
+  },
+  "composition": {
+    "layout_rules": [
+      "Use exactly one performance car plus one original adult anime heroine in every case.",
+      "Reserve the upper-left for the largest vehicle-code headline and compact identity marks.",
+      "Put a cropped magenta halftone echo of the heroine behind the foreground character in the upper-right.",
+      "Render the complete car in a dominant low front three-quarter view across the lower-middle.",
+      "Place the full-body heroine on one side of the composition, overlapping the car without hiding the nose, primary lamp signature, front wheel, or roofline.",
+      "Add three close-up detail panels in a straight or slightly slanted strip near the bottom.",
+      "Anchor the lower edge with a black specification card, compact identity lockup, and short original performance phrase.",
+      "Use thin rules, ribbons, checkers, slashes, telemetry marks, and sparkles as connective graphic structure."
+    ],
+    "vertical_4x5": "Stack the model code in the upper-left, halftone heroine echo in the upper-right, hero car across the lower-middle, full-body heroine near the right edge, and the three-panel inspection strip plus specification card along the bottom.",
+    "horizontal_5x4": "Extend the model code across the upper-left and center, place the car across the lower-left two-thirds, position the heroine in the right third, and run the three detail panels and specification card as a compact bottom rail."
+  },
+  "typography": {
+    "headline": "Oversized extra-bold italic condensed sans, usually a short model code, in hot magenta or black with tight tracking and strong horizontal scale.",
+    "secondary": "Small uppercase condensed grotesk for specifications and annotations; slanted magenta ribbons for section labels; optional brush-italic phrase for the closing emotional line.",
+    "text_rules": [
+      "Keep the largest title to one to three words or a short alphanumeric vehicle code.",
+      "Use newly invented headlines and campaign phrases rather than manufacturer slogans.",
+      "Technical text should be compact, plausible, and secondary to the car and character.",
+      "Do not reproduce badges, sponsor identities, team marks, or creator credits."
+    ]
+  },
+  "color_palette": {
+    "warm_cream": "#F7F0EC",
+    "paper_white": "#FFFDFC",
+    "signature_hot_pink": "#E95A91",
+    "deep_magenta": "#C93470",
+    "ink_black": "#161316",
+    "soft_charcoal": "#343036",
+    "halftone_rose": "#EBA0BB",
+    "shadow_mauve": "#D6C2C9",
+    "revuelto_orange": "#F16A22",
+    "panamera_graphite": "#3A3C42",
+    "g63_olive": "#66724A",
+    "gtr_bayside_blue": "#1B5FC4"
+  },
+  "image_treatment": {
+    "rendering": "Hybrid key art: polished semi-real 3D-like automotive rendering paired with clean 2D cel-shaded anime character illustration and flat editorial graphics.",
+    "texture": "Fine paper grain, restrained halftone fields, crisp type and panel edges, clean clearcoat reflections, and no heavy distress.",
+    "depth": "Shallow studio depth with a soft floor shadow; the page remains graphically flat while the car and heroine project forward as cutout hero elements.",
+    "linework": "The heroine uses clean tapered ink lines and cel-shadow boundaries; the car uses precise body edges, panel gaps, tire tread, wheel spokes, glazing, lamp internals, and controlled reflections."
+  },
+  "design_rules": [
+    "Treat all four cases as one automotive collectible series, not four unrelated advertisements.",
+    "Change the car category, heroine design, pose, accent color, headline, and inspection details while retaining the same layout grammar.",
+    "Keep hot magenta present in every case even when orange, graphite, olive, or blue becomes the vehicle accent.",
+    "Use de-badged vehicle visuals; recognizable model cues may guide proportions and mechanical details, but copied logos and sponsor graphics are excluded.",
+    "Use an original adult heroine in every case with coordinated automotive fashion and no real-person likeness.",
+    "Balance material vehicle rendering with graphic anime illustration rather than making both fully photoreal or both flat cartoon.",
+    "Make the detail strip genuinely relate to each car: lamp, intake, cockpit, engine, aero device, wheel, exhaust, or tail.",
+    "Keep the complete four-wheel vehicle silhouette readable and mechanically coherent in every sample."
+  ],
+  "do": [
+    "Use one aspirational performance car and one original adult anime heroine in every generated case.",
+    "Use a warm cream, hot-magenta, black, and white base palette.",
+    "Use a huge italic vehicle code, halftone character echo, three detail panels, and black specification card.",
+    "Show distinct vehicle categories and recognizable model proportions without badges.",
+    "Coordinate heroine wardrobe accents with the vehicle color and personality.",
+    "Keep the poster dense, clean, premium, and collectible."
+  ],
+  "avoid": [
+    "Motorcycles, motorcycle equipment, prior motorcycle characters, prior titles, or two-wheel mechanical details.",
+    "Manufacturer logos, sponsor marks, team badges, creator signatures, watermarks, usernames, QR codes, or platform marks.",
+    "Multiple cars, tiny distant vehicles, incomplete silhouettes, hidden front wheels, or character-only illustration.",
+    "Photoreal human skin, real-person likeness, live-action photography, gritty night streets, cinematic scenery, or dramatic environmental backgrounds.",
+    "Sparse minimalism, cyberpunk neon, painterly fantasy, rough manga panels, or heavy grunge that erases the clean technical finish.",
+    "Malformed car geometry, wrong wheel count, duplicated wheels, fused limbs, extra limbs, or a heroine obscuring the vehicle's core identity."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Pink Anime Performance Car Spec Poster Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nPerformance car: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these literal style rules. Composition: create a dense premium automotive dossier on a warm cream page; reserve the upper-left for an enormous italic vehicle-code headline; place a monochrome hot-magenta halftone echo of the heroine in the upper-right; show one complete performance car dominating the lower-middle in a low front three-quarter view with four coherent wheels; place one full-body original cel-shaded adult heroine beside and partly overlapping the vehicle; finish the lower area with three bordered automotive close-up panels and a compact black technical specification card. For 4:5, use a tall stacked reading path; for 5:4, widen the same hierarchy into a compact landscape editorial spread. Typography: use extra-bold italic condensed sans for the main code, compact uppercase technical grotesk for annotations, slanted magenta label ribbons, vertical side text, thin rules, and one short brush-italic closing phrase. Color: keep roughly sixty-five percent warm cream, twenty percent hot pink or magenta, ten percent black and white, and five percent car-specific accent color. Texture and lighting: pair polished semi-real vehicle materials with clean anime cel shading, subtle paper grain, fine halftone dots, crisp edges, bright soft studio light, controlled clearcoat reflections, convincing glass and tires, and a low soft contact shadow. Graphic elements: use checkered micro-strips, triple slashes, racing-number boxes, small arrows, telemetry marks, speed sparkles, diagonal bands, three inspection crops, and a black angled specification block. Make the four-case system feel like one collectible series. Keep all text original, short, and graphic. Render a finished premium poster, not a sketch.\n\nAvoid: motorcycles, copied prior characters or poses, copied prior motorcycle titles, source race-car livery, copied slogans, exact layout tracing, manufacturer or sponsor logos, badges, creator signature, watermark, username, QR code, platform mark, multiple cars, photoreal person, real-person likeness, live-action photography, dark street scene, cinematic background, cyberpunk neon, sparse minimalist layout, rough storyboard, incomplete car silhouette, wrong wheel count, duplicated wheel, malformed body panel, extra limb, or unreadable paragraph text.\n\nImportant content rule: preserve the cream-magenta typography, halftone echo, technical panel strip, hybrid car-and-anime rendering, and dense editorial hierarchy, while changing the vehicle, heroine, pose, accent color, text, and inspection details in every case.",
+  "negative_prompt": "motorcycle, motorcycle helmet, paddock stand, prior motorcycle characters, ROSSA V4, H2 VORTEX, RR 1000, R1 BLUE SHIFT, source Mercedes-AMG GT3, copied race-car livery, copied source character, copied face or pose, copied title, copied slogan, exact layout tracing, manufacturer logo, sponsor logo, team badge, creator signature, watermark, username, QR code, platform mark, app mark, multiple cars, tiny distant car, cropped vehicle, wrong wheel count, duplicated wheel, malformed body, photoreal person, real-person likeness, live-action photography, gritty night street, cinematic scenery, cyberpunk neon, sparse minimalism, painterly fantasy, rough manga page, storyboard sketch, heavy grunge, fused limb, extra limb, illegible paragraph text, low resolution, excessive noise",
+  "examples": [
+    {
+      "case_name": "lamborghini-revuelto",
+      "values": {
+        "SUBJECT": "an original adult anime Italian supercar designer with long jet-black hair, amber eyes, and a poised fearless expression",
+        "SUBJECT_ACTION": "standing beside the front fender with one hand holding a slim de-badged key card and the other resting at her waist",
+        "PRODUCT_OR_PROP": "a de-badged Lamborghini Revuelto-inspired orange hybrid V12 supercar with a low wedge silhouette, Y-shaped lamp signatures, sharp hexagonal surfaces, large side intake, black aero wheels, and no manufacturer emblem",
+        "LOCATION": "warm cream studio automotive dossier with a precise Italian design-lab mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone heroine echo, orange diagonal apex bands, hexagon telemetry marks, close-up panels of Y-shaped headlamp, V12 engine cover, and rear aero diffuser, plus a black fictional hybrid V12 specification card",
+        "MAIN_TEXT": "REVUELTO V12",
+        "SECONDARY_TEXT": "HYBRID THUNDER / ITALIAN APEX STUDY / AWAKEN THE MACHINE",
+        "ACCENT_SYMBOL": "orange hexagon spark and triple-chevron",
+        "WARDROBE_STYLE": "original black and cream architectural fashion suit with angular orange seams, cropped structured jacket, tapered trousers, and sharp ankle boots, no logos"
+      }
+    },
+    {
+      "case_name": "porsche-panamera-turbo-s",
+      "values": {
+        "SUBJECT": "an original adult anime luxury-performance strategist with long ash-brown hair, grey eyes, and a composed intelligent expression",
+        "SUBJECT_ACTION": "standing beside the driver's door while reviewing a slim de-badged tablet and glancing toward the viewer",
+        "PRODUCT_OR_PROP": "a de-badged Porsche Panamera Turbo S-inspired graphite four-door performance fastback with a long sculpted hood, rounded matrix lamps, flowing roofline, wide rear haunches, dark multi-spoke wheels, and no crest or lettering",
+        "LOCATION": "warm cream studio automotive dossier with a restrained executive grand-touring mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone heroine echo, graphite and burgundy motion bands, precision grid fragments, close-up panels of matrix headlamp, driver cockpit, and active rear spoiler, plus a black fictional twin-turbo specification card",
+        "MAIN_TEXT": "PANAMERA TURBO",
+        "SECONDARY_TEXT": "GRAND TOUR / TWIN-TURBO STUDY / POWER IN SILENCE",
+        "ACCENT_SYMBOL": "graphite velocity line and burgundy split-chevron",
+        "WARDROBE_STYLE": "original cream executive driving suit with graphite tailoring, burgundy piping, fitted gloves, and polished ankle boots, no brand marks"
+      }
+    },
+    {
+      "case_name": "mercedes-amg-g63",
+      "values": {
+        "SUBJECT": "an original adult anime urban off-road engineer with short platinum hair, warm brown skin, and a confident half-smile",
+        "SUBJECT_ACTION": "standing beside the front wheel with arms loosely folded and one boot placed near a rugged wheel chock",
+        "PRODUCT_OR_PROP": "a de-badged Mercedes-AMG G63-inspired matte olive performance SUV with a tall boxy body, round headlamps, upright glasshouse, exposed hinges, flared arches, black forged wheels, side-exit exhaust cues, and no grille emblem",
+        "LOCATION": "warm cream studio automotive dossier with a premium expedition-garage mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone heroine echo, olive diagonal terrain bands, topographic micro-lines, close-up panels of round LED lamp, side-exit exhaust, and locking-differential control, plus a black fictional V8 specification card",
+        "MAIN_TEXT": "G63 IRON",
+        "SECONDARY_TEXT": "V8 COMMAND / URBAN OFF-ROAD STUDY / OWN EVERY TERRAIN",
+        "ACCENT_SYMBOL": "olive terrain chevron and boxed compass crosshair",
+        "WARDROBE_STYLE": "original black technical streetwear with cream armored panels, olive utility belt, fitted cargo trousers, and heavy polished boots, no logos"
+      }
+    },
+    {
+      "case_name": "nissan-gtr-r35",
+      "values": {
+        "SUBJECT": "an original adult anime Japanese tuning specialist with long midnight-blue hair in a high ponytail and an energetic self-assured grin",
+        "SUBJECT_ACTION": "standing beside the rear quarter while fastening one driving glove and turning toward the viewer",
+        "PRODUCT_OR_PROP": "a de-badged Nissan GT-R R35-inspired bayside-blue twin-turbo coupe with a muscular front fascia, broad shoulders, black multi-spoke wheels, large brake hardware, quad round taillight cues, and no manufacturer badge",
+        "LOCATION": "warm cream studio automotive dossier with a clean Japanese tuning-lab mood",
+        "BACKGROUND_ELEMENTS": "magenta halftone heroine echo, bayside-blue waveform bands, boost traces, close-up panels of front intake, twin-turbo engine bay, and quad-round tail lamps, plus a black fictional all-wheel-drive specification card",
+        "MAIN_TEXT": "R35 NIGHT FORCE",
+        "SECONDARY_TEXT": "JDM LEGEND / TWIN-TURBO STUDY / UNLEASH THE NIGHT",
+        "ACCENT_SYMBOL": "blue boost waveform and racing-number box",
+        "WARDROBE_STYLE": "original cream and black tuning-fashion outfit with bayside-blue panels, short technical jacket, fitted shorts over opaque tights, and white-blue driving boots, no logos"
+      }
+    }
+  ]
+}

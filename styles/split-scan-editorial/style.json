@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.1",
+  "style_name": "Split Scan Editorial",
+  "style_slug": "split-scan-editorial",
+  "style_summary": "Full-bleed, sensuous editorial photography displaced into irregular vertical strips for a scan-like stutter beneath intact monumental white extended grotesk type. Four reinterpretations link the slice rhythm to music, material, botany and movement.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "Output aspect ratio: 9:16 or 16:9.",
+    "STYLE_FIDELITY_ANCHORS": "Runtime injection of the prioritized CORE and FLEX rules.",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime injection of source-specific content to replace.",
+    "SUBJECT_SCENE": "Specific new subject, action, setting and photographic framing.",
+    "MAIN_TEXT": "Exact large uppercase headline, no extra punctuation.",
+    "SECONDARY_TEXT": "Exact compact editorial supporting line, allowed to wrap at spaces.",
+    "FOLIO_TEXT": "Exact small editorial category and issue line.",
+    "ART_DIRECTION": "Case-specific color, light, surface and atmosphere.",
+    "DESIGN_INTENTION": "How the subject changes the image slicing and visual hierarchy.",
+    "RATIO_COMPOSITION": "Separate portrait and landscape composition intentions; apply only the requested ratio."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One immersive full-bleed photographic field dominates the poster, with extreme subject scale and a tactile, high-contrast editorial sensibility.",
+    "[CORE] Irregular vertical strips of that same photograph are shifted, repeated and locally elongated with hard seams; a central recognizable subject survives the controlled disruption. This is cut photographic displacement, not transparent glass ribs or generic RGB glitch.",
+    "[CORE] Monumental pure-white uppercase extended grotesk type has heavy strokes, wide letterforms and tight spacing. It overlays the photographic field as an intact, flat, readable layer, markedly larger than the secondary copy.",
+    "[CORE] Deep near-black shadows, luminous neutral highlights and a concentrated sensual color accent give the photography dramatic density; white type provides the brightest graphic contrast.",
+    "[FLEX] Let the case determine the rhythm, width and placement of slices: suggest sound, scanned material, petal echoes or successive motion while preserving the single subject's legibility.",
+    "[FLEX] Recompose headline line breaks, subject placement and quiet copy areas for each concept and ratio. The headline may anchor the top, bottom or an offset opening; no mandatory two-row top template.",
+    "[FLEX] Vary photographic scale from environmental figure to still life to organic macro; use related hard light and rich shadows to maintain one editorial family.",
+    "[FLEX] Use a small plain white editorial sentence and a discreet folio as secondary typography; move them into quieter image areas and leave visual breathing room without introducing boxes or graphic frames."
+  ],
+  "source_content_to_avoid": [
+    "The original woman's identity, slicked-back hair, open red-lipped mouth and hand-near-cheek pose.",
+    "Oversized rectangular black sunglasses with decorative chain-like rims.",
+    "The black fishnet glove and the original face-centered beauty composition.",
+    "CIAO BELLA, the original Dutch paragraph, BEAUTY tab and all photographer or fashion-brand credits.",
+    "Any watermark, social handle, QR code, recognizable brand logo or copied publication mark."
+  ],
+  "visual_deconstruction": {
+    "reference_observation": "The supplied tall fashion page uses an almost edge-to-edge facial crop with dark eyewear across its upper middle. Several narrow vertical photographic repeats elongate and offset skin, mouth and glove. A very wide white headline occupies the upper portion; a compact white paragraph and tiny bottom credits establish scale contrast.",
+    "style_content_separation": "The photographic strip-displacement, luminous white extended type and dense black/color contrast are reusable. The exact face, eyewear, lip color, pose, wording, line count and coordinates belong to the source.",
+    "creative_scope": "Creative reinterpretation within the extracted visual system. Each case changes the image's subject domain, scale and reason for using the slice effect.",
+    "hierarchy": "Extended white headline first, coherent photographic subject second, displaced strips as rhythm third, compact supporting sentence and folio last."
+  },
+  "composition": {
+    "canvas": "Full-bleed photo poster, no mockup frame, outer paper margin, split card panels or decorative border.",
+    "slice_grammar": "Unequal vertical image strips with deliberate hard displacement; vary widths and density. Maintain enough continuous photographic information to understand the subject. Do not impose a uniform blind-like filter over every pixel.",
+    "ratio_strategy": "Portrait uses the long axis for progressive displacement, stacked depth or a figure arc. Landscape redistributes the same concept across lateral space with a separately composed headline and subject relationship; never crop the portrait to fit.",
+    "type_subject_relationship": "The intact title may overlay noncritical image areas but must not hide the case's identifying feature. Supporting copy needs a naturally dark and quiet area."
+  },
+  "typography": {
+    "headline": "Pure-white, extra-bold extended sans serif / wide grotesk, uppercase; broad solid letterforms, tight kerning, clean unbroken edges, assertive editorial scale. Use genuinely extended proportions similar to an ultra-black extended grotesk: round capitals such as O are horizontally oval and wider than their cap height. Reduce cap height or wrap words instead of compressing their width.",
+    "secondary": "Small white regular sans serif, concise and readable; wrap only at spaces with no paraphrasing or invented punctuation.",
+    "folio": "Discreet plain white sans-serif issue label, clearly subordinate; no imitation logos or fake credits.",
+    "wording": "Render only the three supplied text strings, each exactly once. Line breaks may vary; word order, spelling, slash and punctuation must remain exact."
+  },
+  "color_palette": {
+    "fixed_relationship": "Pure-white typography against dark, rich photographs, with near-black depth and localized saturated or warm reflected accents.",
+    "base": [
+      "#0A090A",
+      "#242021",
+      "#E8E3DC",
+      "#FFFFFF"
+    ],
+    "case_accents": "Brass and amber; oxblood patent red; scarlet petals with deep green; silver-blue fabric against burgundy.",
+    "flexibility": "The color relationships are fixed, not a universal numeric palette percentage. Avoid pastel washout and decorative rainbow effects."
+  },
+  "image_treatment": {
+    "medium": "Tactile editorial studio photography, believable surfaces, directional flash-like illumination, deep shadows and concentrated specular reflections.",
+    "texture": "Fine, restrained magazine-reproduction grain across photographic areas, mild optical softness in shadow transitions, hard intentional strip seams; typography remains clean and intact. No paper creases, distressed ink, added scratches or noisy grunge.",
+    "distortion": "Photographic repetition is intentional only at explicit vertical cuts. Within uninterrupted regions, anatomy, object geometry and botanical structure remain plausible."
+  },
+  "design_rules": [
+    "Use the case's design intention to choose a visually meaningful slice rhythm, preserving a clear unsliced identifying region.",
+    "Create typography and photography together as a finished editorial poster; no page mockup, UI or contact sheet inside a sample.",
+    "Preserve intact white headline glyphs even where the underlying photograph is heavily displaced.",
+    "Apply only the portrait or landscape plan corresponding to the requested ratio; preserve the concept while recomposing its hierarchy.",
+    "Keep all three exact text strings readable and wholly inside the image with intentional breathing room."
+  ],
+  "do": [
+    "Connect distortion to the subject's material, rhythm or movement.",
+    "Keep one coherent photographic event beneath the cuts.",
+    "Use rich dark areas to support sharp white typography.",
+    "Make the four concepts distinguishable by image structure as well as by wording."
+  ],
+  "avoid": [
+    "Recreating the source woman's portrait or substituting another face into the same sunglasses-and-mouth layout.",
+    "Generic digital glitch, rainbow fringing, translucent fluted-glass overlays or a perfectly regular venetian-blind effect.",
+    "Repeated top-two-line title placement in every case regardless of subject.",
+    "Unreadable copy, incidental pseudo-credits, unsolicited logos, additional limbs away from slice seams or impossible product geometry."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished photographic editorial art poster, aspect ratio {ASPECT_RATIO}, full-bleed, with no external frame. Visual system: a rich tactile photograph fractured by irregular vertical cut-and-offset strips, overlaid with monumental intact white extended uppercase grotesk typography. PRIORITIES: {STYLE_FIDELITY_ANCHORS} NEW SUBJECT AND SCENE: {SUBJECT_SCENE} ART DIRECTION: {ART_DIRECTION} DESIGN INTENTION: {DESIGN_INTENTION} RATIO PLAN: {RATIO_COMPOSITION} TEXT, VERBATIM: headline \"{MAIN_TEXT}\"; supporting line \"{SECONDARY_TEXT}\"; small folio \"{FOLIO_TEXT}\". Render only those three strings, each once. Preserve word order and exact punctuation; line breaks may change. Set headline in genuinely EXTENDED ultra-black white grotesk, with short broad letter proportions: the outer O should be a horizontal oval roughly 1.5 times as wide as its cap height. Lower the cap height or wrap words rather than narrowing the letters. Tight spacing, smooth complete glyphs. Composite ALL text as a clean final overlay AFTER photographic slicing; no slice boundary, photographic object or hair may cut into or duplicate a letter; supporting text in compact plain white sans serif. All lettering must fit inside the canvas. Use deep shadows and localized bright reflections. Fine restrained magazine-reproduction grain belongs to the photograph, with mild optical softness in shadow transitions, hard deliberate strip seams and clean typography. No extra distress. Preserve a recognizable coherent part of the subject; any visual duplication must clearly result from the vertical photograph cuts. SOURCE CONTENT TO REPLACE: {SOURCE_CONTENT_TO_AVOID} Make a new case-specific design, not a replica of a source layout. Exclude logos, QR codes, watermarks, fake credits, interface elements, borders, translucent glass-rib effects and RGB glitch. Deliver one single raster poster only.",
+  "negative_prompt": "Source portrait, chain-rim black sunglasses, fishnet glove, CIAO BELLA, copied Dutch copy, fashion logos, fake credits, QR codes, watermarks, narrow condensed headline, pastel washout, rainbow glitch, glass ribs, uniform blind filter, illegible lettering, spelling changes, added punctuation, cropped headline, unrelated duplicate subjects, broken anatomy outside intentional slice boundaries, paper mockup, frame, collage of multiple posters.",
+  "examples": [
+    {
+      "case_name": "sound-check",
+      "values": {
+        "SUBJECT_SCENE": "An adult Black male jazz trumpeter in a plain black short-sleeve shirt, shown in expressive left-facing profile from the chest up, playing a brass trumpet that projects diagonally forward. Plausible hands press three valves; recognizable mouthpiece-to-lips contact. A dark intimate rehearsal studio with a warm red curtain recedes behind him. No glasses or visible brand.",
+        "MAIN_TEXT": "SOUND CHECK",
+        "SECONDARY_TEXT": "One breath becomes a rhythm",
+        "FOLIO_TEXT": "SOUND STUDY / 01",
+        "ART_DIRECTION": "Golden brass speculars and amber skin highlights against nearly black clothing and dark burgundy atmosphere; direct side light, sweaty tactile skin, warm magazine photography.",
+        "DESIGN_INTENTION": "Make photographic displacement feel like syncopation. Keep the musician's profile and mouthpiece coherent, then repeat portions of the bell and forearm in irregular vertical cuts that accelerate outward like a visual brass riff. The instrument's diagonal is the major counterweight to wide horizontal typography.",
+        "RATIO_COMPOSITION": "For 9:16: the instrument and chest form a rising diagonal through the middle, an expansive two-part headline can span the upper region while the lower shadows hold the small copy; bell repetitions step toward the left edge. For 16:9: put the trumpeter predominantly at right with the horn stretching left across the center; arrange the headline across the upper left and use the lower left quiet dark space for copy, emphasizing lateral musical expansion."
+      }
+    },
+    {
+      "case_name": "second-skin",
+      "values": {
+        "SUBJECT_SCENE": "A single sculptural knee-high oxblood patent-leather boot shown as an editorial still life against a dark oxblood studio background. The toe curves toward the viewer, a slender polished chrome heel supports the rear, and a long diagonal shaft folds gently above. No body or person, no brand marks; the boot's geometry is coherent.",
+        "MAIN_TEXT": "SECOND SKIN",
+        "SECONDARY_TEXT": "A surface with an attitude",
+        "FOLIO_TEXT": "MATERIAL STUDY / 02",
+        "ART_DIRECTION": "Wine-red patent leather with deep nearly black reflections, silver chrome heel and a restrained cream studio highlight. A luxurious dark, glossy fashion object photographed at close scale with broad hard directional reflections.",
+        "DESIGN_INTENTION": "Use vertical displacement as a material scanner. Keep the toe and chrome heel crisp enough to read as one boot; stretch narrow repeated red leather and specular strips upward along the shaft. The subject should feel sculptural, with the intact headline anchoring the lower region rather than imitating a magazine cover top.",
+        "RATIO_COMPOSITION": "For 9:16: a towering diagonal boot nearly fills the upper two-thirds, its shaft displaced upward; the bold headline anchors the lower quarter with supporting text in the quiet side area. For 16:9: extend the boot along a lower-left to upper-right diagonal, keep toe and heel visible, and place the wide headline in the upper-left opening; the sliced shaft fills the right half."
+      }
+    },
+    {
+      "case_name": "night-bloom",
+      "values": {
+        "SUBJECT_SCENE": "Extreme macro editorial photograph of one deep-scarlet anthurium flower, its waxy heart-shaped spathe curving across the image and its natural pale-gold spadix rising obliquely. A few tiny real dew droplets on the petal; dark green leaf shadows and near-black empty background. No vase, human face or hands.",
+        "MAIN_TEXT": "NIGHT BLOOM",
+        "SECONDARY_TEXT": "Quiet forms hold wild energy",
+        "FOLIO_TEXT": "BOTANICAL STUDY / 03",
+        "ART_DIRECTION": "Dark garnet and saturated scarlet petal, tiny cream highlights, deep bottle-green recesses and charcoal-black shadows; intimate flash-lit macro with tactile waxy botanical skin.",
+        "DESIGN_INTENTION": "Use asymmetrically spaced cuts to echo the flower's curled perimeter, expanding one organic form into a fan of staggered petal fragments. Keep the spadix and one central area whole. Introduce a large quiet dark interval so the flower and white headline feel like opposing masses, rather than filling every region with distortion.",
+        "RATIO_COMPOSITION": "For 9:16: the broad petal occupies the lower-right and middle, while the title is offset in the upper-left dark region; descending fragments create a jagged red lower silhouette and copy sits in a quiet lower-left shadow. For 16:9: make an enlarged blossom span the left and middle, opening a dark right zone for a tall two-line headline and small copy; petal fragments migrate toward the center, with no separating panel."
+      }
+    },
+    {
+      "case_name": "shift-form",
+      "values": {
+        "SUBJECT_SCENE": "One adult female contemporary dancer in a loose reflective silver jumpsuit, barefoot, suspended in a powerful sideways leap inside a bare dark studio. One leg extends and the other bends naturally, both arms sweep back; face small and not a beauty close-up. A dark burgundy floor meets an almost black backdrop, with a real soft cast shadow below.",
+        "MAIN_TEXT": "SHIFT FORM",
+        "SECONDARY_TEXT": "Movement leaves a second self",
+        "FOLIO_TEXT": "MOTION STUDY / 04",
+        "ART_DIRECTION": "Silver and cool blue highlights on fluid fabric, deep black negative space and a muted burgundy floor; a hard side flash freezes the movement, with subtle reflective folds and believable anatomy.",
+        "DESIGN_INTENTION": "Photographic slices become temporal echoes. Keep one coherent dancer as the main gesture and repeat only selected narrow bands of silver fabric and the trailing silhouette across the flight path. Make the body arc cross the whitespace between intact headline words; avoid a row of full duplicate people.",
+        "RATIO_COMPOSITION": "For 9:16: arrange the leap on a strong ascending diagonal across the middle, with SHIFT high and FORM low framing the moving silhouette; a dark bottom edge holds the supporting sentence and folio. For 16:9: emphasize a long lateral leap through the central horizontal band with sparse irregular vertical afterimages trailing left; the intact headline occupies an upper strip and supporting copy rests below the flight path."
+      }
+    }
+  ]
+}

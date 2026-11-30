@@ -1,0 +1,164 @@
+{
+  "style_name": "Acid Yellow Brush Comic Zine",
+  "style_slug": "acid-yellow-brush-comic-zine-style",
+  "style_version": "1.0.0",
+  "style_summary": "A loud flat comic-zine poster style with acid yellow paper, huge black brush lettering, gray halftone backing shapes, pink rubber-hose cartoon figures, and one grayscale photocopied prop insert.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "The new main character, mascot, or object-focused hero to draw in the poster",
+    "SUBJECT_ACTION": "The new action beat or physical gesture that drives the scene",
+    "PRODUCT_OR_PROP": "The new object, product, machine, tool, food, or prop used as the grayscale photocopy anchor",
+    "LOCATION": "The new setting or implied environment, kept simple and poster-like",
+    "BACKGROUND_ELEMENTS": "Limited secondary marks, puffs, bursts, labels, or scene details behind the hero",
+    "MAIN_TEXT": "The new oversized brush-letter headline",
+    "SECONDARY_TEXT": "The new small speech label, caption, or microcopy",
+    "ACCENT_SYMBOL": "A small impact mark, separator, doodle, or comic symbol",
+    "WARDROBE_STYLE": "The simple costume, styling, or character finish",
+    "STYLE_FIDELITY_ANCHORS": "The fixed visual traits that must stay visible in each generated sample",
+    "SOURCE_CONTENT_TO_AVOID": "Literal content from the source image that must not be recreated",
+    "ASPECT_RATIO": "The requested image shape, either 9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Poster-first composition with a huge black brush-letter headline occupying roughly the top half of the surface",
+    "Acid yellow flat background with a restricted palette of near-black, gray halftone, hot pink, and small white accents",
+    "Thick uneven black keylines around every drawn figure, speech label, backing shape, and major prop edge",
+    "Large gray halftone cloud or blast behind the headline, visibly filled with printed dot texture",
+    "Pink rubber-hose cartoon anatomy with stretched limbs, mitten hands, simple face marks, and exaggerated comic motion",
+    "One grayscale photocopied prop insert with halftone dots, rough clipping, and more tonal detail than the drawn figure",
+    "Small oval speech tag or compact caption with rough black hand lettering",
+    "Controlled screenprint and riso texture: paper grain, ink roughness, halftone dots, and slight registration irregularity",
+    "Diagonal motion energy using impact droplets, jagged shards, speed ticks, and hand-drawn exclamation marks",
+    "Dense loud zine-comic energy with mostly flat lighting and minimal realistic depth"
+  ],
+  "source_content_to_avoid": [
+    "No bed, mattress, blanket, pillow, spike-covered bed, or bedroom wake-up setup",
+    "No person falling from bed, no same upside-down falling pose, and no copied pink body silhouette from the source",
+    "No original text, including HONNU, Ouch, the bottom caption, or any near-copy of those phrases",
+    "No white sock-and-shoe leg emphasis copied from the source character",
+    "No social media overlay elements, carousel counter, mute icon, username, watermark, creator signature, QR code, or platform mark",
+    "No recreation of the exact source layout with the prop at the lower right and the figure falling toward it"
+  ],
+  "visual_deconstruction": {
+    "style_category": "flat underground comic zine poster with screenprint and photocopy collage treatment",
+    "composition_logic": "type-first poster hierarchy, oversized hand lettering, mid-frame elastic cartoon action, and one low prop insert",
+    "subject_placement": "main figure crosses the middle on a diagonal while the type mass presses down from above",
+    "perspective": "mostly flat and frontal, with shallow cutout depth only on the grayscale photocopy prop",
+    "texture": "gray halftone dots, paper grain, rough ink edges, and controlled riso-like registration imperfections",
+    "mood": "urgent, cheeky, loud, abrasive, comic, and slightly punk"
+  },
+  "composition": {
+    "hierarchy": "headline first, cartoon action second, photocopy prop third, microcopy last",
+    "layout_density": "crowded graphic energy with only enough open yellow space to keep the silhouette readable",
+    "motion": "strong diagonal action path supported by jagged shards, black droplets, speed marks, and oval callouts",
+    "aspect_ratio_behavior": "9:16 should stack the headline over the action and prop; 16:9 should stretch the headline across the top with the action traveling laterally"
+  },
+  "typography": {
+    "main_text": "large black brush lettering with wet uneven strokes, compressed forms, slanted rhythm, and overlaps",
+    "secondary_text": "small black hand-lettering inside an oval speech label or compact caption strip",
+    "letter_texture": "slight ink tooth, rough edges, and white highlight cuts where useful",
+    "avoid": "no polished font layout, perfect vector script, chrome letters, small paragraph typography, or clean corporate title treatment"
+  },
+  "color_palette": {
+    "dominant": "acid yellow paper background",
+    "ink": "near-black for headline, outlines, droplets, and impact shapes",
+    "secondary": "gray halftone clouds and grayscale photocopy prop tones",
+    "accent": "hot pink for cartoon figure and select action highlights",
+    "support": "white for labels, shoes, highlights, and negative cuts"
+  },
+  "image_treatment": {
+    "rendering_mode": "flat hand-drawn comic illustration mixed with one grayscale photocopied prop insert",
+    "texture": "intentional screenprint grain, halftone dots, paper tooth, and rough ink edges",
+    "lighting": "flat graphic lighting with high contrast and no cinematic shadow system",
+    "finish": "high-resolution poster print that keeps deliberate analog texture clean and legible"
+  },
+  "design_rules": [
+    "Use one huge brush-letter headline as an active shape, not a separate title block",
+    "Place a gray halftone cloud or blast behind the headline to create a layered comic mass",
+    "Draw the main subject as a pink rubber-hose cartoon with thick black outlines and simplified features",
+    "Include one grayscale photocopy-style prop or product insert with halftone texture",
+    "Keep the palette restricted to acid yellow, near-black, gray, hot pink, and white",
+    "Connect the headline, subject, and prop with motion shards, droplets, speech labels, and impact marks"
+  ],
+  "do": [
+    "Prioritize style fidelity before novelty: type mass, halftone cloud, pink cartoon figure, and photocopy prop must remain visible",
+    "Make each case a new scene with new text, prop, subject, and action",
+    "Keep texture controlled, intentional, and high-resolution",
+    "Use short punchy text that behaves like drawn shape",
+    "Preserve the flat zine poster feeling rather than building a realistic environment"
+  ],
+  "avoid": [
+    "Do not recreate the source bed, spikes, wake-up premise, falling pose, or exact text",
+    "Do not add brand logos, watermarks, usernames, QR codes, app UI, carousel counters, or mute icons",
+    "Do not shift into glossy 3D, photoreal full-scene collage, polished anime, clean vector, or cinematic lighting",
+    "Do not overcrowd the poster with many small objects, labels, price tags, or deep realistic scenery",
+    "Do not let halftone and grain become muddy compression noise"
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Acid Yellow Brush Comic Zine\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these fixed style rules:\n- Composition: poster-first hierarchy with a huge black brush-letter headline occupying the upper half, backed by a gray halftone cloud or blast. Put the main subject in a diagonal mid-frame action pose and place one grayscale photocopy prop near the lower third. For 9:16, stack the type, action, and prop vertically; for 16:9, stretch the type across the top and let the action travel laterally.\n- Typography: main text must be oversized black hand-brushed lettering with wet uneven strokes, tight overlaps, rough ink edges, and graphic weight. Secondary text should sit in a small oval speech tag or compact caption strip with rough black lettering.\n- Color: use an acid yellow paper field as the dominant color, near-black for type and outlines, gray halftone for backing and photocopy tones, hot pink for the cartoon subject, and small white label/highlight areas.\n- Texture and lighting: keep flat graphic lighting, screenprint/riso grain, visible halftone dots, paper tooth, and slight registration roughness. Texture must be intentional and clean.\n- Graphic elements: use thick uneven black keylines, jagged motion shards, black droplets, speed ticks, oval labels, simple shine cuts, and comic exclamation marks. Keep the scene simple and poster-like, not a detailed realistic environment.\n\nImportant content rule: match the style fidelity anchors first, then change the source content. Use new subjects, new props, new scene details, and new text while avoiding every listed source-content item.",
+  "negative_prompt": "No bed, mattress, blanket, pillow, spikes, wake-up scene, person falling from bed, copied source pose, HONNU text, Ouch text, copied bottom caption, social media overlay, carousel counter, mute icon, username, watermark, logo, QR code, brand mark, photoreal full-scene rendering, glossy 3D, polished anime, clean corporate vector art, cinematic lighting, gradients, many tiny background objects, muddy grain, compression artifacts, illegible lettering, accidental digital noise.",
+  "examples": [
+    {
+      "case_name": "cafe-storm",
+      "values": {
+        "SUBJECT": "a hot pink rubber-hose cartoon barista with stretched arms and a tiny startled face",
+        "SUBJECT_ACTION": "leaping sideways over a geyser of coffee foam and black ink droplets",
+        "PRODUCT_OR_PROP": "a grayscale photocopied espresso machine with halftone metal texture",
+        "LOCATION": "a simplified late-night cafe counter suggested only by a few black lines",
+        "BACKGROUND_ELEMENTS": "gray halftone steam cloud, jagged yellow blast gaps, black splash ticks, and a small oval speech tag",
+        "MAIN_TEXT": "BREW NOW",
+        "SECONDARY_TEXT": "hot hot",
+        "ACCENT_SYMBOL": "!!!",
+        "WARDROBE_STYLE": "simple black apron shape, white shoe highlights, and hot pink cartoon limbs",
+        "STYLE_FIDELITY_ANCHORS": "acid yellow ground, huge black brush headline, gray halftone cloud, hot pink rubber-hose figure, thick black keylines, one grayscale photocopy prop, oval speech tag, controlled riso grain",
+        "SOURCE_CONTENT_TO_AVOID": "no bed, no spikes, no falling from bed, no HONNU, no Ouch, no copied bottom caption, no platform overlays"
+      }
+    },
+    {
+      "case_name": "laundromat-static",
+      "values": {
+        "SUBJECT": "a hot pink cartoon sock mascot with rubbery arms and mitten hands",
+        "SUBJECT_ACTION": "spinning out of a washer door in a burst of static sparks",
+        "PRODUCT_OR_PROP": "a grayscale photocopied washing machine with halftone chrome and a dark round door",
+        "LOCATION": "a minimal laundromat corner reduced to a few black floor ticks",
+        "BACKGROUND_ELEMENTS": "gray halftone detergent cloud, black lightning ticks, white soap bubbles, and a small oval speech label",
+        "MAIN_TEXT": "SPIN FAST",
+        "SECONDARY_TEXT": "zap zap",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "simple sock-like pink body, black cuff marks, white highlight cuts, no realistic clothing detail",
+        "STYLE_FIDELITY_ANCHORS": "acid yellow ground, huge black brush headline, gray halftone cloud, hot pink rubber-hose figure, thick black keylines, one grayscale photocopy prop, oval speech tag, controlled riso grain",
+        "SOURCE_CONTENT_TO_AVOID": "no bed, no spikes, no falling from bed, no HONNU, no Ouch, no copied bottom caption, no platform overlays"
+      }
+    },
+    {
+      "case_name": "rooftop-garden",
+      "values": {
+        "SUBJECT": "a hot pink rubber-hose rooftop gardener with long bent arms and a tiny determined face",
+        "SUBJECT_ACTION": "grabbing a runaway tomato vine as it snaps across the poster",
+        "PRODUCT_OR_PROP": "a grayscale photocopied metal watering can and planter tray with halftone texture",
+        "LOCATION": "a simplified rooftop garden hinted by a low railing and a few blocky pots",
+        "BACKGROUND_ELEMENTS": "gray halftone leaf cloud, black seed droplets, jagged motion shards, and an oval speech tag",
+        "MAIN_TEXT": "GROW WILD",
+        "SECONDARY_TEXT": "hold on",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "black apron wedge, hot pink limbs, white glove-like highlights, and rough ink outlines",
+        "STYLE_FIDELITY_ANCHORS": "acid yellow ground, huge black brush headline, gray halftone cloud, hot pink rubber-hose figure, thick black keylines, one grayscale photocopy prop, oval speech tag, controlled riso grain",
+        "SOURCE_CONTENT_TO_AVOID": "no bed, no spikes, no falling from bed, no HONNU, no Ouch, no copied bottom caption, no platform overlays"
+      }
+    },
+    {
+      "case_name": "arcade-battery",
+      "values": {
+        "SUBJECT": "a hot pink rubber-hose arcade player with oversized hands and a tiny shouting mouth",
+        "SUBJECT_ACTION": "dodging a giant joystick spark that kicks across the frame",
+        "PRODUCT_OR_PROP": "a grayscale photocopied arcade cabinet with halftone buttons and scanline shadows",
+        "LOCATION": "a simplified arcade corner suggested by a few black floor stripes",
+        "BACKGROUND_ELEMENTS": "gray halftone power cloud, black zigzag sparks, white shine cuts, and a small oval speech label",
+        "MAIN_TEXT": "PRESS GO",
+        "SECONDARY_TEXT": "again!",
+        "ACCENT_SYMBOL": ">>>",
+        "WARDROBE_STYLE": "flat black shorts shape, hot pink cartoon limbs, white shoe highlights, thick ink contour",
+        "STYLE_FIDELITY_ANCHORS": "acid yellow ground, huge black brush headline, gray halftone cloud, hot pink rubber-hose figure, thick black keylines, one grayscale photocopy prop, oval speech tag, controlled riso grain",
+        "SOURCE_CONTENT_TO_AVOID": "no bed, no spikes, no falling from bed, no HONNU, no Ouch, no copied bottom caption, no platform overlays"
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "style_name": "Shaggy Burst Ransom Collage",
+  "style_slug": "shaggy-burst-ransom-collage-style",
+  "style_version": "2.1.0",
+  "style_summary": "A maximal outdoor action-collage system built from a low fisheye viewpoint, oversized shaggy tactile foreground forms, a tiny airborne subject, explosive particulate spray, torn red and blue paper typography, stitched note labels, and rough screenprint grain.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Use a low fisheye or ground-up point of view so oversized tactile foreground forms dominate the lower frame and curve toward the center.",
+    "Place one small airborne action subject near the upper-center focal burst, clearly separated from the giant foreground scale.",
+    "Build the background as a dense environmental collage with dramatic diagonals, radial force lines, and very little quiet negative space.",
+    "Use torn red and cobalt-blue paper shards as the main graphic grammar, with ragged white paper edges and oversized cropped letter fragments.",
+    "Add small stitched fabric or torn-paper labels carrying rough hand-lettered uppercase words, behaving like charm patches rather than clean UI tags.",
+    "Keep the color system high contrast: deep cyan and cobalt blues, punch red paper, bright tactile yellow or warm foreground accents, white spray, and dark green or charcoal environmental silhouettes.",
+    "Use heavy particulate texture: spray, dust, foam, confetti, flecks, screenprint speckle, scratched ink, and rough paper grain across the whole image.",
+    "Mix photographic action realism with handmade collage, fabric fuzz, torn paper, and imperfect print texture instead of clean vector illustration.",
+    "Make the central burst feel backlit and explosive, with white particles radiating outward from behind the subject.",
+    "Keep typography handmade and imperfect: blocky red or blue cut-paper letters, rough marker text, slightly uneven baselines, and distressed ink.",
+    "Let foreground tactile fibers be visibly shaggy, fuzzy, plush, or felted with strong macro texture and rim highlights.",
+    "The final image should feel like an energetic winter-sports poster translated into a handmade ransom-zine adventure ad, but with entirely new content."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a snowboarder, snowboard, snowboarding jump, or board pointed toward the viewer.",
+    "Do not include giant yellow mittens, gloved hands catching someone, or the exact protective catch story premise.",
+    "Do not use snowy alpine mountains, pine forest slopes, ski resort scenery, avalanche powder, or the exact winter landscape.",
+    "Do not copy the source texts FLY FREE LAND SOFT, COURAGE IGNITED CARE CATCHES, soft holds strong, or close paraphrases.",
+    "Do not reproduce the same red and blue cropped letter arrangement, the same torn paper placement, or any exact symbols from the source.",
+    "Do not copy the snowboarder's clothing, helmet, goggles, pose, body silhouette, board graphic, or center-top placement exactly.",
+    "Do not include real brand marks, resort logos, watermarks, creator IDs, QR codes, signatures, or platform identity marks.",
+    "Do not keep the same story of a small snow athlete being caught by huge soft hands."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "High-energy photomontage action poster with handmade ransom-zine typography, tactile felt foreground, torn-paper graphics, and screenprint grain.",
+    "composition_logic": "The frame is a radial explosion from a bright center; giant fuzzy foreground forms rise from the bottom edge, the small airborne subject crosses the burst, and torn paper shards push inward from the borders.",
+    "subject_placement": "The action subject is much smaller than the foreground object and is placed near the center-top or central burst, creating a heroic tiny-versus-giant scale contrast.",
+    "camera_perspective": "Extreme low-angle fisheye perspective with foreground macro texture, curved edges, and dramatic depth compression toward the central subject.",
+    "typography_system": "Large distressed paper-letter fragments and small rough hand-lettered notes; type is integrated as torn collage material rather than clean layout text.",
+    "graphic_elements": "Ragged red and blue shards, torn white borders, stitched labels, star or asterisk marks, spray fields, textured environmental silhouettes, and directional paper fragments.",
+    "texture_and_finish": "Dense analog surface treatment: fuzzy fiber macro texture, paper tears, screenprint speckles, halftone-like grain, chipped ink, and frozen particles.",
+    "mood": "Protective, kinetic, absurdly optimistic, handmade, outdoor-adventurous, and poster-loud without using literal branding."
+  },
+  "composition": {
+    "canvas": "Use the requested {ASPECT_RATIO} frame as a full-bleed poster with no clean border or card treatment.",
+    "foreground": "Anchor the lower third or lower half with huge shaggy tactile forms cropped by the frame, bending inward like protective cushions, boots, floats, pads, or soft sculptural props.",
+    "center_burst": "Put a bright white burst behind the action subject, with spray or particles radiating from the center toward every edge.",
+    "subject_layer": "Place one small airborne subject near the upper center or central burst, silhouetted against the spray and surrounded by diagonal motion.",
+    "paper_layer": "Send torn red and cobalt-blue paper shards inward from the frame edges, with ragged white edges and cropped letter fragments that feel screenprinted.",
+    "label_layer": "Attach two or three small cloth patches or torn paper notes around the frame, each with short handmade words and a simple accent symbol.",
+    "environment": "Use dark environmental silhouettes and textured scenery at the side edges, but keep them secondary to the burst and foreground scale."
+  },
+  "typography": {
+    "display": "Distressed block uppercase letters made from torn paper, usually red or blue on white, with rough ink fill, cropped scale, and imperfect registration.",
+    "notes": "Small labels use naive marker lettering, uneven baselines, stacked short words, and handmade patch texture.",
+    "placement": "Large letter fragments slash in from the edges and are partly cropped; small note labels float near corners or attach to foreground props.",
+    "scale": "The largest type behaves as graphic structure, not a readable headline block; labels stay small and tactile.",
+    "text_behavior": "Use short invented phrases with a protective, energetic, or adventurous tone; avoid exact wording from the source."
+  },
+  "color_palette": {
+    "dominant": [
+      "cobalt blue",
+      "icy cyan",
+      "white spray",
+      "punch red paper"
+    ],
+    "supporting": [
+      "dark evergreen",
+      "charcoal shadow",
+      "warm felt yellow",
+      "off-white torn paper"
+    ],
+    "accent": [
+      "acid teal",
+      "coral pink",
+      "hot orange",
+      "sunlit ochre"
+    ],
+    "palette_rule": "Keep the image dominated by blue-white environmental energy and red paper typography; reserve one warm fuzzy foreground color and one small accent for the prop or wardrobe."
+  },
+  "photographic_direction": {
+    "rendering_mode": "Photoreal action subject and environment blended with handmade tactile collage, torn paper typography, stitched labels, screenprint grain, and macro plush texture.",
+    "lighting": "Bright backlit center burst with hard sparkle, rim highlights on foreground fibers, and high contrast between white particles and saturated paper shards.",
+    "lens": "Extreme wide-angle or fisheye perspective from a very low viewpoint, with foreground forms exaggerated and the action subject smaller in the distance.",
+    "motion": "Freeze the decisive airborne instant; imply speed through spray, particles, paper shards, and radial composition rather than motion blur.",
+    "finish": "Sharp, high-detail raster poster with visible analog imperfections, paper edges, fuzz, speckle, and distressed print texture."
+  },
+  "design_rules": [
+    "Use one clear airborne subject and one clear oversized tactile foreground system.",
+    "Keep the radial burst and fisheye scale contrast stronger than ordinary poster layout.",
+    "Use torn red and blue paper shards as directional force, not decorative confetti alone.",
+    "Include small handmade note labels, but keep the text short and imperfect.",
+    "Make fiber, paper, spray, and print grain visible at macro scale.",
+    "Avoid clean vector flatness; every edge should feel photographed, torn, fuzzy, printed, or scratched.",
+    "Change the literal sport, location, foreground object, text, and story in every generated sample.",
+    "Do not use real logos, creator signatures, watermarks, or recognizable brand marks."
+  ],
+  "do": [
+    "Use extreme low-angle fisheye depth with a giant fuzzy foreground prop.",
+    "Use a small airborne action subject against a bright central particle burst.",
+    "Use red and blue torn-paper type shards with ragged white edges.",
+    "Use rough hand-lettered cloth or paper labels with short invented phrases.",
+    "Use dense spray, dust, foam, or confetti texture across the image.",
+    "Use high-contrast blue, red, white, and one warm tactile foreground color."
+  ],
+  "avoid": [
+    "No snowboarders, snowboards, ski resort landscapes, snowy mountains, alpine pines, or avalanche powder.",
+    "No giant yellow mittens, gloved catching hands, or the same soft-catch story.",
+    "No copied source text, close paraphrases, exact letter placement, or source patch wording.",
+    "No real logos, watermarks, creator IDs, platform marks, QR codes, or brand signatures.",
+    "No clean vector poster, plain 3D render, minimal layout, smooth corporate gradient, or UI mockup substitute.",
+    "No calm centered product shot, empty negative-space poster, or ordinary full-bleed sports photo without collage grammar."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} poster image in the Shaggy Burst Ransom Collage visual style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these style rules: use an extreme low fisheye viewpoint from behind or between huge shaggy tactile foreground forms that dominate the lower frame; place one small airborne action subject near the bright central burst; fill the scene with radial spray, foam, dust, or particles; push torn red and cobalt-blue paper shards inward from the edges with ragged white borders, cropped distressed uppercase letter fragments, and rough screenprint ink; add two or three small stitched fabric or torn-paper note labels with naive hand-lettered words and a simple accent symbol; keep the palette high contrast with blue-white environmental energy, punch red paper, dark edge silhouettes, and one warm fuzzy foreground color; blend photoreal action, macro plush fibers, torn paper, scratched ink, speckles, and analog print grain into one dense handmade adventure poster. Avoid real logos, watermarks, platform marks, copied source text, snowboarding, snowboards, alpine snow scenes, giant yellow mittens, gloved catching hands, and any direct recreation of the source image. Important content rule: preserve the fisheye foreground scale, torn-paper ransom typography, stitched notes, explosive particles, and fuzzy material texture first, then change the subject, action, prop, location, text, and story.",
+  "negative_prompt": "snowboarder, snowboard, skiing, ski resort, snowy mountain, alpine pine forest, avalanche powder, yellow mittens, gloved catching hands, soft holds strong, FLY FREE LAND SOFT, COURAGE IGNITED CARE CATCHES, copied source text, copied letter layout, exact source pose, helmet goggles snowboard outfit, real logo, watermark, creator ID, QR code, signature, platform mark, clean vector art, smooth 3D render, minimal corporate poster, plain sports photo, calm product shot, empty white layout, UI mockup, low-detail text",
+  "examples": [
+    {
+      "case_name": "rain-courier-catch",
+      "values": {
+        "SUBJECT": "a bicycle courier",
+        "SUBJECT_ACTION": "launching off a wet curb through a burst of rainwater",
+        "PRODUCT_OR_PROP": "a matte teal cargo bike with a hot-orange delivery satchel",
+        "LOCATION": "a rain-soaked city intersection at blue hour",
+        "BACKGROUND_ELEMENTS": "glass storefronts, puddle spray, dark street trees, traffic-light glow, torn red and cobalt paper shards at the edges",
+        "MAIN_TEXT": "SPLASH HIGH",
+        "SECONDARY_TEXT": "quick route / dry heart / hold line",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "charcoal rain shell, teal helmet, orange gloves, no logos",
+        "STYLE_FIDELITY_ANCHORS": "low fisheye viewpoint, huge shaggy foreground rain-boot forms, small airborne subject, bright central spray burst, red and cobalt torn-paper typography shards, stitched handmade labels, dense speckle and paper grain",
+        "SOURCE_CONTENT_TO_AVOID": "no snowboarder, no snowboard, no snowy mountain, no yellow mittens, no gloved catching hands, no copied source text, no alpine forest, no real logos"
+      }
+    },
+    {
+      "case_name": "reef-diver-lift",
+      "values": {
+        "SUBJECT": "a free diver",
+        "SUBJECT_ACTION": "twisting upward through a turquoise water explosion",
+        "PRODUCT_OR_PROP": "a coral-pink rescue float and acid-teal fins",
+        "LOCATION": "a sunlit rocky coast beside clear water",
+        "BACKGROUND_ELEMENTS": "dark cliff silhouettes, white sea foam, gull-like paper cuts, cobalt water spray, torn red paper letter fragments",
+        "MAIN_TEXT": "BREATHE WIDE",
+        "SECONDARY_TEXT": "deep calm / bright lift / hold blue",
+        "ACCENT_SYMBOL": "small wave dash",
+        "WARDROBE_STYLE": "black wetsuit with coral vest panel, clean unbranded gear",
+        "STYLE_FIDELITY_ANCHORS": "macro shaggy foreground float cushions, extreme low fisheye scale, tiny airborne diver at center burst, blue-white spray field, red and blue torn paper shards, naive stitched note labels, distressed screenprint texture",
+        "SOURCE_CONTENT_TO_AVOID": "no snowboarding, no snowboard, no winter landscape, no yellow mittens, no protective hands, no source slogans, no exact red-blue shard layout"
+      }
+    },
+    {
+      "case_name": "market-steam-flip",
+      "values": {
+        "SUBJECT": "a street chef",
+        "SUBJECT_ACTION": "flipping a wok as steam and noodles burst upward",
+        "PRODUCT_OR_PROP": "a black steel wok, red ladle, and bamboo steamer",
+        "LOCATION": "an open-air night market washed in cobalt light",
+        "BACKGROUND_ELEMENTS": "stall tarps, lantern glow, steam clouds, dark awning silhouettes, torn paper letters, flecks of sauce and paper grain",
+        "MAIN_TEXT": "TOSS BRIGHT",
+        "SECONDARY_TEXT": "hot pan / soft grip / fast table",
+        "ACCENT_SYMBOL": "tiny asterisk",
+        "WARDROBE_STYLE": "white apron, teal shirt, hot-orange wrist wrap, no logos",
+        "STYLE_FIDELITY_ANCHORS": "huge fuzzy oven-pad-like foreground cushions but not mittens, low fisheye view, small airborne chef inside a bright steam burst, red and cobalt torn-paper type, stitched labels, dense spray and print speckle",
+        "SOURCE_CONTENT_TO_AVOID": "no snowboarder, no snowy mountain, no yellow mitten pair, no gloved hands catching a person, no copied patch phrases, no winter sport premise"
+      }
+    },
+    {
+      "case_name": "desert-bike-vault",
+      "values": {
+        "SUBJECT": "a mountain biker",
+        "SUBJECT_ACTION": "vaulting above a dusty dune lip in midair",
+        "PRODUCT_OR_PROP": "an acid-blue trail bike with coral handlebar tape",
+        "LOCATION": "a desert canyon trail at harsh noon light",
+        "BACKGROUND_ELEMENTS": "ochre cliffs, dark cactus silhouettes, white dust explosion, cobalt sky texture, torn red and blue paper arrows",
+        "MAIN_TEXT": "DUST LIFTS",
+        "SECONDARY_TEXT": "loose trail / warm pad / clear jump",
+        "ACCENT_SYMBOL": "rough plus mark",
+        "WARDROBE_STYLE": "sand jacket, black helmet, coral socks, unbranded kit",
+        "STYLE_FIDELITY_ANCHORS": "giant fuzzy ochre safety-pad foreground forms, ground-up fisheye depth, tiny airborne subject near center, explosive dust particles, red and cobalt paper typography shards, rough stitched labels, gritty screenprint finish",
+        "SOURCE_CONTENT_TO_AVOID": "no snow, no snowboard, no ski goggles, no alpine forest, no yellow mittens, no catching hands, no source wording, no real cycling brand logos"
+      }
+    }
+  ]
+}

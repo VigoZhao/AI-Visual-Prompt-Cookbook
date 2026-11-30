@@ -1,0 +1,180 @@
+{
+  "style_name": "Neon Liquid Interface Dossier",
+  "style_slug": "neon-liquid-interface-dossier-style",
+  "style_version": "2.1",
+  "style_summary": "A high-density cyber-editorial poster system that combines a monumental monochrome hero portrait, glossy liquid-metal anatomy, one concentrated molten neon color event, oversized geometric type, circular halftone inspection lenses, and fine technical-interface annotations on a distressed black-and-white print field.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "one original central subject with a monumental silhouette",
+    "SUBJECT_ACTION": "a restrained action that creates one clear focal gesture",
+    "PRODUCT_OR_PROP": "one sculptural prop that carries the molten neon color event",
+    "LOCATION": "an implied futuristic setting flattened into an editorial poster field",
+    "BACKGROUND_ELEMENTS": "technical diagrams, short data labels, and inspection details",
+    "MAIN_TEXT": "one original short uppercase headline",
+    "SECONDARY_TEXT": "two or three original microcopy fragments",
+    "ACCENT_SYMBOL": "one abstract interface glyph or status mark",
+    "WARDROBE_STYLE": "original unbranded sculptural wardrobe or equipment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "A single monumental monochrome subject dominates the center and is cropped by the frame, with a symmetrical or near-symmetrical frontal silhouette.",
+    "The subject mixes photographic anatomy with smooth reflective liquid-metal or synthetic shell surfaces, staying surreal but materially believable.",
+    "One concentrated molten color event uses yellow, orange, coral, hot pink, cyan, and deep teal inside an otherwise black-white-gray composition.",
+    "Oversized wide geometric uppercase typography spans the frame, is partially obscured by the subject, and behaves as architectural image structure.",
+    "The poster is densely layered but rigorously organized into a central hero zone, headline zones, marginal data columns, and compact annotation panels.",
+    "Two or three circular inspection lenses magnify metallic or halftone surface details and overlap the composition at different scales.",
+    "Thin white or charcoal interface lines use right-angle routes, endpoint dots, bracket frames, small bar graphs, and compact status panels.",
+    "Secondary copy uses narrow monospaced uppercase lettering with generous tracking, short line lengths, and terse fictional system language.",
+    "The base image is high-contrast monochrome with crushed blacks, blown pale highlights, coarse photocopy grain, halftone dots, and lightly weathered edges.",
+    "Depth is shallow and poster-like despite glossy three-dimensional materials; overlaps, cutouts, and scale shifts create hierarchy instead of scenic perspective.",
+    "Lighting is hard, frontal, and sculptural, producing silver edge reflections, dark cavities, and a luminous neon core without soft cinematic haze.",
+    "The mood is clinical, uncanny, futuristic, and editorial, like an experimental technology dossier printed through an imperfect analog process."
+  ],
+  "source_content_to_avoid": [
+    "the original female android or cyborg face and its distinctive facial anatomy",
+    "a chrome humanoid with a melted rainbow visor flowing directly across the eyes and forehead",
+    "the exact liquid mound shape, central bust crop, and circular lens positions from the source",
+    "the words FREE AI DESIGN STUDIO, PRETTY, JUST, CHROME, GLITCH GONE, SOFTHEART, or any source sentence",
+    "the source story about a woman upgraded to version 3.1, directives, obedience, malfunction, or simulated emotion",
+    "the source QR code or any scannable code pattern",
+    "the exact arrow grids, barcode blocks, bracket boxes, circuit paths, and text placements from the source",
+    "the source subject's metallic neck construction, shoulder silhouette, pose, and costume",
+    "any watermark, username, platform mark, creator signature, logo, or brand identity",
+    "any direct recreation of the source poster layout, headline order, or story premise"
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Experimental cyber-editorial dossier, monochrome photocopy poster, liquid-metal fashion portrait, and technical-interface collage.",
+    "layout": "A monumental central hero anchors a dense modular field. Oversized type is split across upper and lower zones, while microcopy, charts, and routed lines populate the margins. Circular detail lenses interrupt the grid at three scales.",
+    "subject_placement": "One frontal subject occupies roughly two-thirds of the frame height in portrait format or the central half in landscape format. The head, object, or upper-body focal point overlaps the largest display type.",
+    "perspective": "Frontal editorial portrait or product-dossier perspective with shallow depth; the inspection lenses and interface overlays sit on the image plane.",
+    "typography": "Very wide geometric uppercase display lettering with squared cuts, paired with condensed monospaced uppercase microcopy and numeric system labels.",
+    "color_behavior": "Approximately eighty-five percent black, white, and graphite; fifteen percent saturated molten neon concentrated into one fluid focal surface.",
+    "graphic_elements": "Circular magnifiers, right-angle connector paths, node dots, bracket panels, calibration bars, repeated glyph grids, and thin keylines.",
+    "texture": "Coarse photocopy grain, dust, halftone dots, bloom around pale type, slightly torn ink edges, and controlled analog degradation.",
+    "lighting": "Hard frontal illumination and tight metallic rim reflections, with a self-luminous color core and deep glossy shadows.",
+    "mood": "Clinical, sentient, unstable, enigmatic, and fashion-forward rather than militaristic or game-like."
+  },
+  "composition": [
+    "Build the frame around one central monumental subject and one dominant focal prop or material event.",
+    "Use one oversized headline as image architecture, allowing the subject to obscure portions while preserving overall legibility.",
+    "Reserve the outer fifths for narrow data columns, diagrams, and short fictional labels.",
+    "Place two or three circular inspection lenses at distinctly different scales; crop at least one lens against a frame edge.",
+    "Route thin connector lines in crisp ninety-degree paths and terminate them with small solid nodes.",
+    "Keep the neon color event compact and continuous rather than scattering rainbow accents across the whole poster.",
+    "Adapt the same hierarchy to portrait and landscape formats without stretching or merely cropping the layout."
+  ],
+  "typography": {
+    "display": "Extra-wide, ultra-bold geometric uppercase lettering with squared counters, hard horizontal cuts, tight line spacing, and slight photocopy bloom. Use one short invented word only.",
+    "microcopy": "Narrow monospaced uppercase, small size, generous tracking, short line lengths, and clipped fictional diagnostic phrasing.",
+    "hierarchy": "Oversized display word first, neon material event second, central subject third, then circular lenses and microcopy.",
+    "placement": "Split large type across top and lower thirds or stretch it laterally behind the subject. Keep microcopy aligned to invisible modules rather than following the body contours.",
+    "text_behavior": "All wording must be original, brief, unbranded, non-scannable, and free of creator or platform identity."
+  },
+  "color_palette": {
+    "carbon_black": "#090B0D",
+    "ink_graphite": "#24292E",
+    "silver_gray": "#A8ADB0",
+    "paper_white": "#EDF0EF",
+    "molten_yellow": "#FFD52F",
+    "signal_orange": "#FF6B22",
+    "hot_coral": "#FF3E56",
+    "electric_pink": "#F32A8A",
+    "spectral_cyan": "#22D4D8",
+    "deep_teal": "#075C66"
+  },
+  "image_treatment": {
+    "subject": "Start from a realistic editorial portrait, figure, or object silhouette, then fuse selected surfaces with smooth reflective synthetic shells and liquid-metal transitions. Preserve credible material edges while keeping identity entirely original.",
+    "color_event": "Render one thick molten membrane or luminous fluid form with concentric yellow-orange-pink-cyan-teal transitions, glossy specular highlights, and dark pooled edges.",
+    "monochrome_field": "Convert all non-focal imagery to hard black, white, and silver with crushed shadows, bright clipped highlights, sparse halftone dots, and xerographic grit.",
+    "inspection_lenses": "Use circular crop windows with thin pale borders, subtle translucent shading, magnified halftone or perforated metallic details, and clean overlap masks.",
+    "finish": "Keep the print texture tactile and visible but controlled; type, face, focal prop, and interface routes must remain clean and readable."
+  },
+  "design_rules": [
+    "Style fidelity has priority over novelty: every output must retain the central hero, monochrome print field, compact molten neon event, megatype, circular inspection lenses, and technical interface grammar.",
+    "Change the subject, action, prop, scene, wording, and story premise for every application.",
+    "Keep color concentrated in one physical material event and use monochrome everywhere else.",
+    "Balance dense information with modular alignment; never fill empty space with arbitrary stickers or long paragraphs.",
+    "Use technical graphics as abstract editorial devices, not as functional software screens or readable real-world diagnostics.",
+    "Maintain an uncanny couture-dossier mood without weapons, military insignia, brands, or recognizable franchise imagery."
+  ],
+  "do": [
+    "Use one powerful central silhouette with a restrained action.",
+    "Preserve severe black-white contrast and a single saturated fluid focal zone.",
+    "Let oversized type pass behind and in front of image layers.",
+    "Use circular magnifiers to reveal alternate material textures.",
+    "Combine crisp interface rules with rough analog print grain.",
+    "Write only short original fictional headlines and microcopy.",
+    "Recompose deliberately for 9:16 and 16:9."
+  ],
+  "avoid": [
+    "Do not recreate the source android, visor, wording, layout, QR code, or upgrade narrative.",
+    "Do not add logos, watermarks, usernames, creator marks, platform UI, or scannable codes.",
+    "Do not spread rainbow color across the whole image.",
+    "Do not turn the result into a game character sheet, movie poster, glossy software dashboard, or generic vaporwave art.",
+    "Do not use soft pastel gradients, cinematic fog, warm natural light, painterly brushwork, or cartoon illustration.",
+    "Do not bury the focal subject and type under uncontrolled noise or illegible microdetail.",
+    "Do not reuse the same body silhouette, lens placement, or connector routes across cases."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"neon-liquid-interface-dossier\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these literal style rules. Composition: build a high-density modular editorial poster around one monumental frontal hero; make a single extra-wide uppercase headline act as image architecture; keep narrow data columns in the margins; add two or three circular inspection lenses at different scales; route thin interface lines in crisp right angles with small endpoint nodes; adapt the hierarchy natively to the requested ratio. Typography: use wide ultra-bold squared geometric display lettering with slight photocopy bloom, plus tiny condensed monospaced uppercase diagnostic fragments; all wording must be original and unbranded. Color: keep about eighty-five percent of the frame in carbon black, silver, graphite, and paper white; concentrate yellow, orange, coral, hot pink, cyan, and deep teal inside one continuous molten fluid or membrane only. Texture and lighting: use crushed blacks, clipped pale highlights, coarse photocopy grain, sparse halftone dots, lightly weathered ink edges, hard frontal sculptural light, metallic rim reflections, and a luminous neon core; keep important contours and lettering readable. Graphic elements: use magnified perforated or halftone metallic details inside circular crop windows, thin bracket panels, calibration bars, abstract glyph grids, and short fictional system labels. Depth remains shallow and poster-like even when materials feel glossy and three-dimensional.\n\nAvoid: no recreation of the source android, rainbow eye visor, source wording, source layout, QR code, source story, logos, watermarks, usernames, creator marks, platform UI, scannable patterns, famous identities, weapons, game-character sheet styling, movie-poster styling, generic vaporwave, scattered rainbow accents, soft pastel gradients, cinematic fog, warm natural light, painterly brushwork, cartoon rendering, illegible clutter, or uncontrolled noise.\n\nImportant content rule: match the reference style first, then change the source content. Use the supplied new subject, action, prop, location, wording, wardrobe, lens positions, and interface routes while preserving every style fidelity anchor.",
+  "negative_prompt": "Source android or cyborg face, rainbow visor across the eyes, source bust pose, source liquid mound, source words or sentences, source upgrade or malfunction narrative, QR code, barcode-like scannable code, logo, brand mark, watermark, username, creator signature, platform interface, famous person, exact source layout, repeated lens positions, weapon, military insignia, game character sheet, movie poster, generic vaporwave, rainbow everywhere, pastel gradient, cinematic fog, warm sunlight, painterly texture, cartoon, low contrast, soft focus, chaotic noise, illegible typography, long paragraphs.",
+  "examples": [
+    {
+      "case_name": "orbital-seed-keeper",
+      "values": {
+        "SUBJECT": "an original androgynous orbital botanist with a shaved head and reflective breathing collar",
+        "SUBJECT_ACTION": "cradling a translucent seed capsule at sternum height while looking slightly upward",
+        "PRODUCT_OR_PROP": "a suspended seed capsule whose inner membrane forms the single molten neon color event",
+        "LOCATION": "an implied orbital greenhouse flattened into a black technical poster field",
+        "BACKGROUND_ELEMENTS": "abstract growth curves, oxygen calibration bars, tiny seed-index labels, and three newly positioned circular material lenses",
+        "MAIN_TEXT": "GERMINATE",
+        "SECONDARY_TEXT": "ORBITAL FLORA / LIGHT CYCLE 07 / ROOT SIGNAL STABLE",
+        "ACCENT_SYMBOL": "a split-circle sprout glyph",
+        "WARDROBE_STYLE": "unbranded sculptural silver life-support collar over a matte black botanical suit"
+      }
+    },
+    {
+      "case_name": "abyssal-map-reader",
+      "values": {
+        "SUBJECT": "an original deep-sea cartographer in a smooth pressure hood with the face mostly in silver shadow",
+        "SUBJECT_ACTION": "unfurling a flexible map membrane between both hands",
+        "PRODUCT_OR_PROP": "a folded bathymetric membrane with one molten neon current flowing through its center",
+        "LOCATION": "an implied abyssal survey station rendered as a flat monochrome dossier",
+        "BACKGROUND_ELEMENTS": "depth ticks, contour fragments, pressure graphs, routed node lines, and offset circular texture lenses",
+        "MAIN_TEXT": "DESCEND",
+        "SECONDARY_TEXT": "TRENCH INDEX / CURRENT MEMORY / DEPTH WITHOUT BORDER",
+        "ACCENT_SYMBOL": "a four-point sonar pulse glyph",
+        "WARDROBE_STYLE": "unbranded graphite pressure suit with polished silver hood seams and no visible insignia"
+      }
+    },
+    {
+      "case_name": "resonance-luthier",
+      "values": {
+        "SUBJECT": "an original older acoustic instrument maker with silvered hands and a severe frontal silhouette",
+        "SUBJECT_ACTION": "tuning a suspended experimental resonator with one hand raised",
+        "PRODUCT_OR_PROP": "an asymmetrical ceramic resonator whose vibrating interior becomes the single molten neon color pool",
+        "LOCATION": "an implied nocturnal sound laboratory reduced to an editorial print field",
+        "BACKGROUND_ELEMENTS": "frequency ladders, harmonic node diagrams, compact measurement panels, and circular magnifications of perforated ceramic",
+        "MAIN_TEXT": "RESONATE",
+        "SECONDARY_TEXT": "HARMONIC TEST / SILENCE HAS WEIGHT / PHASE LOCK OPEN",
+        "ACCENT_SYMBOL": "a broken waveform glyph",
+        "WARDROBE_STYLE": "unbranded black work coat with a sculptural chrome throat guard"
+      }
+    },
+    {
+      "case_name": "weather-kite-courier",
+      "values": {
+        "SUBJECT": "an original alpine weather courier wearing a smooth mirrored mask with no human likeness visible",
+        "SUBJECT_ACTION": "raising a folded atmospheric kite above one shoulder against an implied crosswind",
+        "PRODUCT_OR_PROP": "a compact weather kite with one molten neon pressure front flowing across its fabric",
+        "LOCATION": "an implied high-altitude relay ridge flattened into a stark monochrome interface poster",
+        "BACKGROUND_ELEMENTS": "wind vectors, altitude blocks, cloud-state microcopy, angular routed lines, and three circular fabric inspection lenses",
+        "MAIN_TEXT": "UPDRAFT",
+        "SECONDARY_TEXT": "RIDGE RELAY / PRESSURE VEERS / CARRY THE SKY",
+        "ACCENT_SYMBOL": "an angular wind-compass glyph",
+        "WARDROBE_STYLE": "unbranded layered black expedition shell with rigid silver shoulder panels"
+      }
+    }
+  ]
+}

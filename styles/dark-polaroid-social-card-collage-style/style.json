@@ -1,0 +1,190 @@
+{
+  "style_name": "Dark Polaroid Social Card Collage Style",
+  "style_slug": "dark-polaroid-social-card-collage-style",
+  "style_version": "1.0.0",
+  "style_summary": "A dark grunge editorial photo-collage system built around a large rounded social-card frame, layered instant-print snapshots, small product sketch cards, powder-blue script typography, tiny anonymous UI marks, paper shadows, concrete texture, and restrained red-blue micro accents. It preserves the reference's layered street editorial grammar while changing the subject, product, text, brand marks, and story premise.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject or hero figure",
+    "SUBJECT_ACTION": "main pose, action, or displayed state",
+    "PRODUCT_OR_PROP": "object, product, prop, or technical sketch element",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details and texture cues",
+    "MAIN_TEXT": "main script headline or editorial title",
+    "SECONDARY_TEXT": "tiny supporting annotation or microcopy",
+    "ACCENT_SYMBOL": "small decorative mark, UI dot, or hand-drawn cue",
+    "WARDROBE_STYLE": "styling, material, gear, packaging, or visual treatment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Dark charcoal grunge background with visible dust, scratched paper grain, faint oversized lettering, and subtle concrete texture.",
+    "One oversized rounded white social-card frame sits near the center and holds the dominant hero photograph.",
+    "Layered physical collage depth: instant-print photos, small cards, taped edges, drop shadows, and slightly rotated paper pieces.",
+    "A large realistic hero photograph is framed inside the card, with the subject cropped close and centered as the main image.",
+    "Two or three smaller tilted snapshot prints overlap the main card at different scales and angles.",
+    "A small product or prop detail card appears like a technical note, sketch, or catalog clipping, separate from the hero photo.",
+    "Powder-blue or pale gray handwritten script headline crosses the lower area of the card with delicate, fashion-editorial rhythm.",
+    "Tiny anonymous social-feed marks, pagination dots, heart/comment-like icons, follow-tag rectangles, and micro labels are present but not tied to any real platform.",
+    "Palette is mostly black, charcoal, concrete gray, off-white paper, muted silver, and pale blue, with very small red and blue UI accents.",
+    "Image finish mixes crisp realistic photography with photocopy grain, scuffed edges, dark vignette, and slightly desaturated street-editorial color.",
+    "Composition feels like a square or posterized social feed screenshot rebuilt as a physical scrapbook collage.",
+    "Typography hierarchy stays mixed: tiny sans-serif UI text, tiny technical notes, and one elegant script headline."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original young woman, face, seated pose, cap, black oversized jersey, white socks, or silver sneakers.",
+    "Do not copy the original concrete wall, yellow curb, gray grate seating, or exact streetwear outfit story.",
+    "Do not reuse SmileRepublic, ChicBallet, the Chinese follow button, original UI numbers, original logo marks, or any source brand text.",
+    "Do not include a sneaker product sketch, metallic silver shoe close-up, or the same shoe-ad premise.",
+    "Do not duplicate the exact placement of the two Polaroids, the exact lower-right product card, or the same source photo crops.",
+    "Do not add real social media logos, usernames, watermarks, QR codes, creator IDs, or readable app branding."
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "The reference reads as a layered social-feed screenshot turned into a tactile poster. A large rounded white card anchors the center, the main photograph fills most of it, smaller instant-print photos overlap the edges, and a small product card creates an editorial detail note.",
+    "subject_placement": "The hero subject is centered and large inside the main card, with the lower body or product area near the foreground. Secondary images sit as tilted paper fragments around the central frame rather than equal-grid tiles.",
+    "camera_perspective": "Realistic editorial photography with a slightly low or front-facing product-aware camera angle. The collage uses flat paper layers and cast shadows to create depth rather than deep 3D perspective.",
+    "typography_behavior": "A pale handwritten script headline is the largest typographic gesture, crossing the lower card. Tiny sans-serif interface marks and technical notes sit around it as texture, not as readable brand copy.",
+    "graphic_elements": "Rounded social-card container, instant-print frames, pinned note cards, micro UI icons, pagination dots, small arrows, annotation lines, scuffed background lettering, and paper shadows form the graphic grammar.",
+    "lighting_and_texture": "Soft street-editorial lighting, muted blacks, gray concrete, off-white paper, silver highlights, matte shadows, photocopy grain, and dust speckles keep the image tactile and dark."
+  },
+  "composition": [
+    "Use one central rounded white card as the dominant structural frame.",
+    "Place the main hero photograph inside that card and crop the subject large enough to feel like a social editorial cover.",
+    "Add two or three smaller tilted instant-print photos that partially overlap the main card.",
+    "Add one small product or prop detail card, sketch card, or technical note near the lower edge or side of the main card.",
+    "Keep the background dark, textured, and scuffed so the white paper layers stand out strongly.",
+    "Use the script headline across the lower card area without making it a watermark or source text copy.",
+    "Use tiny UI marks and micro labels as texture, keeping them anonymous and secondary.",
+    "For 9:16, stack the collage vertically with stronger top-bottom hierarchy; for 16:9, spread the paper fragments wider while keeping the central card dominant."
+  ],
+  "typography": {
+    "headline_style": "Thin elegant handwritten script in pale powder blue, blue-gray, or silver-white, slightly flowing across the lower card.",
+    "headline_rule": "Use MAIN_TEXT as a new editorial title and never copy source words or real brand names.",
+    "secondary_text": "Use SECONDARY_TEXT as tiny technical annotation, issue note, or caption-like microcopy, kept mostly unreadable at small scale.",
+    "ui_marks": "Small sans-serif rectangles, dot counters, heart/comment-like icons, arrows, and pagination dots may appear as anonymous graphic marks only.",
+    "avoid": "No real platform logos, usernames, QR codes, watermark signatures, creator IDs, exact UI counters from the reference, or dominant blocky headline systems."
+  },
+  "color_palette": {
+    "dominant": [
+      "charcoal black",
+      "dusty concrete gray",
+      "off-white card paper",
+      "soft shadow gray"
+    ],
+    "accents": [
+      "powder blue script",
+      "muted silver detail",
+      "small signal red",
+      "small UI blue",
+      "warm paper beige"
+    ],
+    "supporting": [
+      "deep graphite",
+      "faded ink black",
+      "pale slate",
+      "soft skin-neutral or product-neutral tones",
+      "subtle yellowed tape"
+    ],
+    "behavior": "Most of the frame stays dark and neutral. Off-white paper creates the largest contrast, pale blue script adds the signature mood, and red-blue UI marks remain tiny accents rather than a dominant palette."
+  },
+  "image_treatment": {
+    "rendering_mode": "Realistic photo-based editorial collage poster, not vector illustration or flat mockup.",
+    "lighting": "Soft natural or studio-street hybrid lighting inside the photos, with dark vignette and gentle paper shadows across the collage.",
+    "texture": "High visible grain, dust, scan noise, scratched charcoal background, paper fibers, worn photo borders, and lightly distressed ink.",
+    "depth": "Flat layered paper objects with believable drop shadows, slight rotations, overlaps, and tactile collage depth.",
+    "finish": "Desaturated street-editorial color grade, crisp hero photo, scuffed printed edges, subtle photocopy contrast, and premium dark zine mood."
+  },
+  "design_rules": [
+    "Preserve the central rounded social-card collage structure in every sample.",
+    "Keep the image photo-based and tactile, with real-looking paper layers, shadows, and grain.",
+    "Use a new subject, product, location, title, and story for every case.",
+    "Keep anonymous interface marks small and decorative, never brand-like or platform-specific.",
+    "Use one pale script headline as the main typographic gesture, supported by tiny sans-serif microcopy.",
+    "Make off-white paper layers and dark charcoal background the main value contrast.",
+    "Change all source-specific content, including the model, sneakers, streetwear outfit, source brand marks, and original text.",
+    "Avoid overfilling the layout with many equal photos; the central card must remain the hierarchy."
+  ],
+  "do": [
+    "Use dark textured backgrounds with dust, scratches, faint lettering, and a tactile printed finish.",
+    "Use one large central card, several tilted instant-print snapshots, and one smaller detail card.",
+    "Use realistic editorial photography inside the paper frames.",
+    "Use pale blue handwritten script for the main title and tiny UI-style marks as texture.",
+    "Use new products, props, activities, and locations that do not repeat the source sneaker-fashion story."
+  ],
+  "avoid": [
+    "The source woman, black oversized streetwear, cap, seated concrete pose, white socks, silver sneakers, and sneaker sketch.",
+    "SmileRepublic, ChicBallet, Chinese follow button, original UI counters, real brand names, watermarks, creator signatures, and social handles.",
+    "Clean corporate decks, vector posters, 3D mockups, app screenshots, flat UI mockups, or simple product catalog layouts.",
+    "Bright full-color backgrounds, neon cyberpunk palettes, beige scrapbook warmth, or overly cute sticker systems.",
+    "Crowded image grids, excessive readable text, platform logos, QR codes, distorted hands, warped faces, and low-resolution output."
+  ],
+  "prompt_template": "Create a realistic photo-based editorial collage poster in the Dark Polaroid Social Card Collage Style. Subject: {SUBJECT}. Main action or displayed state: {SUBJECT_ACTION}. Product, prop, or detail card: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Styling and material direction: {WARDROBE_STYLE}. Main handwritten script headline: {MAIN_TEXT}. Tiny supporting annotation: {SECONDARY_TEXT}. Accent mark: {ACCENT_SYMBOL}. Preserve these style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Avoid this source content: {SOURCE_CONTENT_TO_AVOID}. The image must use a dark charcoal grunge background with dust and scratches, one oversized rounded white social-card frame holding a large realistic hero photograph, two or three smaller tilted instant-print snapshots overlapping the card, one small product or prop detail card like a technical sketch or clipping, tactile paper shadows, scuffed print texture, powder-blue or pale gray handwritten script across the lower card, tiny anonymous UI marks and pagination dots, muted black-gray-off-white-silver palette, and very small red-blue micro accents. The design must feel like a street-editorial social feed screenshot rebuilt as a physical scrapbook collage. Do not use real platform logos, QR codes, usernames, watermarks, source brand text, copied source model, sneaker-ad premise, vector art, HTML layout, 3D render, clean corporate UI, or flat catalog product shot. Aspect ratio: {ASPECT_RATIO}.",
+  "negative_prompt": "source woman, copied face, seated streetwear model, black oversized jersey, black cap, white socks, metallic silver sneakers, sneaker sketch, shoe advertisement premise, SmileRepublic, ChicBallet, Chinese follow button, original UI counters, original logo, concrete wall and yellow curb copy, exact polaroid placement, exact social card layout copy, real social media logo, username, watermark, creator signature, QR code, app branding, vector illustration, SVG, HTML mockup, 3D render, clean corporate deck, bright neon background, beige scrapbook warmth, crowded grid, excessive readable text, distorted anatomy, broken hands, warped face, unreadable messy headline, low-resolution output, blurry central subject.",
+  "examples": [
+    {
+      "case_name": "mountain-camera-field-log",
+      "values": {
+        "SUBJECT": "a compact black film camera with a braided strap beside a climber's gloved hands",
+        "SUBJECT_ACTION": "resting on a weathered metal trail marker while a traveler checks exposure notes nearby",
+        "PRODUCT_OR_PROP": "small technical card showing a line sketch of the camera lens and strap hardware",
+        "LOCATION": "misty mountain overlook with dark rock, fog, and a scratched trail sign",
+        "BACKGROUND_ELEMENTS": "tilted snapshots of a ridge path, close-up film canisters, fog-softened cliffs, dust speckles, and faint gray map lines",
+        "MAIN_TEXT": "Field Log",
+        "SECONDARY_TEXT": "analog notes / route 07",
+        "ACCENT_SYMBOL": "three tiny blue-red pagination dots under the main card",
+        "WARDROBE_STYLE": "matte black shell jacket sleeve, graphite gloves, brushed metal camera details, and muted outdoor fabric textures",
+        "STYLE_FIDELITY_ANCHORS": "dark charcoal grunge background, central rounded white social-card frame, large realistic hero photo, tilted instant-print snapshots, small technical sketch card, pale blue handwritten script headline, tiny anonymous UI marks, red-blue micro accents, paper shadows, scratched photocopy grain, off-white card contrast, street-editorial scrapbook depth",
+        "SOURCE_CONTENT_TO_AVOID": "no seated streetwear woman, no black cap, no silver sneakers, no sneaker sketch, no SmileRepublic or ChicBallet text, no Chinese follow button, no copied source polaroid positions, no real platform logos"
+      }
+    },
+    {
+      "case_name": "night-market-tea-capsule",
+      "values": {
+        "SUBJECT": "a frosted glass bottle of cold jasmine tea with condensation beads",
+        "SUBJECT_ACTION": "standing on a wet stainless counter while steam and market lights blur behind it",
+        "PRODUCT_OR_PROP": "small clipped card with an ink sketch of tea leaves, bottle cap grooves, and a temperature note",
+        "LOCATION": "late-night food market stall with dark tile, chrome trays, and soft backlit steam",
+        "BACKGROUND_ELEMENTS": "tilted snapshots of tea pouring, handwritten order slips, wet counter reflections, paper tabs, and faint charcoal menu shapes",
+        "MAIN_TEXT": "Steam Drop",
+        "SECONDARY_TEXT": "chilled jasmine / stall note",
+        "ACCENT_SYMBOL": "tiny red heart-like mark beside a blue dot counter",
+        "WARDROBE_STYLE": "translucent bottle glass, silver cap, pale green tea tint, wet metal highlights, and black apron texture in the background",
+        "STYLE_FIDELITY_ANCHORS": "dark scuffed charcoal background, oversized rounded social-card container, realistic hero photograph, overlapping instant-print photos, separate product detail clipping, powder-blue script type, anonymous micro UI marks, tiny red-blue accents, off-white paper frames, tactile shadows, photocopy grain, editorial social-card collage hierarchy",
+        "SOURCE_CONTENT_TO_AVOID": "no original model, no streetwear jersey, no cap, no white socks, no metallic sneakers, no shoe product sketch, no SmileRepublic or ChicBallet, no source UI numbers, no real brand label"
+      }
+    },
+    {
+      "case_name": "urban-bike-helmet-drop",
+      "values": {
+        "SUBJECT": "a matte graphite cycling helmet hanging from a messenger bag strap",
+        "SUBJECT_ACTION": "caught mid-commute against a rain-dark transit railing with a rider's hand adjusting the buckle",
+        "PRODUCT_OR_PROP": "small technical sketch card showing the helmet vent pattern and magnetic buckle",
+        "LOCATION": "wet urban bike lane beside a concrete transit stop at dusk",
+        "BACKGROUND_ELEMENTS": "tilted snapshots of tire spray, bike lane stripes, gloved fingers, brushed buckle metal, and faint transit map fragments",
+        "MAIN_TEXT": "City Aero",
+        "SECONDARY_TEXT": "commute test / rain hour",
+        "ACCENT_SYMBOL": "small hand-drawn arrow pointing from the sketch card to the helmet vents",
+        "WARDROBE_STYLE": "black waterproof jacket, slate messenger bag, reflective trim, graphite helmet shell, and silver buckle details",
+        "STYLE_FIDELITY_ANCHORS": "charcoal grunge backdrop, central rounded white social-feed card, large realistic hero image, angled instant-photo overlays, small product sketch card, pale blue handwritten script, tiny interface icons, pagination dots, off-white paper layers, cast shadows, scratched print grain, black-gray-silver palette with tiny red-blue accents",
+        "SOURCE_CONTENT_TO_AVOID": "no young woman seated on concrete, no black sports jersey, no cap, no white socks, no metallic sneakers, no ChicBallet script, no SmileRepublic label, no exact follow button or UI counts, no copied source photo arrangement"
+      }
+    },
+    {
+      "case_name": "studio-dj-headphone-note",
+      "values": {
+        "SUBJECT": "a pair of matte black studio headphones resting across a compact sampler",
+        "SUBJECT_ACTION": "placed after a late-night mix session with one hand reaching toward a silver knob",
+        "PRODUCT_OR_PROP": "small clipped detail card with a line drawing of the earcup hinge and waveform annotation",
+        "LOCATION": "dim basement music studio with black acoustic foam, brushed metal controls, and a concrete desk",
+        "BACKGROUND_ELEMENTS": "tilted snapshots of knob close-ups, waveform scribbles, patch cable loops, worn notepad paper, and faint soundproofing panels",
+        "MAIN_TEXT": "Mix Queue",
+        "SECONDARY_TEXT": "after hours / take 12",
+        "ACCENT_SYMBOL": "tiny blue slider dot and red record-dot accent under the hero card",
+        "WARDROBE_STYLE": "matte headphones, dark graphite sampler pads, silver knobs, black hoodie sleeve, and worn paper note textures",
+        "STYLE_FIDELITY_ANCHORS": "dark dusty background, rounded white central social-card frame, crisp realistic hero photo, tilted instant prints, small technical annotation card, pale blue script headline, tiny anonymous UI marks, minimal red-blue dots, physical paper shadows, photocopy grain, off-white card contrast, editorial scrapbook collage system",
+        "SOURCE_CONTENT_TO_AVOID": "no source fashion model, no seated pose, no cap, no oversized black jersey, no silver sneakers, no sneaker sketch, no SmileRepublic or ChicBallet, no Chinese UI button, no real platform logo or watermark"
+      }
+    }
+  ]
+}

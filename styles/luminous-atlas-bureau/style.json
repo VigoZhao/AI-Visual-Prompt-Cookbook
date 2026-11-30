@@ -1,0 +1,163 @@
+{
+  "style_name": "Luminous Atlas Bureau",
+  "style_slug": "luminous-atlas-bureau",
+  "style_version": "1.0.0",
+  "style_summary": "A clean editorial poster system that fuses oversized black institutional typography, pale paper fields, narrow archival marginalia, and a single luminous violet-blue specimen rendered like a dream object under scientific observation.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main luminous specimen or object",
+    "SUBJECT_ACTION": "what the subject is doing or revealing",
+    "PRODUCT_OR_PROP": "supporting object, product, or archival prop",
+    "LOCATION": "environment, institution, or conceptual setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details, micro diagrams, or atmospheric traces",
+    "MAIN_TEXT": "large poster headline or title text",
+    "SECONDARY_TEXT": "small supporting label, issue note, coordinate, or caption",
+    "ACCENT_SYMBOL": "small separator symbol such as a starburst, crosshair, dotted rule, or ring",
+    "WARDROBE_STYLE": "styling direction for any human figure or material treatment for non-human subjects",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Off-white editorial poster field with a faint mint glow at one or two edges and a thin black outer border.",
+    "Monumental matte black grotesk sans typography, often cropped by the frame or partly hidden behind the central specimen.",
+    "One dominant luminous specimen in electric violet, indigo, blue, cyan, and soft magenta, with a glassy or mist-like inner glow.",
+    "Large negative space balanced by dense micro-information zones, ruled dividers, small captions, numbers, and coordinate-like labels.",
+    "A hybrid flat-and-deep composition: the page grid stays flat while the central specimen has photographic or 3D luminous depth.",
+    "Precise black hairline graphic grammar: crosshairs, dotted columns, circular wave diagrams, small starbursts, barcode-like stripes, and globe marks.",
+    "Subject scale is bold and central, usually occupying 35 to 60 percent of the page while interacting with the oversized type.",
+    "Controlled paper grain, soft print texture, and lightly imperfect ink edges without dirty digital noise.",
+    "Cool nocturnal lighting inside the specimen, often suggesting an archive of weather, memory, terrain, music, or signal.",
+    "Minimal palette proportions: mostly off-white and black, with the luminous specimen carrying nearly all saturated color."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the exact words sleep map, inner weather, after light, or noise garden.",
+    "Do not use a glowing pool map with bridge, contour lines, or the exact sleep-route premise.",
+    "Do not use a human bust made from clouds with rain inside the head.",
+    "Do not use a shell containing a beach scene, shoreline animal, or sunset portal.",
+    "Do not use hanging translucent flowers or a garden exhibition premise.",
+    "Do not copy the same issue numbers, dates, coordinates, bureau names, barcodes, captions, or layout text from the references, including 34.0522 N, 118.2437 W, 34.0451 N, 118.2551 W, 07/26/2025, 09.03, 09.28, and the phrase observe kindly feel responsibly.",
+    "Avoid latitude and longitude strings entirely; use abstract specimen IDs, issue numbers, or invented calibration ticks instead.",
+    "Do not include watermarks, usernames, platform marks, QR codes, signatures, or brand logos.",
+    "Do not imitate any identifiable face, body silhouette, exact prop, or exact scene from the source images."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Neo-editorial archive poster with typographic Swiss-grid structure, speculative museum labeling, and luminous surreal specimen imagery.",
+    "composition_logic": "A pale poster page uses a hard grid, giant cropped type, and one central iridescent subject. Small institutional labels, calibration IDs, and symbols sit in sidebars, bottom strips, or corner islands.",
+    "subject_placement": "The specimen is centered or slightly offset, layered over and under the headline so the typography feels physically integrated with the object.",
+    "perspective": "The page is flat and orthographic, while the specimen uses close-up photographic or 3D rendering with shallow internal depth and glow.",
+    "texture": "Fine paper tooth, subtle ink grain, controlled halftone-like speckle, and crisp black linework.",
+    "mood": "Quiet, nocturnal, scientific, emotional, and slightly mystical, as if a private state has been filed by a public archive."
+  },
+  "composition": {
+    "layout": "Use a strict poster grid with one oversized typographic title, a large central luminous specimen, sparse margins, and small annotation clusters.",
+    "hierarchy": "The headline is the largest graphic mass, the specimen is the color focus, and the marginalia provide scale and institutional detail.",
+    "cropping": "Allow letters to be cropped by the page edges and partially obscured by the specimen, but keep the page calm and readable.",
+    "spacing": "Preserve broad negative space; avoid filling the whole surface with objects."
+  },
+  "typography": {
+    "headline": "Massive matte black grotesk sans type, heavy weight, tight but not negative tracking, with simple lowercase or uppercase word blocks.",
+    "microcopy": "Tiny black institutional labels, coordinates, issue numbers, short captions, and time stamps aligned to rules or sidebar columns.",
+    "behavior": "Type may sit behind the specimen, wrap around it, rotate vertically, or anchor a bottom information strip."
+  },
+  "color_palette": {
+    "base": "Warm off-white paper with occasional pale mint or green edge bloom.",
+    "ink": "Nearly black typography and linework.",
+    "luminous_colors": "Electric violet, ultramarine, indigo, cyan, lavender, and small magenta highlights.",
+    "proportions": "About 70 percent off-white, 20 percent black type and line, 10 percent saturated luminous specimen color."
+  },
+  "image_treatment": {
+    "rendering": "Central subject should feel like a polished photographic or 3D specimen with translucent, glassy, misty, or mineral qualities.",
+    "lighting": "Internal nocturnal glow, soft rim highlights, and subtle bloom, while the surrounding poster remains flat and evenly lit.",
+    "finish": "High-resolution print poster with controlled grain, crisp linework, and legible typography."
+  },
+  "design_rules": [
+    "Build every image as a finished editorial poster, not as a standalone object render.",
+    "Keep one dominant luminous subject only; secondary elements must remain small and diagrammatic.",
+    "Use black hairline dividers, small glyphs, and archival labels as an information system rather than decoration.",
+    "Let the headline interact with the subject through overlap, cropping, or depth layering.",
+    "Keep saturated color inside the specimen and keep the rest of the page restrained.",
+    "Use clean paper grain and intentional print texture without muddy noise."
+  ],
+  "do": [
+    "Use large black sans-serif typography as the main structural element.",
+    "Use a luminous violet-blue subject with translucent, atmospheric, or glass-like depth.",
+    "Use sparse off-white paper space, thin rules, coordinate labels, issue marks, and tiny institutional symbols.",
+    "Use a calm museum-bulletin tone and a precise grid."
+  ],
+  "avoid": [
+    "Avoid photoreal everyday scenes that ignore the poster grid.",
+    "Avoid dense advertising layouts, price tags, social media UI, logos, QR codes, or creator marks.",
+    "Avoid copying the exact source subjects, words, dates, captions, coordinates, or story premises.",
+    "Avoid uncontrolled noise, dirty grit, heavy grunge, low-resolution blur, or illegible typographic clutter.",
+    "Avoid rainbow palettes outside the violet-blue-cyan luminous range."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Luminous Atlas Bureau\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: clean off-white poster page with a faint mint edge glow, thin black outer border, strict grid, broad negative space, one central luminous specimen, large cropped black headline typography, and small institutional marginalia.\n- Typography: monumental matte black grotesk sans headline, tight clean spacing, partially hidden behind or around the specimen; tiny black calibration labels, issue numbers, short captions, and rule-aligned microcopy. Do not use latitude or longitude strings.\n- Color: mostly off-white and black, with saturated electric violet, indigo, cyan, lavender, and small magenta highlights concentrated inside the specimen.\n- Texture and lighting: controlled paper grain, crisp hairline ink, soft internal nocturnal glow in the subject, high-resolution clean print finish.\n- Graphic elements: crosshairs, dotted vertical rules, circular wave diagrams, tiny starbursts, barcode-like stripes, globe marks, and thin divider lines used sparingly as archive notation.\n\nAvoid: exact source text, exact source scenes, source dates, source coordinate values, latitude or longitude strings, cloud busts, shell beach portals, glowing pool maps, hanging flower exhibitions, watermarks, logos, QR codes, social UI, dense commercial clutter, uncontrolled digital noise, muddy dithering, low-resolution blur, and illegible typography.\n\nImportant content rule: match the visual style first, then change the source content. Use new subjects, new scene details, new props, and new text while preserving the style fidelity anchors.",
+  "negative_prompt": "No copied source words, no sleep map, no inner weather, no after light, no noise garden, no observe kindly feel responsibly, no 34.0522 N, no 118.2437 W, no 34.0451 N, no 118.2551 W, no 07/26/2025, no 09.03, no 09.28, no latitude or longitude strings, no glowing pool with bridge, no cloud head with rain, no shell beach portal, no hanging flowers, no exact dates or coordinates from references, no logos, no watermarks, no usernames, no QR codes, no social media UI, no dense ad clutter, no dirty digital noise, no low-resolution artifacts, no muddy grunge, no rainbow palette, no illegible overfilled typography.",
+  "examples": [
+    {
+      "case_name": "quiet-transit-archive",
+      "values": {
+        "SUBJECT": "a suspended translucent subway token containing a tiny violet night platform and a thin cyan route glow",
+        "SUBJECT_ACTION": "hovering over the poster grid as if catalogued by a municipal dream archive",
+        "PRODUCT_OR_PROP": "small punched paper transfer slips and a black hairline route index",
+        "LOCATION": "silent underground station archive after midnight",
+        "BACKGROUND_ELEMENTS": "micro route ticks, crosshair marks, dotted schedule columns, tiny issue numbers, and a low bottom information strip",
+        "MAIN_TEXT": "soft transit",
+        "SECONDARY_TEXT": "platform bulletin 04 / observed after closing",
+        "ACCENT_SYMBOL": "small four-point star and crosshair",
+        "WARDROBE_STYLE": "no human figure; glassy token surface with polished violet and cyan inner light",
+        "STYLE_FIDELITY_ANCHORS": "off-white poster, giant black grotesk type, central luminous specimen, precise archival marginalia, thin rules, paper grain, sparse grid, violet-blue glow",
+        "SOURCE_CONTENT_TO_AVOID": "no source words, no pool map, no cloud bust, no shell beach scene, no hanging flowers, no copied dates or coordinates"
+      }
+    },
+    {
+      "case_name": "tidal-lamp-bureau",
+      "values": {
+        "SUBJECT": "a glass desk lamp whose shade contains a slow violet tide of mist and small cyan moon flecks",
+        "SUBJECT_ACTION": "casting a quiet luminous cone across an otherwise flat institutional poster",
+        "PRODUCT_OR_PROP": "thin black lamp cord drawn as a diagram line with small measurement ticks",
+        "LOCATION": "night reading room of an imaginary tide records office",
+        "BACKGROUND_ELEMENTS": "ruled side notes, tiny tide-height numerals, ring diagrams, barcode-like vertical stripe, and sparse corner symbols",
+        "MAIN_TEXT": "lamp tide",
+        "SECONDARY_TEXT": "reading room index / level subject to change",
+        "ACCENT_SYMBOL": "concentric ring mark",
+        "WARDROBE_STYLE": "no wardrobe; translucent glass, soft rim glow, polished ceramic base",
+        "STYLE_FIDELITY_ANCHORS": "large black sans headline, off-white paper, single luminous object, violet indigo cyan palette, exacting micro labels, flat grid plus deep specimen",
+        "SOURCE_CONTENT_TO_AVOID": "no source words, no rain head, no beach shell, no glowing pool map, no flower exhibition, no copied captions"
+      }
+    },
+    {
+      "case_name": "mineral-radio-log",
+      "values": {
+        "SUBJECT": "a faceted mineral radio receiver with a translucent indigo body and two tiny cyan antenna pins",
+        "SUBJECT_ACTION": "displaying a visible lavender signal wave inside its crystal core",
+        "PRODUCT_OR_PROP": "folded frequency card, black calibration line, and small numbered reception ticks",
+        "LOCATION": "private signal bureau inside a quiet hillside observatory",
+        "BACKGROUND_ELEMENTS": "wave diagrams, small grid labels, a dotted column, starburst marker, and a bottom archive strip",
+        "MAIN_TEXT": "signal stone",
+        "SECONDARY_TEXT": "late band survey / reception classified",
+        "ACCENT_SYMBOL": "tiny radiating sun mark",
+        "WARDROBE_STYLE": "no human figure; mineral surface with glossy violet facets and clean cyan inner highlights",
+        "STYLE_FIDELITY_ANCHORS": "cropped black typography, central luminous specimen, pale paper, thin border, scientific marginalia, controlled print grain, nocturnal violet-blue glow",
+        "SOURCE_CONTENT_TO_AVOID": "no source titles, no cloud bust, no shell, no beach animal, no hanging flowers, no pool route map"
+      }
+    },
+    {
+      "case_name": "solar-greenhouse-index",
+      "values": {
+        "SUBJECT": "a sealed glass greenhouse capsule holding tiny glowing seedling silhouettes and suspended blue pollen points",
+        "SUBJECT_ACTION": "floating upright like a botanical instrument filed by an archive",
+        "PRODUCT_OR_PROP": "small black specimen tag, ruler ticks, and a narrow vertical registration strip",
+        "LOCATION": "cold morning annex of a future seed library",
+        "BACKGROUND_ELEMENTS": "minimal grid, small accession numbers, circular globe mark, dotted row, crosshair, and thin bottom schedule band",
+        "MAIN_TEXT": "seed weather",
+        "SECONDARY_TEXT": "annex record 08 / bloom not certified",
+        "ACCENT_SYMBOL": "small plus sign and dotted rule",
+        "WARDROBE_STYLE": "no wardrobe; clear glass capsule with violet condensation and cyan edge glow",
+        "STYLE_FIDELITY_ANCHORS": "institutional poster grid, oversized black type, off-white paper, single luminous violet-blue specimen, delicate black symbols, clean print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no hanging flowers, no garden exhibition text, no rain cloud head, no shell beach, no glowing pool, no copied issue marks"
+      }
+    }
+  ]
+}

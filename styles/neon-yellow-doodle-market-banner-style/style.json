@@ -1,0 +1,160 @@
+{
+  "style_name": "Neon Yellow Doodle Market Banner Style",
+  "style_slug": "neon-yellow-doodle-market-banner-style",
+  "style_version": "1.0.0",
+  "style_summary": "A loud flat poster system built on a highlighter yellow field, oversized black block typography, stacked bilingual text fragments, simple cartoon object mascots, sticker labels, and dense product-banner composition.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "new central subject or mascot object",
+    "SUBJECT_ACTION": "simple poster action or visual situation",
+    "PRODUCT_OR_PROP": "object, product, prop, or visual anchor",
+    "LOCATION": "graphic setting or event context",
+    "BACKGROUND_ELEMENTS": "secondary scene details, labels, ribbons, and small doodles",
+    "MAIN_TEXT": "short invented headline text",
+    "SECONDARY_TEXT": "small invented supporting copy and label fragments",
+    "ACCENT_SYMBOL": "separator, sticker, badge, arrow, or decorative symbol",
+    "WARDROBE_STYLE": "simple costume, accessory, or non-human styling treatment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Highlighter yellow dominates the background with small white or lime panels used as secondary blocks.",
+    "Oversized compressed black display type occupies a large left or top zone and competes with the illustration.",
+    "Flat vector-like illustration uses thick black keylines, simple fills, and minimal shading.",
+    "The main subject is made from simplified object mascots, cutout props, or rounded cartoon items with tiny facial marks.",
+    "Composition is crowded like an event banner, with layered stickers, slanted labels, arrows, bubbles, and microcopy.",
+    "Typography mixes extra-heavy block letters with smaller condensed sans-serif fragments and deliberate off-grid placement.",
+    "Palette accents are saturated red, green, blue, purple, white, and black against yellow, with no soft gradients.",
+    "Depth is mostly flat collage depth, created by overlaps and scale jumps rather than realistic perspective.",
+    "Edges are crisp and print-poster clean, with occasional tiny doodle marks and playful imperfect alignment.",
+    "The mood is humorous, local, noisy, commercial, and handmade, like a neighborhood event poster."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a vegetable market, produce stall, grocery shopping event, fish display, or the original market schedule.",
+    "Do not reuse the original Chinese headline, the English phrase about comfortable vegetables, the market name, dates, times, phone number, or creator watermark.",
+    "Do not copy the same produce characters, cabbage-like badge, red-and-white fish head, shopping basket, grapes, pineapple, peppers, or bottle arrangement.",
+    "Do not imitate the exact horizontal layout with the same left-side stacked Chinese blocks and right-side basket cluster.",
+    "Do not include real brand logos, platform marks, QR codes, usernames, watermarks, or identifiable signatures."
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "An advertising banner compressed into one frame: a giant text block creates the first read, then flat mascot objects and product props fill the remaining area with overlapping labels.",
+    "subject_placement": "The largest typography sits on the left or top edge, while the main illustrated cluster sits beside it or below it, often breaking into text space.",
+    "camera_perspective": "No camera lens realism; all elements sit on a flat front-facing poster plane with occasional shallow side angles for props.",
+    "texture": "Clean digital poster finish with crisp vector edges, small printed-label clutter, and intentional imperfect alignment rather than paper grain.",
+    "lighting": "Even graphic lighting with no cast shadows or realistic highlights.",
+    "mood": "Noisy, playful, budget-event commercial energy with deliberate bilingual graphic chaos."
+  },
+  "composition": {
+    "layout": "Use a high-density poster layout. Reserve 30 to 45 percent of the frame for oversized black headline type, then pack the rest with a flat mascot cluster, sticker labels, and small captions.",
+    "hierarchy": "Headline first, subject cluster second, small labels third. The main subject should partly overlap panels and text blocks.",
+    "spacing": "Use tight margins, edge-hugging objects, and compressed negative space. Avoid calm centered spacing.",
+    "aspect_ratio_behavior": "For 16:9, build a horizontal banner with a massive type block on one side and an illustrated cluster on the other. For 9:16, stack the type block at the top or left edge and let the object cluster push upward from the bottom."
+  },
+  "typography": {
+    "headline": "Extra-bold black block lettering, heavy CJK-poster proportions or condensed grotesk weight, deliberately oversized and tightly stacked.",
+    "secondary": "Small all-caps sans-serif fragments, tiny schedule-like lines, stickers, arrows, and speech-label copy placed at odd angles.",
+    "rules": "Use invented legible text only. Do not reproduce source text. Let some microcopy feel like decorative packaging text but keep it original."
+  },
+  "color_palette": {
+    "background": "Dominant highlighter yellow, roughly 55 to 70 percent of the image.",
+    "core_colors": "Black and white for type and panels.",
+    "accents": "Saturated tomato red, bottle green, leaf green, sky blue, violet, orange, and small cream highlights.",
+    "constraints": "No beige editorial palette, no pastel softness, no purple-blue gradient system, no photographic color grading."
+  },
+  "image_treatment": {
+    "rendering": "Flat graphic illustration, poster-like digital print, thick clean outlines, simple shapes, tiny mascot faces, and sticker-like overlays.",
+    "depth": "Layered cutout depth only, no realistic 3D rendering.",
+    "finish": "Sharp high-contrast raster poster with crisp edges and high visual density."
+  },
+  "design_rules": [
+    "Start with a saturated yellow poster field and make black typography visually dominant.",
+    "Use one large illustrated object cluster, not many unrelated realistic objects.",
+    "Attach multiple small white labels, speech strips, circular badges, or arrow tags around the cluster.",
+    "Keep all text original and short, with a mix of bold headline and tiny label fragments.",
+    "Preserve flat vector illustration and thick outlines across every sample.",
+    "Let the layout feel commercially crowded, humorous, and slightly chaotic without becoming illegible."
+  ],
+  "do": [
+    "Use giant black headline text that nearly touches the frame edges.",
+    "Use flat mascot-like props with small dot eyes or simple faces.",
+    "Use bright red, green, blue, and purple accents on top of the yellow field.",
+    "Use tilted labels, circular seals, arrows, and narrow capsule stickers.",
+    "Change the subject matter completely while keeping the same noisy poster grammar."
+  ],
+  "avoid": [
+    "Avoid vegetable-market content, produce baskets, fish heads, grocery schedules, or copied source copy.",
+    "Avoid realistic product photography, soft lighting, 3D plastic render, or cinematic depth of field.",
+    "Avoid calm minimalist layouts with large empty margins.",
+    "Avoid watermarks, social handles, QR codes, phone numbers, and platform UI marks.",
+    "Avoid storing rendered full prompts in any package file."
+  ],
+  "prompt_template": "Create an original {ASPECT_RATIO} poster in the Neon Yellow Doodle Market Banner Style. Preserve these style anchors: {STYLE_FIDELITY_ANCHORS}. Avoid this source content: {SOURCE_CONTENT_TO_AVOID}. The new content is {SUBJECT}, {SUBJECT_ACTION}, centered around {PRODUCT_OR_PROP} in {LOCATION}. Include background details: {BACKGROUND_ELEMENTS}. Use the invented main headline text \"{MAIN_TEXT}\" in huge extra-bold black block lettering, with smaller original label fragments reading \"{SECONDARY_TEXT}\". Add {ACCENT_SYMBOL} as sticker, arrow, badge, or separator graphics. Style the subject with {WARDROBE_STYLE}. Composition must feel like a crowded local event banner: saturated highlighter yellow background, oversized black type block, flat thick-outlined doodle objects, tiny mascot faces, white label strips, circular stickers, and playful off-grid bilingual-poster energy. Keep the render flat, crisp, high contrast, vector-poster-like, and non-photorealistic.",
+  "negative_prompt": "vegetable market, grocery sale, produce basket, fish head, grapes, pineapple, peppers, original source text, copied Chinese headline, copied English phrase, copied date or phone number, watermark, username, QR code, platform logo, brand logo, realistic photography, 3D render, soft gradients, cinematic lighting, beige minimalism, calm empty layout, exact reference layout",
+  "examples": [
+    {
+      "case_name": "night-book-fair",
+      "values": {
+        "SUBJECT": "a stack of cartoon paperbacks with tiny dot eyes and bookmark tongues",
+        "SUBJECT_ACTION": "bursting out from behind oversized event typography",
+        "PRODUCT_OR_PROP": "folded reading lamps, library cards, and a red ticket roll",
+        "LOCATION": "a late-night neighborhood book fair graphic setting",
+        "BACKGROUND_ELEMENTS": "tilted white note strips, small shelf tags, pencil arrows, blue receipt shapes, and green page tabs",
+        "MAIN_TEXT": "BOOK NOISE",
+        "SECONDARY_TEXT": "open late / page party / trade a story",
+        "ACCENT_SYMBOL": "a lime circular stamp with black microtype",
+        "WARDROBE_STYLE": "paperback mascots with tiny gloves, bookmark tabs, and simple sticker faces",
+        "STYLE_FIDELITY_ANCHORS": "highlighter yellow field, giant black block type, flat thick outlines, crowded sticker labels, saturated red green blue accents",
+        "SOURCE_CONTENT_TO_AVOID": "no vegetables, no fish, no grocery basket, no copied market copy, no source dates or watermark"
+      }
+    },
+    {
+      "case_name": "bike-repair-pop-up",
+      "values": {
+        "SUBJECT": "a round bicycle wheel mascot and a smiling hand pump",
+        "SUBJECT_ACTION": "leaning across a busy repair pop-up banner",
+        "PRODUCT_OR_PROP": "patch kits, hex keys, chain links, and a yellow service tag",
+        "LOCATION": "a curbside weekend bike repair stand",
+        "BACKGROUND_ELEMENTS": "red tool labels, green arrow stickers, blue tire marks, white capsule tags, and tiny speed lines",
+        "MAIN_TEXT": "FIX ROLL",
+        "SECONDARY_TEXT": "chain check / air station / tune today",
+        "ACCENT_SYMBOL": "a jagged black arrow sticker",
+        "WARDROBE_STYLE": "tool mascots with simple bandage stickers and small mechanic caps",
+        "STYLE_FIDELITY_ANCHORS": "yellow poster base, oversized black typography, flat cartoon props, thick outlines, noisy label collage",
+        "SOURCE_CONTENT_TO_AVOID": "no produce sale, no fish display, no original Chinese text, no market schedule, no phone number"
+      }
+    },
+    {
+      "case_name": "craft-tea-launch",
+      "values": {
+        "SUBJECT": "three rounded tea tins with tiny surprised faces",
+        "SUBJECT_ACTION": "popping from a flat serving tray under a loud launch headline",
+        "PRODUCT_OR_PROP": "tea bags, ceramic cups, steam ribbons, and a red tasting spoon",
+        "LOCATION": "a small tea club launch poster",
+        "BACKGROUND_ELEMENTS": "white speech strips, green leaf-shaped labels, blue measuring ticks, purple dots, and slanted tasting notes",
+        "MAIN_TEXT": "STEEP CLUB",
+        "SECONDARY_TEXT": "first pour / tiny cups / loud leaves",
+        "ACCENT_SYMBOL": "a green round quality seal",
+        "WARDROBE_STYLE": "tin mascots with tiny paper hats and sticker-like faces",
+        "STYLE_FIDELITY_ANCHORS": "dominant neon yellow, huge black block headline, flat keylined objects, sticker labels, playful commercial chaos",
+        "SOURCE_CONTENT_TO_AVOID": "no vegetable characters, no grocery basket, no fish head, no copied bilingual source text, no creator mark"
+      }
+    },
+    {
+      "case_name": "street-music-map",
+      "values": {
+        "SUBJECT": "a cassette tape mascot, a folding keyboard, and a blue speaker cone",
+        "SUBJECT_ACTION": "crowding around a neighborhood performance map",
+        "PRODUCT_OR_PROP": "paper flyers, ticket stubs, cable loops, and a red volume knob",
+        "LOCATION": "a street music micro-festival announcement",
+        "BACKGROUND_ELEMENTS": "green route arrows, small white stage labels, purple sound dots, yellow tabs, and black timing marks",
+        "MAIN_TEXT": "LOUD MAP",
+        "SECONDARY_TEXT": "corner set / plug in / late rhythm",
+        "ACCENT_SYMBOL": "a white slanted speech strip with black border",
+        "WARDROBE_STYLE": "music objects with tiny eyes, sticker mouths, and simple cap-like paper tabs",
+        "STYLE_FIDELITY_ANCHORS": "flat yellow banner, dominant heavy black type, cartoon object cluster, thick black keylines, dense microcopy stickers",
+        "SOURCE_CONTENT_TO_AVOID": "no market basket, no vegetables, no seafood, no original sale dates, no watermark or phone number"
+      }
+    }
+  ]
+}

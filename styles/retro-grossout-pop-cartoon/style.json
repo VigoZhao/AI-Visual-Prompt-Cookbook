@@ -1,0 +1,161 @@
+{
+  "style_name": "Retro Gross-Out Pop Cartoon",
+  "style_slug": "retro-grossout-pop-cartoon",
+  "style_version": "2.1",
+  "style_summary": "A high-energy retro American novelty-cartoon poster system with one oversized absurd character, elastic anatomy, huge slanted display lettering, checkerboard edge bands, starburst callouts, and a tightly limited cream-red-yellow palette.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main invented character or object-creature",
+    "SUBJECT_ACTION": "exaggerated comic action",
+    "PRODUCT_OR_PROP": "distinctive prop involved in the action",
+    "LOCATION": "minimal implied setting",
+    "BACKGROUND_ELEMENTS": "small graphic debris and secondary marks",
+    "MAIN_TEXT": "short oversized headline",
+    "SECONDARY_TEXT": "one or two short supporting callouts",
+    "ACCENT_SYMBOL": "decorative comic symbol",
+    "WARDROBE_STYLE": "simple stylized clothing or surface details",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "One enormous centered subject occupies roughly two-thirds of the canvas and overlaps the headline.",
+    "Explosive asymmetrical silhouette built from elastic limbs, bulging forms, flying fragments, and comic motion.",
+    "Flat hand-inked cartoon rendering with confident heavy black outlines and occasional thinner interior contour lines.",
+    "Warm cream paper field with coral-red, mustard-yellow, black, white, and tiny cool-blue accents.",
+    "Very large italic block headline spans the upper field with cream fill, red offset shadow, yellow keyline, and black edge accents.",
+    "Checkerboard bands act as cropped border fragments near opposite canvas edges.",
+    "Small starbursts, sparkle crosses, action streaks, splashes, crumbs, and outlined speech-like callouts orbit the subject.",
+    "Minimal depth: layered paper-cutout overlap rather than realistic perspective, volume, or environmental space.",
+    "High visual density around the subject balanced by broad unprinted cream negative space near the edges.",
+    "Lightly distressed screen-print finish with subtle ink misregistration and tactile off-white stock.",
+    "Playful, unruly, slightly grotesque late-20th-century novelty-advertising mood without copying any franchise.",
+    "Lighting stays flat and graphic; contrast comes from color blocking and black keylines, not gradients or cast shadows."
+  ],
+  "source_content_to_avoid": [
+    "Do not depict an anthropomorphic hamburger, sandwich, fast-food mascot, or food creature with detached eyeballs.",
+    "Do not recreate the running pose, protruding tongue, skeletal limb, floating eyeballs, or exploding sandwich anatomy.",
+    "Do not use the words FREAKY, WILDEST FREAKS, YUM, READY TO EAT, LET'S TRY, or close paraphrases.",
+    "Do not copy the exact red checker placement, original callout locations, or original character silhouette.",
+    "Do not include any recognizable franchise character, restaurant identity, creator signature, logo, watermark, or brand mark.",
+    "Do not repeat the original premise of a monstrous meal escaping while being eaten."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Retro gross-out editorial cartoon meets novelty food-ad poster and screen-printed comic ephemera.",
+    "composition": "A single oversized diagonal subject anchors the center while a massive headline pushes behind it; edge bands and callouts form a loose frame.",
+    "subject_placement": "Centered, slightly low, heavily overlapped, dynamically cropped by surrounding type and marks.",
+    "camera_and_perspective": "Near-orthographic poster view with only shallow overlap depth and no coherent vanishing point.",
+    "typography": "Custom italic display caps with irregular counters, outlined shadow layers, plus loose brush-script and comic callout lettering.",
+    "color_behavior": "Cream dominates; coral red and mustard yellow carry most graphic weight; black defines structure; blue appears sparingly as a surprise accent.",
+    "texture_and_finish": "Clean inked shapes softened by restrained paper tooth, subtle halftone, and slight screen-print registration drift.",
+    "mood": "Loud, mischievous, absurd, kinetic, and collectible."
+  },
+  "composition": {
+    "hierarchy": "Headline first at distance, central character first at close view, then two or three compact callouts.",
+    "portrait": "For 9:16, stack headline, character, and lower script while keeping the character dominant and the top/bottom checker bands shallow.",
+    "landscape": "For 16:9, stretch the headline across the upper-left to upper-right, place the character slightly off-center, and distribute callouts into lateral negative space.",
+    "spacing": "Keep the background largely blank cream; decorative debris should hug the action rather than become a full scene.",
+    "depth": "Use occlusion, offset outlines, and flying fragments only; avoid realistic perspective."
+  },
+  "typography": {
+    "headline": "Short, enormous, forward-leaning hand-drawn block capitals with cream face, coral-red offset shadow, mustard keyline, and selective black accents.",
+    "supporting": "Loose red brush script or compact comic capitals inside thin starburst outlines.",
+    "placement": "Headline occupies the top quarter to third and may be partially covered by the subject.",
+    "constraints": "Use only the requested new wording; no logos, signatures, or imitation brand names."
+  },
+  "color_palette": {
+    "paper_cream": "#F3F2E8",
+    "coral_red": "#F44352",
+    "mustard_yellow": "#F2D20A",
+    "ink_black": "#0D0D0B",
+    "cool_blue_accent": "#62C6F2",
+    "olive_shadow": "#74742A",
+    "usage": "Approximately 55% cream, 20% coral red, 17% mustard yellow, 6% black, and 2% cool accent colors."
+  },
+  "image_treatment": {
+    "rendering": "Flat 2D hand-inked cartoon illustration with solid fills and limited stipple or halftone.",
+    "linework": "Heavy black exterior contour, crisp but human interior marks, occasional offset colored keylines.",
+    "texture": "Subtle paper grain and restrained print wear; edges stay legible and graphic.",
+    "lighting": "Uniform flat illumination with no photoreal highlights, gradients, or cast shadows."
+  },
+  "design_rules": [
+    "Invent one unmistakable central character from a non-food subject for each poster.",
+    "Keep the headline to one or two short words and make it structurally dominant.",
+    "Use two checkerboard fragments, one thin starburst callout, and a controlled handful of motion marks.",
+    "Allow comic deformation and detached fragments, but keep the silhouette readable at thumbnail size.",
+    "Preserve generous cream negative space outside the central collision of type and figure.",
+    "Adapt the hierarchy rather than merely cropping when switching between 9:16 and 16:9."
+  ],
+  "do": [
+    "Use flat solid inks, muscular contours, asymmetric motion, and layered headline shadows.",
+    "Make the new subject weird, expressive, and instantly readable.",
+    "Keep all lettering original, short, and integrated into the composition.",
+    "Use restrained paper grain and slight registration drift."
+  ],
+  "avoid": [
+    "No anthropomorphic meals, hamburger anatomy, copied slogans, or recognizable IP.",
+    "No photorealism, 3D rendering, glossy gradients, cinematic lighting, or deep perspective.",
+    "No dense environmental illustration, collage, manga styling, graffiti mural treatment, or vector-perfect corporate polish.",
+    "No watermark, username, QR code, signature, logo, or meaningless microtext."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} poster in the Retro Gross-Out Pop Cartoon visual style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop or product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or surface styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Build one enormous centered subject occupying roughly two-thirds of the canvas, with an explosive asymmetrical silhouette and shallow paper-cutout overlap. Place a short, huge, forward-leaning hand-drawn block headline across the upper field, partly behind the subject, using a cream face, coral-red offset shadow, mustard-yellow keyline, and selective black accents. Add only two cropped checkerboard edge bands, one thin outlined starburst callout, sparkle crosses, motion streaks, and a few flying fragments clustered close to the action. Render with heavy black exterior contours, simpler interior ink lines, flat solid fills, and no coherent vanishing point. Use a warm cream paper field dominated by coral red and mustard yellow, with black structure and very sparse cool-blue or olive accents. Apply subtle screen-print grain and slight ink misregistration while keeping edges bold and readable. Lighting must remain completely flat and graphic. Preserve broad cream negative space near the outer edges. The mood is loud, mischievous, absurd, kinetic, and reminiscent of collectible late-twentieth-century novelty cartoon advertising without copying any artist, brand, or franchise. Avoid photorealism, 3D, gradients, glossy materials, deep perspective, cinematic lighting, dense scenery, collage, manga styling, logos, signatures, watermarks, QR codes, copied slogans, and meaningless microtext. Important content rule: match the visual system first, then change the source content. Use the supplied new subject, action, prop, location, and text; never reconstruct the source character, anatomy, pose, story, or wording.",
+  "negative_prompt": "photorealism, 3D render, glossy CGI, gradients, realistic shadows, cinematic lighting, detailed environment, deep perspective, vector-perfect corporate art, manga, anime, graffiti mural, collage, food mascot, hamburger monster, sandwich creature, floating eyeballs, copied pose, copied slogan, brand logo, signature, watermark, username, QR code, meaningless microtext, excessive noise, heavy grunge, blur, compression artifacts",
+  "examples": [
+    {
+      "case_name": "turbo-laundry",
+      "values": {
+        "SUBJECT": "an anthropomorphic front-loading washing machine with springy legs, a foamy round door, and wildly flapping socks",
+        "SUBJECT_ACTION": "sprinting sideways while ejecting a spiral of clean laundry",
+        "PRODUCT_OR_PROP": "a dented red detergent scoop held like a relay baton",
+        "LOCATION": "an abstract neighborhood laundromat suggested only by two tiny tile marks",
+        "BACKGROUND_ELEMENTS": "soap bubbles, clothespins, loose buttons, speed lines, and two checkerboard edge fragments",
+        "MAIN_TEXT": "SPIN OUT",
+        "SECONDARY_TEXT": "SO FRESH! / FULL SPEED",
+        "ACCENT_SYMBOL": "a four-point sparkle",
+        "WARDROBE_STYLE": "striped athletic sweatbands on thin rubber-hose limbs"
+      }
+    },
+    {
+      "case_name": "midnight-cactus",
+      "values": {
+        "SUBJECT": "a tall potted cactus character with crooked arms, a startled flower crown, and expressive geometric eyes",
+        "SUBJECT_ACTION": "dancing an impossible twist while needles shoot outward like confetti",
+        "PRODUCT_OR_PROP": "a tiny portable radio dangling from one arm",
+        "LOCATION": "a minimal desert dance floor implied by one crescent and two ground pebbles",
+        "BACKGROUND_ELEMENTS": "music notes, needle streaks, dust puffs, sparkles, and checkerboard corners",
+        "MAIN_TEXT": "PRICKLY BEAT",
+        "SECONDARY_TEXT": "STAY SHARP / ALL NIGHT",
+        "ACCENT_SYMBOL": "a crescent moon",
+        "WARDROBE_STYLE": "small white boots and a coral neckerchief"
+      }
+    },
+    {
+      "case_name": "cosmic-vacuum",
+      "values": {
+        "SUBJECT": "an old upright vacuum cleaner transformed into a rubber-limbed cosmic explorer with a clear bubble helmet",
+        "SUBJECT_ACTION": "surfing through zero gravity while sucking up stars and loose bolts",
+        "PRODUCT_OR_PROP": "a looping corrugated hose shaped like a comet trail",
+        "LOCATION": "minimal outer space represented by sparse stars on cream paper",
+        "BACKGROUND_ELEMENTS": "tiny planets, loose bolts, suction swirls, sparkle crosses, and checkerboard edge bands",
+        "MAIN_TEXT": "SPACE SUCKS",
+        "SECONDARY_TEXT": "CLEAN ORBIT / GO GO GO",
+        "ACCENT_SYMBOL": "a ringed planet",
+        "WARDROBE_STYLE": "bubble helmet and stubby white space boots"
+      }
+    },
+    {
+      "case_name": "typewriter-riot",
+      "values": {
+        "SUBJECT": "a chunky vintage typewriter character with bent paper arms, stomping key feet, and a sheet of paper as its expressive face",
+        "SUBJECT_ACTION": "hammering out letters so fast that keys, punctuation, and paper scraps burst into the air",
+        "PRODUCT_OR_PROP": "an oversized coral ink ribbon unspooling around the body",
+        "LOCATION": "an abstract studio desk suggested by one crooked baseline",
+        "BACKGROUND_ELEMENTS": "flying punctuation, paper curls, ink stars, motion ticks, and checkerboard edge fragments",
+        "MAIN_TEXT": "TYPE WILD",
+        "SECONDARY_TEXT": "MAKE NOISE / HIT IT",
+        "ACCENT_SYMBOL": "an exclamation mark",
+        "WARDROBE_STYLE": "tiny mustard gloves and white cartoon shoes"
+      }
+    }
+  ]
+}

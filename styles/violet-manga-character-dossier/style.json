@@ -1,0 +1,172 @@
+{
+  "style_name": "Violet Manga Character Dossier",
+  "style_slug": "violet-manga-character-dossier",
+  "style_version": "2.1.0",
+  "style_summary": "A collectible editorial character-profile poster system that combines a dominant cel-ink hero portrait with oversized cropped display type, modular dossier panels, a narrow vertical identity rail, and distressed violet-black print graphics on warm white stock.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "the original fictional character who dominates the poster",
+    "SUBJECT_ACTION": "the character's expressive action or stance",
+    "PRODUCT_OR_PROP": "one story-specific prop or equipment item",
+    "LOCATION": "the fictional context implied by the profile",
+    "BACKGROUND_ELEMENTS": "the inset portrait, data modules, and contextual graphic fragments",
+    "MAIN_TEXT": "the short dominant codename or headline",
+    "SECONDARY_TEXT": "the character name, role, and compact dossier microcopy",
+    "ACCENT_SYMBOL": "one simple original emblem used as a repeated visual key",
+    "WARDROBE_STYLE": "the original costume silhouette, materials, and color blocking",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A single original cel-ink character dominates the central field at roughly two-thirds of the image height, with assertive foreshortening and a clean collectible-cover silhouette.",
+    "The poster uses an asymmetrical editorial dossier grid: a left information stack, a large rounded central portrait frame, and a narrow black vertical identity rail at the far edge.",
+    "One enormous uppercase word is cropped by the top edge as a violet background layer, while a second condensed black name or codename creates the primary readable headline.",
+    "Warm off-white paper remains the majority field, balanced by saturated violet panels, deep black typography, white knockouts, and very small hot-magenta accents.",
+    "Character rendering is crisp manga-inspired cel illustration with decisive black contour lines, simplified planar shadows, sharp white highlights, and controlled anatomical stylization.",
+    "A secondary monochrome violet close-up portrait sits behind the main figure inside the central frame, adding depth without becoming a full scenic background.",
+    "Information density is high but disciplined: boxed metadata cards, micro labels, thin dividers, dotted matrices, diagonal ticks, tiny numbering, and barcode-like marks align to a strict modular grid.",
+    "Graphic decoration uses diagonal energy slashes, clipped corner marks, short speed-line clusters, dot halftones, and small original emblems instead of ornamental illustration.",
+    "Surfaces carry subtle paper grain, dry-ink wear, scratched pigment, and halftone breakup while all major type and character edges remain sharp.",
+    "Lighting stays graphic and high contrast rather than cinematic: flat poster illumination, bold cel shadows, bright specular accents, and no realistic cast-shadow environment.",
+    "The overall mood is confident, kinetic, premium, and archival, resembling an original limited-edition comic character dossier rather than a narrative scene."
+  ],
+  "source_content_to_avoid": [
+    "Do not depict Mirko, Rumi Usagiyama, My Hero Academia characters, or any recognizable franchise character.",
+    "Do not use rabbit ears, a rabbit-tail costume, a white sleeveless bodysuit with purple thigh-high boots, or a rabbit-themed identity.",
+    "Do not recreate the muscular white-haired woman, her exact face, orange-brown skin treatment, hand-on-hip pose, forward boot crop, or body silhouette.",
+    "Do not use the words RABBIT, MIRKO, RUMI USAGIYAMA, PRO HERO, MY HERO ACADEMIA, UA, or the quoted slogan from the reference.",
+    "Do not reuse the reference bunny icon, franchise logo, stylized hero insignia, signatures, Japanese title mark, barcode data, or creator identity.",
+    "Do not copy the exact placement, proportions, border geometry, right-rail lettering, or card contents of the source poster.",
+    "Do not reproduce the source story premise of a rabbit-themed academy superhero profile.",
+    "Do not include any watermark, username, platform mark, QR code, real brand mark, or protected entertainment logo."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Premium manga character key art fused with a dense editorial dossier, collectible card, and technical profile-poster system.",
+    "composition_and_layout": "A dominant foreground figure overlaps a rounded portrait panel; modular text blocks and metadata occupy the margins; a cropped typographic layer anchors the top; a vertical black rail locks one outer edge.",
+    "subject_placement": "The subject is full- or three-quarter-body, centered slightly off-axis, cropped assertively, and separated from the background by a clean ink contour and value contrast.",
+    "camera_and_perspective": "A mild low viewpoint and selective foreshortening give presence, while the surrounding interface remains flat and orthographic.",
+    "typography_style": "Oversized condensed grotesk capitals, tight tracking, stacked vertical labels, small technical uppercase microcopy, and occasional compact multilingual-style glyph clusters.",
+    "color_behavior": "Warm white is the canvas; violet is the dominant chromatic family; black defines structure; magenta is a sparing signal accent; the character may carry one restrained warm counter-color.",
+    "graphic_elements": "Rounded frames, inset monochrome portraits, fact cards, dots, arrows, slashes, tiny rules, corner cuts, emblem stamps, and barcode-like line groups.",
+    "texture_and_finish": "Printed paper tooth, fine halftone, distressed violet ink, localized scratches, and slight registration character without muddy noise.",
+    "lighting": "Flat graphic illumination translated into cel-shaded planes and narrow hard-edged highlights.",
+    "mood": "Bold, athletic, self-assured, kinetic, and catalogued like a rare issue or field dossier.",
+    "things_to_avoid": "Franchise identity, copied character anatomy, photorealism, glossy 3D rendering, cinematic scenery, vaporwave glow, generic cyberpunk UI, empty minimalist layouts, and uncontrolled grunge."
+  },
+  "composition": {
+    "grid": "Use a disciplined asymmetrical three-zone grid with a modular information stack, a large rounded character frame, and a narrow vertical identity rail.",
+    "portrait_scale": "Let the main figure occupy about 60 to 72 percent of the canvas height; permit controlled overlap across frame and headline boundaries.",
+    "headline_hierarchy": "Place a huge violet uppercase word partly beyond the top crop, then a shorter black codename at a readable editorial scale.",
+    "depth": "Keep the dossier geometry flat; create only three depth layers: typographic paper field, monochrome inset portrait, and foreground cel-ink character.",
+    "ratio_adaptation": "For 4:5, use a taller central portrait with stacked side modules; for 5:4, widen the data band and move the vertical identity rail to the far right without rotating the whole composition."
+  },
+  "typography": {
+    "display": "Ultra-bold condensed sans serif capitals with tight spacing, hard vertical strokes, and occasional dry-ink distress.",
+    "secondary": "Narrow uppercase sans serif with expanded tracking for the fictional name, role, unit, and classification.",
+    "microcopy": "Small technical labels, compact numbering, thin rules, and brief two-to-four-word metadata only.",
+    "vertical_type": "Use one short readable codename or role stacked vertically in white on a black rail.",
+    "text_accuracy": "Render only the supplied fictional text; keep the main codename legible and let tiny decorative data remain minimal rather than inventing brand copy."
+  },
+  "color_palette": {
+    "paper_white": "#F4F1ED",
+    "violet": "#6D25C8",
+    "deep_violet": "#35105F",
+    "black": "#080808",
+    "signal_magenta": "#E5007D",
+    "character_highlight": "#FFFFFF",
+    "distribution": "Approximately 48 percent warm white, 27 percent violet family, 17 percent black, 5 percent character-specific warm counter-color, and 3 percent signal magenta."
+  },
+  "image_treatment": {
+    "medium": "Original manga-inspired digital cel illustration composited into an editorial print-poster layout.",
+    "linework": "Confident black outer contour, thinner interior anatomy and garment lines, tapered ink accents, and no soft airbrushed edges.",
+    "shading": "Two to three clean tonal planes per material with narrow hard highlights and selective halftone shadow breakup.",
+    "print_finish": "Subtle warm paper grain, violet dry-ink wear, sparse scratch marks, and controlled halftone dots that do not obscure faces or text.",
+    "background_portrait": "A single monochrome violet close-up derived from the same fictional character, cropped differently from the main figure and kept behind the foreground silhouette."
+  },
+  "design_rules": [
+    "Preserve the three-zone dossier hierarchy even when changing subjects, props, roles, or aspect ratio.",
+    "Keep one large foreground character and one same-character monochrome inset portrait; do not add a crowd.",
+    "Use warm white, violet, black, and signal magenta as the stable system, with at most one restrained character-specific counter-color.",
+    "Make the main codename short, uppercase, fictional, and readable; keep all supporting copy compact and original.",
+    "Align cards, dots, dividers, and rail elements to a strict grid so the high density still feels intentional.",
+    "Use distress as a print finish localized to violet fields and large type, never as global digital noise.",
+    "Change the character archetype, action, equipment, emblem, name, and story context for every case.",
+    "Keep all logos, emblems, uniforms, names, and classifications fictional and unconnected to existing franchises."
+  ],
+  "do": [
+    "Create an original character with a distinct silhouette, readable gesture, and one clear story prop.",
+    "Keep the character face and main codename crisp while the large violet background word may show dry-ink wear.",
+    "Use boxed profile modules, a cropped top word, a monochrome inset portrait, and a vertical rail in every sample.",
+    "Balance kinetic diagonal marks with orthographic grid alignment and generous narrow gutters.",
+    "Adapt the modules intelligently between portrait and landscape rather than stretching a fixed poster."
+  ],
+  "avoid": [
+    "Avoid rabbits, academy superheroes, copied costumes, recognizable anime characters, protected logos, and source wording.",
+    "Avoid photoreal people, glossy 3D figures, painterly concept art, soft watercolor, or Western superhero rendering.",
+    "Avoid complex scenic backgrounds, multiple full characters, cinematic lens blur, volumetric light, and deep perspective environments.",
+    "Avoid pastel rainbow palettes, neon cyan dominance, excessive gradients, or losing the warm-white and violet hierarchy.",
+    "Avoid illegible oversized gibberish, paragraphs of fake text, watermarks, signatures, usernames, QR codes, and platform marks.",
+    "Avoid heavy global static, JPEG artifacts, muddy speckle, and texture that damages clean ink contours."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Violet Manga Character Dossier\" visual style.\n\nUse case: stylized-concept.\nAsset type: finished collectible character-profile poster.\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp or equipment: {PRODUCT_OR_PROP}\nImplied location: {LOCATION}\nBackground and dossier elements: {BACKGROUND_ELEMENTS}\nMain text, verbatim: \"{MAIN_TEXT}\"\nSecondary text, verbatim: \"{SECONDARY_TEXT}\"\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe and styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nMatch the style fidelity lock before changing content. Build a disciplined asymmetrical three-zone dossier grid: modular information cards on one side, a large rounded central portrait frame, and a narrow black vertical identity rail on the outer edge. Place one original foreground character at roughly two-thirds canvas height with assertive foreshortening, plus one monochrome violet close-up of the same character behind them. Crop one enormous distressed violet uppercase word beyond the top edge and set the supplied short codename in ultra-bold condensed black capitals as the primary readable headline. Use narrow tracked uppercase for secondary copy, minimal technical micro-labels, thin dividers, dotted matrices, diagonal ticks, clipped corner marks, small emblem stamps, and barcode-like line groups. Keep warm off-white paper dominant, with saturated violet, deep black, white knockouts, tiny signal-magenta accents, and no more than one restrained warm counter-color on the character. Render the character as crisp original manga-inspired cel illustration with decisive black contours, simplified planar shadows, narrow hard highlights, and controlled anatomical stylization. Use flat graphic lighting and only three depth layers: paper typography, violet inset portrait, and foreground character. Add subtle paper tooth, localized dry-ink wear, fine halftone, and sparse scratches without obscuring the face or main text. Adapt the modules for the chosen aspect ratio instead of stretching the composition. All names, symbols, uniform details, story roles, and labels must be fictional and original.\n\nAvoid: recognizable franchise characters, rabbit motifs, academy-superhero cues, copied poses or costumes, real logos, protected names, exact source wording, photorealism, glossy 3D, painterly rendering, Western superhero anatomy, cinematic scenery, deep-perspective environments, multiple full characters, cyan-dominant cyberpunk UI, rainbow gradients, global static, muddy grain, gibberish main type, watermarks, signatures, usernames, QR codes, and platform marks.\n\nImportant content rule: preserve the reference-level visual system through the listed anchors, but use a new subject, action, prop, setting, emblem, text, costume, and story premise. The result must feel like an original limited-edition character dossier, not a recreation of the source.",
+  "negative_prompt": "Recognizable anime or comic franchise character, Mirko, Rumi Usagiyama, My Hero Academia, rabbit ears, rabbit costume, rabbit emblem, muscular white-haired rabbit woman, copied source pose, copied source layout, original source names or slogans, academy superhero, real logo, brand mark, watermark, username, signature, QR code, photoreal person, glossy 3D render, painterly concept art, Western superhero style, multiple full figures, cinematic environment, deep perspective, neon cyan cyberpunk interface, rainbow gradient, soft watercolor, global noise, muddy texture, illegible main headline, paragraph-length fake text.",
+  "examples": [
+    {
+      "case_name": "signal-courier",
+      "values": {
+        "SUBJECT": "Nia Kade, an original athletic electromagnetic courier with cropped dark hair and a focused expression",
+        "SUBJECT_ACTION": "springing diagonally forward while twisting to check a wrist-mounted route display",
+        "PRODUCT_OR_PROP": "a collapsible signal baton and compact cross-body dispatch satchel",
+        "LOCATION": "an elevated metro interchange in a fictional near-future city",
+        "BACKGROUND_ELEMENTS": "a monochrome violet ID close-up, abstract route-map fragments, classification cards, platform numbers, and diagonal transit ticks",
+        "MAIN_TEXT": "VEKTOR",
+        "SECONDARY_TEXT": "NIA KADE / SIGNAL COURIER / UNIT 17",
+        "ACCENT_SYMBOL": "an original split-arrow emblem",
+        "WARDROBE_STYLE": "white and black cropped transit jacket, violet armored trousers, magenta fastening tabs, and practical high-top boots"
+      }
+    },
+    {
+      "case_name": "abyss-salvage-pilot",
+      "values": {
+        "SUBJECT": "Mara Sol, an original deep-sea salvage pilot with a short silver undercut and calm determined eyes",
+        "SUBJECT_ACTION": "turning toward the viewer while bracing a sealed exploration helmet against one hip",
+        "PRODUCT_OR_PROP": "a round pressure helmet and slim sonar tablet",
+        "LOCATION": "a fictional hadal salvage station represented as dossier context rather than a literal scene",
+        "BACKGROUND_ELEMENTS": "a monochrome violet face profile, depth rings, specimen codes, pressure cards, and sparse sonar arcs",
+        "MAIN_TEXT": "ABYSS",
+        "SECONDARY_TEXT": "MARA SOL / SALVAGE PILOT / DEPTH 09",
+        "ACCENT_SYMBOL": "an original angular nautilus emblem",
+        "WARDROBE_STYLE": "white pressure suit with black seals, violet rib panels, brass clasps, and compact utility gloves"
+      }
+    },
+    {
+      "case_name": "dune-mech-racer",
+      "values": {
+        "SUBJECT": "Juno Rhee, an original desert mech racer with swept black hair, amber goggles, and a sharp competitive grin",
+        "SUBJECT_ACTION": "kneeling beside a compact turbine wheel while tightening one armored glove",
+        "PRODUCT_OR_PROP": "a portable turbine wheel with exposed fins and a small diagnostic wrench",
+        "LOCATION": "a fictional salt-flat racing grid encoded through profile graphics rather than scenery",
+        "BACKGROUND_ELEMENTS": "a monochrome violet helmet portrait, lap data, angular track fragments, machine-class cards, and speed slashes",
+        "MAIN_TEXT": "TORQUE",
+        "SECONDARY_TEXT": "JUNO RHEE / DUNE RACER / GRID 04",
+        "ACCENT_SYMBOL": "an original lightning-wheel emblem",
+        "WARDROBE_STYLE": "white moto armor with black joint panels, violet belt hardware, restrained amber shell plates, and no cape"
+      }
+    },
+    {
+      "case_name": "sky-seed-archivist",
+      "values": {
+        "SUBJECT": "Eli Voss, an original rooftop seed archivist with long braided auburn hair and an observant expression",
+        "SUBJECT_ACTION": "standing in three-quarter profile while releasing three luminous seed capsules from an open palm",
+        "PRODUCT_OR_PROP": "a transparent specimen case containing geometric seed capsules",
+        "LOCATION": "a fictional aerial conservatory represented through archival profile notation",
+        "BACKGROUND_ELEMENTS": "a monochrome violet botanical close-up, altitude bars, specimen cards, leaf geometry, and wind-direction ticks",
+        "MAIN_TEXT": "CANOPY",
+        "SECONDARY_TEXT": "ELI VOSS / SKY BOTANIST / ARCHIVE 22",
+        "ACCENT_SYMBOL": "an original compass-leaf emblem",
+        "WARDROBE_STYLE": "white field coat with black seam lines, violet harness panels, restrained moss-green pockets, and lightweight utility boots"
+      }
+    }
+  ]
+}

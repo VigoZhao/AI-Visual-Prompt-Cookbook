@@ -1,0 +1,164 @@
+{
+  "style_name": "Cyan Cream Barcode Sport Editorial",
+  "style_slug": "cyan-cream-barcode-sport-editorial",
+  "style_version": "1.0.0",
+  "style_summary": "A high-energy editorial advertising poster style that combines saturated low-angle fashion photography, massive black geometric headline type, cream poster margins, cyan color-block bands, barcode-like edge marks, and clean commercial print finish.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "Primary person, object, or scene focus for the poster.",
+    "SUBJECT_ACTION": "Large readable motion or pose that creates diagonal energy.",
+    "PRODUCT_OR_PROP": "Product, prop, gear, vehicle, accessory, or hero object featured without brand marks.",
+    "LOCATION": "Outdoor or architectural setting with bold flat color surfaces.",
+    "BACKGROUND_ELEMENTS": "Simple secondary details that support the poster without crowding it.",
+    "MAIN_TEXT": "Short oversized headline set in heavy black type.",
+    "SECONDARY_TEXT": "Small supporting label or campaign line.",
+    "ACCENT_SYMBOL": "Abstract black graphic symbol or separator that is not a logo.",
+    "WARDROBE_STYLE": "Styling direction, material color, silhouette, or fashion treatment.",
+    "STYLE_FIDELITY_ANCHORS": "Observable style traits that must remain visible in the generated image.",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate.",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Poster-first editorial ad composition with a cream outer frame and bold cyan color-block bands.",
+    "Oversized heavy black sans-serif headline type dominates the upper half and overlaps the photo area.",
+    "Low-angle wide-lens photography makes the subject feel monumental, close to the viewer, and dynamically cropped.",
+    "A single hero subject or hero object fills the lower image field with clean negative space above.",
+    "Saturated commercial palette: cream base, cyan sky or panel, red or coral architecture, and one electric apparel accent.",
+    "Barcode-like vertical tick marks and small black registration dots sit along the left and right poster edges.",
+    "Hard graphic contrast between flat typography and realistic sunlit photography.",
+    "Clean glossy athletic-editorial mood with sharp edges, legible type, and controlled print grain.",
+    "Large abstract black accent symbol appears near the headline as a graphic punctuation mark, not as a brand logo.",
+    "Text hierarchy uses very short phrases, tight spacing, and blocky cropped letterforms."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original activewear brand, payment brand, product names, or logo marks.",
+    "Do not copy the exact headline, small product text, or bottom signature placement.",
+    "Do not recreate the same woman, yoga-stretch pose, blue leggings, yellow sports bra, or hand-on-foot silhouette.",
+    "Do not reuse the red wall and window arrangement as the same scene.",
+    "Do not include recognizable watermarks, platform marks, QR codes, usernames, or campaign signatures.",
+    "Do not create a lookalike of the original symbol mark or any protected brand icon."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Commercial sports-fashion editorial poster with photographic hero image and magazine-scale typography.",
+    "layout": "Cream poster canvas with cyan horizontal blocks, large black type stacked in a compressed grid, and a full-bleed photo field below the headline.",
+    "subject_placement": "Hero subject is shot from below, cropped by frame edges, and scaled larger than life.",
+    "camera_perspective": "Wide-angle low perspective with strong diagonal body or object lines.",
+    "texture_finish": "High-resolution glossy ad photography with subtle print grain, clean edges, and no distressed grunge.",
+    "mood": "Confident, kinetic, sunny, fashion-forward, and direct."
+  },
+  "composition": {
+    "frame": "Use a cream poster border with narrow side margins and graphic edge marks.",
+    "hierarchy": "Place the massive black headline in the top half, then let the low-angle photo rise under or behind it.",
+    "crop": "Crop the subject boldly at one or more edges so scale feels physical and immediate.",
+    "spacing": "Keep the visual system sparse and graphic; avoid cluttered retail detail."
+  },
+  "typography": {
+    "headline": "Use an ultra-heavy geometric sans-serif, all caps, black, very large, tightly spaced, and partially cropped or overlapped.",
+    "secondary": "Use small clean sans-serif text near the headline or lower poster field; keep it short and brand-neutral.",
+    "behavior": "Typography should feel like the primary graphic structure, not a caption added after the image."
+  },
+  "color_palette": {
+    "base": "Warm cream or pale yellow poster field.",
+    "primary_blocks": "Bright cyan or turquoise rectangular bands and sky fields.",
+    "photo_accents": "Tomato red, coral, powder blue, citrus yellow, and clean skin or material tones.",
+    "contrast": "Black type and symbols should have near-solid ink density against the pale and cyan fields.",
+    "proportions": "Approximately half pale cream/cyan graphic field, one-third saturated photographic color, and a compact electric accent."
+  },
+  "photographic_direction": {
+    "lens": "Low-angle wide-lens commercial photography, close to the subject.",
+    "lighting": "Bright sunlit outdoor light with crisp color and clean contrast.",
+    "rendering": "Real photographic detail for people, fabric, product surfaces, and architecture; graphic poster flatness comes from layout and color blocks.",
+    "finish": "Controlled print texture only, with sharp typography and no accidental digital noise."
+  },
+  "design_rules": [
+    "Build every image as a finished ad poster, not a plain photograph.",
+    "Use one dominant hero subject or object and keep supporting details minimal.",
+    "Keep the headline short, huge, black, and integrated into the composition.",
+    "Use cyan blocks and cream margins as structural poster elements.",
+    "Use side barcode ticks and registration dots as abstract print marks.",
+    "Preserve the low-angle monumental camera language across both vertical and horizontal variants.",
+    "Use new subjects, new props, new text, and new locations for every case."
+  ],
+  "do": [
+    "Use bold crop, diagonal motion, and close low-angle perspective.",
+    "Keep typography clean, legible, black, geometric, and oversized.",
+    "Use saturated commercial color with a cream and cyan poster system.",
+    "Add small barcode-like edge marks and clean registration dots.",
+    "Keep content brand-neutral and free of protected identity marks."
+  ],
+  "avoid": [
+    "No source brand names, protected logos, watermarks, QR codes, or platform marks.",
+    "No yoga-stretch recreation, blue legging/yellow sports-bra mimicry, or source pose copy.",
+    "No dense product catalog layout, price tags, influencer screenshot UI, or social media chrome.",
+    "No gritty lo-fi distress, muddy noise, illegible typography, or random AI artifacts.",
+    "No generic fashion photo without the poster frame, cyan blocks, edge ticks, and giant black headline."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Cyan Cream Barcode Sport Editorial\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules as concrete visual requirements:\n- Composition: finished editorial advertising poster with warm cream outer frame, cyan rectangular color-block bands, low-angle photographic hero field, and sparse high-impact layout.\n- Subject scale: one dominant hero subject or object should feel monumental, close to the viewer, dynamically cropped, and larger than life.\n- Typography: set the main text in ultra-heavy black all-caps geometric sans-serif type, very large, tight, stacked, and overlapping the photo area without becoming illegible.\n- Color: use a cream and cyan poster system with saturated red or coral architecture or object color, powder blue or citrus accent colors, and solid black type.\n- Graphic elements: add barcode-like vertical edge ticks, small black registration dots, and one abstract black accent symbol that is clearly not a logo.\n- Photography: use crisp sunlit commercial photography, wide-lens low perspective, clean contrast, subtle controlled print texture, and sharp readable type.\n\nAvoid protected brand marks, watermarks, source-image text, source-image pose, source-image wardrobe, source-image product identity, social media UI, QR codes, dense catalog clutter, random logos, distorted anatomy, illegible letters, muddy noise, compression artifacts, and over-grunged texture.\n\nImportant content rule: match the style fidelity anchors first, then change the source content. Use new subjects, new scene details, new props or products, and new text while preserving the poster grammar.",
+  "negative_prompt": "source brand names, protected logos, payment brand marks, original headline, original product name, yoga-stretch pose, blue leggings with yellow sports bra, hand-on-foot silhouette, recognizable watermark, QR code, username, platform UI, copied logo symbol, crowded catalog layout, price labels, illegible typography, distorted hands, extra limbs, muddy digital noise, compression artifacts, oversharpened grit, low-resolution texture",
+  "examples": [
+    {
+      "case_name": "commuter-scooter",
+      "values": {
+        "SUBJECT": "a city courier turning a compact electric scooter through the frame",
+        "SUBJECT_ACTION": "leaning forward into a sharp corner with one arm stretched toward the handlebar",
+        "PRODUCT_OR_PROP": "matte silver compact electric scooter and neon messenger bag",
+        "LOCATION": "sunlit corner store exterior with a coral-painted side wall",
+        "BACKGROUND_ELEMENTS": "flat cyan sky block, cream poster band, sparse sidewalk edge, small barcode edge ticks",
+        "MAIN_TEXT": "ROLL WITH IT",
+        "SECONDARY_TEXT": "city issue 04",
+        "ACCENT_SYMBOL": "abstract black route-loop symbol, not a logo",
+        "WARDROBE_STYLE": "acid yellow windbreaker, powder blue utility shorts, white socks, clean sport styling",
+        "STYLE_FIDELITY_ANCHORS": "cream frame, cyan bands, giant black type, low-angle wide-lens crop, saturated coral wall, edge barcode ticks, clean athletic editorial finish",
+        "SOURCE_CONTENT_TO_AVOID": "no original sportswear brand, no payment brand, no yoga pose, no blue leggings and yellow bra pairing, no copied logo mark, no original headline"
+      }
+    },
+    {
+      "case_name": "pool-dive",
+      "values": {
+        "SUBJECT": "a swimmer launching from a starting block",
+        "SUBJECT_ACTION": "arching forward with one arm slicing across the foreground",
+        "PRODUCT_OR_PROP": "clear swim goggles and a turquoise lane float",
+        "LOCATION": "outdoor public pool with tomato-red tile wall and bright cyan sky",
+        "BACKGROUND_ELEMENTS": "simple pool lane line, cream top band, clean registration dots on the poster edges",
+        "MAIN_TEXT": "DIVE IN",
+        "SECONDARY_TEXT": "summer lane test",
+        "ACCENT_SYMBOL": "bold black wave-ring icon, not a logo",
+        "WARDROBE_STYLE": "citrus orange swim cap, cobalt one-piece suit, glossy sport materials",
+        "STYLE_FIDELITY_ANCHORS": "oversized black all-caps headline, cream and cyan poster blocks, low-angle monumental subject, sparse ad layout, clean print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no original model, no yoga stretch, no activewear brand text, no payment mark, no source bottom signature, no protected logo"
+      }
+    },
+    {
+      "case_name": "court-skate",
+      "values": {
+        "SUBJECT": "a skater crouched beside a longboard on a painted outdoor court",
+        "SUBJECT_ACTION": "reaching down to tighten a wheel while looking past the camera",
+        "PRODUCT_OR_PROP": "mint longboard with orange wheels and a small metal skate tool",
+        "LOCATION": "blue sports court beside a red garage door",
+        "BACKGROUND_ELEMENTS": "flat cyan rectangle above the headline, cream side border, sparse court line",
+        "MAIN_TEXT": "LOCK IT IN",
+        "SECONDARY_TEXT": "street fit series",
+        "ACCENT_SYMBOL": "solid black split-circle symbol, not a logo",
+        "WARDROBE_STYLE": "lime mesh jersey, pale gray cargo pants, clean sport-fashion styling",
+        "STYLE_FIDELITY_ANCHORS": "giant black typography, cream border, cyan top block, red architectural field, low-angle close crop, barcode side marks",
+        "SOURCE_CONTENT_TO_AVOID": "no lululemon-like symbol, no original slogan, no yoga apparel pose, no blue leggings, no copied woman or red wall window layout"
+      }
+    },
+    {
+      "case_name": "market-run",
+      "values": {
+        "SUBJECT": "a runner balancing a mesh crate of citrus fruit",
+        "SUBJECT_ACTION": "stepping up from the curb with the crate angled toward the lens",
+        "PRODUCT_OR_PROP": "orange mesh produce crate and lightweight running watch without branding",
+        "LOCATION": "sunlit open-air market wall painted coral red",
+        "BACKGROUND_ELEMENTS": "simple awning edge, cyan sky panel, cream poster margin, minimal black edge ticks",
+        "MAIN_TEXT": "FRESH MOVE",
+        "SECONDARY_TEXT": "morning route",
+        "ACCENT_SYMBOL": "abstract black sun-disc mark, not a logo",
+        "WARDROBE_STYLE": "powder blue technical jacket, lemon shorts, clean running shoes",
+        "STYLE_FIDELITY_ANCHORS": "poster-ad composition, massive black type in the upper half, low-angle wide-lens subject crop, cream and cyan blocks, saturated red architecture, clean registration marks",
+        "SOURCE_CONTENT_TO_AVOID": "no original brand marks, no payment logo, no yoga stretch story, no source outfit color pairing, no copied headline, no recognizable source identity"
+      }
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "style_name": "Scarlet Cloth Marker Flyer Style",
+  "style_slug": "scarlet-cloth-marker-flyer-style",
+  "style_version": "1.0.0",
+  "style_summary": "A raw handmade flyer style built from a saturated scarlet cloth or paper ground, one oversized flat cutout-like central object, rough black marker lettering, scattered doodle callouts, visible wrinkles, grain, and casual nightlife-poster energy.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "The new main subject, object, food, product, or visual centerpiece.",
+    "SUBJECT_ACTION": "The simple action, pose, placement, or object behavior.",
+    "PRODUCT_OR_PROP": "A supporting object, offer item, tool, product, or prop that is not from the source image.",
+    "LOCATION": "A minimal event, counter, shop, room, street, or venue setting.",
+    "BACKGROUND_ELEMENTS": "Small scribbles, callouts, wrinkles, labels, texture details, or secondary scene hints.",
+    "MAIN_TEXT": "Large rough headline text to integrate across the composition.",
+    "SECONDARY_TEXT": "Small handwritten callouts, times, notes, or microcopy that are new and not from the source.",
+    "ACCENT_SYMBOL": "A doodled separator, star, arrow, bubble, glass, ticket, flash mark, or simple sketch symbol.",
+    "WARDROBE_STYLE": "Wardrobe, styling, or object personality treatment, kept raw and handmade.",
+    "STYLE_FIDELITY_ANCHORS": "Observable style traits that must remain visible in the generated sample.",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate.",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Saturated scarlet red cloth or poster-paper background fills almost the entire frame.",
+    "Visible vertical folds, soft creases, fiber texture, print grain, and uneven surface shadows remain prominent.",
+    "One oversized central subject dominates the poster, rendered as a flat cutout-like object with simple color fills.",
+    "Black marker handwriting is rough, thick, uneven, slightly smudged, and placed directly over the image.",
+    "A giant main headline crosses the center or lower center and partially overlaps the central subject.",
+    "Small handwritten callouts sit around the margins, with underlines, circles, arrows, and boxed notes.",
+    "Palette stays limited: hot scarlet ground, near-black ink, warm cream/off-white highlights, one saturated accent color, and small dirty texture tones.",
+    "Illustration is naive and analog, with imperfect edges, dry marker gaps, and no polished vector geometry.",
+    "Composition feels like a DIY party handbill or photocopied fabric flyer: dense but casual, energetic, and unrefined.",
+    "Lighting is flat and print-like, with only shallow cloth shadows from wrinkles, not cinematic depth."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a peeled banana, banana peel, banana silhouette, or banana character.",
+    "Do not use the words Saturday, Dec 06, Dancing Queen, Tequila Shots, Go Classy, Classico, Ahlo, Dobel, Masai, or the reservation phone-number premise.",
+    "Do not repeat the exact nightclub schedule, reservation flyer story, tequila promotion, or late-night party copy.",
+    "Do not copy the eyelash marks on a fruit-like body, the same speech bubble position, or the same bottom signature placement.",
+    "Do not include brand marks, venue marks, creator signatures, usernames, QR codes, platform UI, or watermarks.",
+    "Do not preserve the same central vertical fruit shape, peeled prop, or yellow peel structure.",
+    "Do not trace the exact text layout, date block, time block, or phone-number block from the reference.",
+    "Do not make the sample a close substitute by changing only the date, venue, or drink name."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Raw analog marker event flyer over a photographed or scanned scarlet cloth surface.",
+    "composition_and_layout": "A single large central object anchors the frame, with a massive rough headline crossing it and small handwritten notes scattered around the edges.",
+    "subject_placement": "The subject is centered or slightly low-centered, cropped large enough to interrupt the main text and force the writing to wrap around it.",
+    "camera_or_perspective": "Flat front-facing poster view with minimal depth; the background surface is visible as a physical wrinkled sheet.",
+    "typography_style": "Hand-scrawled uppercase marker, inconsistent baseline, irregular scale, casual underlines, boxed callouts, circled phrases, and scribble emphasis marks.",
+    "color_palette_behavior": "Dominant scarlet red field with black ink, warm cream or yellowish object fills, one saturated accent color, and dirty paper/fiber noise.",
+    "graphic_elements": "Short marker rays, bubbles, underlines, hand-drawn icons, arrows, drink-ticket-like symbols, boxes, scribbled stars, and casual marginal notes.",
+    "texture_and_finish": "Wrinkled cloth or folded poster texture, scanned grain, small stains, uneven ink pressure, smudged black strokes, and analog print softness.",
+    "lighting": "Mostly flat diffuse light with subtle shadow inside folds and creases, no glossy studio lighting.",
+    "mood": "Scrappy, funny, nightlife-adjacent, handmade, loud, and intentionally unpolished."
+  },
+  "composition": {
+    "primary_structure": "Use one dominant central object or simplified figure, scaled large enough to overlap the main headline.",
+    "text_hierarchy": "Place one huge rough headline across the middle, then scatter six to ten smaller handwritten callouts around the margins.",
+    "background": "Keep the scarlet cloth or paper ground visible and textured across the full image.",
+    "density": "Keep the layout busy with marker notes but avoid complex illustrated scenery.",
+    "cropping": "Allow the central subject to crop slightly or press close to the text, while still reading clearly.",
+    "icon_system": "Use simple one-line doodles, rays, underlines, bubbles, boxes, arrows, and tiny props as punctuation."
+  },
+  "typography": {
+    "lettering": "All text should look hand-drawn with a thick black marker, uneven pressure, imperfect alignment, and rough edges.",
+    "headline": "The main text is oversized, loose, and poster-dominant, crossing the central object instead of sitting in a clean type box.",
+    "secondary_text": "Small callouts are casual, cramped, off-axis, and sometimes underlined, circled, or boxed.",
+    "texture": "Letterforms show dry marker drag, wobble, smudge, and inconsistent stroke width.",
+    "avoid": "Avoid polished fonts, vector lettering, perfect kerning, drop shadows, bevels, neon effects, or clean editorial typography."
+  },
+  "color_palette": {
+    "dominant_ground": "Scarlet red, tomato red, hot red, or blood-orange red covers most of the frame.",
+    "ink": "Near-black marker ink with rough edges and dry gaps.",
+    "light_fill": "Warm cream, off-white, pale yellow, or soft beige for the central subject highlights.",
+    "accent": "One saturated accent such as bright yellow, cobalt blue, acid green, or chalky white, used sparingly.",
+    "texture_tones": "Subtle darker red fold shadows, dirty graphite flecks, and warm paper stains.",
+    "palette_rule": "Keep the palette loud but limited; the red field and black marker must dominate."
+  },
+  "image_treatment": {
+    "rendering_mode": "A hybrid of flat naive illustration and photographed wrinkled cloth or poster-paper texture.",
+    "line_quality": "Thick loose black marker strokes with wobble, skipped ink, smudges, and quick-drawn confidence.",
+    "surface": "Visible fabric or folded-paper texture, vertical wrinkles, soft crease shadows, grain, and slight scanning noise.",
+    "depth": "Minimal object depth; the central subject reads as a flat painted cutout placed on the red surface.",
+    "lighting": "Diffuse, frontal, and print-like with shallow wrinkle shadows only."
+  },
+  "design_rules": [
+    "Start with a full-frame scarlet cloth or folded poster-paper ground with visible wrinkles.",
+    "Place one oversized simplified subject in the center and let it interrupt the text hierarchy.",
+    "Use thick black marker lettering directly on top of the image, not clean digital type.",
+    "Add multiple small margin callouts, underlines, circles, boxes, arrows, and one-line doodle icons.",
+    "Keep the color system limited to red ground, black ink, warm cream or pale subject tones, and one accent color.",
+    "Make the surface feel physical: creased, grainy, slightly dirty, and scanned.",
+    "Change all literal source content while keeping the party-handbill density and handwritten energy."
+  ],
+  "do": [
+    "Preserve the scarlet wrinkled surface as the dominant background.",
+    "Keep the central object large, flat, naive, and slightly awkward.",
+    "Use rough black marker typography with messy underlines, bubbles, and boxed notes.",
+    "Let the main headline overlap the subject and feel drawn by hand.",
+    "Include visible cloth folds, paper grain, smudges, and imperfect ink pressure.",
+    "Invent new subjects, new event text, new props, and new story premises for every sample."
+  ],
+  "avoid": [
+    "Banana imagery, peeled fruit anatomy, yellow peel structures, or fruit-character eyelash marks.",
+    "The original party copy, exact date, tequila promotion, reservation numbers, venue names, or signature marks.",
+    "Photorealistic food photography, polished product ads, clean vector posters, 3D render, anime polish, or glossy editorial design.",
+    "Smooth gradients, perfect typography, clean UI layout, symmetrical corporate composition, or digital stickers.",
+    "Watermarks, QR codes, logos, usernames, platform marks, creator IDs, or brand names.",
+    "Dense realistic scenery that hides the red cloth ground or weakens the marker-flyer system."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Scarlet Cloth Marker Flyer Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: full-frame scarlet red wrinkled cloth or folded poster-paper ground, one oversized flat cutout-like central subject, a giant rough black marker headline crossing the center and partly overlapping the subject, plus scattered small marginal callouts.\n- Typography: all lettering is hand-scrawled in thick black marker, with uneven baseline, dry ink gaps, casual underlines, circles, boxed notes, arrows, speech-bubble-like frames, and inconsistent scale.\n- Color: hot scarlet red dominates the image; use near-black marker ink, warm cream or pale yellow subject highlights, one saturated accent color, dirty red fold shadows, and tiny graphite texture flecks.\n- Texture and lighting: visible cloth fibers, vertical wrinkles, paper creases, scanned grain, smudged marker edges, shallow wrinkle shadows, flat diffuse light, no cinematic depth.\n- Graphic elements: one-line doodle icons, short marker rays, rough stars, wavy underlines, arrows, circled phrases, small boxed notes, and quick handwritten microcopy around the subject.\n\nAvoid: banana imagery, peeled fruit forms, the original party words or schedule, reservation phone numbers, tequila promotion, brand or venue names, signatures, watermarks, QR codes, logos, usernames, platform marks, photorealism, polished fonts, clean vector art, 3D render, anime polish, smooth gradients, glossy product photography, or dense realistic scenes.\n\nImportant content rule: match the reference style first, then change the source content. Use new subjects, new scene details, new props or products, and new text, while preserving the style fidelity anchors.",
+  "negative_prompt": "No banana, no peeled fruit, no yellow peel structure, no fruit character, no eyelashes on a fruit-like body, no Saturday text, no Dec 06 text, no Dancing Queen, no tequila promotion, no reservation phone numbers, no Classico, no Ahlo, no Dobel, no Masai, no signature, no watermark, no QR code, no logo, no username, no platform UI, no photorealism, no polished vector art, no clean fonts, no 3D render, no anime style, no smooth gradients, no glossy product advertisement, no dense realistic background.",
+  "examples": [
+    {
+      "case_name": "midnight-florist",
+      "values": {
+        "SUBJECT": "an oversized paper-wrapped bouquet of white lilies and blue leaves, simplified as a flat cutout shape",
+        "SUBJECT_ACTION": "standing upright in the center as if pasted onto the red cloth",
+        "PRODUCT_OR_PROP": "a tiny torn paper ticket and one crooked pair of scissors near the lower edge",
+        "LOCATION": "after-hours flower kiosk counter suggested only by one rough black ground line",
+        "BACKGROUND_ELEMENTS": "wrinkled scarlet cloth, black marker price-note scribbles, a circled side note, short rays, rough underlines, and dusty ink specks",
+        "MAIN_TEXT": "MOON BLOOM",
+        "SECONDARY_TEXT": "walk-ins late, soft stems, bring a friend",
+        "ACCENT_SYMBOL": "small doodled flower burst",
+        "WARDROBE_STYLE": "object-only still life with playful paper wrapping, no human figure",
+        "STYLE_FIDELITY_ANCHORS": "scarlet wrinkled cloth ground, oversized flat central subject, thick black marker headline, scattered marginal callouts, hand-drawn boxes and circles, limited cream-blue-yellow accents, visible grain and smudged ink",
+        "SOURCE_CONTENT_TO_AVOID": "no banana, no peeled fruit, no yellow peel shape, no original party copy, no tequila notes, no reservation numbers, no venue signatures, no copied date or time block"
+      }
+    },
+    {
+      "case_name": "bike-fix-night",
+      "values": {
+        "SUBJECT": "a large crooked bicycle wheel with a chunky hand pump crossing through it",
+        "SUBJECT_ACTION": "tilted diagonally as the dominant object across the center",
+        "PRODUCT_OR_PROP": "two tiny patch-kit squares and a loose valve cap",
+        "LOCATION": "sidewalk repair table implied by a rough bottom line",
+        "BACKGROUND_ELEMENTS": "scarlet folded poster texture, marker arrows, a boxed service note, little speed ticks, and one sketchy wrench icon",
+        "MAIN_TEXT": "FIX IT FAST",
+        "SECONDARY_TEXT": "chain check, air free, no appointment",
+        "ACCENT_SYMBOL": "zigzag lightning arrow",
+        "WARDROBE_STYLE": "object-only mechanical poster with naive handmade distortion",
+        "STYLE_FIDELITY_ANCHORS": "red cloth fill, central flat object, rough black hand lettering, big overlapping headline, small scribbled callouts, boxed note, doodle icon, grain, wrinkles, limited accent color",
+        "SOURCE_CONTENT_TO_AVOID": "no banana silhouette, no peel flaps, no nightclub schedule, no tequila or drink notes, no reservation phone block, no original names or signature marks"
+      }
+    },
+    {
+      "case_name": "dumpling-window",
+      "values": {
+        "SUBJECT": "a stacked bamboo dumpling basket with steam drawn as quick black squiggles",
+        "SUBJECT_ACTION": "sitting large and front-facing in the center, slightly overlapping the headline",
+        "PRODUCT_OR_PROP": "one tiny sauce dish and a folded order slip",
+        "LOCATION": "small takeout window suggested by a single uneven counter line",
+        "BACKGROUND_ELEMENTS": "creased red cloth surface, circled snack note, underlined corner text, marker steam lines, and scattered black speckles",
+        "MAIN_TEXT": "STEAM NIGHT",
+        "SECONDARY_TEXT": "six pieces, extra chili, open window",
+        "ACCENT_SYMBOL": "small doodled chili spark",
+        "WARDROBE_STYLE": "food-object poster with flat naive edges and no realistic food photography",
+        "STYLE_FIDELITY_ANCHORS": "scarlet wrinkled background, oversized central flat object, black marker typography crossing the subject, rough callouts, circled phrase, wavy underlines, cream and yellow fills, dirty scanned texture",
+        "SOURCE_CONTENT_TO_AVOID": "no fruit body, no peel shape, no eyelashes, no Saturday or Dec text, no tequila promotion, no reservation phone numbers, no copied speech bubble"
+      }
+    },
+    {
+      "case_name": "laundry-mixtape",
+      "values": {
+        "SUBJECT": "a chunky portable cassette player with one loose sock draped beside it",
+        "SUBJECT_ACTION": "lying large on the red cloth as if found on a laundromat folding table",
+        "PRODUCT_OR_PROP": "a small detergent cap and a curled receipt strip",
+        "LOCATION": "laundromat counter hinted by a quick black baseline",
+        "BACKGROUND_ELEMENTS": "hot red wrinkled fabric, circled volume note, boxed last-load note, little music ticks, wavy underline, and grainy smudges",
+        "MAIN_TEXT": "SPIN MIX",
+        "SECONDARY_TEXT": "last load, warm cycle, side b",
+        "ACCENT_SYMBOL": "tiny doodled music note",
+        "WARDROBE_STYLE": "object-only retro appliance treatment with awkward flat proportions",
+        "STYLE_FIDELITY_ANCHORS": "full scarlet cloth, large central cutout object, crude black marker headline, surrounding handwritten notes, arrows and boxes, one accent doodle, visible wrinkles, uneven ink, flat lighting",
+        "SOURCE_CONTENT_TO_AVOID": "no banana, no peel, no fruit character, no club date, no tequila shot copy, no reservations, no venue or brand signatures, no copied lower-right mark"
+      }
+    }
+  ]
+}

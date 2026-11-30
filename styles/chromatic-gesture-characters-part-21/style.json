@@ -1,0 +1,159 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 21",
+  "style_slug": "chromatic-gesture-characters-part-21",
+  "style_summary": "Part 21 of Chromatic Gesture Characters: the body becomes space: a sleeping-face island, stairs in a palm, a universe in an eye and a free bird shadow, explored through top-down, low-angle, close-up and side-projection views.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-specific content exclusions",
+    "SUBJECT": "New character identity and a small number of theme-bearing objects",
+    "ACTION": "Readable physical interaction and emotional expression",
+    "DESIGN_DIRECTION": "The case concept and its visible contribution to hierarchy and silhouette",
+    "PALETTE_DIRECTION": "Roles of saturated colors within the shared chromatic system",
+    "MAIN_TEXT": "Only visible wording, exact uppercase spelling without added punctuation",
+    "PORTRAIT_PLAN": "Composition intention for the 9:16 image",
+    "LANDSCAPE_PLAN": "Composition intention for the 16:9 image"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build monumental asymmetric organic silhouettes from interlocking circles, flattened capsules, wedges and flowing contour cuts; exaggerate scale and reduce anatomy into expressive graphic masses.",
+    "[CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing.",
+    "[CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground.",
+    "[CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic.",
+    "[CORE] Let one clear visual relationship carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space.",
+    "[FLEX] The body can become landscape, architecture or cosmic space; human scale, viewpoint, crop and spatial logic are open design variables. Preserve simple shapes and one immediately legible surreal idea.",
+    "[FLEX] Explore overhead island topography, a low-angle palm staircase, an extreme eye close-up and a side-view impossible shadow. Large blank spaces are as important as colored masses.",
+    "[FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions.",
+    "Part 9 content: three-ball juggler, shoe tying, horseshoe magnet and elephant fountain; replace these concepts.",
+    "Part 10 content: rolling pin cook, percussionist, magnifying eye and chameleon; replace these concepts.",
+    "Part 11 content: squeezed citrus, roller skater, lantern carrier and pelican; replace these concepts.",
+    "Part 12 content: paper airplane release, archer, abacus and seal with ball; replace these concepts.",
+    "Part 13 content: conductor, puzzle pieces, mushroom and woodpecker; replace these concepts.",
+    "Part 14 content: zipper, weightlifting, watering a flower and kangaroo; replace these concepts.",
+    "Part 15 content: cello, sweeping broom, yo-yo and flamingo; replace these concepts.",
+    "Part 16 content: pancake flip, handbell, jump rope and whale; replace these concepts.",
+    "Part 17 content: bubble blowing, flag bearer, typewriter and pangolin; replace these concepts.",
+    "Part 18 content: boxing, ice cream cone, combing hair and sea turtle; replace these concepts.",
+    "Part 19 content: tennis, opening mail, wrench and owl; replace these concepts.",
+    "Part 20 content: coffee grinder, ribbon dancer, rubber stamp and walrus; replace these concepts."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part 21: user requests wholly different creative angles. Replace activity-with-prop subjects with four surreal spatial metaphors. A face becomes an island, a palm becomes architecture, an eye contains an orbit, and a shadow becomes a bird."
+  },
+  "composition": {
+    "hierarchy": "Surreal spatial relationship first, radically different scales and silhouettes second, small caption third. Keep visual complexity low.",
+    "negative_space": "Use paper gaps to separate limbs and objects and to carry the caption; no decorative panel framing.",
+    "ratio_adaptation": "Use the applicable case plan. Portrait may stack or climb; landscape may unfold or stretch. Do not crop a finished portrait to fill the landscape."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside, approximately 4 to 7 percent of image height as a complete text block, subordinate to the illustration",
+    "copy": "Render MAIN_TEXT verbatim once. Line breaks are flexible; no additional punctuation, byline, labels or fabricated logo."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Each case must use a distinct viewpoint and transform anatomy or shadow into a new spatial relationship.",
+    "Keep limb and hand anatomy intentionally simplified but physically readable; no accidental extra appendages.",
+    "Surreal transformations must be deliberate and readable; avoid random floating accessories or busy fantasy scenery.",
+    "Keep the exact short caption clearly readable with generous separation from the focal face and object.",
+    "Produce a full-bleed artwork on off-white paper, without a framed mockup or photographic scene.",
+    "Keep color count controlled and reduce background detail to marks necessary for the case."
+  ],
+  "do": [
+    "Use large asymmetric masses with small facial marks.",
+    "Use white gaps as structural parts of the gesture.",
+    "Recompose both ratios deliberately.",
+    "Keep texture integrated with ink and preserve clean silhouette contours."
+  ],
+  "avoid": [
+    "Copying the source character, angry pose, steam icons or signature.",
+    "Photorealistic people, shiny toy renderings, generic cute mascots or outlined cartoons.",
+    "Huge headline typography, dense labels, decorative stars and extra logos.",
+    "Four identical centered seated poses with different accessories.",
+    "Repeating the prior person-holding-an-oversized-tool format; mere accessory substitution does not meet this brief."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} surreal editorial poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nSPATIAL RELATIONSHIP AND EMOTION: {ACTION}\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: if 9:16, follow this portrait direction: {PORTRAIT_PLAN} If 16:9, follow this landscape direction: {LANDSCAPE_PLAN} Use only the plan appropriate to the requested ratio. Make a coherent single image with natural paper margins.\n\nTEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. Flexible line breaks in a meaningful empty pocket. No other text or logo.\n\nPRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no additional words, signatures, logos, watermark, angry source character, steam puffs, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, coarse canvas weave, oversized headline or gratuitous decoration.",
+  "negative_prompt": "Source angry man, steam puffs, original caption, creator oval stamp, copied identity, watermark, logo, extra text, punctuation, extra limbs, disconnected grips, glossy 3D toy, photorealism, outlined cartoon, coarse weave, distress scratches, huge headline, clutter, frames, poster mockup; no previous saxophone, pear, umbrella, book, dough, bicycle, dog walker, camera, topiary, diver, chess knight or box-stack concepts. No pottery wheel, kite, accordion or stretching cat. No tea pouring, needle thread, bowling or snail. No paint roller, padlock/key, tightrope or toucan. No origami, headphones, canoe or crab. No folding fan, telescope, hourglass or curled fox. No juggling balls, sneaker tying, magnet or elephant fountain. No rolling pin, drum, magnifying glass or chameleon. No squeezed citrus, roller skates, lantern or pelican. No paper airplane, bow and arrow, abacus or seal. No conductor, jigsaw puzzle, mushroom or woodpecker. No zipper, barbell, watering can or kangaroo. No cello, broom, yo-yo or flamingo. No frying pan, handbell, jump rope or whale. No bubble wand, flag, typewriter or pangolin. No boxing gloves, ice cream cone, comb or sea turtle. No tennis racket, envelope, wrench or owl. No coffee grinder, ribbon dance, rubber stamp or walrus. No ordinary activity-with-prop substitution.",
+  "examples": [
+    {
+      "case_name": "inner-tides",
+      "values": {
+        "SUBJECT": "A monumental sleeping pink human face seen straight from above, shaped like a single island within one simple cobalt oval water field. Coral cheek, closed black eyelid and reduced black nose curve. One tiny emerald sailboat with one offwhite triangular sail beside the cheek establishes immense scale.",
+        "ACTION": "The head itself is the island: face surface merges into island silhouette without a neck or body. Boat floats in blue negative space beside it, never on the face. No coastline details, buildings, trees or extra boats. Calm dream state.",
+        "DESIGN_DIRECTION": "An overhead map and a sleeping portrait become one image. Large smooth facial masses contrast with one minuscule boat. Keep the blue water field isolated within ample offwhite paper.",
+        "PALETTE_DIRECTION": "Hot pink and coral organic masses, cobalt and emerald spatial counterweights, near-black reduced features, offwhite paper. Matte fine grain and localized dark spray shadows; no photorealistic landscape.",
+        "MAIN_TEXT": "INNER TIDES",
+        "PORTRAIT_PLAN": "Tall oval blue field, sleeping island diagonally through it, tiny boat in lower right water pocket; caption upper left outside water.",
+        "LANDSCAPE_PLAN": "Wide blue field, face island lies horizontally across left and middle, tiny boat occupies water pocket right; caption above water at upper right."
+      }
+    },
+    {
+      "case_name": "small-steps",
+      "values": {
+        "SUBJECT": "One monumental upright hot-pink hand, palm facing viewer, its four bent fingers forming four broad ascending architectural steps. Thumb is a single coral side mass. One tiny emerald-clad human silhouette with two arms and two legs stands on the lowest cobalt-tinted finger tread.",
+        "ACTION": "The hand is deliberately impossible living architecture. Four broad finger terraces climb upward as one connected hand, not extra separate hands. Tiny person faces the ascent. Wrist enters frame below. No rails, buildings, tools or extra people.",
+        "DESIGN_DIRECTION": "Low viewpoint looks upward at palm architecture. Monumental rounded steps and huge blank paper gaps make the tiny climber feel brave. Treat it as spare graphic surrealism, not a rendered building.",
+        "PALETTE_DIRECTION": "Hot pink and coral organic masses, cobalt and emerald spatial counterweights, near-black reduced features, offwhite paper. Matte fine grain and localized dark spray shadows; no photorealistic landscape.",
+        "MAIN_TEXT": "SMALL STEPS",
+        "PORTRAIT_PLAN": "Hand towers up from bottom; four finger terraces climb diagonally toward upper right, tiny climber low center, caption upper left.",
+        "LANDSCAPE_PLAN": "Huge palm enters diagonally from lower right; finger stair terraces progress left to right across middle, tiny climber at first step left; caption above a wide empty gap."
+      }
+    },
+    {
+      "case_name": "another-sky",
+      "values": {
+        "SUBJECT": "Extreme close-up of one pink human eye region: a single huge almond-shaped eye with offwhite sclera, cobalt circular iris and black circular pupil. Inside the cobalt iris one thin emerald elliptical orbital ring surrounds the pupil, carrying one tiny coral planet.",
+        "ACTION": "An eye becomes a miniature cosmos. Orbital ring and planet stay entirely inside iris, one eye only. Curved coral eyelid and tiny black eyebrow fragment frame it; no eyelashes, stars, nose, second eye or full face.",
+        "DESIGN_DIRECTION": "Macro crop turns looking into a universe. The eccentric orbital ring is the lone impossible element, framed by monumental flat eyelids and offwhite negative space.",
+        "PALETTE_DIRECTION": "Hot pink and coral organic masses, cobalt and emerald spatial counterweights, near-black reduced features, offwhite paper. Matte fine grain and localized dark spray shadows; no photorealistic landscape.",
+        "MAIN_TEXT": "ANOTHER SKY",
+        "PORTRAIT_PLAN": "Eye tilted diagonally to span portrait width, pink upper and lower face planes cropped at edges; iris central, caption in clean offwhite pocket at bottom.",
+        "LANDSCAPE_PLAN": "Eye stretches horizontally across most of width, cobalt iris offset right and orbit clearly contained; small caption in offwhite pocket upper left."
+      }
+    },
+    {
+      "case_name": "let-it-wander",
+      "values": {
+        "SUBJECT": "One monumental upright pink human figure in an enormous hot-pink rounded coat with coral side shading, tiny emerald collar, cobalt trousers and tiny near-black profile face. Hands quietly behind back. A single near-black bird-shaped ground shadow extends from the persons two feet. Bird silhouette has one beak, two broad outstretched wings and one tapered tail.",
+        "ACTION": "The large person remains still while their connected ground shadow takes the silhouette of a soaring bird. Bird is exclusively a flat shadow, not an animal or a second body. No scenery, extra figures or additional shadows. The pink coat must occupy more colored area than the black shadow.",
+        "DESIGN_DIRECTION": "A monumental rounded pink coat seen in side profile contrasts with its bird-shaped shadow viewed obliquely from above. Pink person occupies about 55 percent of colored area, shadow about 35 percent, blue and green accents the remainder. Paper separates the silhouettes except at the feet. Inner freedom expressed through an impossible shadow.",
+        "PALETTE_DIRECTION": "Hot pink and coral organic masses, cobalt and emerald spatial counterweights, near-black reduced features, offwhite paper. Matte fine grain and localized dark spray shadows; no photorealistic landscape.",
+        "MAIN_TEXT": "LET IT WANDER",
+        "PORTRAIT_PLAN": "Large hot-pink coated person fills upper half, small head near top; connected bird shadow extends diagonally down from feet into lower half with two spread wings and a beak. Caption in upper left offwhite pocket.",
+        "LANDSCAPE_PLAN": "Large pink coated person fills left half, feet near bottom center; connected bird shadow sweeps toward right across lower right, with two visible wings and a beak. Caption upper right within broad paper space."
+      }
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "style_name": "Electric Blue Selection Fashion Editorial",
+  "style_slug": "electric-blue-selection-fashion-editorial",
+  "style_version": "2.1",
+  "style_summary": "A monochrome fashion-magazine cover system built around an oversized blurred environmental portrait, a sharply rendered color subject inset, condensed editorial typography, and a vivid electric-blue dashed selection marquee with square handles.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "the featured creative professional or cultural subject",
+    "SUBJECT_ACTION": "the subject's controlled editorial pose or gesture",
+    "PRODUCT_OR_PROP": "one restrained object that supports the subject's profession or story",
+    "LOCATION": "a clean studio, workshop, gallery, or architectural setting",
+    "BACKGROUND_ELEMENTS": "one oversized monochrome contextual image plus sparse editorial details",
+    "MAIN_TEXT": "a short one-word uppercase masthead",
+    "SECONDARY_TEXT": "brief issue metadata, two feature headlines, small deck copy, and a large issue numeral",
+    "ACCENT_SYMBOL": "an electric-blue dashed rectangular selection marquee with four solid square corner handles",
+    "WARDROBE_STYLE": "minimal contemporary editorial wardrobe with strong silhouette and no visible branding",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A full-bleed grayscale fashion photograph fills the canvas and is enlarged until limbs or clothing crop beyond multiple edges.",
+    "The background photograph is soft, motion-blurred, and slightly pixel-soft while retaining dramatic black-to-white tonal contrast.",
+    "A second, sharply focused color portrait occupies the middle of the page as the only natural-color photographic zone.",
+    "The color portrait is framed by an electric cobalt-blue dashed rectangular selection marquee with four oversized solid square corner handles.",
+    "A huge white uppercase condensed sans-serif masthead spans the upper zone and partially overlaps the imagery.",
+    "Small white issue metadata sits around the masthead using clean geometric sans-serif typography and generous tracking.",
+    "Two compact white editorial feature blocks balance the lower left and lower right, mixing bold condensed headlines with smaller plain-sans deck copy.",
+    "A large elegant white serif issue numeral anchors a lower corner and contrasts with the condensed display typography.",
+    "The palette is overwhelmingly black, white, and cool gray, with natural skin or material color restricted to the inset and electric blue restricted to the marquee.",
+    "The page feels like an experimental independent fashion magazine cover: cool, precise, youthful, and deliberately unfinished through visible editing-interface grammar.",
+    "Typography and photography interlock in a dense vertical hierarchy while narrow margins and a few quiet gray zones preserve legibility.",
+    "Fine print and a small abstract barcode-like graphic may appear as editorial furniture, but no real scannable code, logo, or publication identity is used."
+  ],
+  "source_content_to_avoid": [
+    "The original curly-haired young fashion model, their recognizable face, blue-eyed expression, diagonal leaning pose, dark jacket, or necklace.",
+    "The original oversized reclining body photograph and its exact crop, limb arrangement, or black footwear silhouette.",
+    "The words FOCUS, HOW FASHION MAKE YOU CONFIDENCE, SPECIAL INTERVIEW, ALESHA LILIANA, THE BEST OF 09, or the original date and volume labels.",
+    "The original fashion-confidence interview premise and the exact pairing of cover-story blurbs.",
+    "The original website address, magazine identity, barcode, numbers, and any real scannable code.",
+    "Any copied face, brand mark, publication logo, username, signature, watermark, platform mark, or creator identity.",
+    "The exact dimensions, placement, and crop of the source selection rectangle.",
+    "Any near-duplicate layout that preserves all original text locations and subject anatomy without meaningful content change."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Experimental independent fashion-editorial magazine cover with visible image-editing interface language.",
+    "composition_and_layout": "A full-bleed monochrome background image establishes scale; a single central color inset creates the focal layer; oversized masthead above, two feature columns below, and an issue numeral near a lower corner form a dense editorial stack.",
+    "subject_placement": "The sharp subject is medium-close and intentionally cropped inside a central rectangle, while a second view of the body or environment becomes an enlarged abstract grayscale backdrop.",
+    "camera_and_perspective": "Editorial portrait photography with direct eye-level or slightly tilted framing; moderate focal compression; graphic cropping is more important than spatial realism.",
+    "typography": "Tall condensed uppercase display sans, clean geometric sans for metadata, small readable sans for decks, and one high-contrast serif numeral.",
+    "color_behavior": "Approximately 80 percent grayscale, 15 percent restrained natural color in the inset, and 5 percent saturated cobalt blue used only for the selection-frame accent.",
+    "graphic_elements": "Dashed selection rectangle, solid square corner handles, fine divider-like type alignment, a fictional barcode-like block, and compact magazine furniture.",
+    "texture_and_finish": "Soft digital blur and mild pixel softness in the background contrasted with crisp typography, crisp blue geometry, and a clean color portrait.",
+    "lighting": "Soft fashion-studio light on the subject; the background is converted to luminous grayscale with deep clothing blacks and pale gray open areas.",
+    "mood": "Cool, self-aware, editorial, youthful, and art-directed, with the sense of a cover caught mid-layout in a design application."
+  },
+  "composition": {
+    "canvas": "Use the full canvas as a magazine cover with no outer border.",
+    "background_layer": "Scale a grayscale contextual portrait or action detail beyond the canvas so at least two edges crop the figure or environment.",
+    "focal_layer": "Place one sharp color portrait near the center, sized to roughly 38-52 percent of canvas width and 32-48 percent of canvas height depending on ratio.",
+    "marquee_layer": "Trace the focal portrait with a cobalt-blue dashed rectangle and four solid corner handles; keep it visibly graphic, straight, and unshadowed.",
+    "type_hierarchy": "Reserve the upper band for the masthead and metadata; balance two short feature columns around the lower third; place a large serif issue numeral toward a lower corner.",
+    "ratio_adaptation": "For 4:5, stack the masthead, inset, and cover lines vertically; for 5:4, preserve the same hierarchy but widen the inset and distribute the two feature blocks farther apart."
+  },
+  "typography": {
+    "masthead": "Very large white tall condensed grotesk in uppercase, tight tracking, flat fill, no outline or shadow.",
+    "feature_heads": "Bold white condensed uppercase in short ragged lines, placed over sufficiently dark regions.",
+    "metadata": "Small white geometric sans with wide tracking for date, issue, and volume-like labels.",
+    "deck_copy": "Small regular white sans, sentence case, short measure, simple leading.",
+    "issue_number": "Large elegant white Didone-style serif numeral, allowed to overlap a quiet gray area.",
+    "text_integrity": "Use only the supplied short fictional text; keep it correctly spelled and do not invent brands, URLs, or real publication marks."
+  },
+  "color_palette": {
+    "paper_white": "#F4F4F2",
+    "cool_gray": "#B7B8BA",
+    "charcoal": "#202124",
+    "ink_black": "#050505",
+    "electric_blue": "#005BFF",
+    "usage": "Monochrome dominates; natural subject color is localized; electric blue appears only on the selection marquee and handles."
+  },
+  "photographic_direction": {
+    "background": "Use an enlarged alternate view or contextual detail rendered in high-contrast grayscale with directional motion blur and selective pixel softness.",
+    "inset": "Use a crisp editorial portrait with realistic skin and fabric, controlled expression, soft frontal or side light, and a clean shallow-depth background.",
+    "relationship": "The background and inset show the same case concept without duplicating the exact same crop; the background reads as abstraction and the inset reads as identity.",
+    "finish": "Contemporary magazine retouching, authentic texture, no plastic skin, no cinematic color grading, and no artificial depth effects on typography or marquee."
+  },
+  "design_rules": [
+    "Keep the color portrait as the single strongest focal point and the only substantial area of natural color.",
+    "Use electric blue exclusively for the dashed selection marquee and four square handles.",
+    "Maintain a clear masthead-to-inset-to-feature-copy hierarchy at both aspect ratios.",
+    "Balance lower-left and lower-right cover lines without filling every available gap.",
+    "Let the oversized grayscale background crop aggressively so it reads as shape and tone rather than a second conventional portrait.",
+    "Keep graphic elements flat and precise, with no shadows, bevels, glow, or three-dimensional UI chrome.",
+    "Use fictional, concise editorial copy and one decorative non-scannable barcode-like motif only when space permits.",
+    "Adapt positions to the ratio while preserving the same relative hierarchy and visual tension."
+  ],
+  "do": [
+    "Preserve the black-white-gray dominance and isolated electric-blue accent.",
+    "Keep one blurred oversized backdrop and one crisp color inset.",
+    "Use short, legible, fictional magazine copy with varied typographic voices.",
+    "Crop boldly and allow image, type, and selection frame to overlap.",
+    "Keep the result photographic, editorial, and visibly art-directed."
+  ],
+  "avoid": [
+    "Do not reproduce the source person, pose, clothing, text, date, issue number, website, or publication identity.",
+    "Do not add logos, watermarks, usernames, QR codes, real barcodes, social-platform marks, or brand packaging.",
+    "Do not turn the layout into a clean corporate brochure, glossy luxury ad, scrapbook collage, web UI, or three-dimensional render.",
+    "Do not spread blue across the photograph, typography, or background; blue belongs only to the selection frame.",
+    "Do not use heavy film grain, glitch noise, chromatic aberration, halftone, torn paper, stickers, or decorative clutter.",
+    "Do not make the background and inset equally sharp or equally colorful."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished magazine-cover image in the \"Electric Blue Selection Fashion Editorial\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nMatch the style fidelity lock before introducing content novelty. Build a full-bleed experimental independent-fashion magazine cover. Use an oversized contextual photograph as the background, convert it to cool high-contrast grayscale, crop it beyond multiple canvas edges, and apply purposeful motion blur or pixel softness. Overlay one central medium-close editorial portrait in sharp natural color, occupying roughly two-fifths of the canvas. Surround only that portrait with a precise saturated cobalt-blue dashed rectangular selection marquee and four oversized solid square corner handles. Keep the frame flat, geometric, unshadowed, and unmistakably like an active selection in a design application.\n\nSet a huge white uppercase tall-condensed grotesk masthead across the upper zone with tight tracking. Add small widely tracked white issue metadata nearby. Place two compact white feature-story blocks in the lower left and lower right, combining bold condensed uppercase headings with small regular sans deck copy. Anchor one lower corner with a large elegant white Didone-style issue numeral. A small fictional non-scannable barcode-like decorative block may appear if space permits. Use only the supplied fictional wording and keep visible text correctly spelled.\n\nKeep the palette approximately 80 percent black, white, and cool gray; confine realistic natural color to the sharp inset portrait; reserve electric blue exclusively for the selection marquee. Use soft editorial studio light, realistic skin and fabric, crisp white type, and controlled negative space. The page should feel cool, youthful, precise, and intentionally caught mid-layout. Adapt the hierarchy to the requested ratio without changing the graphic grammar.\n\nAvoid logos, watermarks, usernames, creator IDs, QR codes, real scannable barcodes, real magazine names, brand marks, copied faces, copied source text, extra accent colors, blue-tinted photography, 3D text, shadows on the marquee, glossy corporate brochure styling, scrapbook clutter, illustration, cartoon rendering, heavy grain, glitch artifacts, chromatic aberration, torn paper, stickers, illegible text, and duplicated anatomy.\n\nImportant content rule: match the extracted visual system first, then change the source content. Use the new subject, scene, prop, action, background details, and text specified above while preserving every style fidelity anchor.",
+  "negative_prompt": "Copied source face or pose, source text, original publication identity, logos, brands, watermarks, usernames, QR codes, real barcodes, extra accent colors, blue-tinted imagery, multiple color insets, 3D type, bevels, shadows or glow on the selection frame, glossy corporate brochure, scrapbook collage, illustration, cartoon, CGI, heavy grain, halftone, glitch, chromatic aberration, torn paper, stickers, dense decorative clutter, unreadable typography, garbled words, duplicated limbs, malformed hands, plastic skin.",
+  "examples": [
+    {
+      "case_name": "ceramicist-form",
+      "values": {
+        "SUBJECT": "a middle-aged East Asian ceramic artist with a calm direct gaze",
+        "SUBJECT_ACTION": "turning slightly toward the camera while holding one hand near a finished vessel",
+        "PRODUCT_OR_PROP": "a sculptural matte stoneware vase",
+        "LOCATION": "a quiet daylight ceramics studio",
+        "BACKGROUND_ELEMENTS": "an oversized blurred grayscale view of hands shaping clay, shelves, and a dark apron",
+        "MAIN_TEXT": "FORM",
+        "SECONDARY_TEXT": "2027, FEBRUARY · VOL 03 · HANDS THAT SHAPE TOMORROW · STUDIO NOTES · MATERIAL 12",
+        "ACCENT_SYMBOL": "an electric-blue dashed rectangular selection marquee with four solid square corner handles",
+        "WARDROBE_STYLE": "charcoal work jacket over a plain cream shirt, clay-dusted but refined, no logos"
+      }
+    },
+    {
+      "case_name": "dancer-pulse",
+      "values": {
+        "SUBJECT": "a Black contemporary dancer with close-cropped hair and a focused expression",
+        "SUBJECT_ACTION": "pausing after a turn with one shoulder angled toward the lens",
+        "PRODUCT_OR_PROP": "a folded length of translucent rehearsal fabric",
+        "LOCATION": "a minimal concrete dance studio",
+        "BACKGROUND_ELEMENTS": "an oversized blurred grayscale sweep of a dancer in motion, floor reflections, and dark fabric arcs",
+        "MAIN_TEXT": "PULSE",
+        "SECONDARY_TEXT": "2027, APRIL · VOL 06 · MOTION BECOMES MEMORY · AFTER THE STAGE · EDITION 18",
+        "ACCENT_SYMBOL": "an electric-blue dashed rectangular selection marquee with four solid square corner handles",
+        "WARDROBE_STYLE": "architectural black rehearsal layers with clean seams and no logos"
+      }
+    },
+    {
+      "case_name": "architect-line",
+      "values": {
+        "SUBJECT": "an older South Asian woman architect with silver hair and a composed gaze",
+        "SUBJECT_ACTION": "looking up from a physical model while resting one hand on the table",
+        "PRODUCT_OR_PROP": "a small white folded-paper building model",
+        "LOCATION": "a bright modernist architecture studio",
+        "BACKGROUND_ELEMENTS": "an oversized blurred grayscale view of drafting arms, model fragments, and strong diagonal beams",
+        "MAIN_TEXT": "LINE",
+        "SECONDARY_TEXT": "2027, JUNE · VOL 08 · BUILDING QUIET FUTURES · THE HUMAN GRID · ISSUE 21",
+        "ACCENT_SYMBOL": "an electric-blue dashed rectangular selection marquee with four solid square corner handles",
+        "WARDROBE_STYLE": "structured slate blazer over a black mock neck, minimal jewelry, no logos"
+      }
+    },
+    {
+      "case_name": "florist-bloom",
+      "values": {
+        "SUBJECT": "a young Latino botanical artist with short dark curls and an assured expression",
+        "SUBJECT_ACTION": "leaning gently beside an asymmetrical arrangement while meeting the camera",
+        "PRODUCT_OR_PROP": "one sculptural arrangement of pale anthuriums and dark leaves",
+        "LOCATION": "a spare floral workshop with diffused window light",
+        "BACKGROUND_ELEMENTS": "an oversized blurred grayscale close-up of stems, hands, wrapping paper, and a dark worktable",
+        "MAIN_TEXT": "BLOOM",
+        "SECONDARY_TEXT": "2027, AUGUST · VOL 10 · NEW BOTANICAL LANGUAGE · CUT AND COMPOSE · STUDY 24",
+        "ACCENT_SYMBOL": "an electric-blue dashed rectangular selection marquee with four solid square corner handles",
+        "WARDROBE_STYLE": "minimal deep-brown utility shirt with tonal trousers and no visible branding"
+      }
+    }
+  ]
+}

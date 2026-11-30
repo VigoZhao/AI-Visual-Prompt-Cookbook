@@ -1,0 +1,137 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters Part36 Set02 — Inside Out",
+  "style_slug": "chromatic-gesture-characters-part-36-set-02",
+  "style_summary": "Four emotional graphic metaphors make inner states visible through one clear facial action: untangling knotted brows, holding back a comment behind a palm, releasing a long breath, and slowly opening protective hands. Preserve dominant pink expression masses, compact blue-green bodies and economical black marks.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined prioritized CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Joined source and prior-series content exclusions",
+    "SUBJECT": "Exact character count and visual identity",
+    "ACTION": "Concrete action with visible contact and emotional expression",
+    "MEANING": "Intended meaning shown through the image, not rendered as text",
+    "DESIGN_DIRECTION": "Case-specific silhouette, scale and visual tension",
+    "PORTRAIT_PLAN": "Independent tall composition",
+    "LANDSCAPE_PLAN": "Independent wide composition",
+    "MAIN_TEXT": "Exact small uppercase editorial caption"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] An enormous rounded hot-pink/coral facial region is the unmistakable focal mass, roughly two-thirds of the character's visible area. Broad pink hands may frame or cover parts of it. Warm pink/red remains much more extensive than blue-green clothing.",
+    "[CORE] Tiny emerald and cobalt body pieces tuck directly beneath the huge head: short bent legs, compact sleeves, broad stubby black shoes. Overlapping sculptural blobs, no long neck, lanky body or extended tubular limbs.",
+    "[CORE] Economical solid black eyes or eyelid curves, bold brows and a simple mouth curve. No white sclera, outlined pupils, long angular nose bridge or detailed cartoon features. One compact near-black hair shape.",
+    "[CORE] Large asymmetric round contours and flattened overlapping masses create a sculptural print poster. Keep surfaces graphic and matte rather than plush, inflated vinyl or glossy toy-like. No gaunt angular head, seams, shoelaces or conventional long-limbed cartoon.",
+    "[CORE] Saturated magenta/pink softly shifts toward coral across the enormous face. Cobalt and emerald are supporting accents; black anchors expression, hair and shoes. Open neutral off-white paper.",
+    "[CORE] Fine low-contrast print stipple and selective soft airbrush darkening at overlaps, preserving broad smooth gradients. No coarse scratches, charcoal crumbs or heavy gritty floor shadow.",
+    "[FLEX] One decisive action per case makes the emotion legible: a knotted brow line is pulled loose, a hand holds back a comment, a slumped cheek and long exhale release tension, or two palms open a narrow view of the face.",
+    "[FLEX] Vary head tilt and internal shape rhythm: tangled black crown, horizontal covering palm, diagonal outward breath, and vertical hand opening. Recompose ratios while retaining pink dominance and tiny supporting body."
+  ],
+  "source_content_to_avoid": [
+    "Original angry seated man's giant sideways ear, nostril steam pair, exact hair, caption and creator stamp.",
+    "Part34 smile mask, cheek-cradle, stop palm and shoulder support; Part35 dog leash, infant, tiny chair and offered flower stories.",
+    "Rejected Part35 style drift: dominant blue trousers/green shirt, small head, white eyeballs and long limbs.",
+    "Existing separate Part36 media/badge concepts, character brands or logos. No screenshot UI, signatures, extra captions, hearts, arrows or irrelevant decorative objects."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The original and Part34 reference use monumental warm pink expressive masses and compact cool supporting forms. Part35 v1 drifted to long clothed bodies; its v2 correction restored proportion but remained more circular and softly modeled.",
+    "reusable_system": "Retain warm dominant face, compressed body, economical black marks, broad graphic contours, matte fine grain and local airbrush; give each new emotion one clear graphic action.",
+    "scope": "New Part36 batch after repeated feedback about creative clarity and style continuity. Existing Part36 directory belongs to a separate set and is preserved; this batch is saved as Set02. New internal-emotion situations replace the external stories of Part35."
+  },
+  "composition": {
+    "hierarchy": "Read pink expression and decisive action first, black metaphor second, quiet caption third.",
+    "negative_space": "Space separates knot loops and pulling hands; the horizontal palm reads across the lower face; breath sweeps into paper from lips; a vertical gap between palms reveals one eye and part of a smile.",
+    "ratio_adaptation": "Wide compositions change head angle and spread only the relevant action. Do not lengthen the body or make clothing dominant."
+  },
+  "typography": {
+    "family": "Compact bold black uppercase grotesk sans-serif",
+    "role": "Small quiet aside in paper space, one or two short lines",
+    "copy": "Exact MAIN_TEXT once without punctuation, no extra words."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Pink/magenta and coral dominate. Emerald/cobalt form a small supporting body. Black marks, hair and shoes anchor the figure on neutral off-white."
+  },
+  "image_treatment": {
+    "medium": "Matte sculptural character screen print with smooth cut-shape contours",
+    "texture": "Fine closely spaced low-contrast stochastic ink stipple, about 1 to 2 pixels at 1500-pixel short edge, mainly inside saturated and black forms. Barely visible paper grain. Preserve smooth pink/coral gradients; no coarse scratches, charcoal crumbs, distress or brown aged paper.",
+    "edges_and_light": "Clean bounded contours, softly diffuse interior airbrush at overlaps and coral-to-pink shifts; no glossy 3D or gritty floor shadow."
+  },
+  "design_rules": [
+    "Preserve dominant pink facial mass, compact body and simple black features.",
+    "Use one readable metaphor and action per image; no unrelated symbols or decorative objects.",
+    "Keep both arms/hands owned and connected; the brow knot is a clean printed graphic and the other actions are ordinary voluntary gestures.",
+    "Keep the knot, covering palm, breath and opening palms distinct at thumbnail size.",
+    "Use the exact quiet caption once with no logos or other text.",
+    "Recompose wide/tall independently while keeping emotion, contact and warm/cool area hierarchy."
+  ],
+  "do": [
+    "Show the action physically rather than illustrate an abstract label.",
+    "Give each case a different graphic rhythm and emotional expression.",
+    "Preserve pink dominance and short compact supporting limbs.",
+    "Keep fine matte grain and clean expressive black marks."
+  ],
+  "avoid": [
+    "Reusing dog, baby, chair, flower or Part34 poses.",
+    "Generic giant-head smiles with interchangeable small props.",
+    "Long clothed bodies, white eyes, plush toy shading, wounds, extra hands or complex anatomy.",
+    "Giant text, branded badges, UI, explanatory arrows and unrelated decorations."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} graphic emotion poster on neutral off-white matte paper. A monumental pink expression with a tiny compressed blue-green body, using flat sculptural cut-shapes and fine print grain.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nDECISIVE ACTION: {ACTION}\nMEANING: {MEANING} Communicate it visually, do not render this explanation.\nDESIGN INTENTION: {DESIGN_DIRECTION}\n\nRATIO: For 9:16 use {PORTRAIT_PLAN} For 16:9 use {LANDSCAPE_PLAN} Follow only the requested ratio. Preserve pink dominant area, compact connected body and decisive action.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once without quotation marks or punctuation. Quiet small bold black uppercase sans-serif aside in paper space; use one or two short lines, letters about 2% of canvas height and block approximately a quarter width or less. No other wording, logo or creator stamp.\n\nPRINT: Fine closely spaced low-contrast stochastic ink stipple, about 1 to 2 pixels at 1500-pixel short edge, mainly in saturated/black forms. Barely visible paper grain. Smooth pink-to-coral color shift, soft dark airbrush restricted to overlap/contact. Crisp bounded graphic silhouette. Flat matte character print, not a plush/vinyl toy or glossy 3D render. No coarse scratches or gritty floor shadow.\n\nCONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nKeep one clear gesture. No realistic flesh, wounds, extra people/limbs, arrows, sound text, speech bubbles, added icons, elaborate environment or motion ticks.",
+  "negative_prompt": "Small head, long blue legs, giant green shirt, white eyeballs, detailed nose bridge, generic cute sticker, plush fabric, glossy vinyl, realistic skin, surgery, wounds, blood, stitches, complex scenery, extra arms/hands, disconnected limbs, logos, badges, UI, extra wording, punctuation, giant headline, arrows, hearts, coarse distress or heavy floor shadow.",
+  "examples": [
+    {
+      "case_name": "thinking-in-knots",
+      "values": {
+        "SUBJECT": "Exactly ONE stylized adult with a huge asymmetrical rounded pink/coral face, tiny emerald torso, short folded cobalt legs and broad flat black shoes. Solid black eyes/eyelids, economical mouth, compact black hair shape. No white eyeballs. The two black eyebrow lines extend toward each other into ONE clearly readable thick black overhand KNOT on the forehead, like two simple ribbon brows tied together. It is a clean graphic metaphor, no rope around neck or bound body.",
+        "ACTION": "Two short attached arms lift beside the face; each pink hand gently pulls one loose end of the knotted black brow line in opposite directions. The central knot remains visible with simple loops and a paper/pink gap. Eyes look upward toward it, small tense mouth shows frustrated concentration. No tangle covering eyes, no random scribble nest.",
+        "MEANING": "Overthinking ties simple things into knots; noticing the knot is the beginning of loosening it.",
+        "DESIGN_DIRECTION": "Huge pink face carries a single bold black knot above the eyes. Hands and two loose ends explain untangling, not a decorative bow. Expression and tightened brows carry mental effort.",
+        "MAIN_TEXT": "THINKING IN KNOTS",
+        "PORTRAIT_PLAN": "Giant face centered, knot above eyes at upper-middle, small hands pull ends near left/right temples; compact body below. Keep knot loops and hands separate. Caption upper-left paper.",
+        "LANDSCAPE_PLAN": "Tilt enormous face slightly, spread two short arms/loose ends across left/right edges of forehead, knot centered between them. Tiny body stays below. Widen the face, not legs. Caption upper-left."
+      }
+    },
+    {
+      "case_name": "so-much-unsaid",
+      "values": {
+        "SUBJECT": "Exactly ONE stylized adult with an enormous asymmetrical rounded pink/coral face, tiny emerald torso, short folded cobalt legs, broad flat black shoes, compact black hair and economical solid black eyes. One large pink palm belongs to their own short green-sleeved arm. The face has ordinary natural closed lips.",
+        "ACTION": "The character voluntarily places their own broad palm lightly across their mouth, fingers resting horizontally across lower cheek, in a familiar holding-back-a-comment gesture. The hand covers the closed lips but leaves nose and both eyes fully visible. Both eyes glance sideways, one brow lifted with hesitant concern. Other short hand rests on tiny chest. Coherent connected hands, ordinary comfortable posture.",
+        "MEANING": "There are feelings one wants to say but chooses to keep inside for now.",
+        "DESIGN_DIRECTION": "One large horizontal pink hand crosses the lower huge face. Black sideways eyes and asymmetric brows signal a thought withheld. Only ordinary facial expression and a voluntary gesture; no zipper or symbolic hardware.",
+        "MAIN_TEXT": "SO MUCH UNSAID",
+        "PORTRAIT_PLAN": "Huge cheek mass fills center, one broad horizontal palm covers closed lips, wrist connects at right side to short sleeve. Eyes fully visible above palm; other hand on tiny chest below. Caption upper-left paper.",
+        "LANDSCAPE_PLAN": "Giant face turns slightly sideways across center; hand crosses the mouth horizontally, wrist clearly connected to green sleeve below-right. Tiny body underneath and black eyes look into open paper at left. Caption upper-left."
+      }
+    },
+    {
+      "case_name": "finally-exhale",
+      "values": {
+        "SUBJECT": "Exactly ONE stylized adult with a huge asymmetrical rounded pink/coral face, tiny emerald torso, short folded cobalt legs and broad flat black shoes. Solid black eyes/eyelids, economical mouth, compact black hair shape. No white eyeballs. Head has a gently slumped asymmetric cheek rather than a perfect circle. One small pursed black mouth opening, relaxed closed eyelids and dropped brows.",
+        "ACTION": "The character slowly exhales ONE long loose black airflow ribbon from the pursed mouth into open paper. It begins at the lips and forms a broad relaxed curling S, thinning away at the free end. Both short arms hang loosely, tiny shoulders drop and feet relax. No cigarette, pipe, nostril puffs, smoke cloud, letters or extra breath marks. The single graphic breath path plus relaxed face communicates release.",
+        "MEANING": "After holding tension, allowing one long breath can make room again.",
+        "DESIGN_DIRECTION": "Contrast the large warm face and a single free-flowing black exhale. The face relaxes toward the outward curve; this is relief, not shouting or sneezing. Breath is clean flat wind ribbon, not dark smoke.",
+        "MAIN_TEXT": "FINALLY EXHALE",
+        "PORTRAIT_PLAN": "Giant face tilts toward lower-right, relaxed eyes central. Small pursed mouth near right cheek edge, one breath ribbon curls into paper at lower-right, all connected at lips. Tiny slumped body below-left. Caption upper-left.",
+        "LANDSCAPE_PLAN": "Broad relaxed giant face dominates left/center, single thin-tapered airflow S travels from its right-side lips into open paper on right. Tiny loose body beneath. Face/body remains dominant and ribbon subordinate. Caption upper-left."
+      }
+    },
+    {
+      "case_name": "a-little-more-open",
+      "values": {
+        "SUBJECT": "Exactly ONE stylized adult with a huge asymmetrical rounded pink/coral face, tiny emerald torso, short folded cobalt legs and broad flat black shoes. Solid black eyes/eyelids, economical mouth, compact black hair shape. No white eyeballs. Two broad pink palms belong to the character's own two short emerald-sleeved arms. Palms act visually like two opening curtains in front of the enormous face, not a separate mask or actual fabric.",
+        "ACTION": "The person slowly parts both palms outward from the center of the face, revealing a narrow vertical opening with one visible black eye and part of a tentative small smile. Fingers point upward, wrists connect to two arms below, palm edges leave a clean visible gap. Expression is shy but curious, peeking out by choice. Do not cradle cheeks from below or cover ears; the action is opening a protective cover.",
+        "MEANING": "Vulnerability can happen a little at a time, on one's own terms.",
+        "DESIGN_DIRECTION": "A monumental pink hand-and-face mass with a precise vertical glimpse of expression. The opening itself is the metaphor; no literal doors, flowers or hearts. Both hands and face remain one coherent person.",
+        "MAIN_TEXT": "A LITTLE MORE OPEN",
+        "PORTRAIT_PLAN": "Huge pink face fills upper/middle, two broad upright palms cover its left/right portions and part down the center. One eye and part of smile visible in the central gap. Short green arms connect below, tiny blue legs/black feet at bottom. Caption upper-left.",
+        "LANDSCAPE_PLAN": "Tilt huge face and opening palms slightly across the wide frame, maintaining a narrow vertical/diagonal central gap showing eye and small smile. Body compressed below-left, wrist/arm ownership clear. Caption upper-left."
+      }
+    }
+  ]
+}

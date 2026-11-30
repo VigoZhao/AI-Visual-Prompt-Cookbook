@@ -1,0 +1,172 @@
+{
+  "style_name": "Blue Ink Riso Photo Collage Style",
+  "style_slug": "blue-ink-riso-photo-collage-style",
+  "style_version": "2.1",
+  "style_summary": "A warm off-white riso poster system that mixes grainy photographic cutout objects with cobalt-blue circular serif typography, wavy contour-line fields, small red letterpress copy blocks, and hard-edged checkerboard accents. The style feels like a handmade protest flyer, food zine page, and analog screenprint collage without reusing the tomato subject or source slogan.",
+  "category": "Zine + Collage",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small supporting text or microcopy",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Warm ivory paper background with visible riso grain, ink noise, tiny speckles, and slightly uneven registration.",
+    "Large cropped photographic cutout objects float on the page with shallow natural highlights and soft printed edges.",
+    "Dominant palette is saturated object red or warm accent color against deep cobalt-blue ink and off-white paper.",
+    "Bold curved serif type wraps around object edges in partial circles, arcs, and cropped rings.",
+    "Small condensed red letterpress text blocks sit as compact rectangular interruptions within the open space.",
+    "Blue contour-line fields, wave stripes, and repeated parallel curves create flat graphic motion.",
+    "Blue checkerboard blocks act as hard geometric counterweights to the organic cutout shapes.",
+    "Layout is asymmetric and collage-like, with objects crossing the frame edge and type partially cut off.",
+    "The image stays flat and poster-like, using photo collage depth only inside the cutout objects.",
+    "Text looks inked and imperfect rather than digitally crisp, with rough paper absorption and slight wobble.",
+    "The density is high but breathable, leaving off-white gaps between objects, type arcs, and graphic patches.",
+    "Mood is playful, blunt, zine-like, public-service-poster energy with analog print tactility."
+  ],
+  "source_content_to_avoid": [
+    "No tomatoes, tomato slices, rotten tomato premise, tomato vines, tomato seeds, or tomato-red fruit clusters copied from the reference.",
+    "Do not reuse the source slogan, hostile callout text, or any wording about throwing tomatoes.",
+    "Do not recreate the exact arrangement of one large round tomato at upper right, cut half tomato at left, small tomato slice center, and large crop lower right.",
+    "Do not include the small signature-like mark from the reference.",
+    "Do not copy the exact blue circular phrase layout or the same letter fragments from the source.",
+    "Avoid any brand mark, watermark, username, platform logo, QR code, or creator identity.",
+    "Do not make the samples into clean vector posters, polished grocery ads, cinematic photos, or dense market scenes.",
+    "Do not preserve the original story premise of punishing speech with tomatoes."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Analog riso / screenprint photo-collage poster with editorial zine typography.",
+    "composition_logic": "Floating cutout objects occupy large cropped positions around a warm paper field. Curved type, contour waves, checker blocks, and small red copy clusters create secondary rhythm.",
+    "subject_placement": "Objects are oversized, irregularly scaled, and partially cropped at the frame edge; smaller object repeats sit between larger crops.",
+    "perspective": "Mostly top-down or straight-on product/photo cutout perspective with minimal environment depth.",
+    "typographic_behavior": "Blue serif letters are large, arced, rotated, cropped, and textural; red supporting copy is small, stacked, and compact.",
+    "graphic_behavior": "Graphic motifs are simple one-color blue ink patches: parallel wave lines, contour curves, and checkerboards.",
+    "texture_finish": "Riso grain, paper tooth, ink bleed, halftone roughness, and softened photographic detail."
+  },
+  "composition": {
+    "layout": "Asymmetric poster collage on off-white paper with 3 to 5 large cutout subject instances, one or two blue graphic patches, and one compact red text block.",
+    "cropping": "Allow major objects and type arcs to be clipped by the frame edges; keep some central off-white breathing room.",
+    "hierarchy": "Primary visual mass comes from cropped photo objects, secondary motion from blue curved typography and linework, tertiary emphasis from red microcopy.",
+    "spacing": "Maintain high contrast between dense inked areas and raw paper gaps."
+  },
+  "typography": {
+    "main_text": "Use oversized cobalt-blue bold serif or slab-serif lettering, warped into arcs or circular rings, often rotated and cropped.",
+    "secondary_text": "Use small red condensed serif or typewriter-like stacked text, imperfectly printed, compact and blocky.",
+    "letter_quality": "Keep rough ink texture, uneven edges, slight registration wobble, and paper absorption.",
+    "text_policy": "Use new short text only; do not reproduce the source slogan or any hostile wording."
+  },
+  "color_palette": {
+    "paper": "#f7f0dc warm ivory",
+    "blue_ink": "#12329a deep cobalt",
+    "red_ink": "#b43125 oxidized letterpress red",
+    "object_accent": "#f04a24 warm saturated red-orange or similarly vivid object color",
+    "shadow": "#141414 soft black in photographic details",
+    "behavior": "Restrict the palette to off-white paper, cobalt-blue ink, red letterpress copy, and one saturated photographed object color."
+  },
+  "image_treatment": {
+    "rendering": "Photographic cutout collage printed through riso/screenprint grain, not vector illustration.",
+    "lighting": "Soft object highlights and natural shadows are retained inside cutouts, then flattened by ink grain.",
+    "edges": "Cutout boundaries are clean but slightly fuzzy from paper and print texture.",
+    "resolution": "Raster poster finish with tactile grain, dust, and uneven ink saturation."
+  },
+  "design_rules": [
+    "Keep the background warm ivory and visibly printed; never use a pure white digital background.",
+    "Use cobalt-blue ink for all large type and graphic motifs.",
+    "Use compact red stacked copy as a small accent, not as the dominant headline.",
+    "Keep subjects as photo cutouts with real highlights but flattened print texture.",
+    "Build at least one curved or circular type element that is partly cropped by the frame.",
+    "Include one blue wave, contour, stripe, or checkerboard motif as a flat graphic counterweight.",
+    "Let objects cross the frame edge and vary object scale dramatically.",
+    "Keep the content new and avoid tomatoes and the source story premise."
+  ],
+  "do": [
+    "Use analog riso grain, paper speckles, ink bleed, and imperfect registration.",
+    "Crop type and subject matter aggressively while keeping the page readable as a poster.",
+    "Pair organic photo cutouts with hard blue geometric motifs.",
+    "Use short new poster copy that feels blunt, playful, or public-service oriented.",
+    "Preserve the red-blue-ivory contrast and tactile zine energy."
+  ],
+  "avoid": [
+    "No tomatoes, tomato vines, tomato slices, tomato seeds, or rotten tomato messaging.",
+    "No clean vector art, flat app graphics, 3D renders, glossy advertising photography, or realistic market scenes.",
+    "No exact source text, slogans, signature marks, watermarks, usernames, QR codes, or brand logos.",
+    "No dense product catalog layouts, price tags, packaging grids, or polished supermarket design.",
+    "No pastel palettes, neon gradients, beige lifestyle editorial styling, or cinematic lighting."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} raster poster in the Blue Ink Riso Photo Collage Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these style rules: warm ivory paper background with visible riso grain and speckles; large photographic cutout subjects with softened inked edges; deep cobalt-blue bold serif typography bent into circles, arcs, and cropped rings; small stacked red letterpress copy blocks; blue contour lines, wavy stripe fields, or checkerboard blocks; asymmetric collage composition with subjects and type clipped by the frame; high contrast red-blue-ivory palette; flat poster surface with photo depth only inside the cutout objects; rough ink texture and imperfect registration. Important content rule: match the style first, then change the content. Use new subjects, new props, new scene details, and new text, while avoiding the literal source subject, source slogan, signature marks, watermarks, logos, and the original story premise.",
+  "negative_prompt": "tomatoes, tomato slices, tomato vines, tomato seeds, rotten tomato concept, source slogan, hostile quote text, exact source layout, signature mark, watermark, username, QR code, platform logo, brand logo, clean vector poster, glossy commercial ad, cinematic scene, 3D render, supermarket catalog, price tags, dense packaging grid, pastel palette, neon gradient, pure white background, polished digital typography",
+  "examples": [
+    {
+      "case_name": "citrus-echo",
+      "values": {
+        "SUBJECT": "halved blood oranges, whole lemons, and torn citrus peels as floating photographic cutouts",
+        "SUBJECT_ACTION": "hovering and drifting across the page like a sharp public-service poster collage",
+        "PRODUCT_OR_PROP": "citrus halves with glossy pulp, peel fragments, and a small enamel fruit knife",
+        "LOCATION": "flat warm ivory printed paper field, no real room or market environment",
+        "BACKGROUND_ELEMENTS": "cobalt-blue contour waves at one edge, a cropped blue checkerboard patch, and small red stacked warning copy",
+        "MAIN_TEXT": "SAY IT SOUR",
+        "SECONDARY_TEXT": "bright fruit, sharp words, clean hands",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "no wardrobe; still-life object collage with handmade zine attitude",
+        "STYLE_FIDELITY_ANCHORS": "warm ivory riso paper, cobalt-blue circular serif type, red letterpress microcopy, photo cutout objects, wave-line fields, checkerboard patch, rough ink grain, asymmetric cropped collage",
+        "SOURCE_CONTENT_TO_AVOID": "no tomatoes, no tomato vines, no source slogan, no throwing premise, no signature mark, no exact source layout"
+      }
+    },
+    {
+      "case_name": "rain-gear-alert",
+      "values": {
+        "SUBJECT": "folded red umbrellas, blue rain boots, and silver puddle reflections as cutout objects",
+        "SUBJECT_ACTION": "spinning loosely around an off-center circular headline",
+        "PRODUCT_OR_PROP": "wet umbrella tips, rubber boots, and a small keychain whistle",
+        "LOCATION": "flat poster paper with no realistic street scene",
+        "BACKGROUND_ELEMENTS": "parallel cobalt rain-line waves, cropped circular type, and one compact red advisory block",
+        "MAIN_TEXT": "WATCH THE SPLASH",
+        "SECONDARY_TEXT": "small storms make loud corners",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "rainwear implied through objects only, no people",
+        "STYLE_FIDELITY_ANCHORS": "warm ivory riso paper, oversized cutout objects, cobalt-blue arced serif letters, red microcopy block, blue wave linework, checker motif, tactile grain, cropped asymmetric poster layout",
+        "SOURCE_CONTENT_TO_AVOID": "no tomatoes, no tomato text, no rotten produce premise, no source signature, no copied circular phrase fragments"
+      }
+    },
+    {
+      "case_name": "midnight-radio",
+      "values": {
+        "SUBJECT": "a red portable cassette radio, loose batteries, and curled audio tape loops",
+        "SUBJECT_ACTION": "scattered like a noisy zine warning poster with the radio partly cropped off the edge",
+        "PRODUCT_OR_PROP": "cassette radio, AA batteries, tangled tape, and a tiny paper station card",
+        "LOCATION": "off-white riso paper surface, no table or room perspective",
+        "BACKGROUND_ELEMENTS": "cobalt-blue sound-wave contours, a checkerboard frequency block, and small red station-note text",
+        "MAIN_TEXT": "LOUD ENOUGH",
+        "SECONDARY_TEXT": "check the signal before the room answers",
+        "ACCENT_SYMBOL": "#",
+        "WARDROBE_STYLE": "no wardrobe; analog object collage with punk bulletin-board tone",
+        "STYLE_FIDELITY_ANCHORS": "ivory grainy paper, vivid red object cutouts, cobalt circular serif typography, small red stacked text, blue contour graphics, cropped frame-edge objects, riso ink noise, flat zine poster composition",
+        "SOURCE_CONTENT_TO_AVOID": "no tomatoes, no source slogan, no hateful-speech callout copy, no throwing concept, no creator mark, no exact object positions"
+      }
+    },
+    {
+      "case_name": "bicycle-repair-note",
+      "values": {
+        "SUBJECT": "red bicycle bells, black tire patches, chrome spoke reflectors, and a small valve cap",
+        "SUBJECT_ACTION": "orbiting around a cropped blue headline like parts on a repair bench flyer",
+        "PRODUCT_OR_PROP": "bike bell, tire patch kit, spoke reflector, valve cap, and a torn paper repair tag",
+        "LOCATION": "flat warm paper poster field without a workshop background",
+        "BACKGROUND_ELEMENTS": "cobalt-blue checkerboard strip, curved route-line waves, cropped serif type ring, and red stacked service note",
+        "MAIN_TEXT": "RING BEFORE TURN",
+        "SECONDARY_TEXT": "small fixes keep the road honest",
+        "ACCENT_SYMBOL": "/",
+        "WARDROBE_STYLE": "no wardrobe; tool-and-part collage with civic poster directness",
+        "STYLE_FIDELITY_ANCHORS": "warm ivory riso grain, red photo cutout accents, deep cobalt arced serif letters, compact red letterpress copy, blue checker block, wavy contour line field, asymmetric cropped collage, tactile print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no tomatoes, no tomato slices, no source slogan, no rotten produce story, no signature-like mark, no copied source arrangement"
+      }
+    }
+  ]
+}

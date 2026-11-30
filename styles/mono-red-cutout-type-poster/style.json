@@ -1,0 +1,169 @@
+{
+  "style_name": "Mono Red Cutout Type Poster",
+  "style_slug": "mono-red-cutout-type-poster",
+  "style_version": "1.0.0",
+  "style_summary": "A high-contrast monochrome photographic poster system with one huge deep-red condensed type layer, an extreme close crop, and a single angular pasted detail fragment that interrupts the image like a paper photomontage.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Extreme close-crop composition where the subject fills the frame and is cut by the image edges.",
+    "High-contrast black-and-white photographic base with no full-color subject rendering.",
+    "One massive condensed sans-serif red word or phrase crossing the poster as the dominant graphic layer.",
+    "Typography is partially hidden by the subject and the pasted cutout layer, creating a collision of type and photo.",
+    "A single angular hard-edge photographic fragment sits on top as a pasted paper layer with a magnified detail.",
+    "Sparse white or pale grey negative space; no scenic background clutter.",
+    "Visible print grain, film noise, skin/object texture, and slightly rough paper edges.",
+    "Minimal palette: grayscale photography, white paper, and one deep oxblood red accent.",
+    "Harsh frontal flash or studio light with crisp highlights and deep blacks.",
+    "Uncanny editorial-zine mood: direct, confrontational, graphic, and slightly surreal.",
+    "Flat photomontage depth: stacked paper layers rather than cinematic perspective or 3D rendering."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original man's face, identity, beard, smile, teeth, or expression.",
+    "Do not use the word 'hello' or any close typographic substitute of that word.",
+    "Do not place a pasted human eye over another human eye.",
+    "Do not reuse the same face-crop story, same grin, same single-eye emphasis, or same jewelry detail.",
+    "Do not copy the exact red letter placement, exact crop boundaries, or exact trapezoid cutout position.",
+    "Do not include watermarks, usernames, platform marks, brand logos, QR codes, or signatures."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Editorial photomontage poster with zine-collage texture and bold typographic collision.",
+    "composition_logic": "One oversized black-and-white subject crop, one dominant red word, one pasted detail slab, and sparse blank paper.",
+    "subject_placement": "The subject is too close for comfort, cropped by at least two frame edges, and allowed to obscure the type.",
+    "camera_perspective": "Direct frontal macro or near-macro crop with flat layered depth rather than a deep scene.",
+    "typography_style": "Condensed heavy sans-serif display type, tightly spaced, red, large enough to become architecture.",
+    "color_palette_behavior": "Almost entirely grayscale with white ground and one deep oxblood red typographic accent.",
+    "graphic_elements": "A single angular photo cutout, one massive word, optional small symbol, no ornamental extras.",
+    "texture_finish": "Grainy black-and-white photo texture, paper cut edges, print noise, and dry matte finish.",
+    "lighting": "Hard flash or studio light with sharp highlights, strong blacks, and little atmospheric softness.",
+    "mood": "Surreal, direct, humorous but tense, like an experimental magazine cover or underground poster."
+  },
+  "composition": {
+    "layout": "Extreme close-up subject crop plus one pasted detail fragment, with the red word spanning the image as a structural layer.",
+    "density": "Sparse and high-impact: one subject, one word, one cutout, large negative space.",
+    "layering": "The type can sit behind and through the photo; the cutout sits above both as a hard-edge paper layer.",
+    "crop_behavior": "Objects and body parts should be cut off by frame edges to create pressure and immediacy."
+  },
+  "typography": {
+    "primary_type": "Oversized condensed heavy sans-serif display word in deep red.",
+    "placement": "The word should run behind or across the subject, partially hidden and cropped by the frame.",
+    "secondary_type": "Tiny utilitarian microtext is optional and should remain subordinate.",
+    "forbidden": "No script, no serif display, no neon outline, no multi-font collage, no source text."
+  },
+  "color_palette": {
+    "base": "Black-and-white photography and white or pale grey paper.",
+    "accent": "Deep oxblood red for the dominant type and occasional small symbol.",
+    "proportion": "Roughly 65-80 percent grayscale/white and 20-35 percent red typographic mass.",
+    "forbidden": "No full-color subject, no rainbow accents, no gradients, no warm vintage sepia wash."
+  },
+  "image_treatment": {
+    "rendering_mode": "Photographic raster collage, not illustration or vector art.",
+    "texture": "Visible grain, print noise, high micro-contrast, tactile paper edge on the cutout.",
+    "lighting": "Hard frontal flash or crisp studio light.",
+    "depth": "Flat stacked layers with minimal realistic shadow; the cutout reads as pasted paper."
+  },
+  "design_rules": [
+    "Use one oversized new subject crop and do not build a full scene.",
+    "Use one large red word or short phrase as the main graphic architecture.",
+    "Add exactly one angular pasted photo fragment showing a magnified detail from the new subject or prop.",
+    "Keep the palette restricted to black, white, grey, and deep red.",
+    "Keep background information minimal so type and crop carry the poster.",
+    "Let type be partially obscured, cropped, and interrupted by the cutout.",
+    "Make the final image feel printed, grainy, and editorial rather than polished advertising."
+  ],
+  "do": [
+    "Use extreme crops that make the subject feel too close to the viewer.",
+    "Keep the red type large enough to dominate the composition.",
+    "Use a hard-edge pasted fragment with visible tonal mismatch or paper texture.",
+    "Change the subject, action, prop, scene, and text for every new case.",
+    "Preserve the monochrome-plus-red palette and stark high-contrast light."
+  ],
+  "avoid": [
+    "Avoid recreating the original face, grin, eye motif, jewelry detail, and source text.",
+    "Avoid busy environments, multiple props, price tags, interface marks, or decorative clutter.",
+    "Avoid soft cinematic color grading, 3D rendering, vector poster art, or cartoon treatment.",
+    "Avoid extra accent colors, gradients, and ornamental typography.",
+    "Avoid watermarks, usernames, platform marks, logos, QR codes, and signatures."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished raster poster in the \"Mono Red Cutout Type Poster\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: Build an extreme close-crop poster where the new subject fills the frame and is sliced by the image edges. Keep the background nearly blank. Add one angular hard-edge pasted photographic fragment over the main image as a flat paper layer; the fragment must show a magnified detail from the new subject or prop.\n- Typography: Use one massive deep-red condensed sans-serif word or short phrase from {MAIN_TEXT}. Make the type span most of the frame and partially disappear behind the subject and cutout. Use tight block letterforms with no decorative font styling. Add tiny supporting text only from {SECONDARY_TEXT} if it improves the poster rhythm.\n- Color: Use black-and-white photography, white or pale grey paper, and a single deep oxblood red. Keep red primarily in the typography and optionally in the small accent symbol {ACCENT_SYMBOL}. Do not introduce extra palette colors.\n- Texture and lighting: Use harsh frontal flash or studio light, crisp highlights, deep blacks, visible film grain, print noise, tactile paper edges, and a dry editorial-zine finish.\n- Graphic elements: Limit the layout to the oversized word, one pasted detail slab, and a small accent symbol. Do not add frames, stickers, app interface marks, icons, price tags, or decorative clutter.\n- Content rule: Use the supplied new subject, action, prop, location, text, and wardrobe. Match the style fidelity anchors first, while avoiding the listed source content completely.",
+  "negative_prompt": "No recreated source face, no word hello, no pasted eye-over-eye motif, no broad toothy grin, no jewelry detail from the source, no watermark, no username, no platform logo, no QR code, no brand mark, no full-color palette, no 3D render, no cinematic background, no busy scenery, no gradient poster, no vector illustration, no cartoon rendering, no decorative script typography.",
+  "examples": [
+    {
+      "case_name": "coffee-roaster",
+      "values": {
+        "SUBJECT": "a barista's gloved hands and espresso portafilter cropped so large they break the frame edges",
+        "SUBJECT_ACTION": "twisting the portafilter under a hard flash while loose coffee grounds scatter near the rim",
+        "PRODUCT_OR_PROP": "chrome espresso portafilter, compacted coffee puck, and a white ceramic demitasse cropped at the edge",
+        "LOCATION": "minimal white studio counter with only a thin grey machine edge visible",
+        "BACKGROUND_ELEMENTS": "nearly empty white paper field, faint counter shadow, small coffee flecks rendered in monochrome",
+        "MAIN_TEXT": "grind",
+        "SECONDARY_TEXT": "single origin / 06:45",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "black nitrile gloves and a plain work-apron sleeve in high-contrast monochrome",
+        "STYLE_FIDELITY_ANCHORS": "Extreme close-crop composition where the subject fills the frame and is cut by the image edges.; High-contrast black-and-white photographic base with no full-color subject rendering.; One massive condensed sans-serif red word or phrase crossing the poster as the dominant graphic layer.; Typography is partially hidden by the subject and the pasted cutout layer, creating a collision of type and photo.; A single angular hard-edge photographic fragment sits on top as a pasted paper layer with a magnified detail.; Sparse white or pale grey negative space; no scenic background clutter.; Visible print grain, film noise, skin/object texture, and slightly rough paper edges.; Minimal palette: grayscale photography, white paper, and one deep oxblood red accent.; Harsh frontal flash or studio light with crisp highlights and deep blacks.; Uncanny editorial-zine mood: direct, confrontational, graphic, and slightly surreal.; Flat photomontage depth: stacked paper layers rather than cinematic perspective or 3D rendering.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the original man's face, identity, beard, smile, teeth, or expression.; Do not use the word 'hello' or any close typographic substitute of that word.; Do not place a pasted human eye over another human eye.; Do not reuse the same face-crop story, same grin, same single-eye emphasis, or same jewelry detail.; Do not copy the exact red letter placement, exact crop boundaries, or exact trapezoid cutout position.; Do not include watermarks, usernames, platform marks, brand logos, QR codes, or signatures."
+      }
+    },
+    {
+      "case_name": "track-start",
+      "values": {
+        "SUBJECT": "a sprinter's racing shoe, ankle, and starting block cropped into an oversized graphic close-up",
+        "SUBJECT_ACTION": "pressing forward at the first instant of launch with tension in the sole and track spikes",
+        "PRODUCT_OR_PROP": "textured track shoe, metal starting block pedal, and lane stripe fragment",
+        "LOCATION": "blank indoor track lane reduced to monochrome texture and white negative space",
+        "BACKGROUND_ELEMENTS": "thin lane line, rough rubber track grain, cropped pedal shadow",
+        "MAIN_TEXT": "split",
+        "SECONDARY_TEXT": "lane 04 / start line",
+        "ACCENT_SYMBOL": "/",
+        "WARDROBE_STYLE": "ribbed athletic sock and matte racing shoe, no visible face or team branding",
+        "STYLE_FIDELITY_ANCHORS": "Extreme close-crop composition where the subject fills the frame and is cut by the image edges.; High-contrast black-and-white photographic base with no full-color subject rendering.; One massive condensed sans-serif red word or phrase crossing the poster as the dominant graphic layer.; Typography is partially hidden by the subject and the pasted cutout layer, creating a collision of type and photo.; A single angular hard-edge photographic fragment sits on top as a pasted paper layer with a magnified detail.; Sparse white or pale grey negative space; no scenic background clutter.; Visible print grain, film noise, skin/object texture, and slightly rough paper edges.; Minimal palette: grayscale photography, white paper, and one deep oxblood red accent.; Harsh frontal flash or studio light with crisp highlights and deep blacks.; Uncanny editorial-zine mood: direct, confrontational, graphic, and slightly surreal.; Flat photomontage depth: stacked paper layers rather than cinematic perspective or 3D rendering.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the original man's face, identity, beard, smile, teeth, or expression.; Do not use the word 'hello' or any close typographic substitute of that word.; Do not place a pasted human eye over another human eye.; Do not reuse the same face-crop story, same grin, same single-eye emphasis, or same jewelry detail.; Do not copy the exact red letter placement, exact crop boundaries, or exact trapezoid cutout position.; Do not include watermarks, usernames, platform marks, brand logos, QR codes, or signatures."
+      }
+    },
+    {
+      "case_name": "ceramic-inspection",
+      "values": {
+        "SUBJECT": "a ceramicist's hands holding an unfinished porcelain bowl cropped tight against a pale studio field",
+        "SUBJECT_ACTION": "checking the uneven rim with fingertips while clay dust marks the skin and table",
+        "PRODUCT_OR_PROP": "matte porcelain bowl, clay dust, and a small trimming tool partly cut off by the frame",
+        "LOCATION": "quiet white ceramics studio table with no shelves or workshop clutter",
+        "BACKGROUND_ELEMENTS": "powdery tabletop grain, faint circular clay mark, large blank paper-like space",
+        "MAIN_TEXT": "form",
+        "SECONDARY_TEXT": "kiln note / bisque",
+        "ACCENT_SYMBOL": "o",
+        "WARDROBE_STYLE": "rolled cotton sleeves dusted with clay, monochrome and unbranded",
+        "STYLE_FIDELITY_ANCHORS": "Extreme close-crop composition where the subject fills the frame and is cut by the image edges.; High-contrast black-and-white photographic base with no full-color subject rendering.; One massive condensed sans-serif red word or phrase crossing the poster as the dominant graphic layer.; Typography is partially hidden by the subject and the pasted cutout layer, creating a collision of type and photo.; A single angular hard-edge photographic fragment sits on top as a pasted paper layer with a magnified detail.; Sparse white or pale grey negative space; no scenic background clutter.; Visible print grain, film noise, skin/object texture, and slightly rough paper edges.; Minimal palette: grayscale photography, white paper, and one deep oxblood red accent.; Harsh frontal flash or studio light with crisp highlights and deep blacks.; Uncanny editorial-zine mood: direct, confrontational, graphic, and slightly surreal.; Flat photomontage depth: stacked paper layers rather than cinematic perspective or 3D rendering.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the original man's face, identity, beard, smile, teeth, or expression.; Do not use the word 'hello' or any close typographic substitute of that word.; Do not place a pasted human eye over another human eye.; Do not reuse the same face-crop story, same grin, same single-eye emphasis, or same jewelry detail.; Do not copy the exact red letter placement, exact crop boundaries, or exact trapezoid cutout position.; Do not include watermarks, usernames, platform marks, brand logos, QR codes, or signatures."
+      }
+    },
+    {
+      "case_name": "synth-panel",
+      "values": {
+        "SUBJECT": "a musician's hand hovering over an analog synthesizer panel cropped into a confrontational close-up",
+        "SUBJECT_ACTION": "pinching a small knob while patch cables cut diagonally through the composition",
+        "PRODUCT_OR_PROP": "black-and-white synthesizer knobs, patch cable jack, and one coiled cable detail",
+        "LOCATION": "minimal studio desk reduced to black hardware and white paper space",
+        "BACKGROUND_ELEMENTS": "cropped rows of knobs, cable arcs, small printed labels blurred into texture",
+        "MAIN_TEXT": "pulse",
+        "SECONDARY_TEXT": "cv in / take 03",
+        "ACCENT_SYMBOL": "~",
+        "WARDROBE_STYLE": "dark plain sleeve, bare hand, no jewelry and no visible face",
+        "STYLE_FIDELITY_ANCHORS": "Extreme close-crop composition where the subject fills the frame and is cut by the image edges.; High-contrast black-and-white photographic base with no full-color subject rendering.; One massive condensed sans-serif red word or phrase crossing the poster as the dominant graphic layer.; Typography is partially hidden by the subject and the pasted cutout layer, creating a collision of type and photo.; A single angular hard-edge photographic fragment sits on top as a pasted paper layer with a magnified detail.; Sparse white or pale grey negative space; no scenic background clutter.; Visible print grain, film noise, skin/object texture, and slightly rough paper edges.; Minimal palette: grayscale photography, white paper, and one deep oxblood red accent.; Harsh frontal flash or studio light with crisp highlights and deep blacks.; Uncanny editorial-zine mood: direct, confrontational, graphic, and slightly surreal.; Flat photomontage depth: stacked paper layers rather than cinematic perspective or 3D rendering.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the original man's face, identity, beard, smile, teeth, or expression.; Do not use the word 'hello' or any close typographic substitute of that word.; Do not place a pasted human eye over another human eye.; Do not reuse the same face-crop story, same grin, same single-eye emphasis, or same jewelry detail.; Do not copy the exact red letter placement, exact crop boundaries, or exact trapezoid cutout position.; Do not include watermarks, usernames, platform marks, brand logos, QR codes, or signatures."
+      }
+    }
+  ]
+}

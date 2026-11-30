@@ -1,0 +1,168 @@
+{
+  "style_name": "Azure Distorted Serif Anime Editorial",
+  "style_slug": "azure-distorted-serif-anime-editorial",
+  "style_version": "1.0.0",
+  "style_summary": "A cool-toned anime editorial poster system that contrasts oversized distorted high-fashion serif typography with quiet cel-shaded character scenes, cream paper margins, cyan architectural panels, deep navy shadows, and precise micro-editorial metadata.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action or pose",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details and visual texture",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small supporting text or microcopy",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling, clothing, or character treatment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "Cream-white editorial paper surrounds one large cyan-to-navy illustrated scene panel, leaving deliberate border space for typography and metadata.",
+    "A monumental high-contrast Didone serif headline dominates the upper third, with extremely tall narrow letters, stretched stems, sliced contours, collisions, overlaps, and purposeful cropping beyond the canvas.",
+    "The principal figure is an original adult anime character rendered at medium scale in the lower center or lower right, surrounded by calm negative space rather than filling the entire poster.",
+    "Pale oversized serif letterforms sit behind the figure inside the blue panel, producing a second typographic depth layer without becoming a readable duplicate headline.",
+    "The palette is tightly restricted to warm cream, pure black, electric cyan, clear azure, deep marine blue, white, and only tiny incidental skin-tone accents.",
+    "Crisp premium cel animation rendering uses angular silhouettes, clean contour edges, hard two-to-four-step shadow shapes, blue rim highlights, and no painterly blending.",
+    "Architectural windows, counters, rails, frames, or horizon bands create quiet horizontal depth inside the scene while the poster itself remains graphically flat.",
+    "A narrow side rail contains one elongated symbolic object or index marker, while tiny italic serif credits, dates, labels, rules, and folio-like details balance the opposite corners.",
+    "Small white silhouette accents such as birds, leaves, paper scraps, or signal marks punctuate the cyan field and echo the subject without adding clutter.",
+    "Typography follows an extreme scale contrast: one enormous expressive word layer, one large pale background word fragment, and several very small refined editorial text blocks.",
+    "The finish is clean and high contrast with subtle paper grain and faint print texture, never distressed enough to obscure the precise type or cel-shaded forms.",
+    "The mood is introspective, suspended, and quietly futuristic, combining fashion-magazine typography with polished late-modern anime key art."
+  ],
+  "source_content_to_avoid": [
+    "Do not depict any Persona character, recognizable franchise character, game cast, or identity derived from the source poster.",
+    "Do not reuse the black-haired teenage schoolboy, school uniform, ribbon tie, circular sleeve badge, downward seated pose, or distinctive facial silhouette.",
+    "Do not recreate a passenger sitting inside a blue train or ferry cabin while holding a phone with a duffel bag beside them.",
+    "Do not copy MEMENTO MORI, 2ND FEBRUARY, the mortality quote, development credits, cast credits, franchise abbreviations, or any source wording.",
+    "Do not reproduce the exact arrangement of the source headline, window frame, side device, birds, credits, date block, or bottom logos.",
+    "Do not include ATLUS, SEGA, P3, Persona, studio marks, platform marks, watermarks, signatures, usernames, QR codes, or creator IDs."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "High-fashion typographic anime editorial poster with a restrained cyan architectural scene and premium cel-animation finish.",
+    "composition_and_layout": "An asymmetrical cream page supports a large blue scene panel across the lower two-thirds. A huge black display word crosses the upper edge and partially overlaps the image. A narrow information rail occupies one side, while small credits and date-like metadata sit in isolated white-space pockets. The scene holds a single medium-scale figure low in frame and uses large pale letters as background architecture.",
+    "subject_placement": "One original adult anime figure is positioned in the lower center or lower-right quadrant, usually shown three-quarter or full body at about one-third of canvas height, with breathing room around the silhouette and typography passing behind rather than over the face.",
+    "camera_or_perspective": "Mostly straight-on editorial framing with shallow architectural perspective. Horizontal window and counter bands create depth, but the image reads first as a flat designed page rather than a cinematic still.",
+    "typography_style": "Extreme Didone display serif with razor-thin hairlines, heavy vertical stems, elegant curves, condensed proportions, stretched height, irregular cuts, interlocking letters, off-canvas cropping, and a dramatic contrast between monumental title and tiny italic metadata.",
+    "color_palette_behavior": "Cream and black organize the outer page. Cyan and azure dominate the illuminated middle field, deep marine blue anchors the lower scene, and white provides oversized background lettering and small silhouette accents.",
+    "graphic_elements": "Elongated side-rail icon, microcredit columns, fine rules, folio labels, pale background word fragments, small white airborne silhouettes, simple circular or geometric accent emblem, and structural window bands.",
+    "texture_and_finish": "Precise digital cel art printed on lightly fibrous cream stock, with restrained fine grain and minimal ink softness; no heavy grunge, halftone breakdown, or photocopy damage.",
+    "lighting": "A bright cyan ambient field above or behind the subject transitions into deep navy lower shadows, with sharp cool highlights and crisp cel-shaded planes rather than soft volumetric light.",
+    "mood_and_cultural_reference": "Quietly melancholic anime key art filtered through experimental fashion-editorial typography, art-book credits, and turn-of-the-century Japanese game-poster design."
+  },
+  "composition": [
+    "Reserve a cream paper border or side strip around a dominant cyan-to-navy scene panel; do not make the illustration full bleed on every edge.",
+    "Place one monumental distorted Didone headline across the upper third, allow several letters to crop beyond the canvas, and overlap the scene boundary without hiding the subject's face.",
+    "Keep one original adult character at medium scale in the lower center or lower-right area, with an introspective gesture and ample negative space.",
+    "Build shallow scene depth from two or three long horizontal architectural bands such as windows, counters, rails, shelves, or horizon lines.",
+    "Add one set of pale oversized serif word fragments behind the figure and one narrow side rail with a tall symbolic object or index marker.",
+    "Balance the giant type with tiny editorial labels, italic credits, a date or issue marker, thin rules, and one minimal geometric emblem.",
+    "For 4:5, emphasize the tall headline and vertical side rail; for 5:4, stretch the headline across the spread and distribute the scene, rail, and metadata laterally while preserving the same hierarchy."
+  ],
+  "typography": [
+    "Use a high-contrast Didone serif as the primary display voice: very tall condensed capitals, sharp wedge serifs, thin hairlines, heavy stems, and elegant oval counters.",
+    "Distort the display word through nonuniform width, sliced segments, elongated stems, letter collisions, and off-canvas crops; keep it intentional and legible as a graphic rhythm rather than ordinary typesetting.",
+    "Introduce a second layer of huge pale serif letters inside the blue panel, partially hidden by architecture and the figure.",
+    "Set secondary information in small italic or narrow serif text with generous isolation, plus occasional compact geometric sans labels for issue-like markers.",
+    "Use only the supplied new case text; never reproduce source titles, dates, quotations, credits, names, or brand lettering."
+  ],
+  "color_palette": {
+    "paper_cream": "#f1f0ec",
+    "display_black": "#050607",
+    "electric_cyan": "#08b9d8",
+    "clear_azure": "#087ab5",
+    "marine_blue": "#074b83",
+    "deep_navy": "#061b3e",
+    "letter_white": "#f7f9f7",
+    "usage": "Approximately 22 percent cream paper, 18 percent black typography and deepest contours, 35 percent cyan or azure architecture, 20 percent marine blue and navy shadows, and 5 percent white lettering or silhouette accents."
+  },
+  "image_treatment": [
+    "Render original adult characters as polished 2D anime key art with crisp contours, angular hair and clothing shapes, precise facial features, and controlled cel-shaded color blocks.",
+    "Use hard cool highlights along hair, sleeves, props, and furniture edges; model form with a few decisive shadow steps rather than soft airbrushing.",
+    "Simplify the environment into clean blue architectural bands and large flat color planes, retaining just enough perspective to suggest space.",
+    "Keep the outer paper and typography graphically flat while allowing restrained dimensionality inside the illustrated panel.",
+    "Apply only subtle fine paper grain and print softness; preserve sharp text silhouettes and clean color separation."
+  ],
+  "design_rules": [
+    "The giant distorted serif word must be the first visual read, the blue anime scene the second, and the tiny editorial information the third.",
+    "Preserve the cream-black-cyan-navy palette and the contrast between flat page design and shallow cel-animated scene depth.",
+    "Use one subject, one principal prop, one location, and a sparse set of supporting motifs; do not turn the poster into a busy collage.",
+    "Allow typography to cross panel edges and crop aggressively, but keep the character face and essential action readable.",
+    "Treat small text as carefully placed editorial texture and keep all prominent wording short, new, and case-specific.",
+    "Every case must replace the source character, action, location, prop, title, secondary copy, emblem, and story premise."
+  ],
+  "do": [
+    "Use an asymmetrical cream-page layout, monumental distorted Didone serif lettering, a large cyan-to-navy scene panel, and a quiet cel-shaded adult character.",
+    "Use pale background letter fragments, a narrow symbolic side rail, thin rules, tiny italic metadata, and a few white silhouette accents.",
+    "Keep type enormous and scene detail restrained, with crisp cel shading and a subtle fine-paper finish.",
+    "Adapt the hierarchy thoughtfully to both 4:5 and 5:4 while retaining the same relative visual roles."
+  ],
+  "avoid": [
+    "Avoid franchise characters, school uniforms, train interiors, seated phone poses, source wording, copied dates, brands, logos, and signatures.",
+    "Avoid photorealism, 3D rendering, painterly anime, soft gradient-heavy lighting, glossy game screenshots, or cinematic depth of field.",
+    "Avoid generic clean Swiss typography, heavy sans-serif headlines, rounded bubble type, grunge collage, halftone manga pages, and comic panels.",
+    "Avoid dense props, crowded casts, excessive stickers, multiple competing headlines, or text covering the subject's face."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Azure Distorted Serif Anime Editorial\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules: Design a finished high-fashion anime editorial poster on warm cream-white paper. Place one large rectangular illustrated scene panel across most of the lower page, glowing electric cyan and clear azure above and falling into marine blue and deep navy below. Keep the environment architectural and quiet, built from a few long window, counter, rail, shelf, or horizon bands in shallow straight-on perspective. Position one original adult anime character at medium scale in the lower center or lower-right area, surrounded by negative space and rendered with crisp contour drawing, angular silhouette shapes, hard two-to-four-step cel shadows, and narrow blue rim highlights. Make an enormous black high-contrast Didone serif headline the dominant first read across the upper third: extremely tall condensed capitals, razor-thin hairlines, heavy stems, sharp serifs, stretched heights, sliced contours, letter collisions, and deliberate off-canvas cropping. Add a second layer of huge pale serif letter fragments behind the figure inside the blue panel. Preserve a cream border or side strip containing one elongated symbolic object or index marker, plus tiny italic serif credits, short metadata rows, thin rules, a date-like folio marker, and one small geometric emblem. Add only a few white silhouette accents such as leaves, paper scraps, birds, or signal marks against the cyan field. Keep the hierarchy extreme and controlled: monumental display word first, calm blue character scene second, micro-editorial details third. Keep the palette limited to cream, black, electric cyan, azure, marine blue, deep navy, and white with only incidental natural skin tones. Use subtle fine paper grain and restrained print softness while preserving sharp letter silhouettes and clean cel-art color separation. For 4:5, emphasize vertical type stretch and the narrow side rail; for 5:4, extend the same hierarchy into a wide editorial spread with the headline traversing the top and metadata distributed at the outer edges.\n\nAvoid: no franchise character, no schoolboy, no school uniform, no train or ferry passenger scene, no seated phone pose, no copied source title, no copied date, no copied quotation, no studio or platform logo, no signature, no watermark, no QR code, no photorealism, no 3D render, no painterly brushwork, no cinematic bokeh, no glossy gradient-heavy game art, no dense collage, no comic panels, no heavy sans-serif headline, no rounded bubble type, no illegible text covering the face.\n\nImportant content rule: match the reference style first, then change the source content. Use new subjects, new scene details, new props or products, and new text, while preserving the style fidelity anchors.",
+  "negative_prompt": "franchise character, recognizable game character, teenage schoolboy, school uniform, train interior, ferry cabin, seated phone pose, duffel bag, copied title, copied date, copied quotation, source credits, studio logo, platform logo, watermark, signature, username, QR code, photorealism, live-action person, 3D render, painterly anime, soft gradients, cinematic bokeh, glossy game screenshot, full-bleed illustration on every edge, dense collage, comic panels, heavy sans-serif headline, rounded bubble type, excessive text, illegible text over face",
+  "examples": [
+    {
+      "case_name": "greenhouse-cartographer",
+      "values": {
+        "SUBJECT": "an adult botanical cartographer with cropped copper hair and an attentive expression",
+        "SUBJECT_ACTION": "standing at a drafting counter and unfolding a translucent map toward the light",
+        "PRODUCT_OR_PROP": "brass plant calipers, folded botanical chart, and slim specimen folio",
+        "LOCATION": "a glass-roofed research greenhouse at first light",
+        "BACKGROUND_ELEMENTS": "long window frames, simplified fern silhouettes, cyan condensation bands, a distant water tower, and three drifting white leaves",
+        "MAIN_TEXT": "VERDANT INDEX",
+        "SECONDARY_TEXT": "field archive / volume 06 / morning survey",
+        "ACCENT_SYMBOL": "split-leaf circle",
+        "WARDROBE_STYLE": "dark navy field coat over a cream high-collar shirt with slender utility straps"
+      }
+    },
+    {
+      "case_name": "polar-radio-operator",
+      "values": {
+        "SUBJECT": "an adult polar radio operator with a silver bob and a composed distant gaze",
+        "SUBJECT_ACTION": "leaning over a console while turning a large frequency dial with one gloved hand",
+        "PRODUCT_OR_PROP": "analog receiver, coiled headset, and narrow signal logbook",
+        "LOCATION": "a remote aurora monitoring station before dawn",
+        "BACKGROUND_ELEMENTS": "wide observation panes, layered ice horizon, antenna lines, cyan signal bands, and tiny white waveform marks",
+        "MAIN_TEXT": "AURORA SIGNAL",
+        "SECONDARY_TEXT": "north relay / channel 14 / listening window",
+        "ACCENT_SYMBOL": "concentric wave emblem",
+        "WARDROBE_STYLE": "structured deep-blue insulated coat, pale turtleneck, compact utility harness, and clean angular gloves"
+      }
+    },
+    {
+      "case_name": "ceramic-restorer",
+      "values": {
+        "SUBJECT": "an older ceramic restorer with swept-back white hair and precise calm eyes",
+        "SUBJECT_ACTION": "holding a repaired bowl toward a cool skylight while inspecting one gold seam",
+        "PRODUCT_OR_PROP": "cracked porcelain bowl, fine repair brush, and folded cotton wrapping",
+        "LOCATION": "a quiet conservation atelier above a coastal museum",
+        "BACKGROUND_ELEMENTS": "long display shelves, blue sea horizon through a clerestory, vessel silhouettes, and a few floating white dust motes",
+        "MAIN_TEXT": "FRAGILE HOURS",
+        "SECONDARY_TEXT": "object study / archive 21 / repair record",
+        "ACCENT_SYMBOL": "broken-circle seal",
+        "WARDROBE_STYLE": "ink-black work jacket over a crisp cream shirt with narrow apron ties and rolled cuffs"
+      }
+    },
+    {
+      "case_name": "rooftop-kite-engineer",
+      "values": {
+        "SUBJECT": "an adult experimental kite engineer with short dark curls and a focused upward glance",
+        "SUBJECT_ACTION": "bracing against the wind while releasing a geometric test kite from a spool",
+        "PRODUCT_OR_PROP": "angular translucent kite, machined line spool, and folded airflow diagram",
+        "LOCATION": "a modern observatory rooftop above a bright coastal city",
+        "BACKGROUND_ELEMENTS": "low safety rails, distant antenna domes, layered skyline haze, cyan wind ribbons, and three white paper streamers",
+        "MAIN_TEXT": "WIND THEORY",
+        "SECONDARY_TEXT": "roof trial / vector 09 / coastal current",
+        "ACCENT_SYMBOL": "four-point airflow mark",
+        "WARDROBE_STYLE": "long deep-navy technical coat, white open collar, slim harness belt, and angular wind-cut trousers"
+      }
+    }
+  ]
+}

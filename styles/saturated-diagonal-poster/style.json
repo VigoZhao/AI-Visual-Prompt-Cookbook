@@ -1,0 +1,175 @@
+{
+  "style_name": "Saturated Diagonal Poster",
+  "style_slug": "saturated-diagonal-poster",
+  "style_version": "1.0.0",
+  "style_summary": "A high-impact editorial poster system built from a single oversized cropped subject, hard diagonal color panels, monumental compressed typography, sparse white icon marks, and clean print-textured photomontage lighting.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main subject rendered as a cropped near-silhouette portrait or figure",
+    "SUBJECT_ACTION": "simple pose or action with one clear directional read",
+    "PRODUCT_OR_PROP": "single strong object, tool, or prop attached to the subject",
+    "LOCATION": "minimal setting implied by abstract blocks rather than literal scenery",
+    "BACKGROUND_ELEMENTS": "few large geometric panels and small icon marks",
+    "MAIN_TEXT": "short oversized headline text",
+    "SECONDARY_TEXT": "small supporting text or compact caption",
+    "ACCENT_SYMBOL": "simple white pictogram, arrow, crest, burst, or geometric mark",
+    "WARDROBE_STYLE": "matte technical clothing, uniform, protective layer, or sculptural garment",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible in every image",
+    "SOURCE_CONTENT_TO_AVOID": "literal source image content that must not be recreated",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Single dominant cropped subject occupies most of the frame and is cut off by at least one edge.",
+    "Subject reads as a deep black or near-black silhouette with selective saturated color accents.",
+    "Poster uses two or three flat saturated color fields with hard diagonal intersections.",
+    "Large off-white condensed block typography appears at the top or lower edge and can be partially cropped.",
+    "Typography is bold, uppercase, wide-set, geometric, and integrated as a graphic shape rather than a caption.",
+    "Small white icon marks or pictograms sit in open color space as secondary hierarchy.",
+    "Background remains sparse and abstract, with no detailed environment or busy object field.",
+    "Lighting is high contrast and directional, with strong shadow mass and limited glossy highlights.",
+    "Edges are crisp, poster-like, and graphic, while subject surfaces retain subtle photographic texture.",
+    "Composition feels like a civic sports or cultural event poster, not a naturalistic scene or product ad.",
+    "Color proportions favor one dominant hot field, one pale icy field, and one vivid accent on the subject.",
+    "The image should feel printed, clean, and intentional, with restrained grain and no accidental digital dirt."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a winter Olympic, alpine skiing, snow sports, or national-team event premise.",
+    "Do not use a skier, ski goggles, ski helmet, ski suit, snow slope, or downhill racing pose.",
+    "Do not include the text XXV, Winter Olympic Games, ALA, Olympic, or any similar event wording.",
+    "Do not include Olympic rings, maple leaf marks, national emblems, official sport federation symbols, or recognizable logos.",
+    "Do not copy the exact side-profile head with orange ski goggles and green neck guard.",
+    "Do not repeat the exact red and pale-blue triangular background layout from the source image.",
+    "Do not use the same bottom giant letter arrangement or the same headline placement verbatim.",
+    "Do not use signatures, watermarks, creator marks, QR codes, usernames, or platform marks."
+  ],
+  "visual_deconstruction": {
+    "style_category": "Editorial sports-culture poster with photomontage subject and flat modernist graphic geometry.",
+    "composition_logic": "One massive subject dominates the frame, while typography and geometric panels act as weighty counterforms.",
+    "subject_placement": "The subject is cropped tight, often profile or three-quarter, pushed through central and lower frame areas.",
+    "perspective": "Poster-flat background with shallow photographic depth on the subject; no deep scene perspective.",
+    "typographic_behavior": "Oversized condensed uppercase sans typography, off-white, heavy, sometimes clipped by image edges.",
+    "palette_behavior": "Hot saturated base color, pale cool neutral block, black silhouette mass, and one vivid accent color.",
+    "graphic_elements": "Hard diagonal wedges, block panels, icon marks, arrow-like forms, and large letter shapes.",
+    "texture_finish": "Clean high-resolution print feel with controlled grain on dark surfaces and soft halftone-like transitions.",
+    "lighting_mood": "Dramatic, assertive, civic, athletic, and event-ready, with strong contrast and confident negative space."
+  },
+  "composition": [
+    "Use one dominant subject only; do not build a crowded multi-object scene.",
+    "Crop the subject boldly at the frame edges so it becomes a graphic mass.",
+    "Divide the background with hard diagonal panels and a few large color fields.",
+    "Place large headline type as a structural part of the composition, not as a small label.",
+    "Keep secondary icons small and isolated in negative space.",
+    "Allow one oversized letterform or arrow-like block to intrude from the lower edge."
+  ],
+  "typography": [
+    "Use uppercase condensed geometric sans lettering with very heavy weight.",
+    "Use off-white or pale blue-white type against saturated color fields.",
+    "Keep headline text short, blunt, and poster-like.",
+    "Let some type sit close to edges or crop slightly when the composition needs tension.",
+    "Keep secondary text compact and subordinate to the massive headline forms."
+  ],
+  "color_palette": {
+    "dominant": "Saturated hot vermilion, signal orange, electric red, or bright safety color as the main field.",
+    "secondary": "Pale icy blue, light gray-blue, or chalk white for geometric panels and type.",
+    "shadow": "Deep black and charcoal for the subject silhouette and hard shadow areas.",
+    "accent": "One vivid green, cyan, amber, or acid yellow accent attached to the subject or prop.",
+    "proportions": "Approximately 55 percent hot color, 25 percent pale neutral, 15 percent deep black, and 5 percent vivid accent."
+  },
+  "image_treatment": [
+    "Blend photographic subject texture with flat graphic poster fields.",
+    "Use controlled print grain on dark clothing, skin, equipment, or sculptural surfaces.",
+    "Keep edges sharp and graphic; avoid painterly brushwork or loose illustration.",
+    "Use dramatic low-key lighting on the subject with selective saturated highlights.",
+    "Maintain high-resolution cleanliness so text, icons, and silhouettes stay readable."
+  ],
+  "design_rules": [
+    "Style fidelity has priority over novelty; preserve the poster geometry and typography system first.",
+    "Change the subject, prop, scene premise, text, and symbols for every new use case.",
+    "Use only a few forms at large scale rather than many small details.",
+    "Keep the background abstract and event-poster-like, not literal or scenic.",
+    "Use one accent color on the subject to connect the figure with the flat graphic field.",
+    "Avoid official marks, sports federation logos, national insignia, or event branding."
+  ],
+  "do": [
+    "Use one cropped high-contrast subject with a clear profile or directional silhouette.",
+    "Use hard diagonal panels and bold off-white block type.",
+    "Use small simple icons as secondary hierarchy.",
+    "Use saturated color blocking with restrained photographic texture.",
+    "Use new text and new symbols for each case."
+  ],
+  "avoid": [
+    "Avoid winter sports, Olympic references, ski goggles, snow slopes, and national-team imagery.",
+    "Avoid dense realistic scenes, product catalog framing, soft lifestyle photography, and busy backgrounds.",
+    "Avoid thin elegant typography, serif type, handwritten text, or small editorial body copy.",
+    "Avoid gradients, lens flares, grunge overlays, muddy noise, and uncontrolled AI texture.",
+    "Avoid watermarks, signatures, platform UI, QR codes, official logos, and recognizable brand marks."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} high-impact editorial poster in the Saturated Diagonal Poster visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules: one oversized cropped subject, deep black silhouette mass, selective saturated highlight on the prop or garment, hard diagonal color fields, sparse abstract background, huge off-white condensed uppercase typography, small white pictogram marks, crisp poster edges, controlled print grain, high contrast directional lighting, and no busy literal scenery. Use a dominant hot vermilion or signal-orange field, a pale icy blue-white geometric panel, deep black subject mass, and one vivid accent color. Integrate the text as graphic architecture; it may be partially cropped at the frame edge but must remain bold and legible. Match the style fidelity anchors first, then change the source content with the new subject, prop, location, text, and symbol.",
+  "negative_prompt": "No winter Olympics, no Olympic rings, no national emblems, no maple leaf marks, no ski goggles, no skier, no snow slope, no official sports branding, no copied source text, no copied bottom-letter layout, no watermarks, no signatures, no QR codes, no usernames, no platform UI, no dense realistic background, no soft lifestyle photo, no product catalog scene, no thin typography, no serif headline, no painterly brushwork, no 3D toy render, no muddy noise, no uncontrolled grain, no compression artifacts.",
+  "examples": [
+    {
+      "case_name": "orbit-lab",
+      "values": {
+        "SUBJECT": "a matte black astronaut engineer in cropped three-quarter profile",
+        "SUBJECT_ACTION": "tilting toward a console light with a calm forward lean",
+        "PRODUCT_OR_PROP": "a bright cyan life-support cable and compact wrist module",
+        "LOCATION": "abstract orbital research bay reduced to geometric color panels",
+        "BACKGROUND_ELEMENTS": "one diagonal pale panel, one hot orange field, a small white orbital path icon, and a clipped lower letterform",
+        "MAIN_TEXT": "ORBIT LAB",
+        "SECONDARY_TEXT": "night systems test",
+        "ACCENT_SYMBOL": "white orbital path pictogram",
+        "WARDROBE_STYLE": "matte pressure suit with black hood, cyan cable, and minimal hard-surface seams",
+        "STYLE_FIDELITY_ANCHORS": "single huge cropped subject, near-black silhouette, hot field, pale diagonal panel, oversized off-white condensed type, sparse white icon, vivid subject accent, clean print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no winter sports, no skier, no ski goggles, no Olympic text, no rings, no maple leaf, no snow scene, no copied side-profile ski poster layout"
+      }
+    },
+    {
+      "case_name": "night-courier",
+      "values": {
+        "SUBJECT": "a black-clad urban bicycle courier shown as a cropped hooded torso and face shadow",
+        "SUBJECT_ACTION": "turning sharply as if cutting through a city intersection",
+        "PRODUCT_OR_PROP": "a vivid amber messenger strap and slim handlebar light",
+        "LOCATION": "abstract nighttime street grid reduced to flat diagonal poster panels",
+        "BACKGROUND_ELEMENTS": "hot red-orange field, pale blue wedge, tiny white route-arrow icon, and a giant cropped block letter along the lower edge",
+        "MAIN_TEXT": "NIGHT RUN",
+        "SECONDARY_TEXT": "dispatch 024",
+        "ACCENT_SYMBOL": "white route-arrow pictogram",
+        "WARDROBE_STYLE": "matte rain shell, black hood, amber cross-body strap, and minimal reflective trim",
+        "STYLE_FIDELITY_ANCHORS": "massive cropped silhouette, flat saturated geometry, hard diagonals, monumental off-white uppercase type, sparse icon hierarchy, one vivid accent strap, high contrast lighting, restrained print grain",
+        "SOURCE_CONTENT_TO_AVOID": "no winter sports, no skier, no orange ski goggles, no Olympic event copy, no rings, no national marks, no snow slope, no duplicate source typography arrangement"
+      }
+    },
+    {
+      "case_name": "glasshouse-index",
+      "values": {
+        "SUBJECT": "a botanical researcher in a dark protective coat, cropped in profile with face mostly in shadow",
+        "SUBJECT_ACTION": "holding a translucent seed capsule close to the chest",
+        "PRODUCT_OR_PROP": "a vivid green seed capsule and angular plant-tag tool",
+        "LOCATION": "abstract climate archive greenhouse suggested only by diagonal color geometry",
+        "BACKGROUND_ELEMENTS": "signal orange field, pale blue triangular panel, small white leaf-index icon, and one giant cropped lower headline stroke",
+        "MAIN_TEXT": "SEED VAULT",
+        "SECONDARY_TEXT": "index room c",
+        "ACCENT_SYMBOL": "white leaf-index pictogram",
+        "WARDROBE_STYLE": "black technical lab coat with sculptural collar, vivid green glove, and clean utility seams",
+        "STYLE_FIDELITY_ANCHORS": "dominant cropped subject, silhouette-like shadow mass, hot color block, pale diagonal wedge, huge condensed off-white type, small white icon, vivid green accent, clean poster-print finish",
+        "SOURCE_CONTENT_TO_AVOID": "no alpine athlete, no ski goggles, no Winter Olympic wording, no rings, no maple leaf icon, no snow, no copied headgear silhouette, no source headline text"
+      }
+    },
+    {
+      "case_name": "stage-signal",
+      "values": {
+        "SUBJECT": "a contemporary stage technician in a black balaclava-like safety hood, cropped close from shoulder to head",
+        "SUBJECT_ACTION": "listening toward an unseen cue while facing a strong side light",
+        "PRODUCT_OR_PROP": "a vivid acid-yellow headset cable and compact cue controller",
+        "LOCATION": "abstract backstage signal wall reduced to flat diagonal poster planes",
+        "BACKGROUND_ELEMENTS": "hot vermilion panel, pale blue-white wedge, small white waveform icon, and oversized cropped typography at the lower edge",
+        "MAIN_TEXT": "CUE LINE",
+        "SECONDARY_TEXT": "live channel one",
+        "ACCENT_SYMBOL": "white waveform pictogram",
+        "WARDROBE_STYLE": "matte black technical hood, structured collar, acid-yellow cable, and minimal utility fabric",
+        "STYLE_FIDELITY_ANCHORS": "single oversized cropped portrait, deep black subject mass, saturated red-orange field, pale diagonal counterform, giant off-white condensed letters, small white icon, vivid equipment accent, crisp print texture",
+        "SOURCE_CONTENT_TO_AVOID": "no ski helmet, no ski goggles, no Olympic rings, no winter event title, no national symbol, no snow, no exact source profile, no copied lower A-like letterforms"
+      }
+    }
+  ]
+}

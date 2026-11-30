@@ -1,0 +1,124 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Slice Signal Editorial — Set 02",
+  "style_slug": "slice-signal-editorial-set-02",
+  "style_summary": "Set 02 of Slice Signal Editorial: continues the vertical slices, giant compressed type and black-white-scarlet palette, widening content range across plant macro, architectural space, hard-flash still life and full-body dance with varied subject scale, light and layout.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Original content to replace",
+    "SUBJECT": "The person, object, or scene that carries this case",
+    "ACTION": "The visible action or visual state of the subject",
+    "MAIN_TEXT": "Exact large headline",
+    "SECONDARY_TEXT": "Exact small supporting line",
+    "DESIGN_DIRECTION": "Case-specific concept, composition, and slice interaction",
+    "PHOTOGRAPHIC_APPROACH": "Case-specific lighting, lens, scale, and tonal treatment"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Oversized uppercase condensed grotesk display type is a primary structural element, with forceful narrow proportions and strong contrast against quieter fields; keep at least one complete phrase readable.",
+    "[CORE] Treat a realistic photographic person, object, or scene with narrow vertical shutter-like slices that selectively shift, stretch, repeat, or interrupt image bands while leaving the subject recognizable.",
+    "[CORE] Build a stark palette from near-black, cool off-white, and one decisive signal-red accent; vary their proportions while keeping the overall contrast sharp.",
+    "[CORE] Use hard rectangular fields, abrupt horizontal cuts, and fine divider lines to organize the image like a tightly edited print poster.",
+    "[CORE] Pair the giant display title with a restrained secondary line in small clean sans-serif or slim italic lettering; it remains subordinate and intentional.",
+    "[CORE] Keep type fields crisp and graphic while any scan-like grain or softness stays subtle and localized to the photographic image.",
+    "[FLEX] Let each case decide the crop, band lengths, offset rhythm, title placement, and whether the red accent interrupts, frames, or redirects the subject.",
+    "[FLEX] Recompose portrait and landscape independently; change the type-image balance and negative space to serve the same case concept in each ratio."
+  ],
+  "source_content_to_avoid": [
+    "The original MURMUR wordmark, gossip microcopy, and source footer sentence.",
+    "The original front-facing woman, smoking gesture, red sweater, and exact identity.",
+    "The first set subjects of a calling portrait, a reflected male face, a singer with a microphone, and a close-up headphones portrait.",
+    "The first set headlines and repeated face-plus-side-title compositions; create new content and new image-type relationships."
+  ],
+  "visual_deconstruction": {
+    "source": "A narrow poster sets enormous pale condensed lettering against black at the top, tiny editorial labels below it, then a photographic face broken by long narrow vertical bands. Cool pale side fields and a saturated red lower field create an abrupt color interruption; a small italic sentence closes the black footer.",
+    "hierarchy": "The oversized title establishes the poster's voice first, the fragmented photographic subject creates a second focal plane, and small supporting copy provides a quiet editorial finish.",
+    "graphic_language": "Vertical image slits, sharp rectangular color fields, thin horizontal rules, and deliberate crop changes create a sense of interrupted communication.",
+    "extension": "The previous set concentrates on close faces and communication. This extension varies the content domain, camera distance, surface material and spatial organization while carrying forward the same graphic grammar."
+  },
+  "composition": {
+    "principle": "Each case has a different spatial logic: organic botanical growth, architectural depth, tactile tabletop impact, or an airborne body. Huge condensed type and selective vertical photo displacements bind the series.",
+    "adaptation": "Use each case direction to compose portrait and landscape separately. Preserve the concept, focal object and slice interaction, with freedom to vary the headline location and relative scale."
+  },
+  "typography": {
+    "form": "Oversized uppercase condensed grotesk display lettering with tall, tightly packed forms and crisp edges; supporting copy uses a small clean sans-serif or restrained italic.",
+    "hierarchy": "One short exact headline dominates. A single small supporting line may sit near an edge or divider. Keep both legible and do not add filler copy."
+  },
+  "color_palette": {
+    "frame": "Near-black and cool off-white form the primary high-contrast fields.",
+    "accent": "Signal red appears as one decisive block, bar, or narrow interruption, with freedom to shift its area and position."
+  },
+  "image_treatment": {
+    "type": "Editorial photography with a deliberate vertical shutter-slice treatment, integrated into hard-edged poster fields.",
+    "texture": "Subtle scan grain and slight tonal softness may live inside the photograph only; lettering and flat color blocks stay clean, unaged, and sharply bounded.",
+    "light": "Case-specific photography: high-key macro, deep architectural light, direct-flash still life, or frozen full-body stage action. Preserve this variation within a common black, off-white and red palette."
+  },
+  "design_rules": [
+    "Make the case concept visibly change how the title, subject, and vertical bands interact.",
+    "Keep the photographic subject recognizable; vary slice width and offsets instead of obscuring every essential feature.",
+    "Render only the exact main and secondary copy supplied by the case, with no invented labels, logos, or extra slogans.",
+    "Keep the red accent deliberate and visually connected to the case concept rather than using it as decoration without purpose.",
+    "Adapt composition and empty space independently for each output ratio while preserving the same case idea.",
+    "Across this set, change content domain, camera scale, lighting and spatial logic together; each case must remain visually distinguishable without reading its title."
+  ],
+  "do": [
+    "Use large typographic scale changes, abrupt cuts, and restrained negative space.",
+    "Allow selected image bands to shift or stretch in a controlled, intentional rhythm.",
+    "Use the subject's action or state to shape the slicing pattern and red interruption."
+  ],
+  "avoid": [
+    "Reconstructing the reference's exact title, footer, portrait position, or red lower block.",
+    "Unreadable letterforms, accidental extra text, fake brand marks, or decorative logo-like symbols.",
+    "Random digital corruption, full-frame pixel noise, heavy distress, or slicing so dense that the subject disappears."
+  ],
+  "prompt_template": "Create one finished experimental editorial poster in {ASPECT_RATIO}.\n{STYLE_FIDELITY_ANCHORS}\nSUBJECT: {SUBJECT}\nACTION OR STATE: {ACTION}\nPHOTOGRAPHY: {PHOTOGRAPHIC_APPROACH}\nEXACT HEADLINE: \"{MAIN_TEXT}\". Render every word exactly once, complete and readable, in enormous tightly condensed uppercase grotesk type.\nEXACT SMALL CAPTION: \"{SECONDARY_TEXT}\". Render exactly once in a slim sans-serif or italic. These are the only two text blocks. Do not print quotation marks, extra labels, punctuation or logos.\nCREATIVE DIRECTION AND RATIO ADAPTATION: {DESIGN_DIRECTION}\nGive the image an authored composition in the requested ratio. Vertical narrow image slices must visibly shift or elongate selected parts of the photograph while preserving subject recognition. Make this treatment interact with the concept and typographic structure. Keep strong near-black, cool off-white and signal-red relationships, clean letter silhouettes, abrupt graphic cuts and intentional quiet space. Exclude: {SOURCE_CONTENT_TO_AVOID}.",
+  "negative_prompt": "No source copy, first-set portraits, logos, watermarks, extra words, extra punctuation, illegible or missing headline letters, repeated words, faux UI, sepia paper, heavy all-over grunge, random digital glitch blocks, unrecognizable subject, extra human limbs, malformed hands or feet.",
+  "examples": [
+    {
+      "case_name": "wild-order",
+      "values": {
+        "SUBJECT": "One sculptural scarlet calla lily with a long curved near-black stem and a monochrome leaf, photographed at enormous botanical scale; no vase or person",
+        "ACTION": "The flower unfurls and the curved stem pushes across a rigid typographic structure, suggesting growth escaping a grid",
+        "PHOTOGRAPHIC_APPROACH": "High-key botanical macro on cool off-white, silky red petal surface, fine veins, soft controlled side light, precise dark stem and a clean pale ground. The organic flower occupies a very different visual world from a human portrait.",
+        "MAIN_TEXT": "WILD ORDER",
+        "SECONDARY_TEXT": "NATURE WILL NOT ALIGN",
+        "DESIGN_DIRECTION": "Contrast unruly curved growth with ruler-straight photographic slits: stagger a cluster of narrow vertical slices through one side of the red bloom, leaving its curled center intact. Let the curved stem thread through generous gaps in the huge black title. Use a light-dominant airy composition with asymmetrical type placement. Portrait: the stem sweeps upward between separated title words and the bloom sits off-center high. Landscape: the flower sweeps across the width, with headline words anchoring opposing edges and open off-white space around the stem."
+      }
+    },
+    {
+      "case_name": "off-grid",
+      "values": {
+        "SUBJECT": "An empty monumental brutalist concrete stairwell seen from a steep overhead wide-angle viewpoint, with intersecting flights, deep rectangular voids and one small signal-red exit doorway; no people or signage",
+        "ACTION": "The descending stairs appear to shift out of registration in selected vertical strips, while the red doorway offers a clear escape from the rigid geometry",
+        "PHOTOGRAPHIC_APPROACH": "Architectural photography with severe natural side light, sharply receding perspective, pale concrete, deep black shadows and a small concentrated red focal point. Show spatial depth and a distant scale.",
+        "MAIN_TEXT": "OFF GRID",
+        "SECONDARY_TEXT": "FIND ANOTHER WAY",
+        "DESIGN_DIRECTION": "Turn the vertical photo displacements into breaks in the architectural grid, with several narrow strips stepping out of alignment around an otherwise legible stairwell. Place enormous condensed letters in a strong asymmetrical outer field that presses against the photograph, while a narrow red rule leads toward the tiny red doorway. Portrait: a deep vertical stairwell occupies most of the frame and the two title words occupy unequal top and bottom bands. Landscape: let stairs recede diagonally across a broad photographic field with a compact massive title block in one corner; retain the tiny red exit as the focal destination."
+      }
+    },
+    {
+      "case_name": "sweet-damage",
+      "values": {
+        "SUBJECT": "An oversized crushed scarlet cherry beside one intact cherry and a bent stem on sharply crumpled silver foil, with a small thick pool of red juice; no packaging, utensils or people",
+        "ACTION": "The fruit has just ruptured under pressure, exposing glossy flesh against hard reflective foil",
+        "PHOTOGRAPHIC_APPROACH": "Extreme close-up tabletop still life under hard direct flash; glossy red fruit, mirror-bright silver ridges, deep black folds and crisp tactile contact shadows. Use a dark-dominant metallic world with saturated red as the wet material.",
+        "MAIN_TEXT": "SWEET DAMAGE",
+        "SECONDARY_TEXT": "PLEASURE LEAVES A MARK",
+        "DESIGN_DIRECTION": "Build an unmistakable L-shaped typographic frame: rotate the whole word SWEET exactly 90 degrees clockwise as a complete giant word in a narrow near-black gutter along the left edge; set DAMAGE horizontally in a large bottom band. Both words are pale, fully contained and readable. Place the exact small caption horizontally at the bottom with clear breathing room. The still-life photograph fills the entire upper-right field, with juicy cherries off-center toward the right and metallic foil reaching the edges. Keep the ruptured flesh clear. A few narrow vertical photo slits displace foil ridges and stretch red juice into fine long strips across the boundary between photo and type. Portrait: let the rotated SWEET run down most of the left side while the cropped fruit occupies the upper-right two-thirds. Landscape: retain the L-shaped title frame with a narrower left gutter and a wide bottom DAMAGE band, and let a close crop of the cherries spread across the broad upper-right photograph. The tactile macro image and 90-degree type orientation must drive this case."
+      }
+    },
+    {
+      "case_name": "air-time",
+      "values": {
+        "SUBJECT": "One adult contemporary dancer in a black sleeveless top and loose signal-red trousers, barefoot, shown as a complete body at a distance",
+        "ACTION": "Suspended in a powerful sideways split leap with extended arms, a clear torso, two distinct legs and two feet; expressive but anatomically plausible",
+        "PHOTOGRAPHIC_APPROACH": "Frozen dance photography with crisp side lighting, a pale studio cyclorama, a soft shadow far below and ample empty space around the airborne body. Emphasize full-body movement rather than a face.",
+        "MAIN_TEXT": "AIR TIME",
+        "SECONDARY_TEXT": "LET THE BODY SPEAK",
+        "DESIGN_DIRECTION": "Treat the spaces between huge black letters as air corridors crossed by the airborne dancer. Use a small cluster of narrow vertical scan slices trailing the red fabric and shadow, preserving the actual limb silhouette. Keep a light-dominant field and a large scale contrast between a full body and monumental type. Portrait: a diagonal leap bridges offset upper and lower title words with considerable empty air. Landscape: stretch the leap horizontally through the open interval between widely separated headline words, letting vertical slices fall below the trailing fabric like a measured duration."
+      }
+    }
+  ]
+}

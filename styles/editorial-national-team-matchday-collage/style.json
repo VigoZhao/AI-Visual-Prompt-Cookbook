@@ -1,0 +1,175 @@
+{
+  "style_name": "Editorial National Team Matchday Collage",
+  "style_slug": "editorial-national-team-matchday-collage",
+  "style_version": "2.1.0",
+  "style_summary": "A refined international-football matchday poster system built from warm paper negative space, an asymmetric stack of hard-edged photographic panels, three scales of athlete imagery, a partially obscured display-serif team word, sparse tracked metadata, and restrained national-team color accents.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "The lead footballer or athlete who carries the poster narrative",
+    "SUBJECT_ACTION": "The lead athlete's non-source action and direction of movement",
+    "PRODUCT_OR_PROP": "The ball, captain armband, gloves, or other matchday prop",
+    "LOCATION": "A generic stadium or national-team match environment",
+    "BACKGROUND_ELEMENTS": "The supporting face crops, teammate card, stadium panel, action inset, and abstract team graphics",
+    "MAIN_TEXT": "The short oversized team word or editorial headline",
+    "SECONDARY_TEXT": "Tracked metadata, repeated rally word, and fictional matchday microcopy",
+    "ACCENT_SYMBOL": "A simple abstract national or football-inspired geometric mark",
+    "WARDROBE_STYLE": "An unbranded national-team-inspired kit and styling direction",
+    "STYLE_FIDELITY_ANCHORS": "Observable visual traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that the generated image must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "A warm-ivory paper canvas with generous outer negative space and a dense asymmetric football collage concentrated through the center.",
+    "A three-scale athlete hierarchy: one dominant nearly full-body foreground player, one oversized cropped face behind, and one smaller supporting action figure near a lower side.",
+    "Hard-edged rectangular photo crops including a wide eye strip, large face panel, side profile card, stadium panel, and small editorial inset interlock through deliberate overlap.",
+    "The lead player is a clean cutout that crosses several rectangular modules and approaches the bottom edge, creating the strongest directional motion.",
+    "An oversized uppercase high-contrast editorial serif team word occupies the upper third and is partially occluded by photography.",
+    "Small uppercase grotesk metadata uses wide tracking and appears as sparse rails along the top, one side, and the lower margin.",
+    "One compact fluorescent match-information strip uses bold black sans-serif type and sharply contrasts with the muted paper-and-photo palette.",
+    "The palette is mostly warm ivory and near-black with one team-colored headline, a restrained secondary team hue, warm coral skin grading, teal-cyan shadows, and one yellow or gold accent.",
+    "Minimal geometric support elements such as a thin circle, a cropped semicircle, and several small flat rectangles sit behind or between photographs without decorative clutter.",
+    "All photography has a matte newspaper-print finish with fine grain, slightly crushed blacks, warm highlights, subtle halftone character, and restrained color separation.",
+    "Depth comes from flat 2.5D layering and occlusion rather than cinematic 3D effects; panels have no glossy borders or heavy drop shadows.",
+    "The mood combines fashion-editorial restraint with matchday energy through controlled whitespace, focused expressions, crop tension, and one dynamic athletic gesture."
+  ],
+  "source_content_to_avoid": [
+    "Tottenham Hotspur, AFC Bournemouth, Premier League, Tottenham Hotspur Stadium, SPURS, COYS, and the source poster's exact date or kickoff copy.",
+    "The source Tottenham and Bournemouth crests, Nike swoosh, AIA sponsor mark, official sponsor graphics, exact kit details, and exact player numbers.",
+    "The source athletes, their faces, hair, expressions, body silhouettes, photographs, and exact portrait crops.",
+    "The source hand-framing-the-eye gesture, open-arms celebration, shushing inset, and every other exact action or pose.",
+    "The exact source stadium photograph, match ball design, opponent story, match facts, and broadcast context.",
+    "Pixel-for-pixel placement, dimensions, or overlap of the source rectangles, players, labels, and geometric shapes.",
+    "Any official federation crest, manufacturer logo, sponsor wordmark, tournament mark, commercial endorsement, or exact current kit trade dress.",
+    "Watermarks, usernames, platform marks, photographer signatures, QR codes, barcodes, and app interface elements."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Premium football matchday editorial, fashion-magazine photo collage, and restrained analog sports poster.",
+    "composition_and_layout": "An off-center modular collage occupies roughly the central two-thirds of the canvas while broad ivory margins carry small metadata. Rectangular photo windows overlap in a controlled vertical spine around the lead cutout athlete.",
+    "subject_placement": "The foreground hero is nearly full body and crosses the lower half; an oversized face anchors the upper middle; a smaller action figure balances one lower corner; supporting profile and detail crops sit at the sides.",
+    "camera_or_perspective": "Eye-level medium-telephoto athlete cutouts, a tight telephoto face crop, an extreme eye detail, and one wide-angle stadium panel coexist without deep perspective effects.",
+    "typography_style": "A very large high-contrast uppercase display serif is partly hidden by imagery, paired with small widely tracked uppercase grotesk metadata and one bold fluorescent information label.",
+    "color_palette_behavior": "Warm paper and near-black form the base; national-team colors enter through the headline, kit-inspired clothing, and a few geometric blocks; skin remains coral-warm while shadows lean teal.",
+    "graphic_elements": "Hard rectangles, one thin circle, one cropped semicircle, several flat color chips, a small duotone portrait stamp, and a simple abstract shield or team initial.",
+    "texture_and_finish": "Fine newsprint grain, gentle halftone, matte paper, slightly crushed blacks, warm highlights, subtle color separation, and crisp manual cutout edges.",
+    "lighting": "Consistent editorial daylight or stadium light, moderate contrast, warm skin, cool shadow separation, and only a faint diffuse shadow beneath feet.",
+    "mood_and_cultural_reference": "International matchday anticipation filtered through contemporary independent sports magazines and late-modernist editorial collage.",
+    "reusable_design_rules": "Keep the three-scale athlete hierarchy, modular crop grammar, paper margins, occluded serif headline, and restrained metadata; customize action, team palette, crop angles, support players, venue, and copy for every case.",
+    "things_to_avoid": "No single-photo hero poster, no glossy broadcast composite, no esports effects, no crowded fan montage, no pixel-level source copy, and no official marks."
+  },
+  "composition": {
+    "primary_structure": "A modular asymmetric collage built around one foreground hero, one huge background face, one small action figure, one side profile card, one eye strip, and one stadium panel.",
+    "layout_grid": "Use a loose editorial grid with broad outer margins. Keep the densest overlap through the center and allow metadata rails to breathe around it.",
+    "ratio_behavior": "For 4:5, use a vertical spine with the hero near center and feet close to the lower edge. For 5:4, expand the stadium panel laterally, move the hero slightly left of center, place the smaller figure at far right, and retain metadata rails on both sides.",
+    "negative_space": "Reserve roughly 25 to 35 percent of the canvas as visible warm-ivory paper, especially at the upper corners and outer side margins.",
+    "cropping": "Use tense photographic crops: a narrow eye strip, an oversized face interrupted by other modules, a tall side profile card, and a lead cutout that crosses panel boundaries.",
+    "variation_rule": "Move, resize, or recrop every module for each case so the visual grammar stays consistent without reproducing the source arrangement pixel for pixel.",
+    "depth": "Create shallow depth only through clean overlap, occlusion, and one faint foot shadow; do not use bevels, glossy frames, or cinematic parallax."
+  },
+  "typography": {
+    "headline": "Oversized uppercase high-contrast display serif, approximately 12 to 18 percent of canvas height, set behind at least one photo panel and colored with a principal team hue.",
+    "metadata": "Neutral uppercase grotesk sans serif, very small, widely tracked, and arranged as short top, side, or lower-margin rails.",
+    "information_strip": "One short fluorescent rectangle with compact bold black sans-serif matchday copy.",
+    "alignment": "Mix left-aligned headline and metadata with a sparse vertical repeated rally word; keep text blocks aligned to nearby photo edges.",
+    "restrictions": "No official slogans, tournament names, sponsors, exact fixture facts, varsity lettering, metallic 3D type, or dense illegible filler."
+  },
+  "color_palette": {
+    "base": "Warm ivory paper and near-black typography.",
+    "team_color_behavior": "Use one principal national-team color for the headline and major block, one secondary team color for two or three smaller accents, and a restrained neutral kit base.",
+    "photographic_grade": "Warm coral highlights on skin, cool teal-cyan shadows, slightly faded saturation, and firm but not glossy contrast.",
+    "fluorescent_accent": "One yellow or gold information label provides the brightest local contrast.",
+    "proportions": "Approximately 55 percent warm ivory, 25 percent photographic panels, 12 percent principal team color, 5 percent secondary team color, and 3 percent fluorescent or black accent."
+  },
+  "photographic_direction": {
+    "rendering_mode": "Photoreal editorial sports photography assembled as a raster cut-paper collage.",
+    "portrait_direction": "Use focused expressions and different face angles for every case; preserve recognizable player identity when named, but avoid copying any existing campaign photograph.",
+    "action_direction": "Choose one dynamic but non-source football action for the hero and a different supporting action for the smaller figure.",
+    "stadium_direction": "Use a fictionalized or generic national stadium with no readable signage, official marks, or copied venue photograph.",
+    "finish": "4K-ready matte print finish, fine consistent grain, subtle halftone, crisp cutout edges, no artificial blur, and no heavy distress."
+  },
+  "design_rules": [
+    "Preserve the three-scale athlete hierarchy and make the foreground hero the only element that travels through multiple panel layers.",
+    "Use five or six hard rectangular photo modules, never rounded cards, glossy frames, or a full-bleed scenic background.",
+    "Partially hide the giant serif headline behind photography while keeping enough letters visible to read the team word.",
+    "Keep microtype sparse and widely tracked; use one repeated rally word as a vertical rhythm device.",
+    "Adapt the palette to each national team while preserving the ivory-paper majority, coral-warm photography, cool shadows, and one fluorescent label.",
+    "Change the hero action, face angle, side-card player, supporting action, stadium, text, and module placement for every case.",
+    "Use abstract shields, initials, circles, or flag-color bars instead of official crests, manufacturer marks, or sponsor logos.",
+    "Let overlap and crop tension provide energy; do not add speed lines, lens flares, smoke, sparks, or 3D broadcast effects."
+  ],
+  "do": [
+    "Keep generous warm-paper negative space around a dense central collage.",
+    "Use one dominant full-body hero, one huge face crop, and one smaller supporting player.",
+    "Pair giant editorial serif typography with tiny tracked grotesk metadata.",
+    "Use team colors as disciplined accents rather than as a full-background flood.",
+    "Apply one consistent matte newsprint treatment to every photographic module.",
+    "Build a distinct responsive arrangement for 4:5 and 5:4 rather than cropping one into the other."
+  ],
+  "avoid": [
+    "Do not reproduce the source layout pixel for pixel or reuse its exact athletes, gestures, text, fixture, stadium, or marks.",
+    "Do not include official federation crests, tournament logos, manufacturer logos, sponsor wordmarks, or exact commercial kit designs.",
+    "Do not turn the composition into a glossy broadcast montage, esports graphic, trading card, or cinematic movie poster.",
+    "Do not use rounded UI cards, thick outlines, heavy shadows, lens flares, smoke, neon glow, or 3D metallic text.",
+    "Do not crowd the paper margins with flags, fans, trophies, stats, scores, QR codes, or unreadable pseudo-text.",
+    "Do not blur faces, duplicate limbs, deform hands, distort footballs, or merge panel edges into the athlete."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"editorial-national-team-matchday-collage\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: use a warm-ivory paper canvas with generous margins and a dense asymmetric collage through the center. Build a three-scale athlete hierarchy with one nearly full-body foreground hero, one huge cropped face behind, and one smaller action figure. Interlock five or six hard-edged photo modules: a narrow eye strip, large face panel, tall profile card, wide stadium panel, and small duotone inset. Let the hero cross several modules and approach the lower edge. Vary all module positions from the source. For 4:5, emphasize a vertical central spine. For 5:4, expand the stadium panel laterally, place the hero slightly left of center, and balance the smaller figure at far right.\n- Typography: place an oversized uppercase high-contrast display-serif team word across the upper third and behind at least one photo panel. Add sparse, very small uppercase grotesk metadata with wide tracking along the top, side, and lower margin. Use one fluorescent information strip with bold black sans-serif type and one repeated vertical rally word.\n- Color: keep warm ivory and near-black dominant; use the specified national-team palette as disciplined accents, with warm coral skin, cool teal-cyan shadows, and one yellow or gold fluorescent label.\n- Texture and lighting: treat every photo as matte editorial sports photography with fine newsprint grain, subtle halftone, slightly crushed blacks, warm highlights, cool shadows, consistent moderate contrast, and crisp cutout edges. Use only a faint diffuse foot shadow.\n- Graphic elements: add one thin circle, one cropped semicircle, a few flat rectangles, and one abstract shield or initial. Keep the geometry behind or between photographs and free of official marks.\n\nAvoid: official federation, tournament, manufacturer, or sponsor logos; exact current kit trade dress; exact source athletes, gestures, text, fixture, stadium, or pixel layout; glossy broadcast montage; esports effects; trading-card borders; 3D metallic type; rounded UI cards; lens flare; smoke; neon glow; heavy drop shadows; QR codes; watermarks; usernames; app marks; illegible filler; distorted faces, hands, limbs, or footballs.\n\nImportant content rule: match the editorial collage style and hierarchy first, then create a fresh national-team story using the specified player, action, palette, venue, support imagery, and text.",
+  "negative_prompt": "Tottenham Hotspur, AFC Bournemouth, SPURS, COYS, Premier League, source players, source hand-frame gesture, source open-arms pose, source shushing pose, exact source panel placement, official federation crest, tournament logo, manufacturer logo, sponsor wordmark, exact current kit, commercial endorsement, copied campaign photograph, copied stadium photograph, glossy broadcast montage, esports graphic, trading-card border, full-bleed crowd scene, trophy, score table, stat overload, rounded UI card, 3D metallic typography, lens flare, smoke, sparks, neon glow, heavy shadow, QR code, barcode, watermark, username, app UI, illegible pseudo-text, duplicate athlete, duplicate limb, malformed hand, distorted face, distorted football, low resolution, blur, excessive noise",
+  "examples": [
+    {
+      "case_name": "argentina-fictional-captain",
+      "values": {
+        "SUBJECT": "a clearly fictional elite Argentine left-footed national-team captain with no likeness to Lionel Messi or any other real person",
+        "SUBJECT_ACTION": "driving forward at a low center of gravity with a controlled left-foot touch, body angled diagonally and eyes scanning ahead",
+        "PRODUCT_OR_PROP": "a plain white football with subtle sky-blue geometric panels and no brand marks",
+        "LOCATION": "a fictionalized Buenos Aires national stadium with sky-blue seating, no signage, and no copied venue photograph",
+        "BACKGROUND_ELEMENTS": "an oversized focused three-quarter face crop, a teammate side-profile card, a wide empty-stadium panel, a small goalkeeper action cutout, a narrow eye strip, abstract shield initials, a thin gold circle, and restrained sky-blue rectangles",
+        "MAIN_TEXT": "ALBICELESTE",
+        "SECONDARY_TEXT": "ARGENTINA / MATCHDAY / VAMOS VAMOS VAMOS",
+        "ACCENT_SYMBOL": "a minimal golden sun disc built from a circle and short rays",
+        "WARDROBE_STYLE": "an unbranded sky-blue and white striped national-team-inspired football kit with deep navy shorts, no official crest, no manufacturer mark, and no sponsor"
+      }
+    },
+    {
+      "case_name": "france-mbappe-matchday",
+      "values": {
+        "SUBJECT": "Kylian Mbappe as the recognizable central France national-team hero, created as a fresh editorial portrait rather than a copied commercial image",
+        "SUBJECT_ACTION": "exploding into a forward sprint while nudging the ball ahead, torso leaning into acceleration and one arm driving back",
+        "PRODUCT_OR_PROP": "a plain football with restrained cobalt and red panel accents and no brand marks",
+        "LOCATION": "a fictionalized French national stadium with cobalt seating and soft evening light, no readable signage",
+        "BACKGROUND_ELEMENTS": "an oversized direct-gaze face crop, a defender side-profile card, an expanded stadium panel, a smaller passing-action teammate, a sharp eye strip, abstract monogram shield, a red cropped semicircle, and small cobalt blocks",
+        "MAIN_TEXT": "LES BLEUS",
+        "SECONDARY_TEXT": "FRANCE / MATCHDAY / ALLEZ ALLEZ ALLEZ",
+        "ACCENT_SYMBOL": "a minimal tricolor slash made from three narrow rectangles",
+        "WARDROBE_STYLE": "an unbranded deep-cobalt national-team-inspired football kit with restrained red and ivory trim, no official crest, no manufacturer mark, and no sponsor"
+      }
+    },
+    {
+      "case_name": "spain-fictional-winger",
+      "values": {
+        "SUBJECT": "a clearly fictional elite teenage Spanish left-footed winger with no likeness to Lamine Yamal or any other real person",
+        "SUBJECT_ACTION": "cutting inward from the right wing with a soft left-foot control, shoulders turned and movement flowing diagonally across the collage",
+        "PRODUCT_OR_PROP": "a plain ivory football with subtle red and gold panels and no brand marks",
+        "LOCATION": "a fictionalized Spanish national-team night stadium with muted red seating and no readable signage",
+        "BACKGROUND_ELEMENTS": "an oversized calm youthful face crop, a teammate side-profile card, a wide night-stadium panel, a smaller overlapping run cutout, a cropped eye strip, abstract shield initials, a thin gold circle, and restrained burgundy rectangles",
+        "MAIN_TEXT": "LA ROJA",
+        "SECONDARY_TEXT": "ESPANA / MATCHDAY / VAMOS VAMOS VAMOS",
+        "ACCENT_SYMBOL": "a minimal gold star assembled from five blunt geometric points",
+        "WARDROBE_STYLE": "an unbranded red national-team-inspired football kit with dark burgundy and gold trim, no official crest, no manufacturer mark, and no sponsor"
+      }
+    },
+    {
+      "case_name": "portugal-ronaldo-matchday",
+      "values": {
+        "SUBJECT": "Cristiano Ronaldo as the recognizable central Portugal national-team hero, photographed in a new editorial composition rather than an existing campaign pose",
+        "SUBJECT_ACTION": "surging diagonally into space after a forceful first touch, upright and focused, with a non-iconic running gesture rather than a signature celebration",
+        "PRODUCT_OR_PROP": "a plain football with deep-green and wine-red panel accents and no brand marks",
+        "LOCATION": "a fictionalized Portuguese national stadium with deep-green seating and warm late-afternoon light, no readable signage",
+        "BACKGROUND_ELEMENTS": "an oversized sharp side-angle face crop, a midfielder profile card, a wide stadium panel, a smaller passing-action teammate, a narrow eye strip, abstract letter shield, a wine-red cropped semicircle, and small forest-green blocks",
+        "MAIN_TEXT": "SELECAO",
+        "SECONDARY_TEXT": "PORTUGAL / MATCHDAY / FORCA FORCA FORCA",
+        "ACCENT_SYMBOL": "a minimal gold compass-cross built from straight geometric bars",
+        "WARDROBE_STYLE": "an unbranded wine-red national-team-inspired football kit with deep-green and gold trim, no official crest, no manufacturer mark, and no sponsor"
+      }
+    }
+  ]
+}

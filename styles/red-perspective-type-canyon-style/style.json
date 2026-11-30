@@ -1,0 +1,174 @@
+{
+  "style_name": "Red Perspective Type Canyon Style",
+  "style_slug": "red-perspective-type-canyon-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-pressure typographic poster system built from an extreme one-point perspective corridor: a vivid red central trapezoid floor or back wall carries stacked oversized white display type, while black side walls are packed with warped white and gray micro-advertising text blocks.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Extreme one-point perspective corridor, as if the viewer is standing inside a narrow vertical advertising alley",
+    "Central red trapezoid plane runs from the foreground toward the vanishing point and occupies the strongest visual hierarchy",
+    "Black left and right walls converge inward and carry dense skewed white or pale gray typography",
+    "Huge white display numerals or block glyphs dominate the foreground, cropped by the image edges",
+    "Typography is stretched, condensed, bold, commercial, and spatially warped by perspective rather than laid flat",
+    "Palette stays restricted to saturated red, deep black, white, and light gray with almost no other colors",
+    "Flat 3D poster rendering with hard-edged planes, clean vector-like surfaces, and minimal material detail",
+    "No photographic people or realistic products; the visual event is created by text, panels, scale, and perspective",
+    "Dense poster pressure: very little calm negative space, many oversized words and numbers competing at different depths",
+    "Center text stacks vertically along the red plane, with the largest number or glyph closest to the viewer",
+    "Side-wall text is partially cut off by the frame, distorted by angle, and readable only in fragments",
+    "Lighting is simple and graphic, with subtle gray shading on white letters but no atmospheric realism"
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original bargain sale premise, limited-time clearance premise, or exact shopping promotion",
+    "Do not use the original price, the original large hour count, or the original satisfaction guarantee wording",
+    "Do not reuse the original Chinese headline, original English side-wall phrases, original store-like naming, or exact dates",
+    "Do not copy the exact top price block, exact center character stack, exact side wall text arrangement, or identical text order",
+    "Do not include real brand marks, platform logos, QR codes, watermarks, usernames, or creator signatures",
+    "Do not generate a literal duplicate of the same red panel text hierarchy with the same numeric emphasis",
+    "Do not make the samples about the same product package, same sale event, or same countdown story"
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "The image is built as a typographic tunnel. The central plane is a red tapered rectangle in one-point perspective; the side planes are black walls angled toward a narrow vanishing point. Cropped letterforms at the edges increase the sense of scale.",
+    "subject_placement": "The subject is mostly typographic. The biggest numeric or glyph element sits near the lower foreground, while the headline and smaller supporting blocks recede upward along the red center plane.",
+    "camera_perspective": "Low, close, wide-angle one-point perspective with converging vertical side walls and a compressed vanishing area near the upper center.",
+    "typographic_behavior": "Bold sans serif Latin, blocky CJK-inspired glyphs, and oversized numerals are treated as architecture. Type is skewed, stacked, cropped, and repeated.",
+    "surface_behavior": "Planes are clean and flat, but white letters carry light gray shading or beveled tonal variation that makes them read as flat 3D signage.",
+    "mood": "Urgent, loud, compressed, retail-advertising energy with an almost claustrophobic poster corridor."
+  },
+  "composition": {
+    "primary_structure": "A central red trapezoid or vertical runway creates the main path from bottom foreground to top vanishing point.",
+    "secondary_structure": "Black side walls fill the left and right thirds and converge toward the top center, carrying dense distorted supporting type.",
+    "foreground_scale": "At least one huge white number, symbol, or block word should be cropped by the bottom or side edge.",
+    "depth_rules": "Elements must shrink rapidly toward the vanishing point. Side text should look attached to wall planes, not floating.",
+    "cropping_rules": "Large edge-cropped characters are required on both side walls and optional on the central red plane."
+  },
+  "typography": {
+    "type_style": "Ultra-bold condensed sans serif, heavy geometric numerals, blocky CJK-inspired display glyphs, and small compressed support copy.",
+    "layout": "Stack the main headline vertically or in compact blocks on the red plane; pack side walls with angled repetitions and fragments.",
+    "weight": "Use very heavy weights for primary words and numbers; secondary text may be thinner but still condensed and graphic.",
+    "distortion": "Perspective warp is mandatory. Letters should stretch, taper, and crop according to their wall plane.",
+    "readability": "Exact text accuracy is less important than the feeling of loud commercial typography; use clear headline fragments where possible."
+  },
+  "color_palette": {
+    "dominant_colors": [
+      "saturated alarm red",
+      "near-black charcoal",
+      "clean white",
+      "pale gray"
+    ],
+    "proportions": "Red should dominate the center plane, black should dominate the side walls, and white/gray typography should cover most visible surfaces.",
+    "contrast": "High contrast only. Avoid mid-color palettes and decorative gradients.",
+    "accents": "No extra accent colors unless the case absolutely requires one, and then only as a tiny mark."
+  },
+  "image_treatment": {
+    "rendering_mode": "Crisp flat 3D typographic poster render, vector-like planes, hard edges, subtle tonal shading on white letters.",
+    "texture": "Mostly smooth digital poster finish, with optional faint print softness or slight edge anti-aliasing.",
+    "lighting": "Simple frontal or overhead graphic lighting, no realistic shadows except mild plane shading.",
+    "finish": "Sharp, high-contrast, poster-ready raster output with no photo grain, no realistic environment, and no hand-drawn texture."
+  },
+  "design_rules": [
+    "Always preserve the red central perspective plane and black typographic side walls",
+    "Always use oversized white or pale gray type as the main visual material",
+    "Keep the camera inside the corridor, close to the foreground, with a strong top-center vanishing point",
+    "Use dense supporting typography on both sides so the image feels loud and compressed",
+    "Change the event topic and text content for each case while keeping the same spatial grammar",
+    "Use numeric emphasis in at least some cases, but avoid the original price and original hour-count story"
+  ],
+  "do": [
+    "Use a narrow type canyon with strong one-point perspective",
+    "Use a huge foreground number or glyph on the red central plane",
+    "Use warped side-wall text fragments that are cropped by the frame",
+    "Use only red, black, white, and gray",
+    "Make the poster feel urgent, compressed, and typographically overloaded"
+  ],
+  "avoid": [
+    "Avoid realistic people, realistic products, interior decor, shop shelves, or photographic scenes",
+    "Avoid pastel colors, gradients, neon palettes, beige paper, or multicolor illustration",
+    "Avoid flat front-facing flyer layouts without depth",
+    "Avoid thin elegant type, serif editorial typography, or casual handwriting",
+    "Avoid copying the original bargain-sale text, price, dates, or countdown premise",
+    "Avoid logos, watermarks, QR codes, UI chrome, or platform marks"
+  ],
+  "prompt_template": "Create a raster image in the Red Perspective Type Canyon Style. Subject: {SUBJECT}. Action or event: {SUBJECT_ACTION}. Product or prop reference: {PRODUCT_OR_PROP}. Location or setting: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main graphic text to suggest: {MAIN_TEXT}. Secondary repeated text fragments to suggest: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or styling direction: {WARDROBE_STYLE}. Aspect ratio: {ASPECT_RATIO}. Preserve these style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Avoid this source content: {SOURCE_CONTENT_TO_AVOID}. Build the composition as an extreme one-point perspective typographic corridor: a saturated red central trapezoid plane recedes toward the upper-center vanishing point, with black left and right walls covered in skewed white and pale gray type fragments. Use huge cropped white block numerals or glyphs in the foreground, stacked central headline type on the red plane, and dense warped side-wall support copy. Keep the palette strictly red, black, white, and gray. Use clean flat 3D poster rendering, hard-edged vector-like planes, mild gray shading on white letters, very high contrast, no realistic people, no photographic products, no extra colors, no logos, no watermark. The image should feel like a loud compressed advertising tunnel made entirely from typography and perspective.",
+  "negative_prompt": "Do not recreate the reference sale poster, original price, original hour count, original Chinese headline, original English phrases, original dates, original side-wall wording, exact layout order, same bargain event, logos, brand marks, QR codes, watermarks, usernames, UI screenshots, realistic shop aisles, realistic products, human portraits, pastel palette, multicolor neon palette, beige paper poster, low-density minimalist layout, flat front-facing flyer, serif editorial typography, thin handwriting, collage, photo realism, hand-drawn illustration, SVG, vector-only mockup, HTML layout, or canvas screenshot.",
+  "examples": [
+    {
+      "case_name": "midnight-noodle-corridor",
+      "values": {
+        "SUBJECT": "a midnight noodle counter announcement expressed only through giant type and numeric blocks",
+        "SUBJECT_ACTION": "announcing a late-night menu opening without showing people or food photos",
+        "PRODUCT_OR_PROP": "abstract steam-line symbols and bowl-like circular glyphs integrated into the typography",
+        "LOCATION": "imaginary narrow food-street advertising tunnel",
+        "BACKGROUND_ELEMENTS": "black walls packed with slanted menu fragments, clock times, arrows, and pale gray support copy",
+        "MAIN_TEXT": "03:00 NOODLE RUSH",
+        "SECONDARY_TEXT": "STEAM / NIGHT MENU / HOT BROTH / LAST TRAIN",
+        "ACCENT_SYMBOL": ">>>",
+        "WARDROBE_STYLE": "no human wardrobe, pure typographic signage",
+        "STYLE_FIDELITY_ANCHORS": "red center trapezoid, black type walls, huge white foreground numerals, dense warped support copy, hard-edged flat 3D poster planes",
+        "SOURCE_CONTENT_TO_AVOID": "no bargain sale, no original price, no original hour count, no satisfaction slogan, no original sale text"
+      }
+    },
+    {
+      "case_name": "city-run-registration",
+      "values": {
+        "SUBJECT": "an urban night-run registration poster built from oversized type architecture",
+        "SUBJECT_ACTION": "calling runners to register for a city route without depicting runners",
+        "PRODUCT_OR_PROP": "abstract lane arrows and checkpoint symbols embedded as typographic forms",
+        "LOCATION": "compressed city underpass made from poster panels",
+        "BACKGROUND_ELEMENTS": "side walls covered with route fragments, kilometer markers, timing codes, and blocky white letter crops",
+        "MAIN_TEXT": "21K CITY RUN",
+        "SECONDARY_TEXT": "CHECKPOINT / START LINE / NIGHT ROUTE / BIB READY",
+        "ACCENT_SYMBOL": "#",
+        "WARDROBE_STYLE": "no human wardrobe, signage-only sports energy",
+        "STYLE_FIDELITY_ANCHORS": "one-point perspective corridor, saturated red center plane, black side walls, white and gray condensed typography, cropped massive foreground number",
+        "SOURCE_CONTENT_TO_AVOID": "no shopping promotion, no original price, no original countdown phrase, no original side-wall words"
+      }
+    },
+    {
+      "case_name": "synth-repair-alert",
+      "values": {
+        "SUBJECT": "a synth repair alert poster where electronic service information becomes a typographic tunnel",
+        "SUBJECT_ACTION": "announcing a limited repair desk intake using graphic type pressure, not product photography",
+        "PRODUCT_OR_PROP": "abstract waveform bars, jack symbols, and cable-like divider lines rendered as flat white marks",
+        "LOCATION": "fictional basement electronics service corridor",
+        "BACKGROUND_ELEMENTS": "black side panels filled with skewed serial numbers, waveform words, repair codes, and loud white fragments",
+        "MAIN_TEXT": "88 TUNE UP",
+        "SECONDARY_TEXT": "PATCH / SIGNAL / REPAIR DESK / LEVEL TEST",
+        "ACCENT_SYMBOL": "!!",
+        "WARDROBE_STYLE": "no human wardrobe, pure industrial type signage",
+        "STYLE_FIDELITY_ANCHORS": "red runway plane, black converging walls, giant foreground numerals, stacked central display type, dense side-wall text, flat hard-edged poster render",
+        "SOURCE_CONTENT_TO_AVOID": "no sale copy, no original price, no original large four-hour emphasis, no original headline characters"
+      }
+    },
+    {
+      "case_name": "ferry-line-departure",
+      "values": {
+        "SUBJECT": "a ferry departure bulletin transformed into an overwhelming typographic passage",
+        "SUBJECT_ACTION": "announcing a late departure window using giant time and route typography",
+        "PRODUCT_OR_PROP": "flat arrow symbols, dock markers, and wave-stripe separators as typographic accents",
+        "LOCATION": "abstract terminal corridor made from black and red information boards",
+        "BACKGROUND_ELEMENTS": "side walls loaded with skewed platform numbers, route abbreviations, departure fragments, and white timetable blocks",
+        "MAIN_TEXT": "07 DOCK CALL",
+        "SECONDARY_TEXT": "BOARDING / GATE EAST / LAST FERRY / ROUTE LINE",
+        "ACCENT_SYMBOL": "//",
+        "WARDROBE_STYLE": "no human wardrobe, pure transit bulletin signage",
+        "STYLE_FIDELITY_ANCHORS": "claustrophobic one-point poster tunnel, red center panel, black side walls, huge white foreground type, compressed gray support copy, no extra colors",
+        "SOURCE_CONTENT_TO_AVOID": "no original store-like sale theme, no original price, no original time-limit promise, no copied wall phrases"
+      }
+    }
+  ]
+}

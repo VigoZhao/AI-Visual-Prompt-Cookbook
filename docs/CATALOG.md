@@ -1,6 +1,6 @@
 # Style Catalog — Full Details
 
-Complete descriptions and all file links for each of the 197 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
+Complete descriptions and all file links for each of the 344 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
 
 [← Back to README](../README.md)
 
@@ -61,6 +61,1537 @@ Files: [style.json](../styles/modular-current-print/style.json) · [Copy Prompt]
 Segmented scarlet character dossiers with compact cream-on-black archive tabs, Swiss rails, local acid-yellow ink evidence and cold cinematic graphite 3D heroes.
 
 Files: [style.json](../styles/scarlet-ink-operative-dossiers/style.json) · [Copy Prompt](copy-prompts/scarlet-ink-operative-dossiers.md) · [16:9 preview](../styles/scarlet-ink-operative-dossiers/preview-16x9.jpg) · [9:16 preview](../styles/scarlet-ink-operative-dossiers/preview-9x16.jpg) · [Folder](../styles/scarlet-ink-operative-dossiers)
+
+---
+
+### Quiet Vector Operatives
+
+<a href="../styles/quiet-vector-operatives"><img src="../assets/thumbs/quiet-vector-operatives-16x9.jpg" width="720" alt="Quiet Vector Operatives preview"></a>
+
+Cold-toned cinematic character dossiers: large quiet fields, strong contours, restrained technical typography and local 3D-to-ink-line conversion. Four sources fused, keeping high tension with low global noise.
+
+Files: [style.json](../styles/quiet-vector-operatives/style.json) · [Copy Prompt](copy-prompts/quiet-vector-operatives.md) · [16:9 preview](../styles/quiet-vector-operatives/preview-16x9.jpg) · [9:16 preview](../styles/quiet-vector-operatives/preview-9x16.jpg) · [Folder](../styles/quiet-vector-operatives)
+
+---
+
+### Signal Rupture Dossier
+
+<a href="../styles/signal-rupture-dossier"><img src="../assets/thumbs/signal-rupture-dossier-16x9.jpg" width="720" alt="Signal Rupture Dossier preview"></a>
+
+Cinematic sci-fi character dossiers where cold steel space, vermilion black blocks, misregistered acid-yellow ink lines and oversized narrow names interlock. Four references merge into one variable composition system.
+
+Files: [style.json](../styles/signal-rupture-dossier/style.json) · [Copy Prompt](copy-prompts/signal-rupture-dossier.md) · [16:9 preview](../styles/signal-rupture-dossier/preview-16x9.jpg) · [9:16 preview](../styles/signal-rupture-dossier/preview-9x16.jpg) · [Folder](../styles/signal-rupture-dossier)
+
+---
+
+### Scarlet Diagonal Character
+
+<a href="../styles/scarlet-diagonal-character"><img src="../assets/thumbs/scarlet-diagonal-character-16x9.jpg" width="720" alt="Scarlet Diagonal Character preview"></a>
+
+Scarlet science-fiction character dossiers with grayscale brush-rendered heroes, giant slanted solid/outline display lettering, technical marginalia and forceful layered cropping.
+
+Files: [style.json](../styles/scarlet-diagonal-character/style.json) · [Copy Prompt](copy-prompts/scarlet-diagonal-character.md) · [16:9 preview](../styles/scarlet-diagonal-character/preview-16x9.jpg) · [9:16 preview](../styles/scarlet-diagonal-character/preview-9x16.jpg) · [Folder](../styles/scarlet-diagonal-character)
+
+---
+
+### Vermilion Marker Folk
+
+<a href="../styles/vermilion-marker-folk"><img src="../assets/thumbs/vermilion-marker-folk-16x9.jpg" width="720" alt="Vermilion Marker Folk preview"></a>
+
+Folk event poster in full-bleed vermilion with uneven thick black marker strokes: naive round-headed figures sharing an action, patches of dense dot texture, and a compact two-typeface information hierarchy. By default it redesigns the figures' interaction and layout around a new theme.
+
+Files: [style.json](../styles/vermilion-marker-folk/style.json) · [Copy Prompt](copy-prompts/vermilion-marker-folk.md) · [16:9 preview](../styles/vermilion-marker-folk/preview-16x9.jpg) · [9:16 preview](../styles/vermilion-marker-folk/preview-9x16.jpg) · [Folder](../styles/vermilion-marker-folk)
+
+<details>
+<summary>1 more in this series: Part 2</summary>
+
+#### Vermilion Marker Folk — Part 02
+
+<a href="../styles/vermilion-marker-folk-part-02"><img src="../assets/thumbs/vermilion-marker-folk-part-02-16x9.jpg" width="720" alt="Vermilion Marker Folk — Part 02 preview"></a>
+
+Part 2 of Vermilion Marker Folk: a second round of vermilion and thick-black hand-drawn community posters. It keeps the naive round-headed figures, two ink colors, local dense dot weave and sans-serif plus italic serif pairing, developing four new compositions around a book bridge, pottery, hand puppets and walking together in the rain.
+
+Files: [style.json](../styles/vermilion-marker-folk-part-02/style.json) · [Copy Prompt](copy-prompts/vermilion-marker-folk-part-02.md) · [16:9 preview](../styles/vermilion-marker-folk-part-02/preview-16x9.jpg) · [9:16 preview](../styles/vermilion-marker-folk-part-02/preview-9x16.jpg) · [Folder](../styles/vermilion-marker-folk-part-02)
+
+</details>
+
+---
+
+### Salvage Signal Editorial
+
+<a href="../styles/salvage-signal-editorial"><img src="../assets/thumbs/salvage-signal-editorial-16x9.jpg" width="720" alt="Salvage Signal Editorial preview"></a>
+
+White-space industrial editorial posters: tactile salvage machinery and organic life, painted realism, vermilion condensed typography and sparse technical marks.
+
+Files: [style.json](../styles/salvage-signal-editorial/style.json) · [Copy Prompt](copy-prompts/salvage-signal-editorial.md) · [16:9 preview](../styles/salvage-signal-editorial/preview-16x9.jpg) · [9:16 preview](../styles/salvage-signal-editorial/preview-9x16.jpg) · [Folder](../styles/salvage-signal-editorial)
+
+---
+
+### Oxblood Halftone Manifesto
+
+<a href="../styles/oxblood-halftone-manifesto"><img src="../assets/thumbs/oxblood-halftone-manifesto-16x9.jpg" width="720" alt="Oxblood Halftone Manifesto preview"></a>
+
+A manifesto-style editorial poster in oxblood and gray-white: coarse halftone photography runs across a modular grid, ultra-narrow tall type creates tension with white space, and worn paper folds give a physical print feel.
+
+Files: [style.json](../styles/oxblood-halftone-manifesto/style.json) · [Copy Prompt](copy-prompts/oxblood-halftone-manifesto.md) · [16:9 preview](../styles/oxblood-halftone-manifesto/preview-16x9.jpg) · [9:16 preview](../styles/oxblood-halftone-manifesto/preview-9x16.jpg) · [Folder](../styles/oxblood-halftone-manifesto)
+
+---
+
+### Cobalt Lime Run Brand Board
+
+<a href="../styles/cobalt-lime-run-brand-board"><img src="../assets/thumbs/cobalt-lime-run-brand-board-16x9.jpg" width="720" alt="Cobalt Lime Run Brand Board preview"></a>
+
+Sunny Gen-Z sports-nutrition branding in flat vector: a flat-shaded male runner with thick black hair and crisp black line work runs through an angular hand-cut paper-cutout cream wordmark on saturated cobalt or acid lime, framed by lime, cobalt and tangerine liquid splashes, long-line sparkle stars and white die-cut sticker badges.
+
+Files: [style.json](../styles/cobalt-lime-run-brand-board/style.json) · [Copy Prompt](copy-prompts/cobalt-lime-run-brand-board.md) · [16:9 preview](../styles/cobalt-lime-run-brand-board/preview-16x9.jpg) · [9:16 preview](../styles/cobalt-lime-run-brand-board/preview-9x16.jpg) · [Folder](../styles/cobalt-lime-run-brand-board)
+
+---
+
+### Amber Ring Wearable Campaign
+
+<a href="../styles/amber-ring-wearable-campaign"><img src="../assets/thumbs/amber-ring-wearable-campaign-16x9.jpg" width="720" alt="Amber Ring Wearable Campaign preview"></a>
+
+A premium sports-wearable launch campaign: low-key studio photography of athletic hands, wrists and bodies on a glowing amber-to-near-black backdrop, with translucent frosted-glass rings, arcs and panes floating in the photo around one hero wearable, and a bold white geometric wordmark whose first round letter is an open ring.
+
+Files: [style.json](../styles/amber-ring-wearable-campaign/style.json) · [Copy Prompt](copy-prompts/amber-ring-wearable-campaign.md) · [16:9 preview](../styles/amber-ring-wearable-campaign/preview-16x9.jpg) · [9:16 preview](../styles/amber-ring-wearable-campaign/preview-9x16.jpg) · [Folder](../styles/amber-ring-wearable-campaign)
+
+---
+
+### Amber Scan Editorial
+
+<a href="../styles/amber-scan-editorial"><img src="../assets/thumbs/amber-scan-editorial-16x9.jpg" width="720" alt="Amber Scan Editorial preview"></a>
+
+Warm amber photography and horizontal slit-scan smears form an analog time slice. Giant softened type and small crisp white text create two layers of focus, while thin orbit lines, faint dots and paper grain keep the experimental editorial mood restrained.
+
+Files: [style.json](../styles/amber-scan-editorial/style.json) · [Copy Prompt](copy-prompts/amber-scan-editorial.md) · [16:9 preview](../styles/amber-scan-editorial/preview-16x9.jpg) · [9:16 preview](../styles/amber-scan-editorial/preview-9x16.jpg) · [Folder](../styles/amber-scan-editorial)
+
+<details>
+<summary>3 more in this series: Part 2, Part 3, Part 4</summary>
+
+#### Amber Scan Editorial — Part 2
+
+<a href="../styles/amber-scan-editorial-part-02"><img src="../assets/thumbs/amber-scan-editorial-part-02-16x9.jpg" width="720" alt="Amber Scan Editorial — Part 2 preview"></a>
+
+Part 2 of Amber Scan Editorial: continues the warm amber photography, local horizontal time slices, giant translucent headlines and crisp short titles, with new content built from landforms, the inside of a fruit, dance behind a veil and refracted light.
+
+Files: [style.json](../styles/amber-scan-editorial-part-02/style.json) · [Copy Prompt](copy-prompts/amber-scan-editorial-part-02.md) · [16:9 preview](../styles/amber-scan-editorial-part-02/preview-16x9.jpg) · [9:16 preview](../styles/amber-scan-editorial-part-02/preview-9x16.jpg) · [Folder](../styles/amber-scan-editorial-part-02)
+
+#### Amber Scan Editorial — Part 3
+
+<a href="../styles/amber-scan-editorial-part-03"><img src="../assets/thumbs/amber-scan-editorial-part-03-16x9.jpg" width="720" alt="Amber Scan Editorial — Part 3 preview"></a>
+
+Part 3 of Amber Scan Editorial: a jellyfish in a sunken swimming pool, a night sky pulled open, a shadow that grows into a tree and a cassette tape that stretches into a road, exploring displaced space, opened borders, projected identity and paths of memory.
+
+Files: [style.json](../styles/amber-scan-editorial-part-03/style.json) · [Copy Prompt](copy-prompts/amber-scan-editorial-part-03.md) · [16:9 preview](../styles/amber-scan-editorial-part-03/preview-16x9.jpg) · [9:16 preview](../styles/amber-scan-editorial-part-03/preview-9x16.jpg) · [Folder](../styles/amber-scan-editorial-part-03)
+
+#### Amber Scan Editorial — Part 4
+
+<a href="../styles/amber-scan-editorial-part-04"><img src="../assets/thumbs/amber-scan-editorial-part-04-16x9.jpg" width="720" alt="Amber Scan Editorial — Part 4 preview"></a>
+
+Warm amber photographic surrealism about impossible forces: an iron calming the sea, honey becoming a ringed planet, a feather bending steel, and an inverted umbrella collecting falling starlight. Selective horizontal scans, monumental ghost headlines and crisp white copy bind four distinct spatial compositions.
+
+Files: [style.json](../styles/amber-scan-editorial-part-04/style.json) · [Copy Prompt](copy-prompts/amber-scan-editorial-part-04.md) · [16:9 preview](../styles/amber-scan-editorial-part-04/preview-16x9.jpg) · [9:16 preview](../styles/amber-scan-editorial-part-04/preview-9x16.jpg) · [Folder](../styles/amber-scan-editorial-part-04)
+
+</details>
+
+---
+
+### Amber Scan Editorial — Part 2 Set 02
+
+<a href="../styles/amber-scan-editorial-part-02-set-02"><img src="../assets/thumbs/amber-scan-editorial-part-02-set-02-16x9.jpg" width="720" alt="Amber Scan Editorial — Part 2 Set 02 preview"></a>
+
+Part 2, second set of Amber Scan Editorial: keeps the photographic grain, local horizontal smears, two-scale headlines and fine geometric lines, and develops new content through four surreal relations: lifting, surging, stitching and rebirth.
+
+Files: [style.json](../styles/amber-scan-editorial-part-02-set-02/style.json) · [Copy Prompt](copy-prompts/amber-scan-editorial-part-02-set-02.md) · [16:9 preview](../styles/amber-scan-editorial-part-02-set-02/preview-16x9.jpg) · [9:16 preview](../styles/amber-scan-editorial-part-02-set-02/preview-9x16.jpg) · [Folder](../styles/amber-scan-editorial-part-02-set-02)
+
+---
+
+### Split Scan Editorial
+
+<a href="../styles/split-scan-editorial"><img src="../assets/thumbs/split-scan-editorial-16x9.jpg" width="720" alt="Split Scan Editorial preview"></a>
+
+Full-bleed, sensuous editorial photography displaced into irregular vertical strips for a scan-like stutter beneath intact monumental white extended grotesk type. Four reinterpretations link the slice rhythm to music, material, botany and movement.
+
+Files: [style.json](../styles/split-scan-editorial/style.json) · [Copy Prompt](copy-prompts/split-scan-editorial.md) · [16:9 preview](../styles/split-scan-editorial/preview-16x9.jpg) · [9:16 preview](../styles/split-scan-editorial/preview-9x16.jpg) · [Folder](../styles/split-scan-editorial)
+
+---
+
+### Velocity Type Sport
+
+<a href="../styles/velocity-type-sport"><img src="../assets/thumbs/velocity-type-sport-16x9.jpg" width="720" alt="Velocity Type Sport preview"></a>
+
+Extreme near-to-far sports photography interlocked with giant white oblique type, a dark vignetted gradient lit by a bright colored haze, and close-up gear or contact points that express each sport's force and direction.
+
+Files: [style.json](../styles/velocity-type-sport/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport.md) · [16:9 preview](../styles/velocity-type-sport/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport)
+
+<details>
+<summary>10 more in this series: Part 2, Part 3, Part 4, Part 5, Part 6, Part 7, Part 8, Part 9, Part 10, Part 11</summary>
+
+#### Velocity Type Sport — Part 2
+
+<a href="../styles/velocity-type-sport-part-02"><img src="../assets/thumbs/velocity-type-sport-part-02-16x9.jpg" width="720" alt="Velocity Type Sport — Part 2 preview"></a>
+
+Continues Velocity Type Sport's near-to-far athletic photography, giant white oblique lettering, dark fields with a single-color light haze and selective motion blur, now with basketball, snowboarding, kayaking and boxing.
+
+Files: [style.json](../styles/velocity-type-sport-part-02/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-02.md) · [16:9 preview](../styles/velocity-type-sport-part-02/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-02/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-02)
+
+#### Velocity Type Sport — Part 3
+
+<a href="../styles/velocity-type-sport-part-03"><img src="../assets/thumbs/velocity-type-sport-part-03-16x9.jpg" width="720" alt="Velocity Type Sport — Part 3 preview"></a>
+
+Continues the near-to-far sports photography, giant white oblique type, near-black backgrounds and single-color haze, switching to tennis, still rings, speed skating and archery to show four force structures: net, ring, blade and bowstring.
+
+Files: [style.json](../styles/velocity-type-sport-part-03/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-03.md) · [16:9 preview](../styles/velocity-type-sport-part-03/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-03/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-03)
+
+#### Velocity Type Sport — Part 4
+
+<a href="../styles/velocity-type-sport-part-04"><img src="../assets/thumbs/velocity-type-sport-part-04-16x9.jpg" width="720" alt="Velocity Type Sport — Part 4 preview"></a>
+
+Continues the strong-perspective sports photography, giant white oblique type, near-black field and single-color haze, using a baseball swing, a barbell lift, barrel-wave surfing and a rhythmic-gymnastics ribbon to show four spatial structures: cylinder, heavy plates, wave tube and flexible curve.
+
+Files: [style.json](../styles/velocity-type-sport-part-04/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-04.md) · [16:9 preview](../styles/velocity-type-sport-part-04/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-04/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-04)
+
+#### Velocity Type Sport — Part 5
+
+<a href="../styles/velocity-type-sport-part-05"><img src="../assets/thumbs/velocity-type-sport-part-05-16x9.jpg" width="720" alt="Velocity Type Sport — Part 5 preview"></a>
+
+Part 5 of Velocity Type Sport: continues the strong-perspective sports photography, giant white slanted type, near-black dark field and monochrome light haze. Football goalkeeping, equestrian jumping, pole vault and breakdance explore four near-far spatial relations through a latex glove, hoof, bent fiberglass pole and planted hand.
+
+Files: [style.json](../styles/velocity-type-sport-part-05/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-05.md) · [16:9 preview](../styles/velocity-type-sport-part-05/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-05/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-05)
+
+#### Velocity Type Sport — Part 6
+
+<a href="../styles/velocity-type-sport-part-06"><img src="../assets/thumbs/velocity-type-sport-part-06-16x9.jpg" width="720" alt="Velocity Type Sport — Part 6 preview"></a>
+
+Part 6 of Velocity Type Sport: continues the strong-perspective sports photography, giant white slanted type, near-black dark field and monochrome light haze. Rugby breakthrough, taekwondo side kick, hammer throw and skateboard air form four new spatial structures from an oval ball, near-lens foot, steel-cable metal ball and bridge-wheel board underside.
+
+Files: [style.json](../styles/velocity-type-sport-part-06/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-06.md) · [16:9 preview](../styles/velocity-type-sport-part-06/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-06/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-06)
+
+#### Velocity Type Sport — Part 7
+
+<a href="../styles/velocity-type-sport-part-07"><img src="../assets/thumbs/velocity-type-sport-part-07-16x9.jpg" width="720" alt="Velocity Type Sport — Part 7 preview"></a>
+
+Part 7 of Velocity Type Sport: continues the strong-perspective sports photography, giant white slanted type, near-black dark field and monochrome light haze. Badminton serve, curling slide, golf swing and windsurfing show four foreground materials and spaces: feather cone, granite stone, metal clubhead and light-transmitting sail.
+
+Files: [style.json](../styles/velocity-type-sport-part-07/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-07.md) · [16:9 preview](../styles/velocity-type-sport-part-07/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-07/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-07)
+
+#### Velocity Type Sport — Part 8
+
+<a href="../styles/velocity-type-sport-part-08"><img src="../assets/thumbs/velocity-type-sport-part-08-16x9.jpg" width="720" alt="Velocity Type Sport — Part 8 preview"></a>
+
+Part 8 of Velocity Type Sport: continues the giant white slanted type, strong-perspective sports photography and dark monochrome light haze. Volleyball spike, discus spin, alpine ski carve and table tennis swing unfold four mechanical and spatial structures: sphere, disc, long twin-ski line and rubber paddle face.
+
+Files: [style.json](../styles/velocity-type-sport-part-08/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-08.md) · [16:9 preview](../styles/velocity-type-sport-part-08/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-08/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-08)
+
+#### Velocity Type Sport — Part 9
+
+<a href="../styles/velocity-type-sport-part-09"><img src="../assets/thumbs/velocity-type-sport-part-09-16x9.jpg" width="720" alt="Velocity Type Sport — Part 9 preview"></a>
+
+Part 9 of Velocity Type Sport: continues the giant white slanted type, near-far scale-leap sports photography and dark monochrome light haze. Field hockey ball control, rowing, judo grip and jump rope show four force and space relations: curved stick head, long oar on water, contested fabric and continuous rope loops.
+
+Files: [style.json](../styles/velocity-type-sport-part-09/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-09.md) · [16:9 preview](../styles/velocity-type-sport-part-09/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-09/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-09)
+
+#### Velocity Type Sport — Part 10
+
+<a href="../styles/velocity-type-sport-part-10"><img src="../assets/thumbs/velocity-type-sport-part-10-16x9.jpg" width="720" alt="Velocity Type Sport — Part 10 preview"></a>
+
+Part 10 continues the extreme-perspective sports campaign system with bowling, lacrosse, battle-rope training and pommel-horse gymnastics. A near-lens sphere, mesh pocket, traveling rope wave and supporting grip generate four distinct spatial structures.
+
+Files: [style.json](../styles/velocity-type-sport-part-10/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-10.md) · [16:9 preview](../styles/velocity-type-sport-part-10/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-10/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-10)
+
+#### Velocity Type Sport — Part 11
+
+<a href="../styles/velocity-type-sport-part-11"><img src="../assets/thumbs/velocity-type-sport-part-11-16x9.jpg" width="720" alt="Velocity Type Sport — Part 11 preview"></a>
+
+Part 11 extends the photographic sports-poster system through cricket, freediving, javelin and kettlebell training. Flat willow, flexible underwater fins, a pointed axial spear and a compact cast-iron mass supply distinct force and depth structures.
+
+Files: [style.json](../styles/velocity-type-sport-part-11/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-11.md) · [16:9 preview](../styles/velocity-type-sport-part-11/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-11/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-11)
+
+</details>
+
+---
+
+### Chromatic Gesture Characters
+
+<a href="../styles/chromatic-gesture-characters"><img src="../assets/thumbs/chromatic-gesture-characters-16x9.jpg" width="720" alt="Chromatic Gesture Characters preview"></a>
+
+Exaggerated geometric character illustration: sculptural color blocks, minimal black cut-paper faces, hot-pink clashes, selectively airbrushed shadows and fine print grain compress emotion and action into a bold poster silhouette.
+
+Files: [style.json](../styles/chromatic-gesture-characters/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters.md) · [16:9 preview](../styles/chromatic-gesture-characters/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters)
+
+<details>
+<summary>34 more in this series: Part 2, Part 3, Part 4, Part 5, Part 6, Part 7, Part 8, Part 9, Part 10, Part 11, Part 12, Part 13, Part 14, Part 15, Part 16, Part 17, Part 18, Part 19, Part 20, Part 21, Part 22, Part 23, Part 24, Part 25, Part 26, Part 27, Part 28, Part 29, Part 30, Part 31, Part 32, Part 33, Part 34, Part 35</summary>
+
+#### Chromatic Gesture Characters — Part 2
+
+<a href="../styles/chromatic-gesture-characters-part-02"><img src="../assets/thumbs/chromatic-gesture-characters-part-02-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 2 preview"></a>
+
+Part 2 of Chromatic Gesture Characters: the same exaggerated geometric figures, hot-pink clashes, airbrushed shadows and fine print grain, now built around bread baking, cycling, dog walking and photography.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-02/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-02.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-02/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-02)
+
+#### Chromatic Gesture Characters — Part 3
+
+<a href="../styles/chromatic-gesture-characters-part-03"><img src="../assets/thumbs/chromatic-gesture-characters-part-03-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 3 preview"></a>
+
+Part 3 of Chromatic Gesture Characters: keeps the exaggerated geometric figures, hot-pink clashes, grainy airbrush and off-white paper while exploring topiary gardening, freediving, a chess move and carrying stacked boxes.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-03/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-03.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-03/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-03/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-03)
+
+#### Chromatic Gesture Characters — Part 4
+
+<a href="../styles/chromatic-gesture-characters-part-04"><img src="../assets/thumbs/chromatic-gesture-characters-part-04-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 4 preview"></a>
+
+Part 4 of Chromatic Gesture Characters: continues the large geometric bodies, hot-pink clashes, minimal black faces and grainy print feel with pottery throwing, kite flying, accordion playing and a stretching cat.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-04/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-04.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-04/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-04/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-04)
+
+#### Chromatic Gesture Characters — Part 5
+
+<a href="../styles/chromatic-gesture-characters-part-05"><img src="../assets/thumbs/chromatic-gesture-characters-part-05-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 5 preview"></a>
+
+Part 5 of Chromatic Gesture Characters: carries the exaggerated geometry, hot-pink clashes, minimal black faces and grainy print texture into tea pouring, threading a needle, bowling and a snail.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-05/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-05.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-05/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-05/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-05)
+
+#### Chromatic Gesture Characters — Part 6
+
+<a href="../styles/chromatic-gesture-characters-part-06"><img src="../assets/thumbs/chromatic-gesture-characters-part-06-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 6 preview"></a>
+
+Part 6 of Chromatic Gesture Characters: keeps the geometric exaggeration, hot-pink clashes and grainy print feel, building four new structures from roller painting, turning a key, tightrope balancing and a toucan holding fruit.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-06/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-06.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-06/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-06/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-06)
+
+#### Chromatic Gesture Characters — Part 7
+
+<a href="../styles/chromatic-gesture-characters-part-07"><img src="../assets/thumbs/chromatic-gesture-characters-part-07-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 7 preview"></a>
+
+Part 7 of Chromatic Gesture Characters: carries the geometric exaggeration, hot-pink clashes and grainy print feel into paper folding, headphone listening, canoe paddling and a sideways crab.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-07/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-07.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-07/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-07/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-07)
+
+#### Chromatic Gesture Characters — Part 8
+
+<a href="../styles/chromatic-gesture-characters-part-08"><img src="../assets/thumbs/chromatic-gesture-characters-part-08-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 8 preview"></a>
+
+Part 8 of Chromatic Gesture Characters: fan dance, stargazing with a telescope, an hourglass and a curled sleeping fox.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-08/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-08.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-08/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-08/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-08)
+
+#### Chromatic Gesture Characters — Part 9
+
+<a href="../styles/chromatic-gesture-characters-part-09"><img src="../assets/thumbs/chromatic-gesture-characters-part-09-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 9 preview"></a>
+
+Part 9 of Chromatic Gesture Characters: juggling balls, tying shoelaces, magnetism and an elephant spraying water.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-09/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-09.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-09/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-09/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-09)
+
+#### Chromatic Gesture Characters — Part 10
+
+<a href="../styles/chromatic-gesture-characters-part-10"><img src="../assets/thumbs/chromatic-gesture-characters-part-10-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 10 preview"></a>
+
+Part 10 of Chromatic Gesture Characters: rolling dough, striking a drum, holding up a magnifying glass and a chameleon, changing composition through pressing, striking, magnified perspective and a coiled tail.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-10/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-10.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-10/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-10/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-10)
+
+#### Chromatic Gesture Characters — Part 11
+
+<a href="../styles/chromatic-gesture-characters-part-11"><img src="../assets/thumbs/chromatic-gesture-characters-part-11-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 11 preview"></a>
+
+Part 11 of Chromatic Gesture Characters: squeezing a lemon, ice skating, carrying a lantern and a pelican.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-11/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-11.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-11/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-11/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-11)
+
+#### Chromatic Gesture Characters — Part 12
+
+<a href="../styles/chromatic-gesture-characters-part-12"><img src="../assets/thumbs/chromatic-gesture-characters-part-12-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 12 preview"></a>
+
+Part 12 of Chromatic Gesture Characters: launching a paper plane, drawing a bow, sliding an abacus and a seal balancing a ball.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-12/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-12.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-12/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-12/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-12)
+
+#### Chromatic Gesture Characters — Part 13
+
+<a href="../styles/chromatic-gesture-characters-part-13"><img src="../assets/thumbs/chromatic-gesture-characters-part-13-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 13 preview"></a>
+
+Part 13 of Chromatic Gesture Characters: conducting, a jigsaw puzzle, a mushroom holding an umbrella and a woodpecker.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-13/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-13.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-13/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-13/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-13)
+
+#### Chromatic Gesture Characters — Part 14
+
+<a href="../styles/chromatic-gesture-characters-part-14"><img src="../assets/thumbs/chromatic-gesture-characters-part-14-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 14 preview"></a>
+
+Part 14 of Chromatic Gesture Characters: continues the exaggerated geometry, pink colour clash and grainy print look with a zipper, weightlifting, watering flowers and a kangaroo.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-14/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-14.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-14/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-14/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-14)
+
+#### Chromatic Gesture Characters — Part 15
+
+<a href="../styles/chromatic-gesture-characters-part-15"><img src="../assets/thumbs/chromatic-gesture-characters-part-15-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 15 preview"></a>
+
+Part 15 of Chromatic Gesture Characters: continues the exaggerated geometry, pink colour clash and grainy print look with a cello, a broom, a yo-yo and a flamingo.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-15/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-15.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-15/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-15/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-15)
+
+#### Chromatic Gesture Characters — Part 16
+
+<a href="../styles/chromatic-gesture-characters-part-16"><img src="../assets/thumbs/chromatic-gesture-characters-part-16-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 16 preview"></a>
+
+Part 16 of Chromatic Gesture Characters: flipping a pancake, shaking a bell, skipping rope and a whale.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-16/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-16.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-16/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-16/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-16)
+
+#### Chromatic Gesture Characters — Part 17
+
+<a href="../styles/chromatic-gesture-characters-part-17"><img src="../assets/thumbs/chromatic-gesture-characters-part-17-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 17 preview"></a>
+
+Part 17 of Chromatic Gesture Characters: continues the exaggerated geometry, pink colour clash and grainy print look with blowing bubbles, a flag bearer, a typewriter and a pangolin.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-17/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-17.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-17/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-17/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-17)
+
+#### Chromatic Gesture Characters — Part 18
+
+<a href="../styles/chromatic-gesture-characters-part-18"><img src="../assets/thumbs/chromatic-gesture-characters-part-18-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 18 preview"></a>
+
+Part 18 of Chromatic Gesture Characters: continues the exaggerated geometry, pink colour clash and grainy print look with boxing, ice cream, combing hair and a sea turtle.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-18/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-18.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-18/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-18/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-18)
+
+#### Chromatic Gesture Characters — Part 19
+
+<a href="../styles/chromatic-gesture-characters-part-19"><img src="../assets/thumbs/chromatic-gesture-characters-part-19-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 19 preview"></a>
+
+Part 19 of Chromatic Gesture Characters: continues the exaggerated geometry, pink colour clash and grainy print look with tennis, opening a letter, a wrench and an owl.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-19/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-19.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-19/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-19/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-19)
+
+#### Chromatic Gesture Characters — Part 20
+
+<a href="../styles/chromatic-gesture-characters-part-20"><img src="../assets/thumbs/chromatic-gesture-characters-part-20-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 20 preview"></a>
+
+Part 20 of Chromatic Gesture Characters: continues the exaggerated geometry, pink colour clash and grainy print look with a hand coffee grinder, ribbon dance, stamping and a walrus.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-20/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-20.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-20/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-20/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-20)
+
+#### Chromatic Gesture Characters — Part 21
+
+<a href="../styles/chromatic-gesture-characters-part-21"><img src="../assets/thumbs/chromatic-gesture-characters-part-21-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 21 preview"></a>
+
+Part 21 of Chromatic Gesture Characters: the body becomes space: a sleeping-face island, stairs in a palm, a universe in an eye and a free bird shadow, explored through top-down, low-angle, close-up and side-projection views.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-21/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-21.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-21/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-21/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-21)
+
+#### Chromatic Gesture Characters — Part 22
+
+<a href="../styles/chromatic-gesture-characters-part-22"><img src="../assets/thumbs/chromatic-gesture-characters-part-22-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 22 preview"></a>
+
+Part 22 of Chromatic Gesture Characters: making the invisible visible: sound as solid wave rings, wind filling an empty coat, time flowing down a clock face and a scent condensed into a profile.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-22/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-22.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-22/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-22/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-22)
+
+#### Chromatic Gesture Characters — Part 23
+
+<a href="../styles/chromatic-gesture-characters-part-23"><img src="../assets/thumbs/chromatic-gesture-characters-part-23-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 23 preview"></a>
+
+Part 23 of Chromatic Gesture Characters: contradictory bodies: a feather anchoring a boulder, a one-sided loop, softness wrapping a sharp corner and split profiles sharing one outline.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-23/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-23.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-23/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-23/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-23)
+
+#### Chromatic Gesture Characters — Part 24
+
+<a href="../styles/chromatic-gesture-characters-part-24"><img src="../assets/thumbs/chromatic-gesture-characters-part-24-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 24 preview"></a>
+
+Part 24 of Chromatic Gesture Characters: environments with gestures: a bending tower, an inhaling wave, an unveiled dune and a moon sheltering a window.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-24/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-24.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-24/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-24/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-24)
+
+#### Chromatic Gesture Characters — Part 25
+
+<a href="../styles/chromatic-gesture-characters-part-25"><img src="../assets/thumbs/chromatic-gesture-characters-part-25-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 25 preview"></a>
+
+Part 25 of Chromatic Gesture Characters: unexpected meetings: a crocodile with a bird checking its teeth, a caterpillar with a train on its back, a jellyfish shading a pedestrian and a robot approaching a dandelion.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-25/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-25.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-25/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-25/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-25)
+
+#### Chromatic Gesture Characters — Part 26
+
+<a href="../styles/chromatic-gesture-characters-part-26"><img src="../assets/thumbs/chromatic-gesture-characters-part-26-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 26 preview"></a>
+
+Part 26 of Chromatic Gesture Characters: spatial oddities: a suitcase holding mountains and rivers, a fish passing through standing water, a person walking sideways along a wall and a top spinning on a leaf tip.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-26/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-26.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-26/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-26/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-26)
+
+#### Chromatic Gesture Characters — Part 27
+
+<a href="../styles/chromatic-gesture-characters-part-27"><img src="../assets/thumbs/chromatic-gesture-characters-part-27-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 27 preview"></a>
+
+Part 27 of Chromatic Gesture Characters: invisible things become shapes: a balloon under pressure, a bud waiting to bloom, a new leaf at the end of a tape and a palm holding a tear, expressing pressure, patience, memory and care.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-27/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-27.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-27/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-27/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-27)
+
+#### Chromatic Gesture Characters — Part 28
+
+<a href="../styles/chromatic-gesture-characters-part-28"><img src="../assets/thumbs/chromatic-gesture-characters-part-28-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 28 preview"></a>
+
+Part 28 of Chromatic Gesture Characters: loosening common sense: a knotted pencil, water turning back upward, a soft anvil and a freely dancing puppet, changing path, gravity, material and action.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-28/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-28.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-28/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-28/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-28)
+
+#### Chromatic Gesture Characters — Part 29
+
+<a href="../styles/chromatic-gesture-characters-part-29"><img src="../assets/thumbs/chromatic-gesture-characters-part-29-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 29 preview"></a>
+
+Part 29 of Chromatic Gesture Characters: emptiness has power: the gap curled by a seahorse, a path extending into a compass, a wordless speech bubble left by a microphone and a heavier empty scale pan, making blank space a character.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-29/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-29.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-29/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-29/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-29)
+
+#### Chromatic Gesture Characters — Part 30
+
+<a href="../styles/chromatic-gesture-characters-part-30"><img src="../assets/thumbs/chromatic-gesture-characters-part-30-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 30 preview"></a>
+
+Part 30 of Chromatic Gesture Characters: nature in daily life: a toaster raising the sun, an iron smoothing the horizon, a spoon holding the tide and a bottle storing lightning, changing the scale, outline and role of objects.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-30/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-30.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-30/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-30/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-30)
+
+#### Chromatic Gesture Characters — Part 31
+
+<a href="../styles/chromatic-gesture-characters-part-31"><img src="../assets/thumbs/chromatic-gesture-characters-part-31-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 31 preview"></a>
+
+Part 31 of Chromatic Gesture Characters: punctuation with bodies: a comma as a resting stop, parentheses opening a passage, an exclamation mark bending to soften its voice and a hash sign loosening its woven rules, showing personality through weight, openings, posture and crossings.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-31/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-31.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-31/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-31/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-31)
+
+#### Chromatic Gesture Characters — Part 32
+
+<a href="../styles/chromatic-gesture-characters-part-32"><img src="../assets/thumbs/chromatic-gesture-characters-part-32-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 32 preview"></a>
+
+Part 32 of Chromatic Gesture Characters: big movement at micro scale: a two-lobed cell unfolding, a leaf opening a breathing pore, mycelium connecting granules and a signal crossing a synapse, showing differentiation, respiration, connection and transmission.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-32/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-32.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-32/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-32/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-32)
+
+#### Chromatic Gesture Characters Part 33 — Shapes of Becoming
+
+<a href="../styles/chromatic-gesture-characters-part-33"><img src="../assets/thumbs/chromatic-gesture-characters-part-33-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part 33 — Shapes of Becoming preview"></a>
+
+Part33 interprets invisible changes through nonrepresentational shape events: accumulated layers, a decisive bifurcation, a retained cut across changed contours, and dense form opening into spaced bands. Monumental chromatic screen-print geometry retains the reference language while creating new visual metaphors.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-33/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-33.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-33/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-33/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-33)
+
+#### Chromatic Gesture Characters Part 34 — Feelings Have Weight
+
+<a href="../styles/chromatic-gesture-characters-part-34"><img src="../assets/thumbs/chromatic-gesture-characters-part-34-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part 34 — Feelings Have Weight preview"></a>
+
+Part34 follows the user's selected character-emotion direction: a burdened smile mask, tender self-embrace, a gentle stop gesture and a friend supporting a heavy head. Exaggerated body-part scale and readable poses express pressure, self-care, boundaries and mutual support in the source chromatic print language.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-34/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-34.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-34/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-34/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-34)
+
+#### Chromatic Gesture Characters Part 35 — Restored Proportions
+
+<a href="../styles/chromatic-gesture-characters-part-35"><img src="../assets/thumbs/chromatic-gesture-characters-part-35-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part 35 — Restored Proportions preview"></a>
+
+Correct Part35 style while retaining its four stories. Restore gigantic pink facial mass, tiny compressed blue-green body, economical black expressions and soft fine-grain print treatment.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-35/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-35.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-35/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-35/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-35)
+
+</details>
+
+---
+
+### Chromatic Gesture Characters — Part 27 Set 02
+
+<a href="../styles/chromatic-gesture-characters-part-27-set-02"><img src="../assets/thumbs/chromatic-gesture-characters-part-27-set-02-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 27 Set 02 preview"></a>
+
+Part 27 of Chromatic Gesture Characters, set 2: shapes out of place: a rhino with cloud horns, a die with footprints, an opened heart and a hand-shaped cactus. Kept alongside the earlier Part 27 without overwriting it.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-27-set-02/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-27-set-02.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-27-set-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-27-set-02/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-27-set-02)
+
+---
+
+### Chromatic Gesture Characters — Part 32 Set 02
+
+<a href="../styles/chromatic-gesture-characters-part-32-set-02"><img src="../assets/thumbs/chromatic-gesture-characters-part-32-set-02-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 32 Set 02 preview"></a>
+
+Part 32 of Chromatic Gesture Characters, set 2: spaces that break their rules: a reflection stepping out of a mirror, a shadow opening an entrance, folds turning a plane into volume and a giant balanced on empty space. Keeps saturated colour blocks, local sprayed shadows and grainy paper.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-32-set-02/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-32-set-02.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-32-set-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-32-set-02/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-32-set-02)
+
+<details>
+<summary>1 more in this series: Set 3</summary>
+
+#### Chromatic Gesture Characters — Part 32 Set 03
+
+<a href="../styles/chromatic-gesture-characters-part-32-set-03"><img src="../assets/thumbs/chromatic-gesture-characters-part-32-set-03-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 32 Set 03 preview"></a>
+
+Part 32 of Chromatic Gesture Characters, set 3: shapes of relationships in pure abstraction: mismatched joins, shared load-bearing, blank boundaries and a loosening curl express acceptance, cooperation, boundaries and letting go. Keeps pink-coral, cobalt-emerald, near-black shadows and fine grain.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-32-set-03/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-32-set-03.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-32-set-03/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-32-set-03/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-32-set-03)
+
+</details>
+
+---
+
+### Chromatic Gesture Characters Part 33 Set 02 — Ordinary Things Unexpected Possibilities
+
+<a href="../styles/chromatic-gesture-characters-part-33-set-02"><img src="../assets/thumbs/chromatic-gesture-characters-part-33-set-02-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part 33 Set 02 — Ordinary Things Unexpected Possibilities preview"></a>
+
+Part33 direction correction: readable everyday archetypes transformed by one clear impossible event. Abstracted monumental cut-shape forms retain the source chromatic print language, while a paperclip-bird, candle-butterfly, dice-stairway and paint-doorway make four meanings visible without relying on captions.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-33-set-02/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-33-set-02.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-33-set-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-33-set-02/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-33-set-02)
+
+---
+
+### Chromatic Gesture Characters Part36 Set02 — Inside Out
+
+<a href="../styles/chromatic-gesture-characters-part-36-set-02"><img src="../assets/thumbs/chromatic-gesture-characters-part-36-set-02-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part36 Set02 — Inside Out preview"></a>
+
+Four emotional graphic metaphors make inner states visible through one clear facial action: untangling knotted brows, holding back a comment behind a palm, releasing a long breath, and slowly opening protective hands. Preserve dominant pink expression masses, compact blue-green bodies and economical black marks.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-36-set-02/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-36-set-02.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-36-set-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-36-set-02/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-36-set-02)
+
+---
+
+### Chromatic Gesture Characters Part36 Set03 — Beyond the Frame
+
+<a href="../styles/chromatic-gesture-characters-part-36-set-03"><img src="../assets/thumbs/chromatic-gesture-characters-part-36-set-03-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part36 Set03 — Beyond the Frame preview"></a>
+
+Elastic human silhouettes activate graphic space: push a frame open, meet across distance, step out of a circuit, and rest across pause bars. Preserve pink/coral, cobalt, emerald, matte black expression and fine print texture while liberating anatomy and hierarchy.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-36-set-03/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-36-set-03.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-36-set-03/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-36-set-03/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-36-set-03)
+
+---
+
+### Chromatic Gesture Characters Part36 Set04 — Small Rebellions
+
+<a href="../styles/chromatic-gesture-characters-part-36-set-04"><img src="../assets/thumbs/chromatic-gesture-characters-part-36-set-04-16x9.jpg" width="720" alt="Chromatic Gesture Characters Part36 Set04 — Small Rebellions preview"></a>
+
+Four sparse surreal jokes break everyday rules: an independent reclining shadow, hands wringing a raincloud, a person emerging through the paper surface, and an airborne anvil carried like a balloon.
+
+Files: [style.json](../styles/chromatic-gesture-characters-part-36-set-04/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-36-set-04.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-36-set-04/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-36-set-04/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-36-set-04)
+
+---
+
+### Blue Veil Editorial
+
+<a href="../styles/blue-veil-editorial"><img src="../assets/thumbs/blue-veil-editorial-16x9.jpg" width="720" alt="Blue Veil Editorial preview"></a>
+
+Ice-blue monochrome photography seen through granular hammered glass: intimate clear apertures interrupt diffused midnight-blue masses, while compact white hand-cut lettering gives the image an underground editorial voice.
+
+Files: [style.json](../styles/blue-veil-editorial/style.json) · [Copy Prompt](copy-prompts/blue-veil-editorial.md) · [16:9 preview](../styles/blue-veil-editorial/preview-16x9.jpg) · [9:16 preview](../styles/blue-veil-editorial/preview-9x16.jpg) · [Folder](../styles/blue-veil-editorial)
+
+<details>
+<summary>3 more in this series: Set 2, Set 3, Set 4</summary>
+
+#### Blue Veil Editorial — Part 2
+
+<a href="../styles/blue-veil-editorial-set-02"><img src="../assets/thumbs/blue-veil-editorial-set-02-16x9.jpg" width="720" alt="Blue Veil Editorial — Part 2 preview"></a>
+
+Part 2 of Blue Veil Editorial: the same icy monochrome hammered glass and white hand-cut typography, applied to bodily release, marine suspension, mechanical disclosure and distant landscape.
+
+Files: [style.json](../styles/blue-veil-editorial-set-02/style.json) · [Copy Prompt](copy-prompts/blue-veil-editorial-set-02.md) · [16:9 preview](../styles/blue-veil-editorial-set-02/preview-16x9.jpg) · [9:16 preview](../styles/blue-veil-editorial-set-02/preview-9x16.jpg) · [Folder](../styles/blue-veil-editorial-set-02)
+
+#### Blue Veil Editorial — Part 3
+
+<a href="../styles/blue-veil-editorial-set-03"><img src="../assets/thumbs/blue-veil-editorial-set-03-16x9.jpg" width="720" alt="Blue Veil Editorial — Part 3 preview"></a>
+
+Part 3 of Blue Veil Editorial preserves icy monochrome hammered glass and white hand-cut typography across an untamed horse, curling citrus rind, an origami crane and a late train emerging from darkness.
+
+Files: [style.json](../styles/blue-veil-editorial-set-03/style.json) · [Copy Prompt](copy-prompts/blue-veil-editorial-set-03.md) · [16:9 preview](../styles/blue-veil-editorial-set-03/preview-16x9.jpg) · [9:16 preview](../styles/blue-veil-editorial-set-03/preview-9x16.jpg) · [Folder](../styles/blue-veil-editorial-set-03)
+
+#### Blue Veil Editorial — Part 4
+
+<a href="../styles/blue-veil-editorial-set-04"><img src="../assets/thumbs/blue-veil-editorial-set-04-16x9.jpg" width="720" alt="Blue Veil Editorial — Part 4 preview"></a>
+
+Part 4 of Blue Veil Editorial preserves icy monochrome hammered glass and bold white hand-cut type through a taut rope knot, a slow milk pour, a pale moth and a high diving platform over dark water.
+
+Files: [style.json](../styles/blue-veil-editorial-set-04/style.json) · [Copy Prompt](copy-prompts/blue-veil-editorial-set-04.md) · [16:9 preview](../styles/blue-veil-editorial-set-04/preview-16x9.jpg) · [9:16 preview](../styles/blue-veil-editorial-set-04/preview-9x16.jpg) · [Folder](../styles/blue-veil-editorial-set-04)
+
+</details>
+
+---
+
+### Chromatic Halftone Haze
+
+<a href="../styles/chromatic-halftone-haze"><img src="../assets/thumbs/chromatic-halftone-haze-16x9.jpg" width="720" alt="Chromatic Halftone Haze preview"></a>
+
+High-contrast photography is rebuilt from dense CMYK halftone dots, while creamy soft-focus oversized type passes through the subject and contrasts with sharp, tightly set black lettering. A theme-driven experimental print poster system.
+
+Files: [style.json](../styles/chromatic-halftone-haze/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze.md) · [16:9 preview](../styles/chromatic-halftone-haze/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze)
+
+<details>
+<summary>8 more in this series: Set 2, Set 3, Set 4, Set 5, Set 6, Set 7, Set 8, Set 9</summary>
+
+#### Chromatic Halftone Haze — Part 2
+
+<a href="../styles/chromatic-halftone-haze-set-02"><img src="../assets/thumbs/chromatic-halftone-haze-set-02-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 2 preview"></a>
+
+Part 2 of Chromatic Halftone Haze: continues the CMYK colour halftone dots, black photographic shadows, milky optical-blur giant type and sharp black text, with new subjects of a rolling wave, a pomegranate, a helmet and a dune, numbered 05 to 08.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-02/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-02.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-02/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-02)
+
+#### Chromatic Halftone Haze — Part 3
+
+<a href="../styles/chromatic-halftone-haze-set-03"><img src="../assets/thumbs/chromatic-halftone-haze-set-03-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 3 preview"></a>
+
+Part 3 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK halftone dots, near-black photo silhouettes, milky soft-focus giant type and sharp black text, with a flying raven, a vintage phone handset, a metal ribbon and an erupting volcano forming FORM STUDY 09 to 12.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-03/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-03.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-03/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-03/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-03)
+
+#### Chromatic Halftone Haze — Part 4
+
+<a href="../styles/chromatic-halftone-haze-set-04"><img src="../assets/thumbs/chromatic-halftone-haze-set-04-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 4 preview"></a>
+
+Part 4 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK dots, near-black photographic structure, creamy soft-focus headlines and sharp black text, with a jellyfish, boxing glove, vinyl record and cantilevered concrete building forming FORM STUDY 13-16.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-04/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-04.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-04/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-04/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-04)
+
+#### Chromatic Halftone Haze — Part 5
+
+<a href="../styles/chromatic-halftone-haze-set-05"><img src="../assets/thumbs/chromatic-halftone-haze-set-05-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 5 preview"></a>
+
+Part 5 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK round dots, near-black photographic forms, creamy soft-focus headlines and sharp black text, featuring a fern shoot, hourglass, microphone and cable car, numbered FORM STUDY 17-20.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-05/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-05.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-05/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-05/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-05)
+
+#### Chromatic Halftone Haze — Part 6
+
+<a href="../styles/chromatic-halftone-haze-set-06"><img src="../assets/thumbs/chromatic-halftone-haze-set-06-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 6 preview"></a>
+
+Part 6 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK dots, near-black photographic silhouettes, creamy soft-focus headlines and sharp black text, with a knight chess piece, honeycomb, burning match and sailboat forming FORM STUDY 21-24.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-06/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-06.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-06/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-06/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-06)
+
+#### Chromatic Halftone Haze — Part 7
+
+<a href="../styles/chromatic-halftone-haze-set-07"><img src="../assets/thumbs/chromatic-halftone-haze-set-07-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 7 preview"></a>
+
+Part 7 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK dots, creamy soft-focus headlines and sharp black text, with an ice cube, zipper, radio telescope and origami crane forming FORM STUDY 25-28.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-07/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-07.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-07/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-07/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-07)
+
+#### Chromatic Halftone Haze — Part 8
+
+<a href="../styles/chromatic-halftone-haze-set-08"><img src="../assets/thumbs/chromatic-halftone-haze-set-08-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 8 preview"></a>
+
+Part 8 of Chromatic Halftone Haze: continues the hot yellow and vermilion CMYK dots, creamy soft-focus headlines and sharp black text, with a cactus, cargo parachute, tuning fork and mushroom forming FORM STUDY 29-32.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-08/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-08.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-08/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-08/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-08)
+
+#### Chromatic Halftone Haze — Part 9
+
+<a href="../styles/chromatic-halftone-haze-set-09"><img src="../assets/thumbs/chromatic-halftone-haze-set-09-16x9.jpg" width="720" alt="Chromatic Halftone Haze — Part 9 preview"></a>
+
+Part 9 of Chromatic Halftone Haze: continues the red and yellow CMYK dots, creamy soft-focus titles and sharp black text, with a pearl shell, rope knot, solar eclipse and badminton shuttlecock forming FORM STUDY 33-36.
+
+Files: [style.json](../styles/chromatic-halftone-haze-set-09/style.json) · [Copy Prompt](copy-prompts/chromatic-halftone-haze-set-09.md) · [16:9 preview](../styles/chromatic-halftone-haze-set-09/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-halftone-haze-set-09/preview-9x16.jpg) · [Folder](../styles/chromatic-halftone-haze-set-09)
+
+</details>
+
+---
+
+### Monumental Editorial — Set 03
+
+<a href="../styles/monumental-editorial-set-03"><img src="../assets/thumbs/monumental-editorial-set-03-16x9.jpg" width="720" alt="Monumental Editorial — Set 03 preview"></a>
+
+Monumental clean condensed white typography meets wet clay, fire, sunlit architecture and airborne silk. A tactile editorial series that changes material, physical scale, color field and image-type relationship in each case.
+
+Files: [style.json](../styles/monumental-editorial-set-03/style.json) · [Copy Prompt](copy-prompts/monumental-editorial-set-03.md) · [16:9 preview](../styles/monumental-editorial-set-03/preview-16x9.jpg) · [9:16 preview](../styles/monumental-editorial-set-03/preview-9x16.jpg) · [Folder](../styles/monumental-editorial-set-03)
+
+---
+
+### Slice Signal Editorial
+
+<a href="../styles/slice-signal-editorial"><img src="../assets/thumbs/slice-signal-editorial-16x9.jpg" width="720" alt="Slice Signal Editorial preview"></a>
+
+Restrained, sharp experimental editorial posters built from oversized condensed headlines, black-white-and-scarlet blocks, and photographic subjects interrupted by vertical slices.
+
+Files: [style.json](../styles/slice-signal-editorial/style.json) · [Copy Prompt](copy-prompts/slice-signal-editorial.md) · [16:9 preview](../styles/slice-signal-editorial/preview-16x9.jpg) · [9:16 preview](../styles/slice-signal-editorial/preview-9x16.jpg) · [Folder](../styles/slice-signal-editorial)
+
+<details>
+<summary>1 more in this series: Set 2</summary>
+
+#### Slice Signal Editorial — Set 02
+
+<a href="../styles/slice-signal-editorial-set-02"><img src="../assets/thumbs/slice-signal-editorial-set-02-16x9.jpg" width="720" alt="Slice Signal Editorial — Set 02 preview"></a>
+
+Set 02 of Slice Signal Editorial: continues the vertical slices, giant compressed type and black-white-scarlet palette, widening content range across plant macro, architectural space, hard-flash still life and full-body dance with varied subject scale, light and layout.
+
+Files: [style.json](../styles/slice-signal-editorial-set-02/style.json) · [Copy Prompt](copy-prompts/slice-signal-editorial-set-02.md) · [16:9 preview](../styles/slice-signal-editorial-set-02/preview-16x9.jpg) · [9:16 preview](../styles/slice-signal-editorial-set-02/preview-9x16.jpg) · [Folder](../styles/slice-signal-editorial-set-02)
+
+</details>
+
+---
+
+### Cream Curve Editorial
+
+<a href="../styles/cream-curve-editorial"><img src="../assets/thumbs/cream-curve-editorial-16x9.jpg" width="720" alt="Cream Curve Editorial preview"></a>
+
+Sunlit photographic editorial posters shaped by monumental condensed cream lettering, elastic curves and deliberate subject/type depth exchanges. Each theme gives the lettering a different spatial job.
+
+Files: [style.json](../styles/cream-curve-editorial/style.json) · [Copy Prompt](copy-prompts/cream-curve-editorial.md) · [16:9 preview](../styles/cream-curve-editorial/preview-16x9.jpg) · [9:16 preview](../styles/cream-curve-editorial/preview-9x16.jpg) · [Folder](../styles/cream-curve-editorial)
+
+<details>
+<summary>1 more in this series: Set 2</summary>
+
+#### Cream Curve Editorial — Set 02
+
+<a href="../styles/cream-curve-editorial-set-02"><img src="../assets/thumbs/cream-curve-editorial-set-02-16x9.jpg" width="720" alt="Cream Curve Editorial — Set 02 preview"></a>
+
+Second set in the same Cream Curve Editorial family: warm-cream condensed megatype responds to tearing tension, brass sound projection, a wind-filled kite and a hammock's gravity. Hard natural sunlight, rich photographic shadows and deliberate subject/type overlap continue the original visual system.
+
+Files: [style.json](../styles/cream-curve-editorial-set-02/style.json) · [Copy Prompt](copy-prompts/cream-curve-editorial-set-02.md) · [16:9 preview](../styles/cream-curve-editorial-set-02/preview-16x9.jpg) · [9:16 preview](../styles/cream-curve-editorial-set-02/preview-9x16.jpg) · [Folder](../styles/cream-curve-editorial-set-02)
+
+</details>
+
+---
+
+### Blurred Speed Megatype
+
+<a href="../styles/blurred-speed-megatype"><img src="../assets/thumbs/blurred-speed-megatype-16x9.jpg" width="720" alt="Blurred Speed Megatype preview"></a>
+
+Sports equipment is frozen sharp in close-up, while long-exposure streaks of people and surroundings, gradient color fields and giant white geometric lettering express speed.
+
+Files: [style.json](../styles/blurred-speed-megatype/style.json) · [Copy Prompt](copy-prompts/blurred-speed-megatype.md) · [16:9 preview](../styles/blurred-speed-megatype/preview-16x9.jpg) · [9:16 preview](../styles/blurred-speed-megatype/preview-9x16.jpg) · [Folder](../styles/blurred-speed-megatype)
+
+---
+
+### Elastic Type Aperture
+
+<a href="../styles/elastic-type-aperture"><img src="../assets/thumbs/elastic-type-aperture-16x9.jpg" width="720" alt="Elastic Type Aperture preview"></a>
+
+Elastic white megatype on black opens a dynamic window around low-angle full-color street-life photography.
+
+Files: [style.json](../styles/elastic-type-aperture/style.json) · [Copy Prompt](copy-prompts/elastic-type-aperture.md) · [16:9 preview](../styles/elastic-type-aperture/preview-16x9.jpg) · [9:16 preview](../styles/elastic-type-aperture/preview-9x16.jpg) · [Folder](../styles/elastic-type-aperture)
+
+---
+
+### Acid Serif Playground
+
+<a href="../styles/acid-serif-playground"><img src="../assets/thumbs/acid-serif-playground-16x9.jpg" width="720" alt="Acid Serif Playground preview"></a>
+
+Grainy ground-level lifestyle action layered with monumental white serif words, electric-green calligraphic interruptions and one playful tactile symbol.
+
+Files: [style.json](../styles/acid-serif-playground/style.json) · [Copy Prompt](copy-prompts/acid-serif-playground.md) · [16:9 preview](../styles/acid-serif-playground/preview-16x9.jpg) · [9:16 preview](../styles/acid-serif-playground/preview-9x16.jpg) · [Folder](../styles/acid-serif-playground)
+
+---
+
+### Kinetic Ribbon Megatype
+
+<a href="../styles/kinetic-ribbon-megatype"><img src="../assets/thumbs/kinetic-ribbon-megatype-16x9.jpg" width="720" alt="Kinetic Ribbon Megatype preview"></a>
+
+Oversized dark italic type on a cold white ground interweaves with a realistic floating subject and a fluorescent 3D wide ribbon; the ribbon turns into motion, scent or sound waves depending on the theme.
+
+Files: [style.json](../styles/kinetic-ribbon-megatype/style.json) · [Copy Prompt](copy-prompts/kinetic-ribbon-megatype.md) · [16:9 preview](../styles/kinetic-ribbon-megatype/preview-16x9.jpg) · [9:16 preview](../styles/kinetic-ribbon-megatype/preview-9x16.jpg) · [Folder](../styles/kinetic-ribbon-megatype)
+
+---
+
+### Gilded Extrusion Athlete Type
+
+<a href="../styles/gilded-extrusion-athlete-type"><img src="../assets/thumbs/gilded-extrusion-athlete-type-16x9.jpg" width="720" alt="Gilded Extrusion Athlete Type preview"></a>
+
+Concept-led black-and-warm-metal typography treated as spatial architecture, surfaces or sequential slices with athlete photography; no fixed two-word ray burst or centered cutout.
+
+Files: [style.json](../styles/gilded-extrusion-athlete-type/style.json) · [Copy Prompt](copy-prompts/gilded-extrusion-athlete-type.md) · [16:9 preview](../styles/gilded-extrusion-athlete-type/preview-16x9.jpg) · [9:16 preview](../styles/gilded-extrusion-athlete-type/preview-9x16.jpg) · [Folder](../styles/gilded-extrusion-athlete-type)
+
+---
+
+### Cyan Halftone Street Action
+
+<a href="../styles/cyan-halftone-street-action"><img src="../assets/thumbs/cyan-halftone-street-action-16x9.jpg" width="720" alt="Cyan Halftone Street Action preview"></a>
+
+Playful extreme-wide street-sport photography with cold cyan architectural depth, white diagonal repeat-text ribbons and oversized condensed type under an intentional fine black halftone screen.
+
+Files: [style.json](../styles/cyan-halftone-street-action/style.json) · [Copy Prompt](copy-prompts/cyan-halftone-street-action.md) · [16:9 preview](../styles/cyan-halftone-street-action/preview-16x9.jpg) · [9:16 preview](../styles/cyan-halftone-street-action/preview-9x16.jpg) · [Folder](../styles/cyan-halftone-street-action)
+
+---
+
+### Kraft Interior Perspective Type
+
+<a href="../styles/kraft-interior-perspective-type"><img src="../assets/thumbs/kraft-interior-perspective-type-16x9.jpg" width="720" alt="Kraft Interior Perspective Type preview"></a>
+
+Immersive inside-package photography: folded kraft walls become the typographic stage around a bright opening, with a person and meaningful object crossing between outside and lens.
+
+Files: [style.json](../styles/kraft-interior-perspective-type/style.json) · [Copy Prompt](copy-prompts/kraft-interior-perspective-type.md) · [16:9 preview](../styles/kraft-interior-perspective-type/preview-16x9.jpg) · [9:16 preview](../styles/kraft-interior-perspective-type/preview-9x16.jpg) · [Folder](../styles/kraft-interior-perspective-type)
+
+---
+
+### Retro Gross-Out Pop Cartoon
+
+<a href="../styles/retro-grossout-pop-cartoon"><img src="../assets/thumbs/retro-grossout-pop-cartoon-16x9.jpg" width="720" alt="Retro Gross-Out Pop Cartoon preview"></a>
+
+A high-energy retro American novelty-cartoon poster system with one oversized absurd character, elastic anatomy, huge slanted display lettering, checkerboard edge bands, starburst callouts, and a tightly limited cream-red-yellow palette.
+
+Files: [style.json](../styles/retro-grossout-pop-cartoon/style.json) · [Copy Prompt](copy-prompts/retro-grossout-pop-cartoon.md) · [16:9 preview](../styles/retro-grossout-pop-cartoon/preview-16x9.jpg) · [9:16 preview](../styles/retro-grossout-pop-cartoon/preview-9x16.jpg) · [Folder](../styles/retro-grossout-pop-cartoon)
+
+---
+
+### Pastel Pulp Triptych Action Poster Style
+
+<a href="../styles/pastel-pulp-triptych-action-poster-style"><img src="../assets/thumbs/pastel-pulp-triptych-action-poster-style-16x9.jpg" width="720" alt="Pastel Pulp Triptych Action Poster Style preview"></a>
+
+A kinetic retro comic-poster system built from overlapping narrative panels, extreme close-up inserts, a full-body action beat, an expressive portrait crop, pastel cyan-pink-mustard color blocking, heavy ink contours, oversized pulp display type, and distressed screenprint texture.
+
+Files: [style.json](../styles/pastel-pulp-triptych-action-poster-style/style.json) · [Copy Prompt](copy-prompts/pastel-pulp-triptych-action-poster-style.md) · [16:9 preview](../styles/pastel-pulp-triptych-action-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/pastel-pulp-triptych-action-poster-style/preview-9x16.jpg) · [Folder](../styles/pastel-pulp-triptych-action-poster-style)
+
+---
+
+### Neon Liquid Interface Dossier
+
+<a href="../styles/neon-liquid-interface-dossier-style"><img src="../assets/thumbs/neon-liquid-interface-dossier-style-16x9.jpg" width="720" alt="Neon Liquid Interface Dossier preview"></a>
+
+A high-density cyber-editorial poster system that combines a monumental monochrome hero portrait, glossy liquid-metal anatomy, one concentrated molten neon color event, oversized geometric type, circular halftone inspection lenses, and fine technical-interface annotations on a distressed black-and-white print field.
+
+Files: [style.json](../styles/neon-liquid-interface-dossier-style/style.json) · [Copy Prompt](copy-prompts/neon-liquid-interface-dossier-style.md) · [16:9 preview](../styles/neon-liquid-interface-dossier-style/preview-16x9.jpg) · [9:16 preview](../styles/neon-liquid-interface-dossier-style/preview-9x16.jpg) · [Folder](../styles/neon-liquid-interface-dossier-style)
+
+---
+
+### Gritty Mint Fisheye Newsstand Editorial
+
+<a href="../styles/gritty-mint-fisheye-newsstand-editorial"><img src="../assets/thumbs/gritty-mint-fisheye-newsstand-editorial-16x9.jpg" width="720" alt="Gritty Mint Fisheye Newsstand Editorial preview"></a>
+
+A late-1960s to early-1970s counterculture magazine-cover system built from an oversized cream display masthead, a dominant circular fisheye documentary photograph, mint-green reflective surfaces, compressed angled black captions, a red rubber-stamp accent, and rough newsprint grain.
+
+Files: [style.json](../styles/gritty-mint-fisheye-newsstand-editorial/style.json) · [Copy Prompt](copy-prompts/gritty-mint-fisheye-newsstand-editorial.md) · [16:9 preview](../styles/gritty-mint-fisheye-newsstand-editorial/preview-16x9.jpg) · [9:16 preview](../styles/gritty-mint-fisheye-newsstand-editorial/preview-9x16.jpg) · [Folder](../styles/gritty-mint-fisheye-newsstand-editorial)
+
+---
+
+### Mint Low-Angle Editorial
+
+<a href="../styles/mint-low-angle-editorial"><img src="../assets/thumbs/mint-low-angle-editorial-16x9.jpg" width="720" alt="Mint Low-Angle Editorial preview"></a>
+
+A photographic editorial-poster system built around a monumental low-angle portrait, fluorescent mint condensed typography, smoky grey-lavender atmosphere, masked headline depth, and sparse asymmetric event-information clusters.
+
+Files: [style.json](../styles/mint-low-angle-editorial/style.json) · [Copy Prompt](copy-prompts/mint-low-angle-editorial.md) · [16:9 preview](../styles/mint-low-angle-editorial/preview-16x9.jpg) · [9:16 preview](../styles/mint-low-angle-editorial/preview-9x16.jpg) · [Folder](../styles/mint-low-angle-editorial)
+
+---
+
+### Riot Ink Screenprint Collage
+
+<a href="../styles/riot-ink-screenprint-collage"><img src="../assets/thumbs/riot-ink-screenprint-collage-16x9.jpg" width="720" alt="Riot Ink Screenprint Collage preview"></a>
+
+A raw punk-zine poster system that fuses one oversized thresholded photographic hero with a carbon-black, acid-yellow, scarlet-red, and dirty-cream spot-ink palette, a monumental lower headline band, aggressive hand-painted marks, and analog screenprint distress.
+
+Files: [style.json](../styles/riot-ink-screenprint-collage/style.json) · [Copy Prompt](copy-prompts/riot-ink-screenprint-collage.md) · [16:9 preview](../styles/riot-ink-screenprint-collage/preview-16x9.jpg) · [9:16 preview](../styles/riot-ink-screenprint-collage/preview-9x16.jpg) · [Folder](../styles/riot-ink-screenprint-collage)
+
+---
+
+### Charcoal Volt Open-Frame Photo Poster Style
+
+<a href="../styles/charcoal-volt-open-frame-photo-poster-style"><img src="../assets/thumbs/charcoal-volt-open-frame-photo-poster-style-16x9.jpg" width="720" alt="Charcoal Volt Open-Frame Photo Poster Style preview"></a>
+
+A sparse low-key photographic poster system built from a charcoal-black field, one bottom-centered subject or object, monumental volt-lime geometric typography, and a thin interrupted frame that links the image and message without visual clutter.
+
+Files: [style.json](../styles/charcoal-volt-open-frame-photo-poster-style/style.json) · [Copy Prompt](copy-prompts/charcoal-volt-open-frame-photo-poster-style.md) · [16:9 preview](../styles/charcoal-volt-open-frame-photo-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/charcoal-volt-open-frame-photo-poster-style/preview-9x16.jpg) · [Folder](../styles/charcoal-volt-open-frame-photo-poster-style)
+
+---
+
+### Editorial Photo-Mask Wordstack
+
+<a href="../styles/editorial-photo-mask-wordstack"><img src="../assets/thumbs/editorial-photo-mask-wordstack-16x9.jpg" width="720" alt="Editorial Photo-Mask Wordstack preview"></a>
+
+A disciplined fashion-editorial poster system built from three stacked rows of monumental rounded grotesk letters that act as clipping masks for one continuous macro photograph, balanced by crisp white gutters, vertical condensed metadata, small utility tabs, and an oxblood-neutral print palette.
+
+Files: [style.json](../styles/editorial-photo-mask-wordstack/style.json) · [Copy Prompt](copy-prompts/editorial-photo-mask-wordstack.md) · [16:9 preview](../styles/editorial-photo-mask-wordstack/preview-16x9.jpg) · [9:16 preview](../styles/editorial-photo-mask-wordstack/preview-9x16.jpg) · [Folder](../styles/editorial-photo-mask-wordstack)
+
+---
+
+### Violet Manga Character Dossier
+
+<a href="../styles/violet-manga-character-dossier"><img src="../assets/thumbs/violet-manga-character-dossier-16x9.jpg" width="720" alt="Violet Manga Character Dossier preview"></a>
+
+A collectible editorial character-profile poster system that combines a dominant cel-ink hero portrait with oversized cropped display type, modular dossier panels, a narrow vertical identity rail, and distressed violet-black print graphics on warm white stock.
+
+Files: [style.json](../styles/violet-manga-character-dossier/style.json) · [Copy Prompt](copy-prompts/violet-manga-character-dossier.md) · [16:9 preview](../styles/violet-manga-character-dossier/preview-16x9.jpg) · [9:16 preview](../styles/violet-manga-character-dossier/preview-9x16.jpg) · [Folder](../styles/violet-manga-character-dossier)
+
+---
+
+### White Halftone Megatype Fashion Poster
+
+<a href="../styles/white-halftone-megatype-fashion-poster-style"><img src="../assets/thumbs/white-halftone-megatype-fashion-poster-style-16x9.jpg" width="720" alt="White Halftone Megatype Fashion Poster preview"></a>
+
+A high-key fashion and culture poster system that combines a mostly white halftone stage, one monumental ultra-condensed black headline, pale gray typographic echoes in perspective, precise event microcopy, and a full-body editorial subject interacting with an oversized sculptural prop in one cool muted accent color.
+
+Files: [style.json](../styles/white-halftone-megatype-fashion-poster-style/style.json) · [Copy Prompt](copy-prompts/white-halftone-megatype-fashion-poster-style.md) · [16:9 preview](../styles/white-halftone-megatype-fashion-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/white-halftone-megatype-fashion-poster-style/preview-9x16.jpg) · [Folder](../styles/white-halftone-megatype-fashion-poster-style)
+
+---
+
+### Editorial National Team Matchday Collage
+
+<a href="../styles/editorial-national-team-matchday-collage"><img src="../assets/thumbs/editorial-national-team-matchday-collage-16x9.jpg" width="720" alt="Editorial National Team Matchday Collage preview"></a>
+
+A refined international-football matchday poster system built from warm paper negative space, an asymmetric stack of hard-edged photographic panels, three scales of athlete imagery, a partially obscured display-serif team word, sparse tracked metadata, and restrained national-team color accents.
+
+Files: [style.json](../styles/editorial-national-team-matchday-collage/style.json) · [Copy Prompt](copy-prompts/editorial-national-team-matchday-collage.md) · [16:9 preview](../styles/editorial-national-team-matchday-collage/preview-16x9.jpg) · [9:16 preview](../styles/editorial-national-team-matchday-collage/preview-9x16.jpg) · [Folder](../styles/editorial-national-team-matchday-collage)
+
+---
+
+### Noir Type Wall Statue Collage Style
+
+<a href="../styles/noir-type-wall-statue-collage-style"><img src="../assets/thumbs/noir-type-wall-statue-collage-style-16x9.jpg" width="720" alt="Noir Type Wall Statue Collage Style preview"></a>
+
+A dark maximalist streetwear drop poster system: one short uppercase headline is repeated into a full-canvas stacked type wall of ultra-heavy condensed grotesque rows that alternate solid white and outline-only fills, with at least one row mirrored backwards. A monumental warm rust-and-bronze photographic sculpture is centered over the wall, orbited by small symbolic photographic satellites, a thin orbit line, and sparkle stars. A hand-painted yellow script word crosses the top headline, an accent-yellow sticker block with barcode sits in the lower half, giant serial numerals flank the sides, and a dense industrial information stack with chips, stamps, barcodes, and justified micro-paragraphs closes the bottom. Fine film grain unifies everything.
+
+Files: [style.json](../styles/noir-type-wall-statue-collage-style/style.json) · [Copy Prompt](copy-prompts/noir-type-wall-statue-collage-style.md) · [16:9 preview](../styles/noir-type-wall-statue-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/noir-type-wall-statue-collage-style/preview-9x16.jpg) · [Folder](../styles/noir-type-wall-statue-collage-style)
+
+---
+
+### Neon Fluid Cyber Diagnostic Poster
+
+<a href="../styles/neon-fluid-cyber-diagnostic-poster-style"><img src="../assets/thumbs/neon-fluid-cyber-diagnostic-poster-style-16x9.jpg" width="720" alt="Neon Fluid Cyber Diagnostic Poster preview"></a>
+
+A dense retro-futurist technical dossier poster system combining a nearly monochrome industrial photograph, one liquid-spectrum internal glow, monumental cropped square typography, circular material magnifiers, circuit-line annotations, diagnostic panels, and distressed photocopy grain.
+
+Files: [style.json](../styles/neon-fluid-cyber-diagnostic-poster-style/style.json) · [Copy Prompt](copy-prompts/neon-fluid-cyber-diagnostic-poster-style.md) · [16:9 preview](../styles/neon-fluid-cyber-diagnostic-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/neon-fluid-cyber-diagnostic-poster-style/preview-9x16.jpg) · [Folder](../styles/neon-fluid-cyber-diagnostic-poster-style)
+
+---
+
+### Crimson Grid Gloss Macro Tech Poster
+
+<a href="../styles/crimson-grid-gloss-macro-tech-poster-style"><img src="../assets/thumbs/crimson-grid-gloss-macro-tech-poster-style-16x9.jpg" width="720" alt="Crimson Grid Gloss Macro Tech Poster preview"></a>
+
+A high-density retro-future editorial poster system that pairs an oversized glossy macro photograph with a narrow technical dossier rail, all segmented by thin white rounded grids over a saturated crimson field and finished with restrained analog print grain.
+
+Files: [style.json](../styles/crimson-grid-gloss-macro-tech-poster-style/style.json) · [Copy Prompt](copy-prompts/crimson-grid-gloss-macro-tech-poster-style.md) · [16:9 preview](../styles/crimson-grid-gloss-macro-tech-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/crimson-grid-gloss-macro-tech-poster-style/preview-9x16.jpg) · [Folder](../styles/crimson-grid-gloss-macro-tech-poster-style)
+
+---
+
+### Navy Crimson Halftone Character Dossier
+
+<a href="../styles/navy-crimson-halftone-character-dossier-style"><img src="../assets/thumbs/navy-crimson-halftone-character-dossier-style-16x9.jpg" width="720" alt="Navy Crimson Halftone Character Dossier preview"></a>
+
+A dense anime editorial dossier poster built from one large clean cel-shaded character portrait, three narrow cinematic detail panels, oversized cropped crimson display lettering, white paper-cut symbols, looping red trajectory lines, and a deep navy field packed with offset halftone printing texture.
+
+Files: [style.json](../styles/navy-crimson-halftone-character-dossier-style/style.json) · [Copy Prompt](copy-prompts/navy-crimson-halftone-character-dossier-style.md) · [16:9 preview](../styles/navy-crimson-halftone-character-dossier-style/preview-16x9.jpg) · [9:16 preview](../styles/navy-crimson-halftone-character-dossier-style/preview-9x16.jpg) · [Folder](../styles/navy-crimson-halftone-character-dossier-style)
+
+---
+
+### Electric Blue Selection Fashion Editorial
+
+<a href="../styles/electric-blue-selection-fashion-editorial"><img src="../assets/thumbs/electric-blue-selection-fashion-editorial-16x9.jpg" width="720" alt="Electric Blue Selection Fashion Editorial preview"></a>
+
+A monochrome fashion-magazine cover system built around an oversized blurred environmental portrait, a sharply rendered color subject inset, condensed editorial typography, and a vivid electric-blue dashed selection marquee with square handles.
+
+Files: [style.json](../styles/electric-blue-selection-fashion-editorial/style.json) · [Copy Prompt](copy-prompts/electric-blue-selection-fashion-editorial.md) · [16:9 preview](../styles/electric-blue-selection-fashion-editorial/preview-16x9.jpg) · [9:16 preview](../styles/electric-blue-selection-fashion-editorial/preview-9x16.jpg) · [Folder](../styles/electric-blue-selection-fashion-editorial)
+
+---
+
+### Pixel Select Editorial Cover
+
+<a href="../styles/pixel-select-editorial-cover"><img src="../assets/thumbs/pixel-select-editorial-cover-16x9.jpg" width="720" alt="Pixel Select Editorial Cover preview"></a>
+
+A contemporary fashion-magazine cover system built on a focus-versus-noise metaphor: a full-bleed monochrome photograph is destroyed into coarse pixel mosaic, while a sharp, softly colored portrait sits inside a vivid blue digital selection marquee — the only saturated color on the page. An oversized white condensed sans masthead spans the top and is partially overlapped by the pixelated subject's limbs, layered with editorial cover-line furniture, a contrasting serif numeral, a barcode, and a centered footer URL.
+
+Files: [style.json](../styles/pixel-select-editorial-cover/style.json) · [Copy Prompt](copy-prompts/pixel-select-editorial-cover.md) · [16:9 preview](../styles/pixel-select-editorial-cover/preview-16x9.jpg) · [9:16 preview](../styles/pixel-select-editorial-cover/preview-9x16.jpg) · [Folder](../styles/pixel-select-editorial-cover)
+
+---
+
+### Azure Distorted Serif Anime Editorial
+
+<a href="../styles/azure-distorted-serif-anime-editorial"><img src="../assets/thumbs/azure-distorted-serif-anime-editorial-16x9.jpg" width="720" alt="Azure Distorted Serif Anime Editorial preview"></a>
+
+A cool-toned anime editorial poster system that contrasts oversized distorted high-fashion serif typography with quiet cel-shaded character scenes, cream paper margins, cyan architectural panels, deep navy shadows, and precise micro-editorial metadata.
+
+Files: [style.json](../styles/azure-distorted-serif-anime-editorial/style.json) · [Copy Prompt](copy-prompts/azure-distorted-serif-anime-editorial.md) · [16:9 preview](../styles/azure-distorted-serif-anime-editorial/preview-16x9.jpg) · [9:16 preview](../styles/azure-distorted-serif-anime-editorial/preview-9x16.jpg) · [Folder](../styles/azure-distorted-serif-anime-editorial)
+
+---
+
+### Monumental Cutout Travel Editorial
+
+<a href="../styles/monumental-cutout-travel-editorial"><img src="../assets/thumbs/monumental-cutout-travel-editorial-16x9.jpg" width="720" alt="Monumental Cutout Travel Editorial preview"></a>
+
+A restrained retro travel-editorial poster system that combines one monumental low-angle photograph with oversized pale-blue typography, a clean subject cutout that crosses layout layers, a rectangular scenic photo window, and warm aged-paper grain.
+
+Files: [style.json](../styles/monumental-cutout-travel-editorial/style.json) · [Copy Prompt](copy-prompts/monumental-cutout-travel-editorial.md) · [16:9 preview](../styles/monumental-cutout-travel-editorial/preview-16x9.jpg) · [9:16 preview](../styles/monumental-cutout-travel-editorial/preview-9x16.jpg) · [Folder](../styles/monumental-cutout-travel-editorial)
+
+---
+
+### Acid Yellow Monument Punk Collage
+
+<a href="../styles/acid-yellow-monument-punk-collage-style"><img src="../assets/thumbs/acid-yellow-monument-punk-collage-style-16x9.jpg" width="720" alt="Acid Yellow Monument Punk Collage preview"></a>
+
+A dense underground-editorial poster system built from a monumental monochrome cutout, one disruptive horizontal photo splice, acid-yellow typographic attacks, technical micrographics, and rough photocopied print grain.
+
+Files: [style.json](../styles/acid-yellow-monument-punk-collage-style/style.json) · [Copy Prompt](copy-prompts/acid-yellow-monument-punk-collage-style.md) · [16:9 preview](../styles/acid-yellow-monument-punk-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/acid-yellow-monument-punk-collage-style/preview-9x16.jpg) · [Folder](../styles/acid-yellow-monument-punk-collage-style)
+
+---
+
+### Minimal Grain Speedline Sports Poster
+
+<a href="../styles/minimal-grain-speedline-sports-poster"><img src="../assets/thumbs/minimal-grain-speedline-sports-poster-16x9.jpg" width="720" alt="Minimal Grain Speedline Sports Poster preview"></a>
+
+A sparse sports editorial poster system built from an expansive warm-white grain field, one low-positioned high-contrast action photograph, long horizontal speed bands, tiny widely tracked uppercase typography, and a single controlled accent color.
+
+Files: [style.json](../styles/minimal-grain-speedline-sports-poster/style.json) · [Copy Prompt](copy-prompts/minimal-grain-speedline-sports-poster.md) · [16:9 preview](../styles/minimal-grain-speedline-sports-poster/preview-16x9.jpg) · [9:16 preview](../styles/minimal-grain-speedline-sports-poster/preview-9x16.jpg) · [Folder](../styles/minimal-grain-speedline-sports-poster)
+
+---
+
+### Pink Anime F1 Driver Dossier Style
+
+<a href="../styles/pink-anime-f1-driver-dossier-style"><img src="../assets/thumbs/pink-anime-f1-driver-dossier-style-16x9.jpg" width="720" alt="Pink Anime F1 Driver Dossier Style preview"></a>
+
+A 2026 Formula 1 collectible-poster system pairing one current F1 single-seater with a clearly illustrated anime-cartoon likeness of its corresponding driver. Every case combines a complete low front three-quarter open-wheel car, a full-body stylized driver holding a helmet, enormous italic driver-and-chassis typography, a warm cream and hot-magenta editorial grid, a monochrome halftone driver echo, three technical detail crops, and a compact black specification card. The default series covers Mercedes W17 with Kimi Antonelli, Ferrari SF-26 with Lewis Hamilton, McLaren MCL40 with Lando Norris, and Red Bull RB22 with Max Verstappen.
+
+Files: [style.json](../styles/pink-anime-f1-driver-dossier-style/style.json) · [Copy Prompt](copy-prompts/pink-anime-f1-driver-dossier-style.md) · [16:9 preview](../styles/pink-anime-f1-driver-dossier-style/preview-16x9.jpg) · [9:16 preview](../styles/pink-anime-f1-driver-dossier-style/preview-9x16.jpg) · [Folder](../styles/pink-anime-f1-driver-dossier-style)
+
+---
+
+### Pink Anime Performance Car Spec Poster Style
+
+<a href="../styles/pink-anime-performance-car-spec-poster-style"><img src="../assets/thumbs/pink-anime-performance-car-spec-poster-style-16x9.jpg" width="720" alt="Pink Anime Performance Car Spec Poster Style preview"></a>
+
+A collectible performance-car dossier poster system pairing one aspirational enthusiast car with one original adult anime heroine. Every poster combines a glossy low front three-quarter vehicle view, a full-body cel-shaded character, enormous italic model-code typography, a warm cream and hot-magenta editorial grid, a monochrome halftone character echo, three vehicle-detail crops, and a compact black specification card. The four-case series spans an Italian hybrid supercar, a German luxury fastback, a boxy V8 performance SUV, and a Japanese twin-turbo icon while preserving one coherent visual grammar.
+
+Files: [style.json](../styles/pink-anime-performance-car-spec-poster-style/style.json) · [Copy Prompt](copy-prompts/pink-anime-performance-car-spec-poster-style.md) · [16:9 preview](../styles/pink-anime-performance-car-spec-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/pink-anime-performance-car-spec-poster-style/preview-9x16.jpg) · [Folder](../styles/pink-anime-performance-car-spec-poster-style)
+
+---
+
+### Neon Sky Fisheye Type Poster
+
+<a href="../styles/neon-sky-fisheye-type-poster"><img src="../assets/thumbs/neon-sky-fisheye-type-poster-16x9.jpg" width="720" alt="Neon Sky Fisheye Type Poster preview"></a>
+
+A high-energy editorial photo-poster system built from extreme low-angle fisheye photography, one dramatically foreshortened subject, enormous fluorescent-yellow grotesk typography, a saturated cyan-blue field, scattered microcopy, and tactile grainy print finishing.
+
+Files: [style.json](../styles/neon-sky-fisheye-type-poster/style.json) · [Copy Prompt](copy-prompts/neon-sky-fisheye-type-poster.md) · [16:9 preview](../styles/neon-sky-fisheye-type-poster/preview-16x9.jpg) · [9:16 preview](../styles/neon-sky-fisheye-type-poster/preview-9x16.jpg) · [Folder](../styles/neon-sky-fisheye-type-poster)
+
+---
+
+### Neon Teal Crimson Manga Slice Poster
+
+<a href="../styles/neon-teal-crimson-manga-slice-poster"><img src="../assets/thumbs/neon-teal-crimson-manga-slice-poster-16x9.jpg" width="720" alt="Neon Teal Crimson Manga Slice Poster preview"></a>
+
+A high-impact manga poster system built from a single foreshortened character, cyan-teal cel shading, deep navy shadows, crimson display lettering, and thick black diagonal slices on a pure black field.
+
+Files: [style.json](../styles/neon-teal-crimson-manga-slice-poster/style.json) · [Copy Prompt](copy-prompts/neon-teal-crimson-manga-slice-poster.md) · [16:9 preview](../styles/neon-teal-crimson-manga-slice-poster/preview-16x9.jpg) · [9:16 preview](../styles/neon-teal-crimson-manga-slice-poster/preview-9x16.jpg) · [Folder](../styles/neon-teal-crimson-manga-slice-poster)
+
+---
+
+### Cyan Cream Barcode Sport Editorial
+
+<a href="../styles/cyan-cream-barcode-sport-editorial"><img src="../assets/thumbs/cyan-cream-barcode-sport-editorial-16x9.jpg" width="720" alt="Cyan Cream Barcode Sport Editorial preview"></a>
+
+A high-energy editorial advertising poster style that combines saturated low-angle fashion photography, massive black geometric headline type, cream poster margins, cyan color-block bands, barcode-like edge marks, and clean commercial print finish.
+
+Files: [style.json](../styles/cyan-cream-barcode-sport-editorial/style.json) · [Copy Prompt](copy-prompts/cyan-cream-barcode-sport-editorial.md) · [16:9 preview](../styles/cyan-cream-barcode-sport-editorial/preview-16x9.jpg) · [9:16 preview](../styles/cyan-cream-barcode-sport-editorial/preview-9x16.jpg) · [Folder](../styles/cyan-cream-barcode-sport-editorial)
+
+---
+
+### Electric Blue Liquid Frame Product Poster
+
+<a href="../styles/electric-blue-liquid-frame-product-poster-style"><img src="../assets/thumbs/electric-blue-liquid-frame-product-poster-style-16x9.jpg" width="720" alt="Electric Blue Liquid Frame Product Poster preview"></a>
+
+A high-saturation blue commercial poster system that places a clean central product and bold white type inside a crisp tilted window framed by oversized glossy liquid product fragments, bubbles, droplets, and radial blue gradients.
+
+Files: [style.json](../styles/electric-blue-liquid-frame-product-poster-style/style.json) · [Copy Prompt](copy-prompts/electric-blue-liquid-frame-product-poster-style.md) · [16:9 preview](../styles/electric-blue-liquid-frame-product-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/electric-blue-liquid-frame-product-poster-style/preview-9x16.jpg) · [Folder](../styles/electric-blue-liquid-frame-product-poster-style)
+
+---
+
+### Skyborne Woven Megasculpt Playground Style
+
+<a href="../styles/skyborne-woven-megasculpt-playground-style"><img src="../assets/thumbs/skyborne-woven-megasculpt-playground-style-16x9.jpg" width="720" alt="Skyborne Woven Megasculpt Playground Style preview"></a>
+
+A surreal high-altitude 3D poster style built from floating activity platforms above a thick cloud ocean, enormous white woven megasculptures, tiny human scale figures, clean sky-blue gradients, pastel deck surfaces, distant skyline silhouettes, and polished optimistic advertising light.
+
+Files: [style.json](../styles/skyborne-woven-megasculpt-playground-style/style.json) · [Copy Prompt](copy-prompts/skyborne-woven-megasculpt-playground-style.md) · [16:9 preview](../styles/skyborne-woven-megasculpt-playground-style/preview-16x9.jpg) · [9:16 preview](../styles/skyborne-woven-megasculpt-playground-style/preview-9x16.jpg) · [Folder](../styles/skyborne-woven-megasculpt-playground-style)
+
+---
+
+### Scarlet Pixel Megatype Product Poster Style
+
+<a href="../styles/scarlet-pixel-megatype-product-poster-style"><img src="../assets/thumbs/scarlet-pixel-megatype-product-poster-style-16x9.jpg" width="720" alt="Scarlet Pixel Megatype Product Poster Style preview"></a>
+
+A product-culture poster style built from an off-white print field, colossal scarlet block typography, one oversized isometric pixel-art product hero, thick black stair-step outlines, saturated arcade color panels, sparse editorial microcopy, tiny technical labels, and a simple hard shadow.
+
+Files: [style.json](../styles/scarlet-pixel-megatype-product-poster-style/style.json) · [Copy Prompt](copy-prompts/scarlet-pixel-megatype-product-poster-style.md) · [16:9 preview](../styles/scarlet-pixel-megatype-product-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/scarlet-pixel-megatype-product-poster-style/preview-9x16.jpg) · [Folder](../styles/scarlet-pixel-megatype-product-poster-style)
+
+---
+
+### Saturated Diagonal Poster
+
+<a href="../styles/saturated-diagonal-poster"><img src="../assets/thumbs/saturated-diagonal-poster-16x9.jpg" width="720" alt="Saturated Diagonal Poster preview"></a>
+
+A high-impact editorial poster system built from a single oversized cropped subject, hard diagonal color panels, monumental compressed typography, sparse white icon marks, and clean print-textured photomontage lighting.
+
+Files: [style.json](../styles/saturated-diagonal-poster/style.json) · [Copy Prompt](copy-prompts/saturated-diagonal-poster.md) · [16:9 preview](../styles/saturated-diagonal-poster/preview-16x9.jpg) · [9:16 preview](../styles/saturated-diagonal-poster/preview-9x16.jpg) · [Folder](../styles/saturated-diagonal-poster)
+
+---
+
+### Hot Orange Doodle Type Poster Style
+
+<a href="../styles/hot-orange-doodle-type-poster-style"><img src="../assets/thumbs/hot-orange-doodle-type-poster-style-16x9.jpg" width="720" alt="Hot Orange Doodle Type Poster Style preview"></a>
+
+A loud two-color screenprint poster system built from a hot orange field, oversized distressed black display type, thick cartoon line art, and small hand-cut decorative marks arranged in a dense event-poster hierarchy.
+
+Files: [style.json](../styles/hot-orange-doodle-type-poster-style/style.json) · [Copy Prompt](copy-prompts/hot-orange-doodle-type-poster-style.md) · [16:9 preview](../styles/hot-orange-doodle-type-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/hot-orange-doodle-type-poster-style/preview-9x16.jpg) · [Folder](../styles/hot-orange-doodle-type-poster-style)
+
+---
+
+### Electric Gradient Lowpoly Editorial Poster Style
+
+<a href="../styles/electric-gradient-lowpoly-editorial-poster-style"><img src="../assets/thumbs/electric-gradient-lowpoly-editorial-poster-style-16x9.jpg" width="720" alt="Electric Gradient Lowpoly Editorial Poster Style preview"></a>
+
+A sparse editorial poster system built from a rounded rectangular field, electric cobalt-to-violet gradients, a single oversized low-poly subject, a heavy black negative-space block, acid-yellow sans typography, and controlled woven print grain.
+
+Files: [style.json](../styles/electric-gradient-lowpoly-editorial-poster-style/style.json) · [Copy Prompt](copy-prompts/electric-gradient-lowpoly-editorial-poster-style.md) · [16:9 preview](../styles/electric-gradient-lowpoly-editorial-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/electric-gradient-lowpoly-editorial-poster-style/preview-9x16.jpg) · [Folder](../styles/electric-gradient-lowpoly-editorial-poster-style)
+
+---
+
+### Acid Yellow Brush Comic Zine
+
+<a href="../styles/acid-yellow-brush-comic-zine-style"><img src="../assets/thumbs/acid-yellow-brush-comic-zine-style-16x9.jpg" width="720" alt="Acid Yellow Brush Comic Zine preview"></a>
+
+A loud flat comic-zine poster style with acid yellow paper, huge black brush lettering, gray halftone backing shapes, pink rubber-hose cartoon figures, and one grayscale photocopied prop insert.
+
+Files: [style.json](../styles/acid-yellow-brush-comic-zine-style/style.json) · [Copy Prompt](copy-prompts/acid-yellow-brush-comic-zine-style.md) · [16:9 preview](../styles/acid-yellow-brush-comic-zine-style/preview-16x9.jpg) · [9:16 preview](../styles/acid-yellow-brush-comic-zine-style/preview-9x16.jpg) · [Folder](../styles/acid-yellow-brush-comic-zine-style)
+
+---
+
+### Luminous Atlas Bureau
+
+<a href="../styles/luminous-atlas-bureau"><img src="../assets/thumbs/luminous-atlas-bureau-16x9.jpg" width="720" alt="Luminous Atlas Bureau preview"></a>
+
+A clean editorial poster system that fuses oversized black institutional typography, pale paper fields, narrow archival marginalia, and a single luminous violet-blue specimen rendered like a dream object under scientific observation.
+
+Files: [style.json](../styles/luminous-atlas-bureau/style.json) · [Copy Prompt](copy-prompts/luminous-atlas-bureau.md) · [16:9 preview](../styles/luminous-atlas-bureau/preview-16x9.jpg) · [9:16 preview](../styles/luminous-atlas-bureau/preview-9x16.jpg) · [Folder](../styles/luminous-atlas-bureau)
+
+---
+
+### Bold Black Type Fisheye Retail Poster Style
+
+<a href="../styles/bold-black-type-fisheye-retail-poster-style"><img src="../assets/thumbs/bold-black-type-fisheye-retail-poster-style-16x9.jpg" width="720" alt="Bold Black Type Fisheye Retail Poster Style preview"></a>
+
+A clean retail poster system built from massive black condensed typography on a white field, studio cutout photography, fisheye product reach, saturated wardrobe accents, and one simple circular sale badge.
+
+Files: [style.json](../styles/bold-black-type-fisheye-retail-poster-style/style.json) · [Copy Prompt](copy-prompts/bold-black-type-fisheye-retail-poster-style.md) · [16:9 preview](../styles/bold-black-type-fisheye-retail-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/bold-black-type-fisheye-retail-poster-style/preview-9x16.jpg) · [Folder](../styles/bold-black-type-fisheye-retail-poster-style)
+
+---
+
+### Grainy UI Polaroid Lookbook Style
+
+<a href="../styles/grainy-ui-polaroid-lookbook-style"><img src="../assets/thumbs/grainy-ui-polaroid-lookbook-style-16x9.jpg" width="720" alt="Grainy UI Polaroid Lookbook Style preview"></a>
+
+A vertical fashion-lookbook collage system built from a dark gritty poster field, one oversized rounded social-card frame, layered instant-photo inserts, small handwritten callouts, cool gray-blue typography, clean product cutouts, and controlled print grain.
+
+Files: [style.json](../styles/grainy-ui-polaroid-lookbook-style/style.json) · [Copy Prompt](copy-prompts/grainy-ui-polaroid-lookbook-style.md) · [16:9 preview](../styles/grainy-ui-polaroid-lookbook-style/preview-16x9.jpg) · [9:16 preview](../styles/grainy-ui-polaroid-lookbook-style/preview-9x16.jpg) · [Folder](../styles/grainy-ui-polaroid-lookbook-style)
+
+---
+
+### Y2K Fisheye UI Scribble Collage Style
+
+<a href="../styles/y2k-fisheye-ui-scribble-collage-style"><img src="../assets/thumbs/y2k-fisheye-ui-scribble-collage-style-16x9.jpg" width="720" alt="Y2K Fisheye UI Scribble Collage Style preview"></a>
+
+A high-density Y2K photo-collage style that combines fisheye flash photography, fictional desktop/mobile UI fragments, thick electric-blue marker contours, white graffiti handwriting, and controlled photocopy grain into a messy but legible personal-screen collage.
+
+Files: [style.json](../styles/y2k-fisheye-ui-scribble-collage-style/style.json) · [Copy Prompt](copy-prompts/y2k-fisheye-ui-scribble-collage-style.md) · [16:9 preview](../styles/y2k-fisheye-ui-scribble-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/y2k-fisheye-ui-scribble-collage-style/preview-9x16.jpg) · [Folder](../styles/y2k-fisheye-ui-scribble-collage-style)
+
+---
+
+### Nocturne Luminous Folded Forms
+
+<a href="../styles/nocturne-luminous-folded-forms"><img src="../assets/thumbs/nocturne-luminous-folded-forms-16x9.jpg" width="720" alt="Nocturne Luminous Folded Forms preview"></a>
+
+A surreal literary-cover illustration system built from layered nocturnal terrain, glowing folded geometric objects, elegant high-contrast serif typography, cool teal grain, and restrained magenta-lime edge light.
+
+Files: [style.json](../styles/nocturne-luminous-folded-forms/style.json) · [Copy Prompt](copy-prompts/nocturne-luminous-folded-forms.md) · [16:9 preview](../styles/nocturne-luminous-folded-forms/preview-16x9.jpg) · [9:16 preview](../styles/nocturne-luminous-folded-forms/preview-9x16.jpg) · [Folder](../styles/nocturne-luminous-folded-forms)
+
+---
+
+### Blue Photocopy Sticker Zine Poster
+
+<a href="../styles/blue-photocopy-sticker-zine-poster-style"><img src="../assets/thumbs/blue-photocopy-sticker-zine-poster-style-16x9.jpg" width="720" alt="Blue Photocopy Sticker Zine Poster preview"></a>
+
+A raw 1990s street-zine poster style built from a faded blue paper field, jagged off-white sticker cutouts, crushed black photocopy photo-collage subjects, huge loose graffiti lettering, visible CMYK speckle, halftone dirt, and scanned flyer wear.
+
+Files: [style.json](../styles/blue-photocopy-sticker-zine-poster-style/style.json) · [Copy Prompt](copy-prompts/blue-photocopy-sticker-zine-poster-style.md) · [16:9 preview](../styles/blue-photocopy-sticker-zine-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/blue-photocopy-sticker-zine-poster-style/preview-9x16.jpg) · [Folder](../styles/blue-photocopy-sticker-zine-poster-style)
+
+---
+
+### Blue Slab Photo Editorial Poster Style
+
+<a href="../styles/blue-slab-photo-editorial-poster-style"><img src="../assets/thumbs/blue-slab-photo-editorial-poster-style-16x9.jpg" width="720" alt="Blue Slab Photo Editorial Poster Style preview"></a>
+
+A grainy editorial poster style with a warm cream paper field, massive cobalt rounded slab typography, one hard rectangular teal-toned photographic panel, sparse black microcopy, and a compact red all-caps urgency stamp.
+
+Files: [style.json](../styles/blue-slab-photo-editorial-poster-style/style.json) · [Copy Prompt](copy-prompts/blue-slab-photo-editorial-poster-style.md) · [16:9 preview](../styles/blue-slab-photo-editorial-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/blue-slab-photo-editorial-poster-style/preview-9x16.jpg) · [Folder](../styles/blue-slab-photo-editorial-poster-style)
+
+---
+
+### Scarlet Cloth Marker Flyer Style
+
+<a href="../styles/scarlet-cloth-marker-flyer-style"><img src="../assets/thumbs/scarlet-cloth-marker-flyer-style-16x9.jpg" width="720" alt="Scarlet Cloth Marker Flyer Style preview"></a>
+
+A raw handmade flyer style built from a saturated scarlet cloth or paper ground, one oversized flat cutout-like central object, rough black marker lettering, scattered doodle callouts, visible wrinkles, grain, and casual nightlife-poster energy.
+
+Files: [style.json](../styles/scarlet-cloth-marker-flyer-style/style.json) · [Copy Prompt](copy-prompts/scarlet-cloth-marker-flyer-style.md) · [16:9 preview](../styles/scarlet-cloth-marker-flyer-style/preview-16x9.jpg) · [9:16 preview](../styles/scarlet-cloth-marker-flyer-style/preview-9x16.jpg) · [Folder](../styles/scarlet-cloth-marker-flyer-style)
+
+---
+
+### Shaggy Burst Ransom Collage
+
+<a href="../styles/shaggy-burst-ransom-collage-style"><img src="../assets/thumbs/shaggy-burst-ransom-collage-style-16x9.jpg" width="720" alt="Shaggy Burst Ransom Collage preview"></a>
+
+A maximal outdoor action-collage system built from a low fisheye viewpoint, oversized shaggy tactile foreground forms, a tiny airborne subject, explosive particulate spray, torn red and blue paper typography, stitched note labels, and rough screenprint grain.
+
+Files: [style.json](../styles/shaggy-burst-ransom-collage-style/style.json) · [Copy Prompt](copy-prompts/shaggy-burst-ransom-collage-style.md) · [16:9 preview](../styles/shaggy-burst-ransom-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/shaggy-burst-ransom-collage-style/preview-9x16.jpg) · [Folder](../styles/shaggy-burst-ransom-collage-style)
+
+---
+
+### Cyan Motion Echo Type Poster Style
+
+<a href="../styles/cyan-motion-echo-type-poster-style"><img src="../assets/thumbs/cyan-motion-echo-type-poster-style-16x9.jpg" width="720" alt="Cyan Motion Echo Type Poster Style preview"></a>
+
+A flat cyan typographic poster system built from a tiny information grid, one enormous cropped lowercase word, and stacked translucent echo trails that fall downward like offset ink registration or long-exposure type shadows.
+
+Files: [style.json](../styles/cyan-motion-echo-type-poster-style/style.json) · [Copy Prompt](copy-prompts/cyan-motion-echo-type-poster-style.md) · [16:9 preview](../styles/cyan-motion-echo-type-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/cyan-motion-echo-type-poster-style/preview-9x16.jpg) · [Folder](../styles/cyan-motion-echo-type-poster-style)
+
+---
+
+### Mono Red Cutout Type Poster
+
+<a href="../styles/mono-red-cutout-type-poster"><img src="../assets/thumbs/mono-red-cutout-type-poster-16x9.jpg" width="720" alt="Mono Red Cutout Type Poster preview"></a>
+
+A high-contrast monochrome photographic poster system with one huge deep-red condensed type layer, an extreme close crop, and a single angular pasted detail fragment that interrupts the image like a paper photomontage.
+
+Files: [style.json](../styles/mono-red-cutout-type-poster/style.json) · [Copy Prompt](copy-prompts/mono-red-cutout-type-poster.md) · [16:9 preview](../styles/mono-red-cutout-type-poster/preview-16x9.jpg) · [9:16 preview](../styles/mono-red-cutout-type-poster/preview-9x16.jpg) · [Folder](../styles/mono-red-cutout-type-poster)
+
+---
+
+### Scarlet Shard Photo Type Poster Style
+
+<a href="../styles/scarlet-shard-photo-type-poster-style"><img src="../assets/thumbs/scarlet-shard-photo-type-poster-style-16x9.jpg" width="720" alt="Scarlet Shard Photo Type Poster Style preview"></a>
+
+A high-energy editorial poster system built from a scarlet grain field, oversized white geometric shards, cropped cyan-tinted photography, and stacked modern sans typography arranged around a central fractured aperture.
+
+Files: [style.json](../styles/scarlet-shard-photo-type-poster-style/style.json) · [Copy Prompt](copy-prompts/scarlet-shard-photo-type-poster-style.md) · [16:9 preview](../styles/scarlet-shard-photo-type-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/scarlet-shard-photo-type-poster-style/preview-9x16.jpg) · [Folder](../styles/scarlet-shard-photo-type-poster-style)
+
+---
+
+### Hot Pink Manga Panel Cute Action Cover Style
+
+<a href="../styles/hot-pink-manga-panel-action-cover-style"><img src="../assets/thumbs/hot-pink-manga-panel-action-cover-style-16x9.jpg" width="720" alt="Hot Pink Manga Panel Cute Action Cover Style preview"></a>
+
+A high-impact cute-heroine action-cover poster system combining a realistic close-lens young adult female lead, black-and-white manga panel collage, oversized hot-pink tabloid typography, acid green accent scraps, and gritty halftone print damage.
+
+Files: [style.json](../styles/hot-pink-manga-panel-action-cover-style/style.json) · [Copy Prompt](copy-prompts/hot-pink-manga-panel-action-cover-style.md) · [16:9 preview](../styles/hot-pink-manga-panel-action-cover-style/preview-16x9.jpg) · [9:16 preview](../styles/hot-pink-manga-panel-action-cover-style/preview-9x16.jpg) · [Folder](../styles/hot-pink-manga-panel-action-cover-style)
+
+---
+
+### Dark Polaroid Social Card Collage Style
+
+<a href="../styles/dark-polaroid-social-card-collage-style"><img src="../assets/thumbs/dark-polaroid-social-card-collage-style-16x9.jpg" width="720" alt="Dark Polaroid Social Card Collage Style preview"></a>
+
+A dark grunge editorial photo-collage system built around a large rounded social-card frame, layered instant-print snapshots, small product sketch cards, powder-blue script typography, tiny anonymous UI marks, paper shadows, concrete texture, and restrained red-blue micro accents. It preserves the reference's layered street editorial grammar while changing the subject, product, text, brand marks, and story premise.
+
+Files: [style.json](../styles/dark-polaroid-social-card-collage-style/style.json) · [Copy Prompt](copy-prompts/dark-polaroid-social-card-collage-style.md) · [16:9 preview](../styles/dark-polaroid-social-card-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/dark-polaroid-social-card-collage-style/preview-9x16.jpg) · [Folder](../styles/dark-polaroid-social-card-collage-style)
+
+---
+
+### Blue Ink Riso Photo Collage Style
+
+<a href="../styles/blue-ink-riso-photo-collage-style"><img src="../assets/thumbs/blue-ink-riso-photo-collage-style-16x9.jpg" width="720" alt="Blue Ink Riso Photo Collage Style preview"></a>
+
+A warm off-white riso poster system that mixes grainy photographic cutout objects with cobalt-blue circular serif typography, wavy contour-line fields, small red letterpress copy blocks, and hard-edged checkerboard accents. The style feels like a handmade protest flyer, food zine page, and analog screenprint collage without reusing the tomato subject or source slogan.
+
+Files: [style.json](../styles/blue-ink-riso-photo-collage-style/style.json) · [Copy Prompt](copy-prompts/blue-ink-riso-photo-collage-style.md) · [16:9 preview](../styles/blue-ink-riso-photo-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/blue-ink-riso-photo-collage-style/preview-9x16.jpg) · [Folder](../styles/blue-ink-riso-photo-collage-style)
+
+---
+
+### High End Beverage Torn Paper Collage Style
+
+<a href="../styles/high-end-beverage-torn-paper-collage-style"><img src="../assets/thumbs/high-end-beverage-torn-paper-collage-style-16x9.jpg" width="720" alt="High End Beverage Torn Paper Collage Style preview"></a>
+
+An upscale beverage poster system using layered torn paper, fibrous edges, muted ivory and kraft stock, absorbed drink stains, oversized ghost typography, menu microtype, and realistic premium drink photography.
+
+Files: [style.json](../styles/high-end-beverage-torn-paper-collage-style/style.json) · [Copy Prompt](copy-prompts/high-end-beverage-torn-paper-collage-style.md) · [16:9 preview](../styles/high-end-beverage-torn-paper-collage-style/preview-16x9.jpg) · [9:16 preview](../styles/high-end-beverage-torn-paper-collage-style/preview-9x16.jpg) · [Folder](../styles/high-end-beverage-torn-paper-collage-style)
+
+---
+
+### Red Studio Sneaker Nameplate Editorial
+
+<a href="../styles/red-studio-sneaker-nameplate-editorial"><img src="../assets/thumbs/red-studio-sneaker-nameplate-editorial-16x9.jpg" width="720" alt="Red Studio Sneaker Nameplate Editorial preview"></a>
+
+A premium sports-fashion advertising style with a saturated red studio cyclorama, glossy floor reflections, monumental sneaker scale, a clear human-to-product action relationship, complete visible sneaker identity marks, and a compact upper-center typographic nameplate mixing geometric sans text with elegant script.
+
+Files: [style.json](../styles/red-studio-sneaker-nameplate-editorial/style.json) · [Copy Prompt](copy-prompts/red-studio-sneaker-nameplate-editorial.md) · [16:9 preview](../styles/red-studio-sneaker-nameplate-editorial/preview-16x9.jpg) · [9:16 preview](../styles/red-studio-sneaker-nameplate-editorial/preview-9x16.jpg) · [Folder](../styles/red-studio-sneaker-nameplate-editorial)
+
+---
+
+### Emerald Splash Blockbuster Ad Poster Style
+
+<a href="../styles/emerald-splash-blockbuster-ad-poster-style"><img src="../assets/thumbs/emerald-splash-blockbuster-ad-poster-style-16x9.jpg" width="720" alt="Emerald Splash Blockbuster Ad Poster Style preview"></a>
+
+A high-energy commercial product-ad poster style built from saturated emerald green, giant white extruded block typography, a diagonal glossy hero product, frozen transparent splash effects, and bold condensed italic headline typography.
+
+Files: [style.json](../styles/emerald-splash-blockbuster-ad-poster-style/style.json) · [Copy Prompt](copy-prompts/emerald-splash-blockbuster-ad-poster-style.md) · [16:9 preview](../styles/emerald-splash-blockbuster-ad-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/emerald-splash-blockbuster-ad-poster-style/preview-9x16.jpg) · [Folder](../styles/emerald-splash-blockbuster-ad-poster-style)
+
+---
+
+### Cloud Carnival 3D Game Banner Style
+
+<a href="../styles/cloud-carnival-3d-game-banner-style"><img src="../assets/thumbs/cloud-carnival-3d-game-banner-style-16x9.jpg" width="720" alt="Cloud Carnival 3D Game Banner Style preview"></a>
+
+A bright mobile-game campaign key-visual style built from candy-colored cloud worlds, glossy chibi 3D mascots, floating fantasy rides, and oversized Chinese 3D headline typography. The layout uses a left-heavy block of blue-white-yellow title lettering, a right-side action cluster of round toy-like characters, soft misty sky islands, sparkles, star accents, and polished commercial lighting for a cheerful fantasy-party launch poster.
+
+Files: [style.json](../styles/cloud-carnival-3d-game-banner-style/style.json) · [Copy Prompt](copy-prompts/cloud-carnival-3d-game-banner-style.md) · [16:9 preview](../styles/cloud-carnival-3d-game-banner-style/preview-16x9.jpg) · [9:16 preview](../styles/cloud-carnival-3d-game-banner-style/preview-9x16.jpg) · [Folder](../styles/cloud-carnival-3d-game-banner-style)
+
+---
+
+### Cute Pet Pool Party 3D Poster Style
+
+<a href="../styles/cute-pet-pool-party-3d-poster-style"><img src="../assets/thumbs/cute-pet-pool-party-3d-poster-style-16x9.jpg" width="720" alt="Cute Pet Pool Party 3D Poster Style preview"></a>
+
+A high-saturation summer event poster style: toy-textured pet characters pushed to the center by an ultra-wide lens, with splashes, swim rings, bubbles and neon yellow doodle lines circling them, and giant white italic headlines, vertical side microcopy and event info at top and bottom. It reads like a polished pet pool party key visual: bright, fresh, sweet and commercially finished.
+
+Files: [style.json](../styles/cute-pet-pool-party-3d-poster-style/style.json) · [Copy Prompt](copy-prompts/cute-pet-pool-party-3d-poster-style.md) · [16:9 preview](../styles/cute-pet-pool-party-3d-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/cute-pet-pool-party-3d-poster-style/preview-9x16.jpg) · [Folder](../styles/cute-pet-pool-party-3d-poster-style)
+
+---
+
+### Sunny Toy Splash Social Poster Style
+
+<a href="../styles/sunny-toy-splash-social-poster-style"><img src="../assets/thumbs/sunny-toy-splash-social-poster-style-16x9.jpg" width="720" alt="Sunny Toy Splash Social Poster Style preview"></a>
+
+A high-energy mobile poster style built from glossy toy-like 3D characters, a tilted rounded screen portal, saturated summer colors, thick block headline typography, and playful sticker/doodle accents. The system feels like a youth campaign key visual: loud, polished, dimensional, and built for immediate social feed impact.
+
+Files: [style.json](../styles/sunny-toy-splash-social-poster-style/style.json) · [Copy Prompt](copy-prompts/sunny-toy-splash-social-poster-style.md) · [16:9 preview](../styles/sunny-toy-splash-social-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/sunny-toy-splash-social-poster-style/preview-9x16.jpg) · [Folder](../styles/sunny-toy-splash-social-poster-style)
+
+---
+
+### Mint Cyber Gadget Festival Poster Style
+
+<a href="../styles/mint-cyber-gadget-festival-poster-style"><img src="../assets/thumbs/mint-cyber-gadget-festival-poster-style-16x9.jpg" width="720" alt="Mint Cyber Gadget Festival Poster Style preview"></a>
+
+A glossy C4D event-poster system built from mint-turquoise gradient fields, oversized black block typography, right-heavy floating gadget sculptures, transparent jelly bubbles, capsule icons, tiny UI badges, mascot-like plush accents, and bright commercial tech-festival lighting.
+
+Files: [style.json](../styles/mint-cyber-gadget-festival-poster-style/style.json) · [Copy Prompt](copy-prompts/mint-cyber-gadget-festival-poster-style.md) · [16:9 preview](../styles/mint-cyber-gadget-festival-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/mint-cyber-gadget-festival-poster-style/preview-9x16.jpg) · [Folder](../styles/mint-cyber-gadget-festival-poster-style)
+
+---
+
+### Candy Plastic Retro Desk Diorama Style
+
+<a href="../styles/candy-plastic-retro-desk-diorama-style"><img src="../assets/thumbs/candy-plastic-retro-desk-diorama-style-16x9.jpg" width="720" alt="Candy Plastic Retro Desk Diorama Style preview"></a>
+
+A high-saturation miniature tabletop 3D scene style built from glossy candy-plastic devices, soft toy-like props, dense desk ephemera, pixel-era nostalgia, rounded forms, and bright daylight.
+
+Files: [style.json](../styles/candy-plastic-retro-desk-diorama-style/style.json) · [Copy Prompt](copy-prompts/candy-plastic-retro-desk-diorama-style.md) · [16:9 preview](../styles/candy-plastic-retro-desk-diorama-style/preview-16x9.jpg) · [9:16 preview](../styles/candy-plastic-retro-desk-diorama-style/preview-9x16.jpg) · [Folder](../styles/candy-plastic-retro-desk-diorama-style)
+
+---
+
+### Glossy Retro Terminal Toy 3D Style
+
+<a href="../styles/glossy-retro-terminal-toy-3d-style"><img src="../assets/thumbs/glossy-retro-terminal-toy-3d-style-16x9.jpg" width="720" alt="Glossy Retro Terminal Toy 3D Style preview"></a>
+
+A bright editorial 3D object-poster style built around a single oversized toy-like machine or product floating on a neutral gray studio field, with glossy orange-red plastics, chunky retro hardware forms, tiny technical labels, and playful cursor or sticker accents.
+
+Files: [style.json](../styles/glossy-retro-terminal-toy-3d-style/style.json) · [Copy Prompt](copy-prompts/glossy-retro-terminal-toy-3d-style.md) · [16:9 preview](../styles/glossy-retro-terminal-toy-3d-style/preview-16x9.jpg) · [9:16 preview](../styles/glossy-retro-terminal-toy-3d-style/preview-9x16.jpg) · [Folder](../styles/glossy-retro-terminal-toy-3d-style)
+
+---
+
+### Acid Lime Cutout Zine Poster Style
+
+<a href="../styles/acid-lime-cutout-zine-poster-style"><img src="../assets/thumbs/acid-lime-cutout-zine-poster-style-16x9.jpg" width="720" alt="Acid Lime Cutout Zine Poster Style preview"></a>
+
+A loud horizontal-or-mobile youth-collage poster style built from fluorescent acid-lime fields, black torn-paper borders, grayscale photocopy cutout subjects, rough lime-and-black sticker outlines, ripped newsprint panels, checkerboard voids, jagged starbursts, and heavy gothic-graffiti display lettering.
+
+Files: [style.json](../styles/acid-lime-cutout-zine-poster-style/style.json) · [Copy Prompt](copy-prompts/acid-lime-cutout-zine-poster-style.md) · [16:9 preview](../styles/acid-lime-cutout-zine-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/acid-lime-cutout-zine-poster-style/preview-9x16.jpg) · [Folder](../styles/acid-lime-cutout-zine-poster-style)
+
+---
+
+### Electric Blue Arcade Screenprint Poster Style
+
+<a href="../styles/electric-blue-arcade-screenprint-poster-style"><img src="../assets/thumbs/electric-blue-arcade-screenprint-poster-style-16x9.jpg" width="720" alt="Electric Blue Arcade Screenprint Poster Style preview"></a>
+
+A high-energy flat comic poster system with deep ultramarine backgrounds, acid-lime perspective streaks, distressed hot-red headline type, oversized first-person foreground props, thick red line art, off-white highlight masses, and rough screenprint grain.
+
+Files: [style.json](../styles/electric-blue-arcade-screenprint-poster-style/style.json) · [Copy Prompt](copy-prompts/electric-blue-arcade-screenprint-poster-style.md) · [16:9 preview](../styles/electric-blue-arcade-screenprint-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/electric-blue-arcade-screenprint-poster-style/preview-9x16.jpg) · [Folder](../styles/electric-blue-arcade-screenprint-poster-style)
+
+---
+
+### Neon Lime Doodle Photo Collage Poster Style
+
+<a href="../styles/neon-lime-doodle-photo-collage-poster-style"><img src="../assets/thumbs/neon-lime-doodle-photo-collage-poster-style-16x9.jpg" width="720" alt="Neon Lime Doodle Photo Collage Poster Style preview"></a>
+
+A dense social-poster collage style built from a full-bleed outdoor or lifestyle photo background, dark green vignette, oversized neon-lime hand-lettered headline, tilted electric-blue and chartreuse sticker labels, thick black-and-white doodle mascots, simple icon drawings, marker loops, check marks, arrows, and a playful scrapbook layout that feels useful, seasonal, and handmade.
+
+Files: [style.json](../styles/neon-lime-doodle-photo-collage-poster-style/style.json) · [Copy Prompt](copy-prompts/neon-lime-doodle-photo-collage-poster-style.md) · [16:9 preview](../styles/neon-lime-doodle-photo-collage-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/neon-lime-doodle-photo-collage-poster-style/preview-9x16.jpg) · [Folder](../styles/neon-lime-doodle-photo-collage-poster-style)
+
+---
+
+### Mint Bold Line Doodle Poster Style
+
+<a href="../styles/mint-bold-line-doodle-poster-style"><img src="../assets/thumbs/mint-bold-line-doodle-poster-style-16x9.jpg" width="720" alt="Mint Bold Line Doodle Poster Style preview"></a>
+
+A flat, cheerful social-poster illustration system built from a solid mint-green field, one oversized simplified mascot-like object, very thick rounded black contour lines, pale candy fills, sparse white doodle arcs, vertical display type, and a bold white footer band carrying oversized condensed lettering.
+
+Files: [style.json](../styles/mint-bold-line-doodle-poster-style/style.json) · [Copy Prompt](copy-prompts/mint-bold-line-doodle-poster-style.md) · [16:9 preview](../styles/mint-bold-line-doodle-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/mint-bold-line-doodle-poster-style/preview-9x16.jpg) · [Folder](../styles/mint-bold-line-doodle-poster-style)
+
+---
+
+### Red Perspective Type Canyon Style
+
+<a href="../styles/red-perspective-type-canyon-style"><img src="../assets/thumbs/red-perspective-type-canyon-style-16x9.jpg" width="720" alt="Red Perspective Type Canyon Style preview"></a>
+
+A high-pressure typographic poster system built from an extreme one-point perspective corridor: a vivid red central trapezoid floor or back wall carries stacked oversized white display type, while black side walls are packed with warped white and gray micro-advertising text blocks.
+
+Files: [style.json](../styles/red-perspective-type-canyon-style/style.json) · [Copy Prompt](copy-prompts/red-perspective-type-canyon-style.md) · [16:9 preview](../styles/red-perspective-type-canyon-style/preview-16x9.jpg) · [9:16 preview](../styles/red-perspective-type-canyon-style/preview-9x16.jpg) · [Folder](../styles/red-perspective-type-canyon-style)
+
+---
+
+### Neon Cutout Type Clash Poster Style
+
+<a href="../styles/neon-cutout-type-clash-poster-style"><img src="../assets/thumbs/neon-cutout-type-clash-poster-style-16x9.jpg" width="720" alt="Neon Cutout Type Clash Poster Style preview"></a>
+
+A loud flat poster system built from oversized black CJK-style type blocks, white outlined panels, neon paper-cut characters, sticker arrows, warning-label fragments, and scattered chunky objects on a matte gray field.
+
+Files: [style.json](../styles/neon-cutout-type-clash-poster-style/style.json) · [Copy Prompt](copy-prompts/neon-cutout-type-clash-poster-style.md) · [16:9 preview](../styles/neon-cutout-type-clash-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/neon-cutout-type-clash-poster-style/preview-9x16.jpg) · [Folder](../styles/neon-cutout-type-clash-poster-style)
+
+---
+
+### Neon Yellow Doodle Market Banner Style
+
+<a href="../styles/neon-yellow-doodle-market-banner-style"><img src="../assets/thumbs/neon-yellow-doodle-market-banner-style-16x9.jpg" width="720" alt="Neon Yellow Doodle Market Banner Style preview"></a>
+
+A loud flat poster system built on a highlighter yellow field, oversized black block typography, stacked bilingual text fragments, simple cartoon object mascots, sticker labels, and dense product-banner composition.
+
+Files: [style.json](../styles/neon-yellow-doodle-market-banner-style/style.json) · [Copy Prompt](copy-prompts/neon-yellow-doodle-market-banner-style.md) · [16:9 preview](../styles/neon-yellow-doodle-market-banner-style/preview-16x9.jpg) · [9:16 preview](../styles/neon-yellow-doodle-market-banner-style/preview-9x16.jpg) · [Folder](../styles/neon-yellow-doodle-market-banner-style)
+
+---
+
+### Playful 3D City Service Banner Style
+
+<a href="../styles/playful-3d-city-service-banner-style"><img src="../assets/thumbs/playful-3d-city-service-banner-style-16x9.jpg" width="720" alt="Playful 3D City Service Banner Style preview"></a>
+
+A bright urban-service campaign banner style using toy-like 3D characters, oversized pop signage, cream halftone poster space, glossy candy colors, slanted ground platforms, sticker labels, arrows, exclamation marks, and bold rounded display typography.
+
+Files: [style.json](../styles/playful-3d-city-service-banner-style/style.json) · [Copy Prompt](copy-prompts/playful-3d-city-service-banner-style.md) · [16:9 preview](../styles/playful-3d-city-service-banner-style/preview-16x9.jpg) · [9:16 preview](../styles/playful-3d-city-service-banner-style/preview-9x16.jpg) · [Folder](../styles/playful-3d-city-service-banner-style)
+
+---
+
+### White Space Plush Interface Poster Style
+
+<a href="../styles/white-space-plush-interface-poster-style"><img src="../assets/thumbs/white-space-plush-interface-poster-style-16x9.jpg" width="720" alt="White Space Plush Interface Poster Style preview"></a>
+
+A sparse editorial poster system with enormous white negative space, tiny black micro-navigation typography near the top edge, and one centered tactile plush object sculpture rendered as a crisp studio product cutout. The central form uses fuzzy textile fibers, soft foam volume, saturated toy colors, small interface-like graphic panels, and stepped gray pixel shadows to feel playful, physical, digital, and gallery-like at the same time.
+
+Files: [style.json](../styles/white-space-plush-interface-poster-style/style.json) · [Copy Prompt](copy-prompts/white-space-plush-interface-poster-style.md) · [16:9 preview](../styles/white-space-plush-interface-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/white-space-plush-interface-poster-style/preview-9x16.jpg) · [Folder](../styles/white-space-plush-interface-poster-style)
+
+---
+
+### Noir Engraved Allegory World Style
+
+<a href="../styles/noir-engraved-allegory-world-style"><img src="../assets/thumbs/noir-engraved-allegory-world-style-16x9.jpg" width="720" alt="Noir Engraved Allegory World Style preview"></a>
+
+A monochrome allegorical engraving system built from a near-black field, one monumental foreground form, tiny narrative architecture or artifacts, and a radiant central object rendered with dense cross-hatching, stipple halos, scratch marks, and 19th-century editorial print drama.
+
+Files: [style.json](../styles/noir-engraved-allegory-world-style/style.json) · [Copy Prompt](copy-prompts/noir-engraved-allegory-world-style.md) · [16:9 preview](../styles/noir-engraved-allegory-world-style/preview-16x9.jpg) · [9:16 preview](../styles/noir-engraved-allegory-world-style/preview-9x16.jpg) · [Folder](../styles/noir-engraved-allegory-world-style)
+
+---
+
+### Lime Blob Doodle Poster Style
+
+<a href="../styles/lime-blob-doodle-poster-style"><img src="../assets/thumbs/lime-blob-doodle-poster-style-16x9.jpg" width="720" alt="Lime Blob Doodle Poster Style preview"></a>
+
+A sparse flat poster style built from a full-bleed electric lime background, oversized black blob-like hand-drawn subjects, thick uneven marker lines, white chunky props, rough handwritten headline blocks, small vertical side text columns, irregular white speech panels, and scanned picture-book print softness.
+
+Files: [style.json](../styles/lime-blob-doodle-poster-style/style.json) · [Copy Prompt](copy-prompts/lime-blob-doodle-poster-style.md) · [16:9 preview](../styles/lime-blob-doodle-poster-style/preview-16x9.jpg) · [9:16 preview](../styles/lime-blob-doodle-poster-style/preview-9x16.jpg) · [Folder](../styles/lime-blob-doodle-poster-style)
 
 ---
 
@@ -214,16 +1745,6 @@ Files: [style.json](../styles/vermilion-jade-halftone/style.json) · [Copy Promp
 
 ---
 
-### Vermilion Marker Folk
-
-<a href="../styles/vermilion-marker-folk"><img src="../assets/thumbs/vermilion-marker-folk-16x9.jpg" width="720" alt="Vermilion Marker Folk preview"></a>
-
-Folk event poster in full-bleed vermilion with uneven thick black marker strokes: naive round-headed figures sharing an action, patches of dense dot texture, and a compact two-typeface information hierarchy. By default it redesigns the figures' interaction and layout around a new theme.
-
-Files: [style.json](../styles/vermilion-marker-folk/style.json) · [Copy Prompt](copy-prompts/vermilion-marker-folk.md) · [16:9 preview](../styles/vermilion-marker-folk/preview-16x9.jpg) · [9:16 preview](../styles/vermilion-marker-folk/preview-9x16.jpg) · [Folder](../styles/vermilion-marker-folk)
-
----
-
 ### Salvage Body Editorial
 
 <a href="../styles/salvage-body-editorial"><img src="../assets/thumbs/salvage-body-editorial-16x9.jpg" width="720" alt="Salvage Body Editorial preview"></a>
@@ -323,108 +1844,6 @@ Files: [style.json](../styles/everyday-riso-part-04/style.json) · [Copy Prompt]
 
 ---
 
-### Chromatic Gesture Characters
-
-<a href="../styles/chromatic-gesture-characters"><img src="../assets/thumbs/chromatic-gesture-characters-16x9.jpg" width="720" alt="Chromatic Gesture Characters preview"></a>
-
-Exaggerated geometric character illustration: sculptural color blocks, minimal black cut-paper faces, hot-pink clashes, selectively airbrushed shadows and fine print grain compress emotion and action into a bold poster silhouette.
-
-Files: [style.json](../styles/chromatic-gesture-characters/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters.md) · [16:9 preview](../styles/chromatic-gesture-characters/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters)
-
-<details>
-<summary>6 more in this series: Part 2, Part 3, Part 4, Part 5, Part 6, Part 7</summary>
-
-#### Chromatic Gesture Characters — Part 2
-
-<a href="../styles/chromatic-gesture-characters-part-02"><img src="../assets/thumbs/chromatic-gesture-characters-part-02-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 2 preview"></a>
-
-Part 2 of Chromatic Gesture Characters: the same exaggerated geometric figures, hot-pink clashes, airbrushed shadows and fine print grain, now built around bread baking, cycling, dog walking and photography.
-
-Files: [style.json](../styles/chromatic-gesture-characters-part-02/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-02.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-02/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-02/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-02)
-
-#### Chromatic Gesture Characters — Part 3
-
-<a href="../styles/chromatic-gesture-characters-part-03"><img src="../assets/thumbs/chromatic-gesture-characters-part-03-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 3 preview"></a>
-
-Part 3 of Chromatic Gesture Characters: keeps the exaggerated geometric figures, hot-pink clashes, grainy airbrush and off-white paper while exploring topiary gardening, freediving, a chess move and carrying stacked boxes.
-
-Files: [style.json](../styles/chromatic-gesture-characters-part-03/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-03.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-03/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-03/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-03)
-
-#### Chromatic Gesture Characters — Part 4
-
-<a href="../styles/chromatic-gesture-characters-part-04"><img src="../assets/thumbs/chromatic-gesture-characters-part-04-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 4 preview"></a>
-
-Part 4 of Chromatic Gesture Characters: continues the large geometric bodies, hot-pink clashes, minimal black faces and grainy print feel with pottery throwing, kite flying, accordion playing and a stretching cat.
-
-Files: [style.json](../styles/chromatic-gesture-characters-part-04/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-04.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-04/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-04/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-04)
-
-#### Chromatic Gesture Characters — Part 5
-
-<a href="../styles/chromatic-gesture-characters-part-05"><img src="../assets/thumbs/chromatic-gesture-characters-part-05-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 5 preview"></a>
-
-Part 5 of Chromatic Gesture Characters: carries the exaggerated geometry, hot-pink clashes, minimal black faces and grainy print texture into tea pouring, threading a needle, bowling and a snail.
-
-Files: [style.json](../styles/chromatic-gesture-characters-part-05/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-05.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-05/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-05/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-05)
-
-#### Chromatic Gesture Characters — Part 6
-
-<a href="../styles/chromatic-gesture-characters-part-06"><img src="../assets/thumbs/chromatic-gesture-characters-part-06-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 6 preview"></a>
-
-Part 6 of Chromatic Gesture Characters: keeps the geometric exaggeration, hot-pink clashes and grainy print feel, building four new structures from roller painting, turning a key, tightrope balancing and a toucan holding fruit.
-
-Files: [style.json](../styles/chromatic-gesture-characters-part-06/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-06.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-06/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-06/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-06)
-
-#### Chromatic Gesture Characters — Part 7
-
-<a href="../styles/chromatic-gesture-characters-part-07"><img src="../assets/thumbs/chromatic-gesture-characters-part-07-16x9.jpg" width="720" alt="Chromatic Gesture Characters — Part 7 preview"></a>
-
-Part 7 of Chromatic Gesture Characters: carries the geometric exaggeration, hot-pink clashes and grainy print feel into paper folding, headphone listening, canoe paddling and a sideways crab.
-
-Files: [style.json](../styles/chromatic-gesture-characters-part-07/style.json) · [Copy Prompt](copy-prompts/chromatic-gesture-characters-part-07.md) · [16:9 preview](../styles/chromatic-gesture-characters-part-07/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-gesture-characters-part-07/preview-9x16.jpg) · [Folder](../styles/chromatic-gesture-characters-part-07)
-
-</details>
-
----
-
-### Velocity Type Sport
-
-<a href="../styles/velocity-type-sport"><img src="../assets/thumbs/velocity-type-sport-16x9.jpg" width="720" alt="Velocity Type Sport preview"></a>
-
-Extreme near-to-far sports photography interlocked with giant white oblique type, a dark vignetted gradient lit by a bright colored haze, and close-up gear or contact points that express each sport's force and direction.
-
-Files: [style.json](../styles/velocity-type-sport/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport.md) · [16:9 preview](../styles/velocity-type-sport/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport)
-
-<details>
-<summary>3 more in this series: Part 2, Part 3, Part 4</summary>
-
-#### Velocity Type Sport — Part 2
-
-<a href="../styles/velocity-type-sport-part-02"><img src="../assets/thumbs/velocity-type-sport-part-02-16x9.jpg" width="720" alt="Velocity Type Sport — Part 2 preview"></a>
-
-Continues Velocity Type Sport's near-to-far athletic photography, giant white oblique lettering, dark fields with a single-color light haze and selective motion blur, now with basketball, snowboarding, kayaking and boxing.
-
-Files: [style.json](../styles/velocity-type-sport-part-02/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-02.md) · [16:9 preview](../styles/velocity-type-sport-part-02/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-02/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-02)
-
-#### Velocity Type Sport — Part 3
-
-<a href="../styles/velocity-type-sport-part-03"><img src="../assets/thumbs/velocity-type-sport-part-03-16x9.jpg" width="720" alt="Velocity Type Sport — Part 3 preview"></a>
-
-Continues the near-to-far sports photography, giant white oblique type, near-black backgrounds and single-color haze, switching to tennis, still rings, speed skating and archery to show four force structures: net, ring, blade and bowstring.
-
-Files: [style.json](../styles/velocity-type-sport-part-03/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-03.md) · [16:9 preview](../styles/velocity-type-sport-part-03/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-03/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-03)
-
-#### Velocity Type Sport — Part 4
-
-<a href="../styles/velocity-type-sport-part-04"><img src="../assets/thumbs/velocity-type-sport-part-04-16x9.jpg" width="720" alt="Velocity Type Sport — Part 4 preview"></a>
-
-Continues the strong-perspective sports photography, giant white oblique type, near-black field and single-color haze, using a baseball swing, a barbell lift, barrel-wave surfing and a rhythmic-gymnastics ribbon to show four spatial structures: cylinder, heavy plates, wave tube and flexible curve.
-
-Files: [style.json](../styles/velocity-type-sport-part-04/style.json) · [Copy Prompt](copy-prompts/velocity-type-sport-part-04.md) · [16:9 preview](../styles/velocity-type-sport-part-04/preview-16x9.jpg) · [9:16 preview](../styles/velocity-type-sport-part-04/preview-9x16.jpg) · [Folder](../styles/velocity-type-sport-part-04)
-
-</details>
-
----
-
 ### Acid Jolt Portrait Collage
 
 <a href="../styles/acid-jolt-photo-collage"><img src="../assets/thumbs/acid-jolt-photo-collage-16x9.jpg" width="720" alt="Acid Jolt Portrait Collage preview"></a>
@@ -488,16 +1907,6 @@ Files: [style.json](../styles/monumental-sport-editorial/style.json) · [Copy Pr
 
 ---
 
-### Slice Signal Editorial
-
-<a href="../styles/slice-signal-editorial"><img src="../assets/thumbs/slice-signal-editorial-16x9.jpg" width="720" alt="Slice Signal Editorial preview"></a>
-
-Restrained, sharp experimental editorial posters built from oversized condensed headlines, black-white-and-scarlet blocks, and photographic subjects interrupted by vertical slices.
-
-Files: [style.json](../styles/slice-signal-editorial/style.json) · [Copy Prompt](copy-prompts/slice-signal-editorial.md) · [16:9 preview](../styles/slice-signal-editorial/preview-16x9.jpg) · [9:16 preview](../styles/slice-signal-editorial/preview-9x16.jpg) · [Folder](../styles/slice-signal-editorial)
-
----
-
 ### Chromatic Impact Athlete
 
 <a href="../styles/chromatic-impact-athlete"><img src="../assets/thumbs/chromatic-impact-athlete-16x9.jpg" width="720" alt="Chromatic Impact Athlete preview"></a>
@@ -505,16 +1914,6 @@ Files: [style.json](../styles/slice-signal-editorial/style.json) · [Copy Prompt
 High-contrast athletic editorial posters that turn a frozen movement into a collision of grayscale body photography, extreme perspective, and a single red-orange energy accent.
 
 Files: [style.json](../styles/chromatic-impact-athlete/style.json) · [Copy Prompt](copy-prompts/chromatic-impact-athlete.md) · [16:9 preview](../styles/chromatic-impact-athlete/preview-16x9.jpg) · [9:16 preview](../styles/chromatic-impact-athlete/preview-9x16.jpg) · [Folder](../styles/chromatic-impact-athlete)
-
----
-
-### Cream Curve Editorial
-
-<a href="../styles/cream-curve-editorial"><img src="../assets/thumbs/cream-curve-editorial-16x9.jpg" width="720" alt="Cream Curve Editorial preview"></a>
-
-Sunlit photographic editorial posters shaped by monumental condensed cream lettering, elastic curves and deliberate subject/type depth exchanges. Each theme gives the lettering a different spatial job.
-
-Files: [style.json](../styles/cream-curve-editorial/style.json) · [Copy Prompt](copy-prompts/cream-curve-editorial.md) · [16:9 preview](../styles/cream-curve-editorial/preview-16x9.jpg) · [9:16 preview](../styles/cream-curve-editorial/preview-9x16.jpg) · [Folder](../styles/cream-curve-editorial)
 
 ---
 

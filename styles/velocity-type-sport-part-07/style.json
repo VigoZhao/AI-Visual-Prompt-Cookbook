@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Velocity Type Sport — Part 7",
+  "style_slug": "velocity-type-sport-part-07",
+  "style_summary": "Part 7 of Velocity Type Sport: continues the strong-perspective sports photography, giant white slanted type, near-black dark field and monochrome light haze. Badminton serve, curling slide, golf swing and windsurfing show four foreground materials and spaces: feather cone, granite stone, metal clubhead and light-transmitting sail.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime ordered CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime source identities and content to replace",
+    "SUBJECT": "Concrete athlete, sport, action and unmarked clothing",
+    "FOCAL_DETAIL": "Physically connected near-camera contact point or equipment",
+    "DESIGN_DIRECTION": "Case design contribution and independent portrait/landscape composition",
+    "PALETTE": "Dominant hue and dark-to-light atmospheric relationship",
+    "MAIN_TEXT": "Exact large headline",
+    "SERIES_TEXT": "Exact small series label",
+    "SUPPORT_TEXT": "Exact short supporting line"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Photographic athletic action uses an extreme near-to-far scale jump: one physically connected piece of equipment or body part dominates the foreground while the athlete recedes into depth.",
+    "[CORE] Monumental white heavyweight oblique sans-serif typography cuts through the composition; the athlete occludes selected letter areas without destroying the exact headline.",
+    "[CORE] A near-black edge field opens into a luminous single-hue atmospheric band behind the action, producing sharp white-type contrast and dark sculptural human form.",
+    "[CORE] Directional photographic motion softness and colored atmospheric streaks carry the force vector while the critical contact point or equipment retains selective detail.",
+    "[FLEX] Let each sport determine its spatial structure: a feather shuttlecock held close to the lens before serve, a granite curling stone under a sliding athlete's hand, a foreshortened golf iron head linked back to a two-handed swing, or a translucent windsurf sail and near boom framing a rider over water. Continue the series with genuinely distinct focal materials, scales and force geometry.",
+    "[FLEX] Place, rotate, stagger or stretch the type around the movement; protect complete headline comprehension while allowing scale, selected edge cropping, and controlled overlap.",
+    "[FLEX] Choose one dominant hue per case, with dark and pale related tones; hues may vary across the family.",
+    "[FLEX] Recompose subject, title and negative space independently for portrait and landscape, preserving the same case concept rather than cropping the other ratio."
+  ],
+  "source_content_to_avoid": [
+    "The source Nike swoosh, Nike wordmark, JUST DO IT slogan and any recognizable sportswear brand logo.",
+    "The PEGASUS42 or PEGASUS 42 model wording and the reference advertising paragraph.",
+    "The white running shoe with a teal swoosh as a giant foreground product.",
+    "The exact front-facing male runner, lifted knee, grey long-sleeve top and black shorts combination.",
+    "The source arrangement of fragmented PEG, S42 and giant brand letters; do not trace its composition.",
+    "Part 1 content: track bicycle wheel, chalked climbing hand on rock, freestyle swimming hand, fencing blade, and the headlines BREAK AWAY, HOLD FAST, CUT THROUGH and STRIKE FIRST.",
+    "Part 2 content: raised basketball, snowboard underside, kayak paddle, boxing gloves, and the headlines RISE ABOVE, CARVE WILD, DRIVE DEEP and MAKE IMPACT.",
+    "Part 3 content: tennis racket grid, wooden gymnastics rings, speed-skating blades, recurve bow and arrow; headlines TURN THE MATCH, DEFY GRAVITY, CHASE THE LINE and STAY TRUE.",
+    "Part 4 content: wooden baseball bat, loaded barbell plate, surfboard in a wave barrel, satin rhythmic-gymnastics ribbon; headlines SWING BEYOND, RAISE THE LIMIT, RIDE THE ROAR and TRACE THE AIR.",
+    "Part 5 content: goalkeeper glove and diving save, horse and rider jumping, flexible vaulting pole, breakdancer on a supporting palm; headlines KEEP IT OUT, CLEAR THE WAY, BEND THE LIMIT and SPIN YOUR WORLD.",
+    "Part 6 content: rugby ball carried by a running player, bare kicking sole and taekwondo uniform, steel hammer sphere on wire, skateboard underside and trucks; headlines BREAK THE LINE, STRIKE WITH PURPOSE, GATHER THE FORCE and TAKE THE SPACE."
+  ],
+  "visual_deconstruction": {
+    "reference_observations": "The supplied portrait uses a huge near-camera shoe, a receding runner, dark green-to-mint glow, monumental slanted white type and broad foreground speed softness. Small white copy acts as a calm secondary layer. These describe the source; exact product, brand, pose and type positions are not retained.",
+    "reusable_system": "Oppose an enlarged near contact point with a receding human figure and giant planar lettering; align haze and letter force with the case-specific movement.",
+    "continuation_scope": "Part 7 continues the established identity of Parts 1 through 6, replacing the previous twenty-four sports, focal surfaces and exact copy with four new cases. Preserve visual grammar while designing new layouts."
+  },
+  "composition": {
+    "hierarchy": "Near contact point or equipment first, athlete and movement second, monumental headline sharing the hero scale, small series label and single supporting line last.",
+    "depth": "Three overlapping planes: atmospheric field, white headline, photographic action, with selected foreground streaks passing in front.",
+    "ratio_adaptation": "Each case includes separate 9:16 and 16:9 plans. Rebalance scale and negative space rather than center-cropping."
+  },
+  "typography": {
+    "headline": "Heavy geometric grotesk, uppercase, oblique or dynamically rotated, white, monumental, exactly spelled and readable as complete words despite selected occlusion.",
+    "secondary": "Small but clearly readable white sans-serif, slightly oblique optional; restrained case series and one supporting line; no body paragraph.",
+    "copy_policy": "Render only the three exact case strings, each once; line breaks are flexible but letters and punctuation are not."
+  },
+  "color_palette": {
+    "relationship": "Near-black edges 35-50%, one luminous case hue 20-35%, white typography and lit photographic surfaces 20-35%; estimates are compositional guidance.",
+    "case_hues": [
+      "coral red",
+      "arctic mint",
+      "electric amethyst",
+      "luminous honey amber"
+    ]
+  },
+  "image_treatment": {
+    "texture": "Clean commercial photographic compositing without paper grain or halftone. Preserve fine overlapping white shuttle feathers and matte cork, polished speckled granite with a plain molded curling handle and thin ice sheen, brushed metal on an unprinted golf iron face, or translucent sail membrane with functional seams and a smooth boom. Scale detail naturally: focal contact is legible, receding surfaces and motion peripheries may soften. Only sparse sport-related ice shavings or local water spray; no decorative particle clouds or distressed typography.",
+    "lighting": "Sculptural hard/soft mixed lighting: dark athlete with bright rim and light on the near contact surface; light and haze share the case hue."
+  },
+  "design_rules": [
+    "Keep the foreground object physically connected to a coherent athlete and valid sporting action.",
+    "White lettering must function as a large spatial plane interacting with the movement.",
+    "Limit finished artwork to the three exact case text strings; do not add logos, pseudocopy or punctuation.",
+    "Maintain clean separation between sharp focal evidence and intentional directional softness.",
+    "Treat each case concept and each aspect ratio as a designed composition."
+  ],
+  "do": [
+    "Check anatomy, contact and equipment continuity at full size.",
+    "Keep the headline readable and white type dominant at thumbnail scale.",
+    "Preserve atmospheric softness and useful quiet space.",
+    "Use sport-specific force geometry to distinguish the four cases."
+  ],
+  "avoid": [
+    "Copying the source shoe, swoosh, slogan or runner pose.",
+    "Four interchangeable centered figures with only color or props changed.",
+    "Random particles, paper grain, fake film damage or decorative HUD graphics.",
+    "Overblurring the contact point, malformed hands, floating equipment or illegible headline."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished premium sports campaign poster as a {ASPECT_RATIO} full-bleed raster. The visual system is extreme near-to-far athletic photography, monumental white oblique typography and dark-to-luminous colored atmosphere. Prioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\nSubject and action: {SUBJECT}\nNear-camera focal evidence: {FOCAL_DETAIL}\nDesign intention and ratio planning: {DESIGN_DIRECTION}\nPalette: {PALETTE}\nRender exactly three text strings, each once, with no quotation marks: large headline \"{MAIN_TEXT}\"; small series label \"{SERIES_TEXT}\"; small supporting line \"{SUPPORT_TEXT}\". The headline must remain completely readable with correct letter order; choose line breaks and bounded overlap to serve the action. Keep small copy clear and comfortably inside the canvas.\nImage treatment: Clean commercial photographic compositing without paper grain or halftone. Preserve fine overlapping white shuttle feathers and matte cork, polished speckled granite with a plain molded curling handle and thin ice sheen, brushed metal on an unprinted golf iron face, or translucent sail membrane with functional seams and a smooth boom. Scale detail naturally: focal contact is legible, receding surfaces and motion peripheries may soften. Only sparse sport-related ice shavings or local water spray; no decorative particle clouds or distressed typography.\nUse dramatic sculptural lighting and physically plausible connected anatomy/equipment. Clothes and equipment are plain and unmarked: no logos, emblems, patches, numbers or decorative pseudo-lettering on clothing, rackets, shuttlecocks, curling stones or handles, shoes, golf clubs, caps, boards, sails or booms. No extra words or symbols.\nSource content to replace entirely:\n{SOURCE_CONTENT_TO_AVOID}\nDeliver a polished, sparse campaign image with a clear sport-specific design contribution, not a mockup on a wall.",
+  "negative_prompt": "Nike logo, swoosh, PEGASUS42, JUST DO IT, original running-shoe hero, brand marks, chest emblems, printed numbers, equipment labels, extra words, extra punctuation, watermark, QR code, duplicate limbs, fused fingers, detached equipment, fake sharpness, halftone, paper grain, random particles, busy stadium, borders, poster mockup, timid headline, illegible text, interchangeable centered layout, malformed feather cone, extra shuttlecock, detached curling handle, duplicated golf club, bent golf shaft, extra sail, disconnected boom, broken mast, extra board, clothing patches, prior twenty-four sports and prior headlines",
+  "examples": [
+    {
+      "case_name": "rule-the-rally",
+      "values": {
+        "SUBJECT": "An adult female badminton player in a completely unmarked charcoal short-sleeve top and dark shorts, poised just before a low serve on a sparse dark indoor court. Her forward hand holds one feather shuttlecock by its cork tip, arm extended toward the camera; the other hand holds one plain badminton racket lower beside her body ready to swing. One adult athlete, two natural arms, one racket and one shuttle.",
+        "FOCAL_DETAIL": "The shuttlecock is extremely close to the lens: a large flared cone of overlapping clean white feathers, narrow feather stems leading back to one pale cork tip. The athlete's thumb and index finger gently pinch the cork from behind, physically connecting shuttle and hand; other fingers curl naturally away. The feather skirt faces slightly toward the camera, not a solid ball or flower. The plain racket remains smaller in depth with a coherent oval string bed.",
+        "DESIGN_DIRECTION": "Make the delicate feather cone a large architectural foreground form, with a concentrated server receding behind it. Portray the charged still moment before motion, with restrained coral atmospheric sweep rather than a fake speed explosion. Portrait: shuttle dominates lower-left, pinching hand and arm lead to athlete at middle-right, headline fills upper-left and right quiet areas. Landscape: feather skirt and cork are large at left-center, connected arm leads to player at right-center, racket lower-right; giant title spans the upper dark field. Keep the cork-to-finger contact clear and all gear unprinted.",
+        "PALETTE": "Near-black warm charcoal, luminous coral-red haze and white megatype; cool-white feather detail with coral edge light on dark clothing.",
+        "MAIN_TEXT": "RULE THE RALLY",
+        "SERIES_TEXT": "SHUTTLE SERIES 25",
+        "SUPPORT_TEXT": "SPEED STARTS WITH FOCUS"
+      }
+    },
+    {
+      "case_name": "guide-the-glide",
+      "values": {
+        "SUBJECT": "An adult female curler in a plain charcoal long-sleeve athletic top and black trousers, delivering one curling stone in a low balanced sliding lunge on sparse dark ice. Her near hand grips the stone's single plain handle, lead knee bent under her body, opposite leg extended back on the ice. Her other hand steadies a plain broom behind and to the side, with its brush head lightly touching the ice. All clothing and footwear unmarked.",
+        "FOCAL_DETAIL": "One polished speckled-grey granite curling stone dominates the lower foreground, broad and low with a concave top and exactly one smooth mint-colored raised handle secured to its center. A natural hand wraps over the handle and connects through one arm to the receding curler. Its polished running edge sits flat on the ice with a narrow reflection; the stone does not float. No printed number, emblem or lettering.",
+        "DESIGN_DIRECTION": "Oppose the broad near granite mass with a low elongated human glide and a smooth vanishing-point ice plane. Selective sharpness on stone, handle and gripping hand, with soft horizontal reflections extending behind. Portrait: stone fills lower-left, athlete recedes upper-right/middle-right in a deep lunge, headline stacks in upper dark space. Landscape: stone occupies left foreground and athlete extends toward right across the ice, large title spans upper-left and upper-right quiet areas; broom stays secondary and never crosses the headline. Preserve the handle-grip-arm continuity.",
+        "PALETTE": "Near-black deep teal, luminous arctic-mint haze and white type; grey granite, pale mint handle and a subtle cold reflection across the dark ice.",
+        "MAIN_TEXT": "GUIDE THE GLIDE",
+        "SERIES_TEXT": "CURL SERIES 26",
+        "SUPPORT_TEXT": "PRECISION OVER POWER"
+      }
+    },
+    {
+      "case_name": "shape-the-shot",
+      "values": {
+        "SUBJECT": "An adult male golfer in a plain black short-sleeve polo, dark trousers and an unmarked dark cap, rotating through a controlled two-handed golf swing just after impact in a sparse dark practice area. Both hands form one coherent stacked golf grip on one straight shaft; his body and planted feet recede behind the club. Exactly one iron club, no extra club or separate ball needed.",
+        "FOCAL_DETAIL": "The silver face of the single golf iron head passes extremely close to the lens in the lower-left foreground, with shallow horizontal face grooves and a smooth unmarked metal back. The hosel connects cleanly to one straight shaft, which foreshortens back toward the two hands together. Keep it recognizably an angled iron head, not a hammer or baseball bat; no model number, brand engraving or symbols.",
+        "DESIGN_DIRECTION": "Use the broad angled metallic club face as a bright foreground plane and the thin straight shaft as a diagonal path back to the twisting athlete. Selective motion softness can sweep behind the club, but hosel and shaft continuity remain readable. Portrait: near iron face fills lower-left, shaft runs to hands at center-right and golfer recedes upper-right, title across the upper dark field and a lower-right pocket. Landscape: near iron at left, continuous shaft leads diagonally to athlete at right-center, gigantic title above the swing. Show one coherent club path and clean grip without crossing or duplicating arms.",
+        "PALETTE": "Near-black plum, luminous electric-amethyst haze and bright white typography, with cool silver iron reflections and a narrow violet rim on the golfer.",
+        "MAIN_TEXT": "SHAPE THE SHOT",
+        "SERIES_TEXT": "GOLF SERIES 27",
+        "SUPPORT_TEXT": "FIND YOUR PERFECT ARC"
+      }
+    },
+    {
+      "case_name": "lean-into-the-wind",
+      "values": {
+        "SUBJECT": "An adult female windsurfer in a completely plain charcoal wetsuit, leaning outward to balance one windsurf rig while both hands grip different positions on the same boom. Both feet stay planted on one narrow board skimming a dark water surface. One continuous mast connects to the board at its mast foot and supports one triangular translucent sail; functional seams and battens only, no text or symbols.",
+        "FOCAL_DETAIL": "The near curved section of the plain boom and the lower translucent sail panel pass very close to the lens, enlarged by perspective. The smooth boom continues back to the two gripping hands; the thin sail membrane rises as a large luminous triangular plane, with clear restrained structural seams and no branding. The rider recedes behind the boom and remains visible through open space beside the sail. Mast foot and board are physically connected.",
+        "DESIGN_DIRECTION": "Introduce a taut translucent plane catching light, contrasting with the rider's outward diagonal lean and a low strip of dark moving water. The sail is real material, not a glow ribbon or solid opaque wall. Portrait: near boom sweeps from lower-left toward hands at middle-right; sail climbs through the left/top field while rider leans in the right open field, headline uses dark upper-right and lower quiet areas. Landscape: luminous sail fills the left third with the near boom leading toward the rider at right-center; the narrow board and local water spray run across the bottom, huge title across the upper dark opening. Preserve one rig, two clear hand grips, both feet on the board and a believable lean against sail tension.",
+        "PALETTE": "Near-black warm ocean charcoal, luminous honey-amber light through a pale translucent sail and white type, with a narrow gold horizon reflection and warm rim light on the rider.",
+        "MAIN_TEXT": "LEAN INTO THE WIND",
+        "SERIES_TEXT": "SAIL SERIES 28",
+        "SUPPORT_TEXT": "BALANCE IN EVERY GUST"
+      }
+    }
+  ]
+}

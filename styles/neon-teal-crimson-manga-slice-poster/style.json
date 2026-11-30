@@ -1,0 +1,164 @@
+{
+  "style_name": "Neon Teal Crimson Manga Slice Poster",
+  "style_slug": "neon-teal-crimson-manga-slice-poster",
+  "style_version": "2.1.0",
+  "style_summary": "A high-impact manga poster system built from a single foreshortened character, cyan-teal cel shading, deep navy shadows, crimson display lettering, and thick black diagonal slices on a pure black field.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main original character or creature",
+    "SUBJECT_ACTION": "dynamic action and gesture",
+    "PRODUCT_OR_PROP": "original prop, tool, instrument, or object",
+    "LOCATION": "minimal implied setting",
+    "BACKGROUND_ELEMENTS": "abstract structural shapes and secondary details",
+    "MAIN_TEXT": "large original display headline",
+    "SECONDARY_TEXT": "small original supporting line",
+    "ACCENT_SYMBOL": "simple geometric or symbolic accent",
+    "WARDROBE_STYLE": "original costume and styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "Pure black background with a dense central illustration and controlled empty black corners.",
+    "One dominant manga character cropped close, with a hand, tool, or limb enlarged by extreme wide-angle foreshortening toward the viewer.",
+    "Flat cel-shaded rendering with thick black ink contours, sharp angular shadow shapes, and selective sketch-like interior hatching.",
+    "Restricted palette led by luminous cyan and mint teal, deep navy and violet shadows, saturated crimson accents, and tiny white highlights.",
+    "Multiple thick black diagonal bars slice across the subject and typography, creating interrupted panel-like rhythm without hiding the focal face.",
+    "Large hand-drawn condensed display lettering in crimson, stacked or angled along the left or lower edge and partially cropped by the frame.",
+    "Crimson geometric shards, exclamation-like blocks, and angular wedges cluster behind the subject as high-energy accents.",
+    "Face and nearest hand remain the two clearest focal zones, with high-contrast eyes, sharp lashes, and expressive manga anatomy.",
+    "Poster depth stays graphic and shallow: overlap, scale jumps, diagonal cuts, and flat color shapes replace realistic scenery.",
+    "Finish resembles saturated screen-printed comic cover art with subtle ink grain, crisp edges, no soft photographic lighting, and rebellious urban energy."
+  ],
+  "source_content_to_avoid": [
+    "The blue-haired young woman, her exact face, hairstyle, expression, costume, pose, reaching-hand silhouette, or body arrangement.",
+    "The beckoning cat mascot, gold coins, cat anatomy, or any lucky-cat symbolism.",
+    "The exact original red headline lettering, lower title, Japanese or Chinese caption, signature, or any legible source text.",
+    "The exact diagonal-bar placement, red shard arrangement, halo-like mark, or source composition traced element for element.",
+    "Any watermark, username, artist signature, platform mark, logo, branded character, or recognizable franchise identity.",
+    "The original story premise of a distressed girl reaching toward the viewer while accompanied by a small cat mascot."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Neon cyber-manga character poster with screen-printed comic-cover energy.",
+    "composition_and_layout": "A close-cropped central figure fills most of the canvas; an enlarged foreground gesture pushes toward the viewer while crimson type and shards lock into the left, lower, and rear planes.",
+    "subject_placement": "The face sits near the upper-middle region, the torso is angled diagonally, and one foreground limb breaks toward the lower front edge.",
+    "camera_or_perspective": "Extreme close wide-angle perspective with deliberate manga foreshortening and strong near-to-far scale jumps.",
+    "typography_style": "Hand-drawn crimson display letters, very tall and condensed, irregularly stacked, tightly spaced, and treated as an illustrated shape rather than clean typesetting.",
+    "color_palette_behavior": "Black dominates the negative space; cyan-mint fills the figure; navy-violet creates hard shadows; crimson carries typography and impact accents; white is reserved for glints.",
+    "graphic_elements": "Black diagonal slice bars, crimson wedges, rectangular impact blocks, tiny dots, sharp accent symbols, and partially cropped letterforms.",
+    "texture_and_finish": "Crisp inked edges, flat cel color, faint print grain, selective cross-hatching, and slight color variation within large painted areas.",
+    "lighting": "Non-naturalistic poster lighting with luminous teal midtones, dark navy shadow planes, and a few white specular marks.",
+    "mood_and_cultural_reference": "Rebellious late-night manga cover, underground music-poster urgency, kinetic and confrontational rather than cute or polished.",
+    "reusable_design_rules": "Keep one expressive character, one dramatic foreground gesture or prop, a shallow black poster field, crimson hand-lettering, and diagonal black interruptions.",
+    "things_to_avoid": "No photorealism, no soft anime pastel treatment, no detailed scenic background, no clean corporate typography, no full rainbow palette, and no source-specific character or mascot."
+  },
+  "composition": {
+    "primary_structure": "One close-cropped hero character arranged on a strong diagonal with the face and an oversized foreground hand, limb, or prop as dual anchors.",
+    "layout_density": "Keep the central two-thirds dense while allowing pure black negative space to breathe at selected corners.",
+    "perspective": "Use exaggerated wide-angle foreshortening with the nearest gesture approximately two to three times its natural apparent scale.",
+    "type_placement": "Place the main headline as a tall crimson block along the left or lower edge; let it overlap behind the subject and crop at the frame.",
+    "slice_rhythm": "Cross the composition with three to six thick black diagonal strips and a smaller set of crimson shards, preserving clear visibility of the face and main gesture."
+  },
+  "typography": {
+    "headline": "Original hand-drawn display lettering, crimson, tall, compressed, jagged, and stacked with uneven baselines.",
+    "supporting_text": "A short fine crimson line near the bottom, widely tracked and secondary to the illustrated headline.",
+    "integration": "Treat letters as large graphic masses that weave behind the figure and are interrupted by black slice bars.",
+    "restrictions": "Use only original short phrases; do not imitate or reproduce the source lettering, signature, language string, or any franchise title."
+  },
+  "color_palette": {
+    "background": "Near-black #030303.",
+    "primary_figure": "Electric cyan #16DDE0 and luminous mint #73F0C4.",
+    "shadows": "Deep navy #10255B and ink violet #2A145E.",
+    "accent": "Saturated crimson #E10610.",
+    "highlight": "Small clean white #F4FFF8 and occasional pale aqua glints.",
+    "proportions": "Approximately 45 percent black, 30 percent cyan-mint, 15 percent navy-violet, 9 percent crimson, and 1 percent white."
+  },
+  "image_treatment": {
+    "rendering_mode": "Finished raster manga illustration with thick ink contours and layered cel-shaded color blocks.",
+    "linework": "Confident black outlines with variable thickness, sharp tapering corners, and sparse interior hatching.",
+    "surface": "Subtle screen-print grain and ink variation without noisy glitch artifacts or distressed legibility.",
+    "lighting": "Graphic high-contrast color separation rather than realistic bounce light, bloom, or volumetric illumination."
+  },
+  "design_rules": [
+    "Keep the black field visible; do not fill it with a detailed environment.",
+    "Use one dominant character and one dramatic forward gesture or prop, not a crowd or multi-panel narrative.",
+    "Preserve the cyan-mint versus crimson palette conflict and the navy-violet shadow system.",
+    "Let thick black diagonal slices interrupt both illustration and lettering while leaving the face readable.",
+    "Use crimson shards and hand-lettered text as structural counterweights, not decorative confetti.",
+    "Make the finished image read as a complete comic poster at thumbnail scale."
+  ],
+  "do": [
+    "Use extreme foreshortening and a close crop.",
+    "Use hard cel-shaded planes and heavy black contours.",
+    "Use original crimson display lettering integrated into the illustration.",
+    "Keep the palette restricted and the contrast aggressive.",
+    "Retain small areas of black negative space around the dense center."
+  ],
+  "avoid": [
+    "Do not recreate the source woman, reaching pose, cat mascot, text, or exact slice arrangement.",
+    "Do not use photorealistic skin, 3D rendering, soft watercolor, pastel anime, or smooth airbrush gradients.",
+    "Do not add a detailed city, room, landscape, crowd, or multi-panel comic page.",
+    "Do not use clean corporate fonts, centered minimalist typography, rainbow colors, or glossy UI effects.",
+    "Do not include logos, signatures, watermarks, usernames, QR codes, or franchise marks."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"neon-teal-crimson-manga-slice-poster\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: make one close-cropped character fill the dense central two-thirds on a strong diagonal. Use extreme wide-angle foreshortening so the nearest hand, limb, or prop appears two to three times larger than normal, while the expressive face remains the other focal anchor. Preserve selected pure-black corners.\n- Typography: integrate an original short crimson headline as hand-drawn tall condensed jagged lettering, stacked along the left or lower edge, partially cropped and woven behind the character. Place the small secondary line near the bottom in fine widely tracked crimson type.\n- Color: use a near-black field with luminous cyan and mint figure planes, deep navy and violet hard shadows, saturated crimson type and impact shapes, and only tiny white glints. Keep the palette restricted.\n- Texture and lighting: render as finished inked manga cover art with thick variable black contours, angular cel-shaded planes, sparse cross-hatching, subtle screen-print grain, crisp edges, and non-naturalistic high contrast.\n- Graphic elements: cross the subject and text with three to six thick black diagonal slice bars; add a controlled cluster of crimson wedges, rectangular impact blocks, and the specified accent symbol behind the figure. Never obscure the face completely.\n\nAvoid: photorealism, 3D render, pastel anime, soft watercolor, smooth airbrush gradients, detailed scenic background, multi-panel page, clean corporate font, rainbow palette, glow-heavy cyberpunk, logo, signature, watermark, username, QR code, app mark, malformed anatomy, extra fingers, unreadable clutter, or source-specific character details.\n\nImportant content rule: match the visual family and style fidelity anchors first, then change the source content. Use the specified new subject, action, prop, setting, text, and costume, and do not recreate anything listed in the source content to avoid.",
+  "negative_prompt": "source blue-haired woman, source face, source reaching pose, beckoning cat, lucky cat, gold coin, copied source text, copied signature, exact source layout, franchise character, logo, watermark, username, QR code, photorealism, 3D render, pastel anime, soft watercolor, smooth airbrush gradient, detailed scenic background, multi-panel comic page, clean corporate type, rainbow palette, excessive neon glow, low contrast, blur, noisy glitch, malformed anatomy, extra fingers, illegible clutter",
+  "examples": [
+    {
+      "case_name": "voltage-cellist",
+      "values": {
+        "SUBJECT": "an original androgynous electric cellist with a shaved side cut and a fierce stage expression",
+        "SUBJECT_ACTION": "driving into a violent down-bow while the bow tip and cello bridge explode toward the viewer in extreme perspective",
+        "PRODUCT_OR_PROP": "an angular unbranded electric cello and a long crimson-tipped bow",
+        "LOCATION": "an abstract black underground performance poster with no literal stage or venue",
+        "BACKGROUND_ELEMENTS": "crimson waveform wedges, broken staff fragments, thick black slice bars, and sparse white impact dots",
+        "MAIN_TEXT": "RAW VOLT",
+        "SECONDARY_TEXT": "bow hard / break silence",
+        "ACCENT_SYMBOL": "split lightning note",
+        "WARDROBE_STYLE": "asymmetrical sleeveless performance coat with mint panels, violet wraps, and blank metal-free accessories"
+      }
+    },
+    {
+      "case_name": "rooftop-beekeeper",
+      "values": {
+        "SUBJECT": "an original weathered rooftop beekeeper with cropped gray hair visible beneath a geometric veil",
+        "SUBJECT_ACTION": "twisting sideways against an implied gust while aiming the wide smoker nozzle past the viewer",
+        "PRODUCT_OR_PROP": "a chunky unbranded angular bee smoker with a broad bellows and no readable markings",
+        "LOCATION": "an abstract midnight rooftop apiary reduced to a pure black poster field",
+        "BACKGROUND_ELEMENTS": "crimson honeycomb shards, broken wind arrows, black diagonal cuts, and three tiny bee silhouettes",
+        "MAIN_TEXT": "HIVE RUSH",
+        "SECONDARY_TEXT": "hold steady / wake the swarm",
+        "ACCENT_SYMBOL": "fractured hexagon",
+        "WARDROBE_STYLE": "original cropped protective jacket with mint mesh panels, deep-violet gloves, and no logos"
+      }
+    },
+    {
+      "case_name": "comet-baker",
+      "values": {
+        "SUBJECT": "an original compact alien pastry chef with short swept-back horns and a bold delighted grin",
+        "SUBJECT_ACTION": "whipping a bowl at full speed while the oversized wire whisk punches toward the viewer",
+        "PRODUCT_OR_PROP": "a large unbranded mixing bowl and an exaggerated geometric balloon whisk",
+        "LOCATION": "an abstract after-hours test kitchen suggested only through graphic heat marks",
+        "BACKGROUND_ELEMENTS": "crimson steam wedges, broken measurement ticks, black slash bars, and a few pale aqua flour arcs",
+        "MAIN_TEXT": "HEAT RISE",
+        "SECONDARY_TEXT": "mix fast / burn bright",
+        "ACCENT_SYMBOL": "eight-point heat star",
+        "WARDROBE_STYLE": "sharp original chef jacket with luminous mint panels, violet neck wrap, blank fasteners, and no branding"
+      }
+    },
+    {
+      "case_name": "signal-cartographer",
+      "values": {
+        "SUBJECT": "an original masked signal cartographer with braided dark hair and intensely focused eyes",
+        "SUBJECT_ACTION": "pivoting through a diagonal crouch while an oversized brass-free divider compass opens toward the viewer",
+        "PRODUCT_OR_PROP": "an unbranded folding divider compass and a compact translucent map slate with abstract marks only",
+        "LOCATION": "an abstract unmapped radio zone represented as a shallow pure black poster field",
+        "BACKGROUND_ELEMENTS": "crimson contour wedges, interrupted coordinate blocks, black diagonal slices, and sparse cyan signal rings",
+        "MAIN_TEXT": "TRACE ZERO",
+        "SECONDARY_TEXT": "mark the void / find the line",
+        "ACCENT_SYMBOL": "broken crosshair",
+        "WARDROBE_STYLE": "layered expedition suit with mint shoulder planes, deep-violet straps, blank closures, and no insignia"
+      }
+    }
+  ]
+}

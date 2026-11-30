@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Blurred Speed Megatype",
+  "style_slug": "blurred-speed-megatype",
+  "style_summary": "Sports equipment is frozen sharp in close-up, while long-exposure streaks of people and surroundings, gradient color fields and giant white geometric lettering express speed.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Original content to replace",
+    "SUBJECT": "Athlete, action and sharp foreground object",
+    "SCENE": "Gradient field, environment and palette",
+    "MAIN_TEXT": "Exact first title phrase",
+    "SECOND_TEXT": "Exact second title phrase",
+    "DESIGN_DIRECTION": "Case-specific graphic rhythm and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One foreground sports object is tack sharp, oversized and close to the lens, acting as the visual anchor while the athlete remains legible behind it.",
+    "[CORE] The athlete and surrounding environment show directional long-exposure motion blur or restrained translucent motion trails, with blur following the real action; the foreground anchor stays crisp.",
+    "[CORE] Huge bold white geometric sans-serif words form a dramatic diagonal or sweeping typographic structure around and partly behind the athlete, with readable letters and strong scale contrast.",
+    "[CORE] A luminous two-tone or three-tone gradient field flows through the background, blending a saturated sport color into a pale or deep contrasting region; realistic photographic subject sits within it.",
+    "[CORE] Restrained campaign layout: large visual, exact short headline, optional tiny product-detail copy only when legible; no logos, no fake brand marks.",
+    "[FLEX] Let each sport determine motion direction, blur length, headline angle, foreground object and gradient palette.",
+    "[FLEX] Recompose independently for portrait and landscape; preserve the athlete's action and sharp equipment anchor while shifting headline balance."
+  ],
+  "source_content_to_avoid": [
+    "Nike brand, swoosh, Just Do It slogan, Pegasus product name or copied Nike poster wording",
+    "Reebok wordmark, vector mark, registered symbol or copied Reebok identity",
+    "The exact source runner pose, branded white shoe and raised-knee composition",
+    "The source racket player silhouette, source blurred placement and identical orange-to-gray arrangement"
+  ],
+  "visual_deconstruction": {
+    "source": "One reference uses enormous sharp white slanted display type behind a crisp close-up shoe and runner over a green-to-pale gradient. The other contrasts a long-exposure athlete and racket against an orange-to-gray field with a centered white wordmark.",
+    "hierarchy": "A single crisp near-lens equipment detail anchors the image; blurred athletic motion and oversized headline direct the eye; gradient color field supports the direction of travel."
+  },
+  "composition": {
+    "principle": "Layer one sharp near-lens sport object over a connected motion-blurred athlete photograph, with huge white typography integrated into the outer field.",
+    "adaptation": "Use action-led diagonals, arcs or vertical lifts. Portraits stack headline, athlete and object; landscapes stretch trails and letterforms across the direction of motion."
+  },
+  "typography": {
+    "form": "Heavy clean geometric sans-serif, uppercase, very large and sometimes stretched or angled; words remain identifiable.",
+    "hierarchy": "Main words occupy outer edges or sweep behind the athlete; tiny supporting copy is optional and must not compete."
+  },
+  "color_palette": {
+    "frame": "Athlete and type sit over an atmospheric gradient tailored to each sport.",
+    "photo": "Natural photographic skin and equipment colors; one vivid gradient accent flows into a pale, deep or complementary field."
+  },
+  "photographic_direction": {
+    "camera": "Low wide-angle action photography with pronounced near-far perspective; hero equipment sharp, athlete behind it.",
+    "texture": "Clean digital editorial photography with smooth gradient transitions. Motion blur is intentional, directional and strongest on the moving athlete/environment; preserve clear edges on the foreground sport object and white typography.",
+    "light": "Bright dramatic sports light with controlled highlights and believable shadows."
+  },
+  "design_rules": [
+    "Keep the nearest sports object unmistakably sharp and anatomically or mechanically plausible.",
+    "Blur the athlete/environment directionally, with a clear readable pose and no duplicated ghost limbs.",
+    "Use only the exact two short headline phrases requested by the case; no accidental brand marks or extra slogans.",
+    "Let the case's sport action shape the gradient, type angle and blur trajectory.",
+    "Keep typography bold and legible against the gradient; do not cover the sharp object."
+  ],
+  "do": [
+    "Build depth with a sharply focused near object and a receding, blurred action scene.",
+    "Use smooth saturated-to-neutral gradients that support the direction of motion.",
+    "Allow the giant headline to interact with the athlete as a graphic layer."
+  ],
+  "avoid": [
+    "Copied brand logos or recognizable signature shoe designs.",
+    "Uniform blur across the whole image or a blurred foreground product.",
+    "Ordinary centered headline over an unrelated rectangular photo."
+  ],
+  "negative_prompt": "No Nike, Reebok, swoosh, vector logos, registered symbols, brand names, watermarks, source slogans, extra words, unreadable type, duplicated limbs or equipment, malformed hands, blurred foreground hero object, uniform blur, fake ghost limbs, distressed print texture, hard rectangular photo pasted over gradient.",
+  "prompt_template": "Create a finished premium sports campaign poster in {ASPECT_RATIO}.\n{STYLE_FIDELITY_ANCHORS}\nAthlete and action: {SUBJECT}\nGradient setting and photographic palette: {SCENE}\nExact headline text, each phrase once: {MAIN_TEXT} / {SECOND_TEXT}. Render in enormous bold white geometric sans-serif, readable, integrated diagonally or in a sweeping arc around and partly behind the athlete.\nCreative direction: {DESIGN_DIRECTION}\nCompose one connected wide-angle photograph inside a luminous smooth gradient atmosphere. Freeze the nearest sports equipment with crisp realistic detail; send the athlete and background into intentional directional long-exposure blur following the action. Keep face and action recognizable. Preserve clear type edges. No branding, logos or other words. Exclude: {SOURCE_CONTENT_TO_AVOID}.",
+  "examples": [
+    {
+      "case_name": "full-speed",
+      "values": {
+        "SUBJECT": "An adult woman sprinter drives out of a running start toward the lens, low forward lean and powerful arm swing, one unbranded running shoe planted very close to camera as the sharp hero object; body behind it has directional trail blur.",
+        "SCENE": "Deep emerald green fading through mint into a pale cool white horizon; sunlit outdoor track with subtle lane curves.",
+        "MAIN_TEXT": "FULL",
+        "SECOND_TEXT": "SPEED",
+        "DESIGN_DIRECTION": "A forceful bottom-left to upper-right acceleration. Keep the nearest shoe tack sharp; let runner, track and green light trails stream backward. FULL anchors the upper left; SPEED sweeps wide along the lower edge. Portrait stacks the shoe large at bottom and runner above; landscape stretches the streaks behind the headline."
+      }
+    },
+    {
+      "case_name": "stay-sharp",
+      "values": {
+        "SUBJECT": "An adult woman tennis player swings through a forehand, the single fluorescent tennis ball close to the lens in razor-sharp focus while racket and player leave controlled curved motion trails; recognizable face and limbs.",
+        "SCENE": "Warm saturated orange on the left blends smoothly through peach into cool pale gray on the right; minimalist outdoor court, natural daylight.",
+        "MAIN_TEXT": "STAY",
+        "SECOND_TEXT": "SHARP",
+        "DESIGN_DIRECTION": "Contrast a nearly frozen ball against a curved racket-and-arm blur arc. STAY sits large above or to the left, SHARP sweeps beneath the arc. Portrait makes ball foreground center-low with player rising behind; landscape sends the blurred swing left-to-right."
+      }
+    },
+    {
+      "case_name": "own-the-line",
+      "values": {
+        "SUBJECT": "An adult male skateboarder carves a tight bowl turn, one front skateboard wheel and deck edge extremely sharp near lens, torso and concrete walls trailing in a controlled curved blur; complete believable pose.",
+        "SCENE": "Electric cobalt blue blending into violet and a warm pale concrete glow; modern outdoor skate bowl with clean curved geometry.",
+        "MAIN_TEXT": "OWN",
+        "SECOND_TEXT": "THE LINE",
+        "DESIGN_DIRECTION": "Make the bowl curve dictate a sweeping circular blur and bowed headline. Sharp wheel pins the lower foreground while the skater traces the curve behind it. Portrait wraps the arc around the subject; landscape extends the turn through the frame."
+      }
+    },
+    {
+      "case_name": "make-impact",
+      "values": {
+        "SUBJECT": "An adult male boxer throws one straight punch toward the lens, a single plain dark boxing glove crisp and oversized in extreme foreground, athlete's shoulders and gym lights streaking backward; face remains recognizable behind the arm.",
+        "SCENE": "Hot coral red and burnt orange melting into deep charcoal navy, a dim boxing gym with a few soft practical lights.",
+        "MAIN_TEXT": "MAKE",
+        "SECOND_TEXT": "IMPACT",
+        "DESIGN_DIRECTION": "A sharp glove breaks forward through a radial directional blur, with red-orange trails opening into dark negative space. MAKE spans the top at a slight angle; IMPACT anchors the bottom. Portrait emphasizes the glove; landscape lets the punch cross diagonally across the full width."
+      }
+    }
+  ]
+}

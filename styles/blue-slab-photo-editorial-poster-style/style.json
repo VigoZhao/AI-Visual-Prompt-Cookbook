@@ -1,0 +1,164 @@
+{
+  "style_name": "Blue Slab Photo Editorial Poster Style",
+  "style_slug": "blue-slab-photo-editorial-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A grainy editorial poster style with a warm cream paper field, massive cobalt rounded slab typography, one hard rectangular teal-toned photographic panel, sparse black microcopy, and a compact red all-caps urgency stamp.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Warm off-white paper background with visible grain, dust, faint scratches, and mild print wear.",
+    "Oversized deep cobalt-blue rounded slab sans headline, extremely heavy and tightly spaced.",
+    "A single hard-edged rectangular photographic panel placed through the middle or lower-middle of the layout.",
+    "Subject cropped close inside the photo panel, with charged documentary body language and intense focus.",
+    "Photo panel uses teal, cyan, steel green, navy, and high-contrast analog color grading.",
+    "Sparse small black top captions sit directly on the paper field with generous margins.",
+    "Lower layout combines one large blue phrase, one narrow body-copy block, one red all-caps stamp, and optional thin prop cutout.",
+    "Blue type may overlap or tuck behind the photo subject, creating a poster-collage layer effect.",
+    "Overall design is asymmetrical but grid-aware, with strong negative space and no decorative card frames.",
+    "Print texture is continuous across paper and ink: halftone speckle, rough edges, scanner scratches, and slight registration imperfection.",
+    "Mood is tense, human, and editorial rather than glossy, humorous, or product-led."
+  ],
+  "source_content_to_avoid": [
+    "The original restaurant-drama, chef, kitchen, apron, cookware, knife, or food-service premise.",
+    "The original title, slogans, Portuguese copy, handwritten note, or any close text variants.",
+    "The original actor's face, hand-on-head pose, tattoos, expression, costume, and body silhouette.",
+    "The exact source composition text hierarchy using the same words or show branding.",
+    "Streaming, studio, platform, watermark, creator, QR, or logo marks."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Analog entertainment-editorial photo poster with screen-printed typography and documentary still insert.",
+    "composition_logic": "Large cream paper field, monumental blue type, one hard rectangular photo panel, tiny top captions, and a red urgency phrase balancing the lower edge.",
+    "subject_placement": "The subject is cropped tightly inside the rectangular photo and can visually interrupt the huge headline.",
+    "camera_perspective": "Straight-on or slightly low documentary camera, close enough for emotional pressure but not glamorous.",
+    "texture_finish": "Coarse paper grain, halftone speckle, scuffed ink, faint vertical scratches, and analog compression."
+  },
+  "composition": {
+    "layout": "Use a sparse poster grid with large negative space, huge display type, and a single central or lower-middle rectangular photo panel.",
+    "hierarchy": "Main blue type is the first read, photo is the emotional center, red stamp is the final accent, microcopy is secondary texture.",
+    "cropping": "Crop subjects close at chest, waist, or shoulder level and allow the photo panel to feel like an editorial still.",
+    "spacing": "Keep wide margins and quiet gaps between top captions, headline, photo panel, body copy, and red stamp."
+  },
+  "typography": {
+    "main_type": "Very heavy rounded slab sans or bulbous grotesk, deep cobalt blue, tight spacing, no outline, no drop shadow.",
+    "supporting_type": "Small black grotesk captions with clean line breaks and restrained editorial placement.",
+    "accent_type": "Saturated red, bold all-caps, stacked in two to four short lines.",
+    "body_copy": "Small narrow black editorial paragraph texture, used sparingly."
+  },
+  "color_palette": {
+    "base": "Warm off-white, pale cream, aged paper.",
+    "primary_ink": "Deep cobalt blue with rough screen-print grain.",
+    "photo_grade": "Teal, cyan, steel green, navy shadows, and pale neutral highlights.",
+    "accent": "Saturated emergency red used once as a typographic stamp.",
+    "neutral": "Black microcopy and gray scratch artifacts."
+  },
+  "photographic_direction": {
+    "rendering": "Use gritty documentary photography inside the panel, not illustration or 3D rendering.",
+    "lighting": "Flat-to-harsh practical light with high contrast, underexposed corners, and analog still-frame grain.",
+    "mood": "Tense work-in-progress energy, human pressure, quiet urgency, and editorial realism."
+  },
+  "design_rules": [
+    "Use exactly one main rectangular photo panel as the photographic anchor.",
+    "Keep the background as visible cream paper rather than full-bleed image.",
+    "Use huge cobalt rounded slab headline text as the primary graphic mass.",
+    "Place small black captions in the upper margin without boxes or badges.",
+    "Use red only as a compact stacked urgency phrase.",
+    "Add optional thin prop cutout near the lower-right, separated from the main photo.",
+    "Apply analog print texture to paper, type, and photo surfaces.",
+    "Keep the layout sparse and editorial, not crowded or commercial."
+  ],
+  "do": [
+    "Preserve the monumental cobalt slab type and cream paper negative space.",
+    "Use a teal-toned gritty photographic panel with hard rectangular edges.",
+    "Keep captions small, black, and widely spaced.",
+    "Use one red all-caps stamp as the strongest accent.",
+    "Let the subject overlap or visually press against the type/photo boundary."
+  ],
+  "avoid": [
+    "No chef, restaurant, kitchen, knife, apron, cookware, food-service drama, or original show text.",
+    "No full-bleed glossy movie-poster treatment or dense multi-photo collage.",
+    "No vector-only illustration, 3D render, bevels, gradients, or metallic text.",
+    "No logos, watermarks, streaming badges, QR codes, usernames, or brand marks.",
+    "No elegant serif headline, thin typography, script lettering, or decorative sticker clutter."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} raster poster in the Blue Slab Photo Editorial Poster Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop/Product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe/styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these concrete style rules: use a warm off-white paper background with visible grain and faint scratches; build the poster around oversized deep cobalt-blue rounded slab sans headline typography with rough ink texture; place one hard-edged rectangular teal/cyan documentary photo panel through the middle or lower-middle of the composition; crop the subject close inside the photo panel with tense work-in-progress body language; use sparse tiny black top captions directly on the cream paper; arrange the lower area with a giant blue phrase, a narrow black body-copy block, and one compact red all-caps urgency stamp; optionally include a thin isolated prop cutout near the lower-right; keep the layout sparse, asymmetrical, grid-aware, and analog printed. Avoid glossy full-bleed movie poster design, restaurant or chef content, knife or cookware props, source text, recognizable source face or pose, logos, watermarks, QR codes, vector-only flat art, 3D renders, gradients, metallic type, sticker clutter, and dense product advertising. Important content rule: match the reference style first, then change the source content. Use new subjects, new scenes, new props, and new text while preserving the listed style fidelity anchors.",
+  "negative_prompt": "Do not recreate the source show, chef, kitchen, apron, knife, cookware, restaurant premise, original title, original slogans, Portuguese body copy, handwritten note, recognizable actor, hand-on-head pose, tattoos, source costume, watermarks, platform marks, logos, QR codes, streaming badges, glossy full-bleed movie poster style, 3D render, vector-only art, thin elegant type, gradients, metallic text, sticker clutter, or dense commercial product layout.",
+  "examples": [
+    {
+      "case_name": "Night Radio Repair",
+      "values": {
+        "SUBJECT": "a sleep-deprived late-night broadcast technician",
+        "SUBJECT_ACTION": "leaning over an analog radio console while tightening a cable connection",
+        "PRODUCT_OR_PROP": "a coiled audio cable and a small silver microphone",
+        "LOCATION": "a cramped community radio booth after midnight",
+        "BACKGROUND_ELEMENTS": "rack meters, dim signal lights, taped labels, acoustic foam, and tangled wires",
+        "MAIN_TEXT": "STAY ON AIR",
+        "SECONDARY_TEXT": "static checks / midnight log / no dead air",
+        "ACCENT_SYMBOL": "thin waveform line",
+        "WARDROBE_STYLE": "faded work shirt, dark utility vest, rolled sleeves",
+        "STYLE_FIDELITY_ANCHORS": "cream paper field, huge cobalt rounded slab type, one teal-toned rectangular documentary photo panel, sparse black captions, red urgency stamp, analog grain and scratches",
+        "SOURCE_CONTENT_TO_AVOID": "no chef, no kitchen, no knife, no apron, no original show title, no restaurant-drama premise, no recognizable source pose"
+      }
+    },
+    {
+      "case_name": "Mountain Rescue Briefing",
+      "values": {
+        "SUBJECT": "a mountain rescue coordinator",
+        "SUBJECT_ACTION": "marking a storm route on a folded topographic map",
+        "PRODUCT_OR_PROP": "a red grease pencil and weatherproof field map",
+        "LOCATION": "a cold search-and-rescue command trailer",
+        "BACKGROUND_ELEMENTS": "radio chargers, clipped maps, wet jackets, battery lamps, and a fogged window",
+        "MAIN_TEXT": "HOLD THE LINE",
+        "SECONDARY_TEXT": "north ridge / weather hold / last known point",
+        "ACCENT_SYMBOL": "small contour-line mark",
+        "WARDROBE_STYLE": "navy thermal layer, rescue harness straps, weathered gloves",
+        "STYLE_FIDELITY_ANCHORS": "cream paper field, huge cobalt rounded slab type, one teal-toned rectangular documentary photo panel, sparse black captions, red urgency stamp, analog grain and scratches",
+        "SOURCE_CONTENT_TO_AVOID": "no chef, no kitchen, no knife, no apron, no original show title, no restaurant-drama premise, no recognizable source pose"
+      }
+    },
+    {
+      "case_name": "Library After Hours",
+      "values": {
+        "SUBJECT": "an archivist working alone after closing",
+        "SUBJECT_ACTION": "lifting a sealed evidence box from a metal shelf",
+        "PRODUCT_OR_PROP": "a paper evidence tag and cotton inspection gloves",
+        "LOCATION": "an old municipal archive basement",
+        "BACKGROUND_ELEMENTS": "numbered file boxes, fluorescent tubes, index cards, rolling ladders, and dust",
+        "MAIN_TEXT": "QUIET HOLDS",
+        "SECONDARY_TEXT": "archive room / final ledger / handle with care",
+        "ACCENT_SYMBOL": "small catalog cross",
+        "WARDROBE_STYLE": "plain white shirt, charcoal cardigan, cotton gloves",
+        "STYLE_FIDELITY_ANCHORS": "cream paper field, huge cobalt rounded slab type, one teal-toned rectangular documentary photo panel, sparse black captions, red urgency stamp, analog grain and scratches",
+        "SOURCE_CONTENT_TO_AVOID": "no chef, no kitchen, no knife, no apron, no original show title, no restaurant-drama premise, no recognizable source pose"
+      }
+    },
+    {
+      "case_name": "Florist Rush Hour",
+      "values": {
+        "SUBJECT": "a florist racing against the morning delivery window",
+        "SUBJECT_ACTION": "binding a large bouquet with twine while checking order slips",
+        "PRODUCT_OR_PROP": "garden shears and a stack of handwritten delivery tags",
+        "LOCATION": "a narrow flower shop workbench before sunrise",
+        "BACKGROUND_ELEMENTS": "metal buckets, wrapped stems, condensation on glass, hanging twine, and order notes",
+        "MAIN_TEXT": "FRESH BY FIVE",
+        "SECONDARY_TEXT": "route one / cold room / twelve stops",
+        "ACCENT_SYMBOL": "thin stem silhouette",
+        "WARDROBE_STYLE": "ink-blue canvas utility smock over a pale work tee with rubber gloves",
+        "STYLE_FIDELITY_ANCHORS": "cream paper field, huge cobalt rounded slab type, one teal-toned rectangular documentary photo panel, sparse black captions, red urgency stamp, analog grain and scratches",
+        "SOURCE_CONTENT_TO_AVOID": "no chef, no kitchen, no knife, no apron-as-chef-uniform, no original show title, no restaurant-drama premise, no recognizable source pose"
+      }
+    }
+  ]
+}

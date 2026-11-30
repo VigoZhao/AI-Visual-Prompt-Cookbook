@@ -1,0 +1,166 @@
+{
+  "style_name": "Monumental Cutout Travel Editorial",
+  "style_slug": "monumental-cutout-travel-editorial",
+  "style_version": "2.1.0",
+  "style_summary": "A restrained retro travel-editorial poster system that combines one monumental low-angle photograph with oversized pale-blue typography, a clean subject cutout that crosses layout layers, a rectangular scenic photo window, and warm aged-paper grain.",
+  "category": "Travel + City",
+  "environment_variables": {
+    "SUBJECT": "The single monumental travel subject or structure",
+    "SUBJECT_ACTION": "How the subject rises, advances, spans, or intersects the layout",
+    "PRODUCT_OR_PROP": "A distinctive structural feature, vehicle detail, or travel object",
+    "LOCATION": "The destination or environmental setting",
+    "BACKGROUND_ELEMENTS": "Minimal atmospheric or scenic details inside the photo window",
+    "MAIN_TEXT": "A short oversized destination or theme headline",
+    "SECONDARY_TEXT": "Two or three compact lines of factual editorial copy",
+    "ACCENT_SYMBOL": "A small index number, divider, or catalog mark",
+    "WARDROBE_STYLE": "Human styling direction, or a no-people architectural note",
+    "STYLE_FIDELITY_ANCHORS": "Observable visual traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "Literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "4:5 or 5:4"
+  },
+  "style_fidelity_anchors": [
+    "One enormous uppercase grotesque sans-serif headline spans the upper field in dusty pale cyan with tight tracking and near edge-to-edge width.",
+    "A single monumental photographed subject is isolated with clean cutout edges and rises through multiple layout layers, visibly overlapping the headline and supporting copy.",
+    "The subject uses an extreme low-angle, upward-looking perspective with strong central convergence and a dramatically enlarged foreground base.",
+    "A large hard-edged cyan-sky photographic rectangle occupies the lower half while the cutout subject continues beyond its top edge.",
+    "Warm ivory negative space separates the headline, compact centered explanatory copy, small side labels, and lower image window.",
+    "Typography follows a strict editorial hierarchy: giant display word, medium bold centered paragraph, compact lower-left label, and small lower-right index number.",
+    "The restrained palette is dominated by aged cream, desaturated blue-cyan, oxidized rust red, chalk white, and deep muted structural shadows.",
+    "Photography has faded analog travel-print color, moderate contrast, slightly lifted blacks, and no glossy modern HDR finish.",
+    "A uniform fine paper grain and subtle fibrous mottling cover both blank space and photographic areas, creating a matte archival print surface.",
+    "The mood is calm, informative, monumental, and mid-century editorial rather than cinematic, commercial, futuristic, or busy."
+  ],
+  "source_content_to_avoid": [
+    "Tokyo Tower or any red-and-white telecommunications or observation lattice tower.",
+    "The word TOKYO, the Japanese label 東京タワー, the number 03, or the original English tower-description copy.",
+    "Shiba-koen, Tokyo, Japan, the 333-meter fact, the 1958 completion date, or the Eiffel Tower comparison.",
+    "The exact tower silhouette, observation decks, antenna tip, orange-white paint pattern, or original upward crop.",
+    "A direct reconstruction of the reference poster's literal destination, wording, numbering, or image placement measurements.",
+    "Japanese tourism logos, railway marks, municipal emblems, brand marks, watermarks, usernames, QR codes, or platform UI.",
+    "Identifiable people, celebrity likenesses, crowds, advertisements, slogans, or fake institutional seals."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Retro-modernist travel editorial poster using analog photography and Swiss-influenced typographic hierarchy.",
+    "composition_and_layout": "A stacked vertical hierarchy: huge display word at top, centered explanatory copy in open cream space, paired micro-labels, then a large rectangular photo window below. The hero cutout ignores these boundaries and connects all layers.",
+    "subject_placement": "One centered or slightly offset monumental subject begins oversized at the bottom edge and narrows as it rises toward the headline, with deliberate occlusion of type and copy.",
+    "camera_or_perspective": "Extreme low-angle architectural or travel photography with powerful upward convergence, wide-lens scale exaggeration, and a close foreground crop.",
+    "typography_style": "Extra-bold uppercase neo-grotesque headline; sturdy bold sans-serif supporting copy; compact catalog label and two-digit index; tight, orderly alignment with no decorative lettering.",
+    "color_palette_behavior": "Aged ivory carries most of the page, dusty cyan unifies headline and sky, rust red provides the subject accent, and muted navy-brown shadows retain structural detail.",
+    "graphic_elements": "One rectangular photo field, clipped photographic cutout, a small left label, a right index number, and optional tiny dot or dash separator; no stickers or ornamental frames.",
+    "texture_and_finish": "Matte uncoated paper, fine monochromatic grain, gentle age mottling, faint ink softness, and consistent texture across typography and photography.",
+    "lighting": "Natural bright overcast or soft sun with readable structural form, moderate contrast, restrained highlights, and lifted analog-print shadows.",
+    "mood_and_cultural_reference": "Quiet postwar travel publishing, museum catalog discipline, and optimistic infrastructure photography.",
+    "reusable_design_rules": "Use one destination word, one hero subject, one photo rectangle, one paragraph, and two small metadata marks. Let the cutout subject cross boundaries while every other element remains rigidly grid-aligned.",
+    "things_to_avoid": "No Tokyo-specific content, no extra collage objects, no neon gradients, no glossy advertising effects, no cinematic clouds, no decorative script, and no clutter."
+  },
+  "composition": {
+    "primary_structure": "A poster-sized cream field with a giant top headline, a compact centered copy band, two lower metadata labels, and one large lower photographic window.",
+    "hero_behavior": "Mask one monumental subject out of the photo and extend it vertically from the bottom crop through the photo-window boundary, supporting copy, and part of the headline.",
+    "layout_density": "Sparse and disciplined, with roughly one quarter to one third of the canvas preserved as warm negative space.",
+    "perspective": "Use a close low vantage and strong converging geometry so the base dominates and the upper structure tapers upward.",
+    "ratio_adaptation": "For 4:5, stack the bands vertically and let the hero occupy the center spine. For 5:4, widen the headline and photo window while preserving the same layered overlap and upward perspective."
+  },
+  "typography": {
+    "headline": "One short uppercase word in an extremely heavy neo-grotesque sans-serif, dusty cyan, tight tracking, and very large scale.",
+    "supporting_text": "Two or three centered lines in a medium-heavy sans-serif, colored deep teal-cyan and used as an editorial information block.",
+    "metadata": "A compact lower-left destination label and a small lower-right two-digit catalog index in the same bold sans-serif family.",
+    "layering": "The hero subject must visibly occlude portions of the headline and paragraph while remaining legible as a clean photographic cutout.",
+    "restrictions": "Keep all visible words brief and correctly spelled; do not use the source destination, source copy, logos, script fonts, outlines, bevels, or drop shadows."
+  },
+  "color_palette": {
+    "paper": "Warm aged ivory, approximately #EEEBD8, covering the main field.",
+    "headline_and_sky": "Dusty desaturated cyan-blue, approximately #7FAAB1 to #4D95A5.",
+    "hero_accent": "Oxidized rust red, approximately #9B4C3D, with chalky off-white structural highlights.",
+    "dark_details": "Muted blue-black and warm brown, approximately #263F46 and #4A342D.",
+    "proportions": "About 45 percent cream, 30 percent cyan-blue, 15 percent rust and off-white subject detail, and 10 percent dark structural shadow."
+  },
+  "photographic_direction": {
+    "capture": "Architectural and transportation travel photography from a dramatic ground-level position with a moderately wide lens and centered convergence.",
+    "cutout": "Use a precise but slightly print-soft mask around the hero, with no white sticker border and no artificial glow.",
+    "color_grade": "Fade saturation gently, bias blues toward cyan and reds toward oxide, lift black levels, and protect highlight detail.",
+    "print_finish": "Apply fine paper grain, faint mottling, subtle ink absorption, and a unified matte finish across every layer.",
+    "clarity": "Keep the hero structurally detailed and photographic, but avoid oversharpening, HDR halos, depth-of-field blur, or synthetic 3D rendering."
+  },
+  "design_rules": [
+    "Make the oversized top word the first read, the monumental cutout subject the second read, and the compact editorial copy the third read.",
+    "Preserve one continuous subject silhouette as it crosses headline, copy, negative space, and the lower photo window.",
+    "Keep the lower photo window rectangular and unframed, with only the subject allowed to escape its boundary.",
+    "Limit decorative content to one small index and one compact location label; the page should feel archival and quiet.",
+    "Use faded cyan and oxide color relationships with the same paper grain across flat and photographic regions.",
+    "Change every literal destination, landmark, headline, number, and descriptive fact from the source."
+  ],
+  "do": [
+    "Use one structurally legible hero subject photographed from an exaggerated low viewpoint.",
+    "Let the subject mask interrupt the giant headline and supporting paragraph.",
+    "Keep the cream field open and the typography aligned to a restrained editorial grid.",
+    "Use short, bold, correctly spelled destination text and a tiny two-digit index.",
+    "Carry fine matte paper grain consistently across the whole poster."
+  ],
+  "avoid": [
+    "Do not recreate Tokyo Tower, its copy, its labels, its number, or its orange-white lattice silhouette.",
+    "Do not add multiple landmarks, people, crowds, vehicles, stickers, badges, price tags, or dense tourist information.",
+    "Do not use glossy HDR color, neon gradients, lens flares, dramatic night lighting, 3D illustration, or vector-flat rendering.",
+    "Do not let the lower photo window disappear into a full-bleed photograph.",
+    "Do not add logos, watermarks, QR codes, usernames, signatures, or platform marks."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished travel-editorial poster in the \"monumental-cutout-travel-editorial\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these literal style rules:\n- Composition: build a warm ivory poster with one enormous uppercase word spanning the top, a compact centered factual paragraph in the middle, a small lower-left label, a lower-right two-digit index, and one large hard-edged cyan-sky photograph window across the lower half. Isolate the single hero subject from that photo and extend it upward across the window boundary, paragraph, and headline. Preserve generous cream negative space.\n- Perspective: photograph the hero from extremely low and close with strong upward convergence; enlarge the foreground base and taper the structure or vehicle toward the top. Keep a single centered visual spine and no competing subjects.\n- Typography: use an extra-bold uppercase neo-grotesque sans-serif for the giant dusty-cyan headline, a medium-heavy teal sans-serif for two or three centered supporting lines, and compact bold metadata. Keep text short, clean, correctly spelled, tightly tracked, and flat-printed. The hero may occlude limited portions of the text.\n- Color: use aged ivory paper, desaturated cyan-blue sky and type, oxidized rust-red hero accents, chalk white highlights, and muted blue-black or brown structural shadows. Avoid bright multicolor rendering.\n- Texture and lighting: use faded analog travel photography, lifted blacks, moderate natural contrast, soft daylight, uniform fine paper grain, gentle age mottling, and matte ink absorption. Keep the subject detailed but never glossy or HDR.\n- Graphic elements: use only the lower rectangular photo field, the clean photographic subject mask, one compact left label, one right-side two-digit index, and the specified small accent symbol. No decorative frame or sticker border.\n\nAvoid: Tokyo Tower, telecommunications lattice towers, source text or numbering, Japanese destination copy, logos, trademarks, watermarks, QR codes, platform UI, people, crowds, extra landmarks, dense collage, full-bleed photography, night scenes, cinematic clouds, neon gradients, glossy HDR, 3D render, vector illustration, sticker outlines, script lettering, illegible text, malformed architecture, warped beams, excessive noise, blur, or compression artifacts.\n\nImportant content rule: match the style fidelity anchors first, then change the source content completely. Use the specified new subject, destination, scene details, structural feature, headline, supporting copy, and index while preserving the sparse monumental editorial visual system.",
+  "negative_prompt": "Tokyo Tower, red-and-white telecommunications lattice tower, TOKYO, 東京タワー, number 03, source descriptive copy, Shiba-koen, Eiffel Tower comparison, Japanese tourism logo, exact source layout reconstruction, brand mark, watermark, username, QR code, app UI, celebrity, crowd, busy collage, multiple hero subjects, full-bleed photo, glossy HDR, neon gradient, night scene, lens flare, cinematic storm cloud, 3D render, vector illustration, white sticker border, script font, outlined type, malformed architecture, warped beams, illegible headline, gibberish copy, heavy noise, blur, compression artifacts",
+  "examples": [
+    {
+      "case_name": "polar-icebreaker",
+      "values": {
+        "SUBJECT": "the towering rust-red bow and bridge of a polar research icebreaker",
+        "SUBJECT_ACTION": "surging upward from the dock edge and visually cutting through the poster bands",
+        "PRODUCT_OR_PROP": "an angular steel prow, white bridge windows, anchor hardware, and a compact radar mast",
+        "LOCATION": "a quiet Arctic harbor under pale daylight",
+        "BACKGROUND_ELEMENTS": "flat cyan water, a thin shelf of distant ice, and open sky contained inside the lower photo window",
+        "MAIN_TEXT": "NORTHBOUND",
+        "SECONDARY_TEXT": "Polar research passage / Built for the moving ice",
+        "ACCENT_SYMBOL": "index 07 with a single centered dot",
+        "WARDROBE_STYLE": "no people; documentary maritime architecture photographed as the lone hero"
+      }
+    },
+    {
+      "case_name": "desert-radio-dish",
+      "values": {
+        "SUBJECT": "a vast white parabolic radio observatory dish on a compact mechanical base",
+        "SUBJECT_ACTION": "tilting skyward as its curved rim crosses the headline and copy band",
+        "PRODUCT_OR_PROP": "faceted reflector panels, rust-red service struts, and a small central receiver",
+        "LOCATION": "a high desert plateau in dry clear air",
+        "BACKGROUND_ELEMENTS": "low ochre ridges, sparse scrub, and a broad dusty-cyan sky inside the lower photo rectangle",
+        "MAIN_TEXT": "DEEP SIGNAL",
+        "SECONDARY_TEXT": "Listening beyond the horizon / High desert array",
+        "ACCENT_SYMBOL": "index 12 with a short horizontal dash",
+        "WARDROBE_STYLE": "no people; scientific infrastructure treated as monumental travel photography"
+      }
+    },
+    {
+      "case_name": "river-suspension-span",
+      "values": {
+        "SUBJECT": "a massive oxidized-red suspension bridge pylon and its sweeping cable fan",
+        "SUBJECT_ACTION": "rising from the river foreground and carrying the eye diagonally through the typographic layers",
+        "PRODUCT_OR_PROP": "riveted steel pylon, pale suspension cables, narrow maintenance catwalk, and stone anchorage",
+        "LOCATION": "a broad coastal river crossing at midday",
+        "BACKGROUND_ELEMENTS": "muted cyan water, one distant shoreline, and clear sky limited to the photographic window",
+        "MAIN_TEXT": "CROSSING",
+        "SECONDARY_TEXT": "Steel across open water / A route between shores",
+        "ACCENT_SYMBOL": "index 24 with a small square",
+        "WARDROBE_STYLE": "no people and no traffic; structural engineering is the single photographic subject"
+      }
+    },
+    {
+      "case_name": "alpine-funicular",
+      "values": {
+        "SUBJECT": "a single vintage rust-red funicular car climbing a dramatically steep mountain track",
+        "SUBJECT_ACTION": "advancing toward the low camera so the car and converging rails break through the photo window and headline",
+        "PRODUCT_OR_PROP": "cream window frames, exposed steel rails, a central cable channel, and geometric front lamps",
+        "LOCATION": "a high alpine incline above a quiet valley",
+        "BACKGROUND_ELEMENTS": "one muted blue mountain ridge, pale sky, and sparse trackside grass within the lower rectangle",
+        "MAIN_TEXT": "ASCENT",
+        "SECONDARY_TEXT": "Climbing the upper line / Mountain transit study",
+        "ACCENT_SYMBOL": "index 31 with a centered bullet",
+        "WARDROBE_STYLE": "no passengers visible; archival transport photography with the vehicle as the lone hero"
+      }
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "style_name": "Amber Ring Wearable Campaign",
+  "style_slug": "amber-ring-wearable-campaign",
+  "style_version": "1.1",
+  "style_summary": "A premium sports-wearable launch campaign: low-key studio photography of athletic hands, wrists and bodies on a glowing amber-to-near-black backdrop, with translucent frosted-glass rings, arcs and panes floating in the photo around one hero wearable, and a bold white geometric wordmark whose first round letter is an open ring.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "athlete or body part carrying the scene",
+    "SUBJECT_ACTION": "sport action or gesture",
+    "PRODUCT_OR_PROP": "the hero wearable product and its exact design",
+    "LOCATION": "studio set and backdrop treatment",
+    "BACKGROUND_ELEMENTS": "the frosted-glass geometry for this frame (rings, arcs, panes, plinth)",
+    "MAIN_TEXT": "short fictional brand wordmark",
+    "SECONDARY_TEXT": "small supporting label words",
+    "ACCENT_SYMBOL": "how the ring motif is built into the wordmark",
+    "WARDROBE_STYLE": "athlete clothing and styling",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Low-key studio photography on a warm radial backdrop: glowing amber and burnt orange light bloom fading into deep brown and near-black edges.",
+    "Strong warm rim light and backlight carve the athlete's skin, muscles and the product; faces and bodies fall partly into deep shadow (chiaroscuro).",
+    "One hero wearable product is always the sharpest, most focused point of the frame, worn on the body or shown as a still life.",
+    "Translucent frosted-glass geometry floats inside the photo as thick physical objects: concentric rings or discs, thick arcs or a grid of panes, with visible thickness, bevelled edges, real refraction and soft blur of the body behind, never glowing wireframe outlines.",
+    "The glass geometry is centred on or radiates from the product, so the graphic device and the product read as one system.",
+    "Bodies are cropped tightly and dynamically: a forearm, a raised hand, a torso or a mid-action athlete; no full environmental scenes.",
+    "One white geometric sans-serif wordmark in medium weight with generous letter spacing, small and restrained, placed at the bottom or side, with the first round letter drawn as an open ring echoing the glass rings.",
+    "Optional tiny clean white sans labels (one or two words, or a short stacked list) sit on glass panes or in a corner; very sparse text hierarchy.",
+    "Palette: amber, burnt orange, deep brown, near-black, white type, plus one saturated signal red-orange accent on the product strap.",
+    "Mood: premium tech launch, focused, kinetic, minimal; image-first with generous dark negative space."
+  ],
+  "source_content_to_avoid": [
+    "The source brand wordmark and its exact letterforms; any real watch or sport brand.",
+    "The source basketball player, basketball, dribbling pose and orange-and-navy basketball jersey.",
+    "The source round black smartwatch with a red silicone strap and its exact dial face.",
+    "The source label words and the source four-word stacked list.",
+    "The exact source layouts: dribble with rings at the wrist, cross-shaped pane grid over a torso, raised open palm, watch on a black plinth band.",
+    "Any watermark, platform mark, QR code or creator identity."
+  ],
+  "visual_deconstruction": {
+    "overall_style": "Photographic sports-tech product campaign with integrated 3D glass graphic geometry.",
+    "composition": "One tight body crop or product still life per frame; glass geometry centred on the product; wordmark anchors a bottom or side corner.",
+    "camera": "Studio lens, mid to close range, slight low or side angle, shallow depth of field.",
+    "typography": "Bold geometric white sans wordmark with a ring-letter; tiny clean sans labels.",
+    "color": "Amber/burnt-orange light bloom into near-black, white type, one red-orange accent.",
+    "graphic_elements": "Frosted translucent glass rings, arcs and panes with refraction and glowing edges.",
+    "texture_lighting": "Smooth studio photography, warm rim light, soft haze, glossy sweat highlights, no grain.",
+    "mood": "Premium, focused, kinetic, minimal."
+  },
+  "composition": [
+    "Use one of four frame types: athlete in action with rings centred on the wrist; a grid of frosted panes laid over a torso with the product sharp in the centre pane; a raised forearm or hand with rings radiating around it; a product still life on a dark plinth with glass arcs behind.",
+    "Keep 35-55 percent dark negative space; the amber glow sits behind the product or the athlete's silhouette.",
+    "Recompose each ratio independently; in 16:9 move the subject to one third and give the wordmark the open side."
+  ],
+  "typography": [
+    "One white geometric sans wordmark in medium weight with generous letter spacing, all caps, small and restrained (about one fifth of the frame width), bottom or side.",
+    "The first round letter of the wordmark is an open ring arc, matching the glass rings.",
+    "Secondary labels are tiny white clean sans, sentence case, one or two words each, or a stacked list of up to four words in a corner."
+  ],
+  "color_palette": {
+    "amber_glow": "#F08A2E",
+    "burnt_orange": "#B4521C",
+    "deep_brown": "#3A1A0C",
+    "near_black": "#0B0705",
+    "signal_red_orange": "#E8452A",
+    "white_type": "#FFFFFF",
+    "usage": "Near-black and deep brown about 50 percent, amber and burnt orange glow about 40 percent, red-orange accent only on the product strap, white only for type and glass edges."
+  },
+  "image_treatment": [
+    "Clean high-end studio photography with warm rim light and soft atmospheric haze.",
+    "Glass geometry is physically rendered: frosted translucency, refraction of the body behind it, thick bevelled edges catching white-gold light.",
+    "Skin has natural texture and light sweat sheen; no plastic CGI skin."
+  ],
+  "design_rules": [
+    "The product and the glass geometry form one focal system.",
+    "Never more than one wordmark and two short label groups per frame.",
+    "Keep the same product design and wordmark across a campaign set.",
+    "Glass geometry must be physically rendered with refraction, never as flat outlines or UI rings.",
+    "Warm light only: every frame is lit amber/burnt orange against near-black; no cool fill light."
+  ],
+  "do": [
+    "Make the glass read as real glass by showing refraction and blur of what is behind it.",
+    "Keep anatomy correct: five fingers, natural wrists and joints.",
+    "Spell the wordmark exactly and keep its ring letter consistent.",
+    "Keep the product design identical across a set, including the dial graphic."
+  ],
+  "avoid": [
+    "Cool blue or neon palettes, flat vector graphics or UI overlays.",
+    "Busy gyms, stadiums, crowds or outdoor scenes.",
+    "Extra logos, real brand marks, dense copy, watermarks.",
+    "Glowing wireframe rings, light trails or neon outlines instead of glass; heavy oversized wordmarks."
+  ],
+  "prompt_template": "Create one finished {ASPECT_RATIO} sports-wearable launch campaign image in the \"Amber Ring Wearable Campaign\" visual style. Full-bleed photographic poster, not a mockup.\n\nStyle fidelity anchors (highest priority):\n{STYLE_FIDELITY_ANCHORS}\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nHero product: {PRODUCT_OR_PROP}\nSet and backdrop: {LOCATION}\nGlass geometry: {BACKGROUND_ELEMENTS}\nWardrobe/styling: {WARDROBE_STYLE}\nWordmark: the only large text is exactly \"{MAIN_TEXT}\", once, in white medium-weight geometric sans-serif capitals with generous letter spacing, small and restrained; {ACCENT_SYMBOL}\nSmall labels: {SECONDARY_TEXT}\n\nStyle rules:\n- Composition: one tight body crop or product still life; the hero product is the sharpest point; the frosted-glass geometry is centred on or radiates from the product; 35-55 percent dark negative space; the wordmark anchors a bottom or side corner on the open side.\n- Typography: one restrained medium-weight white geometric sans wordmark with an open-ring first round letter, about one fifth of the frame width; any labels are tiny clean white sans, one or two words each or a short stacked list.\n- Color: glowing amber and burnt-orange radial light fading into deep brown and near-black; one saturated red-orange accent on the product strap; white only for type and glass highlights.\n- Texture and lighting: high-end studio photography, strong warm rim light and backlight, soft haze, natural skin texture with light sweat sheen; thick translucent frosted glass with visible thickness, real refraction, soft blur of what is behind it and bright bevelled edges.\n- Graphic elements: only physical frosted-glass rings, arcs, panes or a dark plinth; no flat vector shapes, UI, icons or frames.\n\nAvoid: {SOURCE_CONTENT_TO_AVOID}; no basketball, no real brand logos, no cool blue or neon colours, no busy gyms or crowds, no extra text, no misspelled or duplicated wordmark, no malformed hands or extra fingers, no plastic CGI skin, no glowing wireframe rings or light trails, no heavy oversized wordmark, no watermark.\n\nImportant content rule: match the style first, then change the source content: new athlete, new sport action, new product design and new words, while preserving every style fidelity anchor.",
+  "negative_prompt": "source brand wordmark, real brand logos, basketball, basketball jersey, red silicone strap copy, source label words, cool blue palette, neon, flat vector shapes, UI overlay, busy gym, stadium, crowd, outdoor scene, extra text, misspelled wordmark, duplicated wordmark, malformed hands, extra fingers, plastic CGI skin, heavy grain, watermark, QR code",
+  "examples": [
+    {
+      "case_name": "jab-orbit",
+      "values": {
+        "SUBJECT": "a lean adult boxer with dark brown skin, shown from the chest up in side profile, face partly in shadow",
+        "SUBJECT_ACTION": "throwing a fast straight jab toward the camera side, the lead forearm extended and sharp, the rear hand guarding the chin",
+        "PRODUCT_OR_PROP": "the GYRE watch: a round smartwatch with a matte graphite titanium case, a thin brushed bezel, and a black glass dial showing exactly one complete, closed, thin orange circle concentric with the dial (a full 360-degree ring, no gap, no arc, no numbers), on a signal red-orange woven sport strap, worn on the extended lead wrist above white hand wraps",
+        "LOCATION": "dark studio with a glowing amber light bloom behind the boxer's shoulders fading to near-black",
+        "BACKGROUND_ELEMENTS": "three thick concentric discs/rings of frosted glass floating in space, centred on the watch, each with visible physical thickness (about a finger thick), bevelled polished edges catching white-gold light and a satin-frosted face; the boxer's arm and torso seen through the glass are clearly refracted, offset and softly blurred, not hidden; real glass, not glowing outlines or light trails",
+        "MAIN_TEXT": "GYRE",
+        "SECONDARY_TEXT": "none",
+        "ACCENT_SYMBOL": "the G is drawn as an open ring arc with a short inward bar; the wordmark is set in a medium-weight (not heavy) geometric sans with generous letter spacing, small and restrained, about one fifth of the frame width; place the wordmark at the bottom left with a wide margin",
+        "WARDROBE_STYLE": "black sleeveless training top, white hand wraps, no gloves"
+      }
+    },
+    {
+      "case_name": "set-position-panes",
+      "values": {
+        "SUBJECT": "an adult female sprinter with light olive skin and a lean, wiry runner's build, short dark hair tied back, cropped from shoulders to waist, her face mostly turned down and in shadow",
+        "SUBJECT_ACTION": "in the crouched set position, one forearm crossing the frame with the wrist turned toward the camera",
+        "PRODUCT_OR_PROP": "the GYRE watch: a round smartwatch with a matte graphite titanium case, a thin brushed bezel, and a black glass dial showing exactly one complete, closed, thin orange circle concentric with the dial (a full 360-degree ring, no gap, no arc, no numbers), on a signal red-orange woven sport strap",
+        "LOCATION": "near-black studio with an amber glow rising from below the body",
+        "BACKGROUND_ELEMENTS": "a 3 by 3 grid of thick frosted-glass panes with bevelled edges laid at a slight angle over the torso; every pane blurs and refracts the body behind it except the centre pane, which is clear and shows the watch perfectly sharp",
+        "MAIN_TEXT": "GYRE",
+        "SECONDARY_TEXT": "the tiny words \"Pace\" on the upper-left pane and \"Recovery\" on the right pane, white clean sans",
+        "ACCENT_SYMBOL": "the G is drawn as an open ring arc with a short inward bar; the wordmark is set in a medium-weight (not heavy) geometric sans with generous letter spacing, small and restrained, about one fifth of the frame width; place the wordmark at the bottom right with a wide margin",
+        "WARDROBE_STYLE": "charcoal racerback crop top"
+      }
+    },
+    {
+      "case_name": "toss-rise",
+      "values": {
+        "SUBJECT": "a tennis player's forearm and hand rising vertically from the bottom edge of the frame, natural five fingers",
+        "SUBJECT_ACTION": "the hand has just released a ball upward for a serve; the yellow-green ball floats slightly out of focus above the fingertips",
+        "PRODUCT_OR_PROP": "the GYRE watch: a round smartwatch with a matte graphite titanium case, a thin brushed bezel, and a black glass dial showing exactly one complete, closed, thin orange circle concentric with the dial (a full 360-degree ring, no gap, no arc, no numbers), on a signal red-orange woven sport strap, on the raised wrist",
+        "LOCATION": "dark studio with a big amber glow behind the hand",
+        "BACKGROUND_ELEMENTS": "four wide flat frosted-glass rings radiating horizontally around the forearm like ripples in a tilted plane, partially refracting the arm",
+        "MAIN_TEXT": "GYRE",
+        "SECONDARY_TEXT": "none",
+        "ACCENT_SYMBOL": "the G is drawn as an open ring arc with a short inward bar; the wordmark is set in a medium-weight (not heavy) geometric sans with generous letter spacing, small and restrained, about one fifth of the frame width; place the wordmark mid-left on the open dark side",
+        "WARDROBE_STYLE": "bare forearm with a thin black sweatband above the watch"
+      }
+    },
+    {
+      "case_name": "plinth-arcs",
+      "values": {
+        "SUBJECT": "no person; product still life",
+        "SUBJECT_ACTION": "the watch stands upright at a three-quarter angle, its face catching a glint of amber light",
+        "PRODUCT_OR_PROP": "the GYRE watch: a round smartwatch with a matte graphite titanium case, a thin brushed bezel, and a black glass dial showing exactly one complete, closed, thin orange circle concentric with the dial (a full 360-degree ring, no gap, no arc, no numbers), on a signal red-orange woven sport strap, strap curved underneath",
+        "LOCATION": "amber-to-black studio gradient above a solid matte black plinth that fills only the lower sixth of the frame; the watch sits small, about one third of the frame width, with wide dark space around it",
+        "BACKGROUND_ELEMENTS": "two thick frosted-glass half-arcs and one small full ring standing behind the watch at different depths, glowing at their edges",
+        "MAIN_TEXT": "GYRE",
+        "SECONDARY_TEXT": "a tiny stacked list at the top right reading \"Pace\", \"Heart\", \"Sleep\", \"Load\" on four lines",
+        "ACCENT_SYMBOL": "the G is drawn as an open ring arc with a short inward bar; the wordmark is set in a medium-weight (not heavy) geometric sans with generous letter spacing, small and restrained, about one fifth of the frame width; place the wordmark small and centred on the black plinth front",
+        "WARDROBE_STYLE": "none"
+      }
+    }
+  ]
+}

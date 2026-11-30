@@ -1,0 +1,160 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 22",
+  "style_slug": "chromatic-gesture-characters-part-22",
+  "style_summary": "Part 22 of Chromatic Gesture Characters: making the invisible visible: sound as solid wave rings, wind filling an empty coat, time flowing down a clock face and a scent condensed into a profile.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-specific content exclusions",
+    "SUBJECT": "New character identity and a small number of theme-bearing objects",
+    "ACTION": "Readable physical interaction and emotional expression",
+    "DESIGN_DIRECTION": "The case concept and its visible contribution to hierarchy and silhouette",
+    "PALETTE_DIRECTION": "Roles of saturated colors within the shared chromatic system",
+    "MAIN_TEXT": "Only visible wording, exact uppercase spelling without added punctuation",
+    "PORTRAIT_PLAN": "Composition intention for the 9:16 image",
+    "LANDSCAPE_PLAN": "Composition intention for the 16:9 image"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build monumental asymmetric organic silhouettes from interlocking circles, flattened capsules, wedges and flowing contour cuts; exaggerate scale and reduce anatomy into expressive graphic masses.",
+    "[CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing.",
+    "[CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground.",
+    "[CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic.",
+    "[CORE] Let one clear visual relationship carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space.",
+    "[FLEX] Invisible phenomena can become solid graphic forms. A figure may be partial, absent or implied through negative space. Preserve simple shapes and one immediately legible surreal transformation.",
+    "[FLEX] Explore solid acoustic rings, an inflated empty coat, a flowing clock face and a fragrance plume shaped like a profile. Use different focal scales and asymmetric directions.",
+    "[FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions.",
+    "Part 9 content: three-ball juggler, shoe tying, horseshoe magnet and elephant fountain; replace these concepts.",
+    "Part 10 content: rolling pin cook, percussionist, magnifying eye and chameleon; replace these concepts.",
+    "Part 11 content: squeezed citrus, roller skater, lantern carrier and pelican; replace these concepts.",
+    "Part 12 content: paper airplane release, archer, abacus and seal with ball; replace these concepts.",
+    "Part 13 content: conductor, puzzle pieces, mushroom and woodpecker; replace these concepts.",
+    "Part 14 content: zipper, weightlifting, watering a flower and kangaroo; replace these concepts.",
+    "Part 15 content: cello, sweeping broom, yo-yo and flamingo; replace these concepts.",
+    "Part 16 content: pancake flip, handbell, jump rope and whale; replace these concepts.",
+    "Part 17 content: bubble blowing, flag bearer, typewriter and pangolin; replace these concepts.",
+    "Part 18 content: boxing, ice cream cone, combing hair and sea turtle; replace these concepts.",
+    "Part 19 content: tennis, opening mail, wrench and owl; replace these concepts.",
+    "Part 20 content: coffee grinder, ribbon dancer, rubber stamp and walrus; replace these concepts.",
+    "Part 21 content: sleeping face island and boat, palm staircase, cosmic eye and bird shadow; replace these concepts."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part 22: four different visual metaphors for invisible phenomena: sound as solid rings, wind as an occupant of an empty coat, time as a flowing clock, scent as an emerging face."
+  },
+  "composition": {
+    "hierarchy": "Surreal spatial relationship first, radically different scales and silhouettes second, small caption third. Keep visual complexity low.",
+    "negative_space": "Use paper gaps to separate limbs and objects and to carry the caption; no decorative panel framing.",
+    "ratio_adaptation": "Use the applicable case plan. Portrait may stack or climb; landscape may unfold or stretch. Do not crop a finished portrait to fill the landscape."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside, approximately 4 to 7 percent of image height as a complete text block, subordinate to the illustration",
+    "copy": "Render MAIN_TEXT verbatim once. Line breaks are flexible; no additional punctuation, byline, labels or fabricated logo."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Each case gives an invisible phenomenon a distinct physical form; avoid repeating anatomy-as-landscape ideas or everyday tool actions.",
+    "Keep limb and hand anatomy intentionally simplified but physically readable; no accidental extra appendages.",
+    "Surreal transformations must be deliberate and readable; avoid random floating accessories or busy fantasy scenery.",
+    "Keep the exact short caption clearly readable with generous separation from the focal face and object.",
+    "Produce a full-bleed artwork on off-white paper, without a framed mockup or photographic scene.",
+    "Keep color count controlled and reduce background detail to marks necessary for the case."
+  ],
+  "do": [
+    "Use large asymmetric masses with small facial marks.",
+    "Use white gaps as structural parts of the gesture.",
+    "Recompose both ratios deliberately.",
+    "Keep texture integrated with ink and preserve clean silhouette contours."
+  ],
+  "avoid": [
+    "Copying the source character, angry pose, steam icons or signature.",
+    "Photorealistic people, shiny toy renderings, generic cute mascots or outlined cartoons.",
+    "Huge headline typography, dense labels, decorative stars and extra logos.",
+    "Four identical centered seated poses with different accessories.",
+    "Repeating the prior person-holding-an-oversized-tool format; mere accessory substitution does not meet this brief."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} surreal editorial poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nSPATIAL RELATIONSHIP AND EMOTION: {ACTION}\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: if 9:16, follow this portrait direction: {PORTRAIT_PLAN} If 16:9, follow this landscape direction: {LANDSCAPE_PLAN} Use only the plan appropriate to the requested ratio. Make a coherent single image with natural paper margins.\n\nTEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. Flexible line breaks in a meaningful empty pocket. No other text or logo.\n\nPRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no additional words, signatures, logos, watermark, angry source character, steam puffs, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, coarse canvas weave, oversized headline or gratuitous decoration.",
+  "negative_prompt": "Source angry man, steam puffs, original caption, creator oval stamp, copied identity, watermark, logo, extra text, punctuation, extra limbs, disconnected grips, glossy 3D toy, photorealism, outlined cartoon, coarse weave, distress scratches, huge headline, clutter, frames, poster mockup; no previous saxophone, pear, umbrella, book, dough, bicycle, dog walker, camera, topiary, diver, chess knight or box-stack concepts. No pottery wheel, kite, accordion or stretching cat. No tea pouring, needle thread, bowling or snail. No paint roller, padlock/key, tightrope or toucan. No origami, headphones, canoe or crab. No folding fan, telescope, hourglass or curled fox. No juggling balls, sneaker tying, magnet or elephant fountain. No rolling pin, drum, magnifying glass or chameleon. No squeezed citrus, roller skates, lantern or pelican. No paper airplane, bow and arrow, abacus or seal. No conductor, jigsaw puzzle, mushroom or woodpecker. No zipper, barbell, watering can or kangaroo. No cello, broom, yo-yo or flamingo. No frying pan, handbell, jump rope or whale. No bubble wand, flag, typewriter or pangolin. No boxing gloves, ice cream cone, comb or sea turtle. No tennis racket, envelope, wrench or owl. No coffee grinder, ribbon dance, rubber stamp or walrus. No ordinary activity-with-prop substitution. No face island, hand staircase, eye orbit or bird shadow.",
+  "examples": [
+    {
+      "case_name": "make-it-resonate",
+      "values": {
+        "SUBJECT": "A cropped hot-pink human profile with a small open black mouth. Three thick solid coral-to-pink concentric acoustic arcs expand outward from the mouth, like curved sculptural slabs separated by offwhite gaps. Tiny cobalt collar and emerald shoulder.",
+        "ACTION": "Speech becomes tangible geometry: three arcs grow larger with distance from mouth, all sharing the mouth as their implied center. No musical instrument, microphone, speech bubble, letters inside arcs or extra faces.",
+        "DESIGN_DIRECTION": "Use radical scale and a side-facing cropped profile against broad solid sound arcs. Acoustic expansion becomes the entire composition rather than decorative sound lines.",
+        "PALETTE_DIRECTION": "Hot pink dominates with adjacent coral gradient, cobalt and emerald counterweights, reduced near-black accents and ample offwhite paper. Fine ink grain, localized dark spray shading, crisp graphic contours.",
+        "MAIN_TEXT": "MAKE IT RESONATE",
+        "PORTRAIT_PLAN": "Profile rises along left lower edge facing right and slightly up, three thick arcs fan upward and right; caption in upper-left paper pocket.",
+        "LANDSCAPE_PLAN": "Small cropped profile at far left faces right; three thick pink/coral arcs expand across middle and right, wide paper slots between them; caption lower right."
+      }
+    },
+    {
+      "case_name": "worn-by-the-wind",
+      "values": {
+        "SUBJECT": "One enormous empty hot-pink coat inflated into a round curved sail-like volume, coral inner lining, two hollow sleeves, a visibly empty emerald neck opening and one cobalt hem fold. No person, head, hands, legs, hanger or mannequin.",
+        "ACTION": "The invisible wind appears to wear the coat. Open neck and open cuffs reveal offwhite paper through the garment, two sleeves sweep in opposite directions and the hem lifts. No wind streaks, flags, ribbons or background scenery.",
+        "DESIGN_DIRECTION": "A lively gesture without a body: empty openings establish absence while asymmetric inflated coat masses establish force. Keep clothing flat graphic, not a product photograph.",
+        "PALETTE_DIRECTION": "Hot pink dominates with adjacent coral gradient, cobalt and emerald counterweights, reduced near-black accents and ample offwhite paper. Fine ink grain, localized dark spray shading, crisp graphic contours.",
+        "MAIN_TEXT": "WORN BY THE WIND",
+        "PORTRAIT_PLAN": "Coat floats diagonally up the tall frame, one sleeve high right and the other lower left, neck opening plainly empty; caption in upper-left gap.",
+        "LANDSCAPE_PLAN": "Coat stretches across frame, sleeves reaching left and right at unequal heights; large hollow neck at upper middle and lifted hem below; caption upper right."
+      }
+    },
+    {
+      "case_name": "take-your-time",
+      "values": {
+        "SUBJECT": "One giant hot-pink circular clock face with precisely two simple black hands and no numerals or tick marks, resting over the edge of a small emerald geometric shelf. The lower half of the clock flows downward as a single broad coral-pink viscous tongue ending in a cobalt-edged pool.",
+        "ACTION": "Time appears to flow physically. Clock has a round upper contour and two connected black hands around one central pivot; lower pink rim stretches continuously into the wide descending sheet and pool. No people, hourglass, extra clocks, droplets or text on dial.",
+        "DESIGN_DIRECTION": "Rigid green ledge confronts flowing pink time, one continuous asymmetrical silhouette. Treat softened clock as flat cut-paper illusion with local dark fold shading, no glossy liquid.",
+        "PALETTE_DIRECTION": "Hot pink dominates with adjacent coral gradient, cobalt and emerald counterweights, reduced near-black accents and ample offwhite paper. Fine ink grain, localized dark spray shading, crisp graphic contours.",
+        "MAIN_TEXT": "TAKE YOUR TIME",
+        "PORTRAIT_PLAN": "Round clock upper middle, shelf small beneath it, broad flowing tongue descends through lower half to pool; caption upper left.",
+        "LANDSCAPE_PLAN": "Clock left of center on narrow shelf, flowing pink tongue sweeps diagonally down and right into a broad flat pool; caption in upper right paper."
+      }
+    },
+    {
+      "case_name": "a-trace-of-you",
+      "values": {
+        "SUBJECT": "One small cobalt perfume bottle with emerald flat shoulders and a simple open short neck, no cap or label. A single enormous hot-pink and coral fragrance plume rises from its neck and becomes a calm human profile facing left, with one tiny black closed eyelid and a clear nose-lips-chin contour.",
+        "ACTION": "Scent itself forms the face; plume is connected continuously to the bottle opening by a tapered pink stem. No solid head, neck, hair, body, hands, smoke clouds or second face. Lower plume curls once while upper contour resolves into profile.",
+        "DESIGN_DIRECTION": "Small rigid bottle versus gigantic soft profile: memory appears in fragrant air, drawn as a crisp organic silhouette with matte gradient grain, not realistic smoke.",
+        "PALETTE_DIRECTION": "Hot pink dominates with adjacent coral gradient, cobalt and emerald counterweights, reduced near-black accents and ample offwhite paper. Fine ink grain, localized dark spray shading, crisp graphic contours.",
+        "MAIN_TEXT": "A TRACE OF YOU",
+        "PORTRAIT_PLAN": "Bottle low center, one connected plume rises tall and curves to form left-facing profile across upper half; caption upper right clear paper.",
+        "LANDSCAPE_PLAN": "Bottle lower left, connected plume sweeps right then rises into enormous left-facing profile on right half; caption upper left."
+      }
+    }
+  ]
+}

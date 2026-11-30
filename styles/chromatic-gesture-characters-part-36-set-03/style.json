@@ -1,0 +1,123 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters Part36 Set03 — Beyond the Frame",
+  "style_slug": "chromatic-gesture-characters-part-36-set-03",
+  "style_summary": "Elastic human silhouettes activate graphic space: push a frame open, meet across distance, step out of a circuit, and rest across pause bars. Preserve pink/coral, cobalt, emerald, matte black expression and fine print texture while liberating anatomy and hierarchy.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined priority anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Joined previous-content exclusions",
+    "SCENE": "Character count, action and spatial relationship",
+    "DESIGN_DIRECTION": "Case-specific visual proposition and meaning",
+    "PORTRAIT_PLAN": "Tall composition",
+    "LANDSCAPE_PLAN": "Wide composition",
+    "MAIN_TEXT": "Exact small caption"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Bold asymmetric cut-paper-like silhouettes built from broad curves, wedges and rounded folded masses. Graphic shapes first, anatomy elastically exaggerated but connected and legible.",
+    "[CORE] Saturated hot pink shifting into coral red for exposed skin, emerald and cobalt for clothing, near-black for compact hair, simple expressions and broad shoes; neutral off-white paper. Warm and cool blocks interlock; no fixed percentage or dominant body part.",
+    "[CORE] Economical black eyes or eyelid marks, brows and mouth. No white eye shapes or detailed facial modeling. Expressive faces are small components of a larger gestural silhouette when the concept benefits.",
+    "[CORE] Matte screen-print finish: fine low-contrast stipple inside color blocks, smooth localized coral-pink gradients and restrained soft darkening at overlap. Clean contours; no glossy 3D, inflated toy shading or coarse distress.",
+    "[FLEX] Freely vary head/body/hand/foot scale, posture, crop and viewpoint to make each action structural. Long limbs, small heads and body-dominant pictures explicitly allowed. No giant-head template.",
+    "[FLEX] Use a single graphic spatial device as an active part of the gesture: deforming boundary, handshake across a gap, looping track, or two pause bars used as supports. Keep contact mechanically readable.",
+    "[FLEX] Four distinct silhouettes and spatial rhythms: compressed zigzag expanding outward, two opposing reaches, a decisive diagonal step, and a loose reclining curve. Leave generous paper breathing room."
+  ],
+  "source_content_to_avoid": [
+    "Original angry face, giant ear, nostril steam, caption and artist stamp.",
+    "Part36 Set02 face knot, mouth-cover, breath ribbon and face-covering palms.",
+    "Repetitive central enormous head on a tiny body; previous dog, baby, chair and flower stories.",
+    "Screenshot chrome, brands, signatures, decorative icons, explanatory arrows or extra captions."
+  ],
+  "visual_deconstruction": {
+    "observed": "Prior batch preserved palette/grain but repeated dominant oval heads. User explicitly releases head-body ratio and asks for better creative direction.",
+    "reuse": "Keep shape grammar, limited palette, expressive black marks and matte print. Proportions and spatial hierarchy are open.",
+    "new_contribution": "Each story changes the body silhouette and use of paper space; device and gesture are causally connected."
+  },
+  "composition": {
+    "hierarchy": "Read the whole gestural silhouette and its interaction before face and small caption.",
+    "space": "Paper gaps show frame expansion, distance between people, track departure and rest between supports.",
+    "ratios": "Independently stage tall and wide versions. Keep concept and style, not identical placement."
+  },
+  "typography": {
+    "family": "Bold compact grotesk sans-serif",
+    "scale": "Quiet uppercase aside, about 2-3 percent of height",
+    "copy": "Exact MAIN_TEXT once, no punctuation or other words."
+  },
+  "color_palette": {
+    "paper": "#F2F1EB",
+    "pink": "#EF46BD",
+    "coral": "#F53535",
+    "cobalt": "#293BA0",
+    "emerald": "#137C60",
+    "ink": "#0E0F0E"
+  },
+  "image_treatment": {
+    "medium": "Flat expressive editorial screen-print poster",
+    "texture": "Fine low-contrast ink grain roughly 1-2 pixels at 1500px short edge in colored and black forms; nearly plain paper. No coarse distress.",
+    "light": "Local soft airbrush overlap shading and warm pink-to-coral gradients. No global 3D volume or toy gloss."
+  },
+  "design_rules": [
+    "One legible action and one graphic device per case.",
+    "Anatomical exaggeration supports meaning; hands, feet and limbs have clear ownership.",
+    "All cases must have substantially different overall silhouettes and spatial relations.",
+    "Exact small caption; no creator or brand marks.",
+    "Recompose independently for both ratios."
+  ],
+  "do": [
+    "Stretch and fold the body to make the concept visible.",
+    "Use negative space as a meaningful gap or route.",
+    "Keep the graphic color and black-expression vocabulary."
+  ],
+  "avoid": [
+    "Giant head repeated in every scene.",
+    "Passive prop held by an otherwise generic character.",
+    "Glossy toy rendering, white eyeballs, extra limbs, unreadable contacts.",
+    "Busy landscape scenery or decorative symbols."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} editorial art poster on neutral off-white paper.\nSTYLE SYSTEM:\n{STYLE_FIDELITY_ANCHORS}\n\nSCENE: {SCENE}\nDESIGN INTENTION: {DESIGN_DIRECTION}\n\nCOMPOSITION: For 9:16 use {PORTRAIT_PLAN} For 16:9 use {LANDSCAPE_PLAN} Follow only the requested ratio. Head/body ratios are deliberately open. Make the whole-body action and spatial relationship immediately readable.\n\nTEXT: Exactly \"{MAIN_TEXT}\" once, no quotation marks or punctuation. Small bold black uppercase grotesk aside in free paper, about 2-3 percent canvas height, never cover the action. No other words or logos.\n\nPRINT FINISH: crisp bounded cut-shape contours, flat broad color masses, hot pink-to-coral local gradients, restrained soft darkening only at overlaps. Fine low-contrast stochastic print stipple within color, nearly plain paper. Expressive graphic print, no toy-like inflated volume, no realistic flesh or detailed features.\n\nREPLACE THESE CONTENTS:\n{SOURCE_CONTENT_TO_AVOID}\nOne clear action. No explanatory arrows, extra symbols, clutter, disconnected anatomy or white eyes.",
+  "negative_prompt": "Repeated huge oval head and tiny body, white sclera, glossy 3D toy, fine realistic anatomy, clothing seams, laces, clutter, arrows, extra wording, brand, watermark, disconnected hands, accidental extra limbs, coarse distressed texture.",
+  "examples": [
+    {
+      "case_name": "make-room",
+      "values": {
+        "SCENE": "ONE adult with a modest pink/coral head, tiny black eyes and determined mouth, long supple pink forearms, green shirt and oversized folded cobalt legs. Entire person is folded into an angular zigzag inside ONE thin black rectangular frame. Both pink palms press against the left and right frame rails at visibly bowed-out contact points; shoulders and elbows push outward, bent knees occupy the lower half. The frame deforms elastically outward under the hands, opening space. No broken fragments, no extra frame.",
+        "DESIGN_DIRECTION": "Self-permission to take up space. The boundary visibly yields to the body's outward force. Dominant folded legs and pushing arms, head about one fifth of the figure height. Frame is graphic structure, not a room or jail.",
+        "PORTRAIT_PLAN": "Tall narrow frame fills most height; body's bent knees stack diagonally below small head; broad palms bow frame sides outward at middle. Caption above-left outside frame. All frame sides visible.",
+        "LANDSCAPE_PLAN": "Wide shallow frame forces body into low zigzag; long arms spread to bowed left/right rails, knees folded across bottom. Head small near upper-center. Caption upper-left paper. Keep bent rails/contact obvious.",
+        "MAIN_TEXT": "MAKE ROOM"
+      }
+    },
+    {
+      "case_name": "meet-halfway",
+      "values": {
+        "SCENE": "Exactly TWO adults on opposite sides of a clean central paper gap. Each has a small pink head, simple black face, green/cobalt asymmetric clothing and black shoes. Both lean toward the gap. ONE extraordinarily long pink arm from each person reaches into the center; their two broad hands clasp in ONE clear handshake exactly between them. Other arms fold behind each person's back, avoiding extra central hands. Bodies remain separate with open paper below their meeting arms. Heads small; arms and hands are the main pink masses.",
+        "DESIGN_DIRECTION": "Connection requires both sides to reach. A pair of sweeping opposed bodies forms an almost-bridge, completed by the central handshake. The hands touch decisively; gap remains open beneath. Warm human connection rather than tug-of-war.",
+        "PORTRAIT_PLAN": "Two figures enter from lower-left and upper-right on offset diagonals. Long arms arc toward a large central handshake across open paper. Small heads look at one another. Caption upper-left.",
+        "LANDSCAPE_PLAN": "Figures near left/right outer thirds lean inward; long pink arms extend horizontally to central handshake. Feet anchored near bottom, paper gap below the arms. Caption upper-left.",
+        "MAIN_TEXT": "MEET HALFWAY"
+      }
+    },
+    {
+      "case_name": "another-way",
+      "values": {
+        "SCENE": "ONE adult with a small pink/coral head, emerald shirt, boldly elongated cobalt legs, two large pink hands swinging freely and broad black shoes. On the off-white ground is ONE bold flat black closed elliptical walking track, clearly a simple printed ring, with a few small off-white shoeprint cutouts following its loop. The character takes ONE decisive oversized stride outward across the front-right track edge: rear shoe touches the loop, leading shoe lands clearly OUTSIDE it in open paper. Torso leans in the new outward direction. No arrows, no road environment.",
+        "DESIGN_DIRECTION": "Breaking a repetitive habit through one different step. Dominant sweeping legs bridge the boundary of a closed loop. The single outside step must be unmistakable without relying on copy. Confident forward gaze, head small.",
+        "PORTRAIT_PLAN": "Slightly overhead viewpoint; track occupies lower-middle, body rises diagonally from it, one huge leading shoe projects toward bottom-right outside loop with a clear paper gap beyond its edge. Small head near upper-left. Caption upper-left paper.",
+        "LANDSCAPE_PLAN": "Elliptical loop lies left-center, rear shoe on its right arc; enormously extended front leg steps into right third open paper, shoe clearly beyond loop. Body diagonal above. Caption upper-left.",
+        "MAIN_TEXT": "ANOTHER WAY"
+      }
+    },
+    {
+      "case_name": "pause-has-purpose",
+      "values": {
+        "SCENE": "ONE adult reclining loosely across the tops of TWO thick parallel BLACK VERTICAL RECTANGULAR BARS, an unmistakable pause symbol. The equal-height separated bars stand on off-white paper and have no connecting seat. Figure has a small pink/coral head and long curved emerald torso with cobalt legs. Back/shoulders rest on left bar top, bent knees rest on right bar top; hips sag comfortably across the open gap. One pink arm drapes downward into that gap, the other rests behind head; two black shoes hang at the right. Closed black eyelids and soft smile. No sofa, hammock fabric, screens or clocks.",
+        "DESIGN_DIRECTION": "Pause is a structure that supports you. The familiar two-bar graphic becomes a resting place through body contact. Dominant relaxed long-body curve and two severe upright bars, not a giant head. Calm absurdity with readable support.",
+        "PORTRAIT_PLAN": "Two tall equal black bars fill lower two-thirds; reclining figure curves across their top edges in upper-middle, small pink head left and bent legs right, one dangling pink arm into central gap. Caption in upper-left paper.",
+        "LANDSCAPE_PLAN": "Two shorter separated pause bars in center support a long reclining diagonal figure across their tops. Open paper around left head/right feet. Bars remain clearly vertical and equal height. Caption upper-left.",
+        "MAIN_TEXT": "PAUSE HAS PURPOSE"
+      }
+    }
+  ]
+}

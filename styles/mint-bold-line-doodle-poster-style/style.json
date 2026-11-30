@@ -1,0 +1,176 @@
+{
+  "style_name": "Mint Bold Line Doodle Poster Style",
+  "style_slug": "mint-bold-line-doodle-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A flat, cheerful social-poster illustration system built from a solid mint-green field, one oversized simplified mascot-like object, very thick rounded black contour lines, pale candy fills, sparse white doodle arcs, vertical display type, and a bold white footer band carrying oversized condensed lettering.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Solid mint-green background fills nearly the entire poster with no scenery depth.",
+    "One large central mascot-like subject dominates the layout, cropped with generous poster margins.",
+    "Very thick rounded black keylines define the subject, inner divisions, and major typographic strokes.",
+    "Flat pastel fills use peach, pale yellow, cream white, and occasional muted accent color with almost no shading.",
+    "Typography is oversized, black, condensed, and poster-like, including a vertical side headline and a huge footer wordmark.",
+    "A white rounded rectangular footer band or capsule carries the largest display text.",
+    "Small microcopy sits above the footer in a neat baseline, spaced like tiny captions or indexed labels.",
+    "White hand-drawn swoosh arcs and loops float around the main object as sparse motion marks.",
+    "A tiny abstract black symbol or glyph appears near an upper corner as a graphic accent.",
+    "The illustration is flat, naive, vector-clean, and friendly, with no realistic perspective, texture, photo lighting, or complex background."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original hand or finger pose.",
+    "Do not include a rice dumpling, folded leaf packet, zongzi, exam talisman, or any similar prop from the source.",
+    "Do not reuse the source date range, exam references, Chinese slogan text, or the phrase GO FOR IT.",
+    "Do not copy the original vertical side words, footer wording, or exact microcopy sequence.",
+    "Do not reproduce the same central hand-balancing-object story premise.",
+    "Do not include signatures, watermarks, platform marks, QR codes, usernames, or brand logos."
+  ],
+  "visual_deconstruction": {
+    "composition_logic": "A single central flat icon-object creates the visual story while typography frames it from the side and bottom.",
+    "subject_placement": "The main subject is slightly above center, large enough to overlap the invisible central axis and leave room for the bottom footer band.",
+    "perspective": "Orthographic poster drawing with no horizon, no vanishing point, and only overlap or internal contour divisions to clarify form.",
+    "shape_language": "Rounded capsules, blocky fingers or object parts, faceted simple panels, wide bands, loops, and geometric glyphs.",
+    "line_language": "Black strokes are heavy, smooth, rounded, and uniform enough to read from far away.",
+    "texture": "Clean screen-style flat color with minimal to no grain; any softness is limited to gentle raster edges.",
+    "mood": "Optimistic, punchy, playful, and campaign-like without looking like a polished corporate ad."
+  },
+  "composition": {
+    "layout": "Use a poster frame with a mint field, one central subject, one vertical headline block, one lower white footer capsule, and a few floating doodle marks.",
+    "density": "Low to medium density: a large subject, two or three text zones, one tiny corner glyph, and three to five white swoosh marks.",
+    "cropping": "Keep the main subject mostly complete and readable; let the footer band crop near the lower edge for impact.",
+    "hierarchy": "Central object first, footer display word second, side headline third, microcopy and glyph accents last."
+  },
+  "typography": {
+    "role": "Typography is part of the image architecture, not a caption; it frames the central object and gives the poster a loud graphic rhythm.",
+    "scale": "Footer text is huge and condensed; side text is tall and stacked; microcopy is small, aligned, and index-like.",
+    "placement": "Place the main headline either vertically near a side edge or as a bold block around the subject; place the largest word inside the white footer band.",
+    "treatment": "Use heavy black sans-serif or CJK-inspired block typography with rounded poster weight and tight spacing.",
+    "avoid": "Avoid elegant serif type, script lettering, thin fonts, long paragraphs, logos, QR codes, and exact source wording."
+  },
+  "color_palette": {
+    "background": "Flat mint green, close to fresh poster green.",
+    "core_colors": [
+      "solid black",
+      "pure white",
+      "soft peach",
+      "pale yellow",
+      "warm cream",
+      "muted coral",
+      "occasional light blue or lavender accent"
+    ],
+    "behavior": "Mint green should dominate the frame, black creates strong graphic structure, white is used for footer and doodle marks, and pastel fills stay secondary.",
+    "contrast": "High contrast black-on-mint and black-on-white display text, balanced by soft pastel subject fills."
+  },
+  "image_treatment": {
+    "rendering_mode": "Flat digital poster illustration with thick cartoon keylines and clean color blocking.",
+    "surface": "Smooth print-like raster finish with no visible paper grain unless subtle edge softness appears naturally.",
+    "lighting": "No cast shadows, no modeled highlights, no environmental light source, and no photo realism.",
+    "finish": "Crisp, friendly, naive, high-contrast, and social-poster ready."
+  },
+  "design_rules": [
+    "Start with a solid mint-green background and reserve the lower edge for a white rounded footer band.",
+    "Build one large central object or mascot from simple pastel shapes and very thick rounded black contours.",
+    "Use bold black display typography as structural framing, including a vertical side element when the aspect ratio allows it.",
+    "Add small baseline microcopy above or near the footer, spaced evenly like tiny indexed labels.",
+    "Place a tiny black abstract glyph near an upper corner to echo a simple stamp or sign.",
+    "Use two to four white doodle arcs, loops, or swooshes as motion marks around the central subject.",
+    "Keep all content flat and simple; do not add background scenes, perspective props, or realism.",
+    "Change the subject, prop, story, and text for every case while preserving the poster grammar."
+  ],
+  "do": [
+    "Use one clear central mascot-like object with thick black rounded linework.",
+    "Keep the mint background dominant and uncluttered.",
+    "Use a large white footer band with oversized black condensed text.",
+    "Use sparse white hand-drawn motion arcs and a tiny black corner glyph.",
+    "Keep text short, punchy, and graphically integrated.",
+    "Preserve flat pastel fills and no-depth cartoon simplification."
+  ],
+  "avoid": [
+    "Avoid the original hand, finger pose, rice dumpling, exam theme, date range, and source wording.",
+    "Avoid photorealism, 3D render, painterly shading, scene perspective, shadows, and complex environments.",
+    "Avoid dense sticker clutter, price tags, realistic product packaging, brand marks, watermarks, usernames, or QR codes.",
+    "Avoid elegant editorial typography, thin type, long copy blocks, and handwritten script as the main type.",
+    "Avoid changing the style into a detailed comic panel, manga illustration, riso print, collage, or realistic advertisement."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} flat graphic poster in the Mint Bold Line Doodle Poster Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop or object: {PRODUCT_OR_PROP}. Setting: {LOCATION}. Background details: {BACKGROUND_ELEMENTS}. Main display text: {MAIN_TEXT}. Small supporting text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Styling direction: {WARDROBE_STYLE}. Style fidelity lock: {STYLE_FIDELITY_ANCHORS}. Content to avoid: {SOURCE_CONTENT_TO_AVOID}. Use a solid mint-green background, one oversized central mascot-like subject, very thick rounded black contour strokes, flat pastel fills in peach, pale yellow, cream, muted coral, or light blue, and almost no shading. Add a bold black vertical side headline when space allows, tiny neat microcopy above the footer, a tiny black abstract glyph near an upper corner, and sparse white hand-drawn swoosh arcs or loops around the main object. Include a large white rounded rectangular footer band or capsule with oversized condensed black display typography. For 9:16, make it a tall mobile poster with the subject above the footer and a side headline. For 16:9, adapt the same grammar into a wide poster with the central subject, side headline block, and lower white footer band. Keep the poster flat, clean, naive, optimistic, high-contrast, and vector-simple. Do not use photorealism, 3D rendering, realistic shadows, dense backgrounds, logos, watermarks, QR codes, usernames, or exact source text.",
+  "negative_prompt": "photorealistic, 3D render, realistic hand, realistic fingers, rice dumpling, zongzi, folded leaf packet, exam poster, date range, GO FOR IT, copied Chinese slogans, exact source layout, brand logo, watermark, username, QR code, detailed background, realistic perspective, shadows, painterly texture, manga panel, collage, thin typography, elegant serif type, low contrast, blurry, low-resolution, cluttered sticker sheet",
+  "examples": [
+    {
+      "case_name": "book-rush",
+      "values": {
+        "SUBJECT": "a stack of three rounded notebooks drawn like a chunky mascot",
+        "SUBJECT_ACTION": "tilting forward as if racing upward across the poster",
+        "PRODUCT_OR_PROP": "fat pencil and a ribbon bookmark",
+        "LOCATION": "abstract study corner without room perspective",
+        "BACKGROUND_ELEMENTS": "two white swoosh loops, a tiny black bookmark glyph, and short microcopy ticks",
+        "MAIN_TEXT": "TURN PAGE",
+        "SECONDARY_TEXT": "read more / mark it / start fresh / keep going",
+        "ACCENT_SYMBOL": "small black bent bookmark mark",
+        "WARDROBE_STYLE": "no wardrobe; use soft peach page edges, pale yellow covers, and thick black book outlines",
+        "STYLE_FIDELITY_ANCHORS": "mint field, oversized central mascot object, thick rounded black keylines, flat pastel fills, vertical black type, white footer band, sparse white swoosh marks, tiny corner glyph",
+        "SOURCE_CONTENT_TO_AVOID": "no hand, no finger balancing, no rice dumpling or folded packet, no exam date, no source slogans, no GO FOR IT"
+      }
+    },
+    {
+      "case_name": "rain-commute",
+      "values": {
+        "SUBJECT": "a friendly umbrella and rubber boot pair treated as one simple central mascot",
+        "SUBJECT_ACTION": "bouncing through a light rain with the umbrella tilted high",
+        "PRODUCT_OR_PROP": "rounded umbrella canopy and one chunky boot",
+        "LOCATION": "minimal commute poster space with no street scene",
+        "BACKGROUND_ELEMENTS": "three white rain-arc swooshes, one small black cloud glyph, and neat tiny caption marks",
+        "MAIN_TEXT": "DRY RUN",
+        "SECONDARY_TEXT": "step out / stay bright / splash light / home soon",
+        "ACCENT_SYMBOL": "small black cloud-line glyph",
+        "WARDROBE_STYLE": "no wardrobe; use peach boot fill, pale yellow umbrella panels, and black rounded seams",
+        "STYLE_FIDELITY_ANCHORS": "solid mint background, thick black rounded outlines, central flat icon, pastel fill panels, vertical display headline, white footer capsule, tiny microcopy, white hand-drawn arcs",
+        "SOURCE_CONTENT_TO_AVOID": "no original hand or finger pose, no dumpling shape, no exam theme, no dates, no copied side text, no footer phrase from the reference"
+      }
+    },
+    {
+      "case_name": "market-bloom",
+      "values": {
+        "SUBJECT": "a rounded paper grocery bag with fruit shapes peeking out like a cheerful poster mascot",
+        "SUBJECT_ACTION": "leaning proudly while a pear and flower shape pop above the rim",
+        "PRODUCT_OR_PROP": "simple grocery bag, pear, and flower",
+        "LOCATION": "abstract local market announcement with no stalls or price signs",
+        "BACKGROUND_ELEMENTS": "two white looping flourish marks, one black sprout glyph, and short indexed microcopy",
+        "MAIN_TEXT": "FRESH PICK",
+        "SECONDARY_TEXT": "daily / local / crisp / bright",
+        "ACCENT_SYMBOL": "small black sprout glyph",
+        "WARDROBE_STYLE": "no wardrobe; use cream bag fill, pale yellow fruit, peach flower center, and thick black seams",
+        "STYLE_FIDELITY_ANCHORS": "dominant mint field, one large central object, uniform heavy black contours, flat cream and yellow fills, structural typography, white footer band, sparse doodle arcs, tiny corner symbol",
+        "SOURCE_CONTENT_TO_AVOID": "no hand, no finger, no rice dumpling, no exam lucky charm, no date label, no source Chinese wording, no GO FOR IT"
+      }
+    },
+    {
+      "case_name": "music-spark",
+      "values": {
+        "SUBJECT": "a chunky cassette player with oversized rounded headphones",
+        "SUBJECT_ACTION": "vibrating gently as if playing a bright morning song",
+        "PRODUCT_OR_PROP": "cassette player, headphones, and a tiny lightning note",
+        "LOCATION": "minimal music-poster field without studio scenery",
+        "BACKGROUND_ELEMENTS": "white curved sound arcs, a tiny black waveform glyph, and small aligned microcopy",
+        "MAIN_TEXT": "PRESS PLAY",
+        "SECONDARY_TEXT": "side a / tune up / loud joy / repeat",
+        "ACCENT_SYMBOL": "small black waveform glyph",
+        "WARDROBE_STYLE": "no wardrobe; use pale yellow speaker panels, peach cassette window, cream buttons, and thick black outline divisions",
+        "STYLE_FIDELITY_ANCHORS": "mint poster background, central mascot-like product, thick rounded black keyline, pastel flat fills, vertical side type, huge footer display type, tiny baseline labels, white swoosh arcs",
+        "SOURCE_CONTENT_TO_AVOID": "no source hand, no balanced food packet, no high-stakes exam story, no date range, no original slogans, no watermark or logo"
+      }
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Salvage Signal Editorial",
+  "style_slug": "salvage-signal-editorial",
+  "style_summary": "White-space industrial editorial posters: tactile salvage machinery and organic life, painted realism, vermilion condensed typography and sparse technical marks.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized style rules injected at runtime",
+    "SOURCE_CONTENT_TO_AVOID": "Original reference content excluded at runtime",
+    "SUBJECT": "New focal subject and material relationship",
+    "DESIGN_DIRECTION": "Concept and ratio-specific composition intent",
+    "MAIN_TEXT": "Exact headline",
+    "SECONDARY_TEXT": "Exact supporting line",
+    "CATALOG_CODE": "Exact small identifier"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] A near-white untextured field isolates a weighty, tactile cutout subject; empty space remains an active editorial counterweight.",
+    "[CORE] Signal vermilion-orange paint and typography oppose charcoal-black masses and exposed gray metal; muted olive or faded blue may occur only as small material traces.",
+    "[CORE] Use painterly realism with convincing physical volume: chipped enamel, broad scraped paint and rough brush abrasion belong to the subject, while the page and typography remain clean.",
+    "[CORE] Typography is assertive condensed grotesk, predominantly orange, paired with much smaller utilitarian sans-serif labeling; retain a crisp hierarchy and sparse technical registration marks.",
+    "[FLEX] Let the new subject determine silhouette, camera distance, gesture and negative-space geometry; a person is optional.",
+    "[FLEX] Headlines may rotate, stack or run horizontally according to the subject and aspect ratio; avoid a fixed right-side title template.",
+    "[FLEX] Explore tension between heavy reclaimed mechanisms and delicate living or fragile elements through an active physical relationship, without adding a detailed setting."
+  ],
+  "source_content_to_avoid": [
+    "The black-bob woman and her exact identity or pose",
+    "The red apple held against the mouth",
+    "Oversized paired shoulder armor and the white painted numeral 2",
+    "The reference wording, RX-302.19 code, and fingerprint-like identity emblem"
+  ],
+  "visual_deconstruction": {
+    "hierarchy": "Large tactile silhouette first, orange headline second, restrained labels third.",
+    "source_observations": "Portrait shows close figure crop, asymmetric heavy shoulders, vertical right text and tiny margin symbols. These exact positions are not invariants.",
+    "mood": "Reclaimed industrial objects treated as speculative fashion and poetic artifacts."
+  },
+  "composition": {
+    "general": "Use a single strong subject constellation with white breathing room and no drawn scene. Adapt crop to meaning.",
+    "portrait": "Develop vertical rhythm without forcing every theme into a standing person.",
+    "landscape": "Recompose using lateral action, open white voids or a different view; never stretch or crop a portrait mechanically."
+  },
+  "typography": {
+    "headline": "Orange condensed bold grotesk, exact spelling, decisive scale and restrained line breaks.",
+    "labels": "Small orange utilitarian sans serif, legible and sparse.",
+    "orientation": "May rotate 90 degrees as a complete readable line; no letter-by-letter vertical stacking."
+  },
+  "color_palette": {
+    "paper": "#FFFFFF",
+    "signal": "#F04416",
+    "dark": "#171B18",
+    "metal": "#8A8B7D",
+    "secondary": "Small areas of oxidized olive, pale ceramic, or muted biological color."
+  },
+  "image_treatment": "Painterly photoreal collage with broad chipped-enamel flakes, exposed steel edges and visible dry-brush scratches on machinery and dark fabric. Texture is medium-to-coarse and locally strong, not uniform grain. Skin and organic details remain believable; contour brush softness is intentional. White background and orange type remain smooth. Directional soft studio light reveals mass without glossy toy-render surfaces.",
+  "design_rules": [
+    "Show an intelligible interaction rather than an unrelated accessory beside a subject.",
+    "Keep one dominant focal constellation; use at most a few tiny cross or alignment marks.",
+    "Print only the three supplied text strings, once each, without added punctuation or invented logos.",
+    "Keep all text safely within the canvas and unoccluded by machinery.",
+    "Ratio-specific composition may change pose and viewing angle while preserving the theme."
+  ],
+  "do": [
+    "Preserve clean-paper versus scarred-object contrast.",
+    "Give fragile details enough scale to read.",
+    "Treat typography and white space as composition."
+  ],
+  "avoid": [
+    "Copying the original armored-woman silhouette.",
+    "Busy cyberpunk cityscapes or glowing neon interfaces.",
+    "Uniform grunge overlays on paper and text.",
+    "Generic glossy 3D toys, branded insignia or random extra copy."
+  ],
+  "prompt_template": "Create one finished {ASPECT_RATIO} editorial art poster, edge-to-edge canvas, no mockup. Style: tactile industrial salvage meets delicate life on pure white. Prioritized style rules: {STYLE_FIDELITY_ANCHORS}\nNew subject: {SUBJECT}\nDesign intention and ratio adaptation: {DESIGN_DIRECTION}\nExact headline: \"{MAIN_TEXT}\". Exact small supporting text: \"{SECONDARY_TEXT}\". Exact small identifier: \"{CATALOG_CODE}\". Show each string once, no other text, punctuation additions or logos. Use orange condensed grotesk headline and clean orange microtype, a few tiny registration crosses if useful. Text stays in its own clear white region. Painterly realistic mass, broad chipped enamel and scraped gray steel on orange machinery; dry-brush abrasion on charcoal areas, softer natural details, no grain over the white page. Soft directional studio light, no detailed environment. Exclude original source content: {SOURCE_CONTENT_TO_AVOID}. No original character, apple, shoulder armor, fingerprint emblem, watermarks, brands, UI or decorative nonsense text.",
+  "negative_prompt": "Source character or apple, copied shoulder armor, white numeral 2, fingerprint logo, branding, watermarks, city backgrounds, neon glow, smooth toy CGI, distressed white background, illegible or duplicate text, extra punctuation, anatomically implausible limbs.",
+  "examples": [
+    {
+      "case_name": "carry-the-signal",
+      "values": {
+        "SUBJECT": "An adult male courier with shaved head and charcoal fitted workwear, leaping sideways while unspooling a single thick black signal cable from a battered vermilion industrial reel strapped low at the hip; natural athletic anatomy, no weapons or shoulder armor.",
+        "DESIGN_DIRECTION": "Make the cable a large open loop that frames white space, with the body cutting across its edge. Portrait: ascending diagonal leap, one elongated cable arc and title in upper white space. Landscape: long lateral leap across the right two-thirds, cable loop counterbalancing a large left headline. The cable is visibly connected to the reel.",
+        "MAIN_TEXT": "CARRY THE SIGNAL",
+        "SECONDARY_TEXT": "SALVAGED ENERGY / HUMAN MOTION",
+        "CATALOG_CODE": "SG-01"
+      }
+    },
+    {
+      "case_name": "handle-with-care",
+      "values": {
+        "SUBJECT": "Close view of a massive scarred vermilion hydraulic gripper with exactly two thick opposing jaws gently cradling one small white porcelain flower with thin petals and a dark stem. Heavy gray hinges and black hydraulic hoses, no person.",
+        "DESIGN_DIRECTION": "The subject is the impossible precision of heavy machinery protecting fragility. Portrait: jaw assembly rises from the bottom, flower centered in a protected pocket of white near the upper half, headline in a narrow side band. Landscape: gripper enters from the left; flower and open jaw tips form the center, generous right-side title space. Keep the flower clearly separate from metal and visibly held without being crushed.",
+        "MAIN_TEXT": "HANDLE WITH CARE",
+        "SECONDARY_TEXT": "HEAVY TOOLS / FRAGILE FUTURES",
+        "CATALOG_CODE": "SG-02"
+      }
+    },
+    {
+      "case_name": "borrowed-shell",
+      "values": {
+        "SUBJECT": "A single large hermit crab seen low and close, dark charcoal articulated legs and natural eyestalks, living inside a reclaimed vermilion marine buoy shell with curved chipped steel, pale barnacle clusters and one black loop handle. The buoy is convincingly the crab shell, not an unrelated object.",
+        "DESIGN_DIRECTION": "Make a found machine into an inhabited shelter. Portrait: domed buoy silhouette occupies the lower two-thirds, legs spreading near the bottom, generous upper white area carries a stacked headline. Landscape: side-on broad crab silhouette stretches across the lower field, a narrow horizontal title above; emphasize the inhabited opening and scale of tiny barnacles. No beach or ocean scenery.",
+        "MAIN_TEXT": "BORROWED SHELL",
+        "SECONDARY_TEXT": "FOUND OBJECT / LIVING SHELTER",
+        "CATALOG_CODE": "SG-03"
+      }
+    },
+    {
+      "case_name": "grow-from-ruins",
+      "values": {
+        "SUBJECT": "An elderly silver-haired woman in charcoal utilitarian clothing crouches beside a dismantled vermilion turbine ring filled with dark soil, gently planting a small living sapling through its center. Weathered hands, strong quiet profile, gray exposed ribs and chipped orange casing.",
+        "DESIGN_DIRECTION": "Use the circular machine cavity as a small garden and the curled human pose as its echo. Portrait: overhead three-quarter view, open turbine ring in lower center, woman curling around one side, airy white upper corner for title. Landscape: lower eye-level view places crouched woman on left and turbine garden on right, horizontal headline in the open upper band. Sapling is the point of contact and must read clearly.",
+        "MAIN_TEXT": "GROW FROM RUINS",
+        "SECONDARY_TEXT": "OLD MACHINES / NEW ROOTS",
+        "CATALOG_CODE": "SG-04"
+      }
+    }
+  ]
+}

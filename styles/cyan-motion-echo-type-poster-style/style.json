@@ -1,0 +1,170 @@
+{
+  "style_name": "Cyan Motion Echo Type Poster Style",
+  "style_slug": "cyan-motion-echo-type-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A flat cyan typographic poster system built from a tiny information grid, one enormous cropped lowercase word, and stacked translucent echo trails that fall downward like offset ink registration or long-exposure type shadows.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small supporting text or microcopy",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Full-bleed saturated cyan or turquoise background with no texture, border, frame, or pictorial scene.",
+    "Sparse top band of tiny black utilitarian sans-serif metadata arranged in two or three compact columns.",
+    "One enormous lowercase heavy grotesk word is the main subject and occupies most of the poster height.",
+    "Letterforms are cropped by the left, right, and bottom edges so the word feels larger than the page.",
+    "Deep near-black primary type sits over layered translucent teal and blue-black offset echoes.",
+    "Echo trails stack vertically and slightly laterally, creating repeated curved contours inside counters and along stems.",
+    "Strong contrast between the tiny top information hierarchy and the monumental lower word.",
+    "Flat vector-like rendering with hard edges, no photographic depth, no perspective props, and no 3D extrusion.",
+    "Palette is restrained to cyan ground, near-black type, and darker/lighter cyan echo layers.",
+    "Layout density is low: generous empty cyan space above the large word and no decorative clutter.",
+    "Club-poster modernist mood: cool, direct, rhythmic, archival, and typographically severe."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the exact word blur, its four-letter layout, or the b-l-u-r sequence.",
+    "Do not reuse saturday, october 16 1993 / 8 pm, or any near copy of the source date and time.",
+    "Do not reuse mandela hall, university of sussex, special guest, salad, plus my life story, or the source ticket price.",
+    "Do not copy the exact three-column text positions, exact top copy, exact line breaks, or exact letter crop boundaries.",
+    "Do not recreate the source as a band gig poster with the same premise, guest structure, venue, or price information.",
+    "Do not include logos, signatures, watermarks, QR codes, platform marks, or brand marks."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Minimal kinetic typographic event poster with Swiss-modern metadata and optical echo type.",
+    "composition_logic": "Tiny top information band, large empty cyan field, then a giant cropped lowercase display word anchored low.",
+    "subject_placement": "The word is the subject; it expands beyond the poster boundaries and is sliced by the frame edges.",
+    "camera_perspective": "Orthographic flat graphic plane; no camera, horizon, or spatial perspective.",
+    "typography_style": "Heavy rounded grotesk lowercase display type, paired with tiny plain sans-serif metadata.",
+    "color_palette_behavior": "Saturated cyan base, near-black primary type, and multiple transparent darker teal/cyan echo layers.",
+    "graphic_elements": "Repeated offset shadows and internal contour echoes derived only from the letterforms.",
+    "texture_finish": "Smooth printed poster surface with crisp hard edges and subtle layered transparency, not paper grain.",
+    "lighting": "No natural light; contrast is created by flat color and transparent overprint effects.",
+    "mood": "Cool, minimal, club flyer, rhythmic, late-modern graphic design."
+  },
+  "composition": {
+    "layout": "Reserve a small top metadata band and let one gigantic lowercase word dominate the lower poster field.",
+    "density": "Sparse and severe: large cyan negative space, tiny metadata, one giant word, and only type-derived echo layers.",
+    "layering": "Near-black primary letters sit on top of translucent teal and blue-black duplicate letterforms offset downward and sideways.",
+    "crop_behavior": "The display word must be cropped by side and bottom edges so the poster feels like a fragment of larger typography."
+  },
+  "typography": {
+    "primary_type": "Massive lowercase heavy grotesk with rounded counters, thick stems, and tight spacing.",
+    "metadata_type": "Tiny black utilitarian sans-serif, bold or semi-bold, compact line spacing, arranged in small columns.",
+    "placement": "Metadata stays at the top; the display word starts around the upper middle and runs beyond the bottom edge.",
+    "forbidden": "No serif, no script, no distressed lettering, no outlines, no multi-font collage, and no source text."
+  },
+  "color_palette": {
+    "base": "Saturated cyan or turquoise, close to #09b8ca.",
+    "primary": "Near-black navy for the main display word and metadata.",
+    "echo_layers": "Dark teal, blue-black, and lighter cyan transparent overprints.",
+    "proportion": "Approximately 70-80 percent cyan ground, 15-25 percent near-black type, and 5-10 percent echo layering.",
+    "forbidden": "No gradients, no warm neutrals, no red accents, no photographic color, no rainbow palette."
+  },
+  "image_treatment": {
+    "rendering_mode": "Flat graphic raster poster that appears made from vector-like typography and transparent overprint layers.",
+    "texture": "Crisp smooth print surface with clean edges and no visible paper grain or halftone.",
+    "lighting": "No realistic lighting; contrast comes from solid fills and transparent overlays.",
+    "depth": "Flat stacked layers only, with optical depth from repeated letter echoes rather than shadows or perspective."
+  },
+  "design_rules": [
+    "Use one enormous lowercase word as the only major visual subject.",
+    "Keep a small top row of utilitarian event metadata in two or three compact columns.",
+    "Set the background as a saturated cyan field and keep it free of pictorial detail.",
+    "Duplicate the main letterforms downward in many translucent teal and blue-black layers.",
+    "Crop the display word at the side and bottom edges rather than fitting it neatly inside the frame.",
+    "Use the same type-derived echo grammar across vertical and horizontal aspect ratios.",
+    "Change all event copy, headline words, dates, venues, and story premises from the source."
+  ],
+  "do": [
+    "Use giant lowercase grotesk typography with very thick stems and rounded counters.",
+    "Preserve the tiny top metadata versus monumental lower word hierarchy.",
+    "Make echo trails feel like transparent overprinted duplicates of the same word.",
+    "Keep the palette restricted to cyan, near-black, and teal variants.",
+    "Use hard flat edges and a smooth printed-poster finish."
+  ],
+  "avoid": [
+    "Avoid the source word blur and the source band-gig details.",
+    "Avoid people, products, scenes, photographs, illustrations, icons, and logos.",
+    "Avoid 3D extrusion, bevels, cast shadows, perspective space, and realistic lighting.",
+    "Avoid gradients, paper grain, halftone, distressed textures, and warm color accents.",
+    "Avoid busy flyer clutter, frames, price badges, stickers, QR codes, and watermarks."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished raster poster in the \"Cyan Motion Echo Type Poster Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: Make a flat event-poster layout, not a scene. Reserve a sparse top band for tiny black metadata from {SECONDARY_TEXT}. Let one enormous lowercase word from {MAIN_TEXT} dominate the lower field and crop off the side and bottom edges. Keep generous cyan negative space above the word.\n- Typography: Use a heavy rounded grotesk lowercase display face with very thick stems, tight spacing, and smooth counters. Use tiny plain black sans-serif metadata in two or three compact top columns. Do not use serif, script, outline, distressed, or multi-font collage type.\n- Color: Use a full-bleed saturated cyan/turquoise ground, near-black navy for the primary word and metadata, plus translucent dark teal, blue-black, and lighter cyan echo layers. Do not introduce any other colors or gradients.\n- Echo system: Duplicate the same main letterforms many times downward and slightly sideways as transparent overprints. Make the echoes visible inside counters and along vertical stems, fading toward the bottom edge like motion trails. The echoes must be type-derived, not illustrated motion lines.\n- Texture and lighting: Keep a smooth crisp printed-poster finish with hard flat edges. No photography, no 3D extrusion, no cast shadows, no realistic light source, and no pictorial background.\n- Content rule: Use the supplied new subject, action, prop, location, copy, and styling only as event-poster content cues. Match the style fidelity anchors first, while avoiding the listed source content completely.",
+  "negative_prompt": "No word blur, no b-l-u-r sequence, no source date, no source venue, no source guest names, no source ticket price, no band-gig recreation, no exact source layout copy, no logos, no signatures, no watermarks, no QR codes, no platform marks, no people, no products, no objects, no photographic scene, no illustration, no 3D render, no bevel, no extrusion, no gradients, no extra colors, no paper grain, no halftone, no distressed texture, no stickers, no starbursts, no frames, no price badges.",
+  "examples": [
+    {
+      "case_name": "night-swim",
+      "values": {
+        "SUBJECT": "a public pool after-dark event translated only into typography, with the giant lowercase word swim as the visual subject",
+        "SUBJECT_ACTION": "the poster announces a late lap-swim session through small top metadata and a vibrating oversized headline word",
+        "PRODUCT_OR_PROP": "no pictorial prop; all content is expressed as event text and type echoes",
+        "LOCATION": "municipal aquatic center, west lane deck",
+        "BACKGROUND_ELEMENTS": "empty saturated cyan field with no illustrated water, no pool scene, and no icons",
+        "MAIN_TEXT": "swim",
+        "SECONDARY_TEXT": "friday / june 05 / 9 pm | west lane pool | night laps / towel desk",
+        "ACCENT_SYMBOL": "/",
+        "WARDROBE_STYLE": "not applicable; no people or wardrobe, purely typographic event poster",
+        "STYLE_FIDELITY_ANCHORS": "Full-bleed saturated cyan or turquoise background with no texture, border, frame, or pictorial scene.; Sparse top band of tiny black utilitarian sans-serif metadata arranged in two or three compact columns.; One enormous lowercase heavy grotesk word is the main subject and occupies most of the poster height.; Letterforms are cropped by the left, right, and bottom edges so the word feels larger than the page.; Deep near-black primary type sits over layered translucent teal and blue-black offset echoes.; Echo trails stack vertically and slightly laterally, creating repeated curved contours inside counters and along stems.; Strong contrast between the tiny top information hierarchy and the monumental lower word.; Flat vector-like rendering with hard edges, no photographic depth, no perspective props, and no 3D extrusion.; Palette is restrained to cyan ground, near-black type, and darker/lighter cyan echo layers.; Layout density is low: generous empty cyan space above the large word and no decorative clutter.; Club-poster modernist mood: cool, direct, rhythmic, archival, and typographically severe.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the exact word blur, its four-letter layout, or the b-l-u-r sequence.; Do not reuse saturday, october 16 1993 / 8 pm, or any near copy of the source date and time.; Do not reuse mandela hall, university of sussex, special guest, salad, plus my life story, or the source ticket price.; Do not copy the exact three-column text positions, exact top copy, exact line breaks, or exact letter crop boundaries.; Do not recreate the source as a band gig poster with the same premise, guest structure, venue, or price information.; Do not include logos, signatures, watermarks, QR codes, platform marks, or brand marks."
+      }
+    },
+    {
+      "case_name": "plant-sale",
+      "values": {
+        "SUBJECT": "a greenhouse weekend sale translated only into typography, with the giant lowercase word fern as the visual subject",
+        "SUBJECT_ACTION": "the poster announces a morning plant table through compact top metadata and stacked echoing type",
+        "PRODUCT_OR_PROP": "no plant illustration or product image; the word and metadata carry all content",
+        "LOCATION": "glasshouse annex, north market",
+        "BACKGROUND_ELEMENTS": "plain saturated cyan field with no leaves, pots, tables, stickers, or price labels",
+        "MAIN_TEXT": "fern",
+        "SECONDARY_TEXT": "sunday / april 12 / 10 am | glasshouse annex | cuttings / soil swap",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "not applicable; no people or wardrobe, purely typographic event poster",
+        "STYLE_FIDELITY_ANCHORS": "Full-bleed saturated cyan or turquoise background with no texture, border, frame, or pictorial scene.; Sparse top band of tiny black utilitarian sans-serif metadata arranged in two or three compact columns.; One enormous lowercase heavy grotesk word is the main subject and occupies most of the poster height.; Letterforms are cropped by the left, right, and bottom edges so the word feels larger than the page.; Deep near-black primary type sits over layered translucent teal and blue-black offset echoes.; Echo trails stack vertically and slightly laterally, creating repeated curved contours inside counters and along stems.; Strong contrast between the tiny top information hierarchy and the monumental lower word.; Flat vector-like rendering with hard edges, no photographic depth, no perspective props, and no 3D extrusion.; Palette is restrained to cyan ground, near-black type, and darker/lighter cyan echo layers.; Layout density is low: generous empty cyan space above the large word and no decorative clutter.; Club-poster modernist mood: cool, direct, rhythmic, archival, and typographically severe.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the exact word blur, its four-letter layout, or the b-l-u-r sequence.; Do not reuse saturday, october 16 1993 / 8 pm, or any near copy of the source date and time.; Do not reuse mandela hall, university of sussex, special guest, salad, plus my life story, or the source ticket price.; Do not copy the exact three-column text positions, exact top copy, exact line breaks, or exact letter crop boundaries.; Do not recreate the source as a band gig poster with the same premise, guest structure, venue, or price information.; Do not include logos, signatures, watermarks, QR codes, platform marks, or brand marks."
+      }
+    },
+    {
+      "case_name": "arcade-night",
+      "values": {
+        "SUBJECT": "a neighborhood arcade tournament translated only into typography, with the giant lowercase word play as the visual subject",
+        "SUBJECT_ACTION": "the poster announces a late tournament through tiny top copy and a massive cropped echo headline",
+        "PRODUCT_OR_PROP": "no joystick, screen, cabinet, or game icon; only typography and echo layers",
+        "LOCATION": "basement arcade room, east entrance",
+        "BACKGROUND_ELEMENTS": "uninterrupted cyan field with no pixel art, no interface marks, and no decorative symbols beyond the small accent",
+        "MAIN_TEXT": "play",
+        "SECONDARY_TEXT": "thursday / august 20 / 8 pm | east entrance | doubles ladder / free tokens",
+        "ACCENT_SYMBOL": "*",
+        "WARDROBE_STYLE": "not applicable; no people or wardrobe, purely typographic event poster",
+        "STYLE_FIDELITY_ANCHORS": "Full-bleed saturated cyan or turquoise background with no texture, border, frame, or pictorial scene.; Sparse top band of tiny black utilitarian sans-serif metadata arranged in two or three compact columns.; One enormous lowercase heavy grotesk word is the main subject and occupies most of the poster height.; Letterforms are cropped by the left, right, and bottom edges so the word feels larger than the page.; Deep near-black primary type sits over layered translucent teal and blue-black offset echoes.; Echo trails stack vertically and slightly laterally, creating repeated curved contours inside counters and along stems.; Strong contrast between the tiny top information hierarchy and the monumental lower word.; Flat vector-like rendering with hard edges, no photographic depth, no perspective props, and no 3D extrusion.; Palette is restrained to cyan ground, near-black type, and darker/lighter cyan echo layers.; Layout density is low: generous empty cyan space above the large word and no decorative clutter.; Club-poster modernist mood: cool, direct, rhythmic, archival, and typographically severe.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the exact word blur, its four-letter layout, or the b-l-u-r sequence.; Do not reuse saturday, october 16 1993 / 8 pm, or any near copy of the source date and time.; Do not reuse mandela hall, university of sussex, special guest, salad, plus my life story, or the source ticket price.; Do not copy the exact three-column text positions, exact top copy, exact line breaks, or exact letter crop boundaries.; Do not recreate the source as a band gig poster with the same premise, guest structure, venue, or price information.; Do not include logos, signatures, watermarks, QR codes, platform marks, or brand marks."
+      }
+    },
+    {
+      "case_name": "rooftop-yoga",
+      "values": {
+        "SUBJECT": "a rooftop morning class translated only into typography, with the giant lowercase word slow as the visual subject",
+        "SUBJECT_ACTION": "the poster announces an early movement session through small top metadata and long downward type echoes",
+        "PRODUCT_OR_PROP": "no mat, body, skyline, or wellness icon; the poster remains purely typographic",
+        "LOCATION": "roof deck studio, level seven",
+        "BACKGROUND_ELEMENTS": "clean saturated cyan field with no sunrise, no building silhouettes, and no decorative marks",
+        "MAIN_TEXT": "slow",
+        "SECONDARY_TEXT": "monday / may 18 / 7 am | level seven roof | breathwork / open mat",
+        "ACCENT_SYMBOL": "-",
+        "WARDROBE_STYLE": "not applicable; no people or wardrobe, purely typographic event poster",
+        "STYLE_FIDELITY_ANCHORS": "Full-bleed saturated cyan or turquoise background with no texture, border, frame, or pictorial scene.; Sparse top band of tiny black utilitarian sans-serif metadata arranged in two or three compact columns.; One enormous lowercase heavy grotesk word is the main subject and occupies most of the poster height.; Letterforms are cropped by the left, right, and bottom edges so the word feels larger than the page.; Deep near-black primary type sits over layered translucent teal and blue-black offset echoes.; Echo trails stack vertically and slightly laterally, creating repeated curved contours inside counters and along stems.; Strong contrast between the tiny top information hierarchy and the monumental lower word.; Flat vector-like rendering with hard edges, no photographic depth, no perspective props, and no 3D extrusion.; Palette is restrained to cyan ground, near-black type, and darker/lighter cyan echo layers.; Layout density is low: generous empty cyan space above the large word and no decorative clutter.; Club-poster modernist mood: cool, direct, rhythmic, archival, and typographically severe.",
+        "SOURCE_CONTENT_TO_AVOID": "Do not recreate the exact word blur, its four-letter layout, or the b-l-u-r sequence.; Do not reuse saturday, october 16 1993 / 8 pm, or any near copy of the source date and time.; Do not reuse mandela hall, university of sussex, special guest, salad, plus my life story, or the source ticket price.; Do not copy the exact three-column text positions, exact top copy, exact line breaks, or exact letter crop boundaries.; Do not recreate the source as a band gig poster with the same premise, guest structure, venue, or price information.; Do not include logos, signatures, watermarks, QR codes, platform marks, or brand marks."
+      }
+    }
+  ]
+}

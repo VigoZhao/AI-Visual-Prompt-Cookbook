@@ -1,0 +1,171 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 32",
+  "style_slug": "chromatic-gesture-characters-part-32",
+  "style_summary": "Part 32 of Chromatic Gesture Characters: big movement at micro scale: a two-lobed cell unfolding, a leaf opening a breathing pore, mycelium connecting granules and a signal crossing a synapse, showing differentiation, respiration, connection and transmission.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-specific content exclusions",
+    "SUBJECT": "A monumental imagined structure inspired by microscopic living processes",
+    "ACTION": "A visible stretching, opening, branching or signal-transfer relationship",
+    "DESIGN_DIRECTION": "The case concept and its visible contribution to hierarchy and silhouette",
+    "PALETTE_DIRECTION": "Roles of saturated colors within the shared chromatic system",
+    "MAIN_TEXT": "Only visible wording, exact uppercase spelling without added punctuation",
+    "PORTRAIT_PLAN": "Composition intention for the 9:16 image",
+    "LANDSCAPE_PLAN": "Composition intention for the 16:9 image"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build monumental asymmetric organic silhouettes from interlocking circles, flattened capsules, wedges and flowing contour cuts; exaggerate scale and reduce anatomy into expressive graphic masses.",
+    "[CORE] Use near-black as reduced cut-shape marks and structural weight at contacts and overlaps. If facial marks are used, reduce them radically; do not add faces where they do not serve the concept.",
+    "[CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground.",
+    "[CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic.",
+    "[CORE] Let one clear visual relationship carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space.",
+    "[FLEX] Magnify invisible living gestures into spare imagined structures: a two-lobed cell stretches apart, a leaf opens one breathing slit, a mycelium-like branch connects three granules, and a synapse-like pair passes one signal across white space. Let the process change the shape.",
+    "[FLEX] Explore a pinched double mass, one pointed leaf blade with a lifted slit edge, a connected asymmetric branching form, and two opposed bulb/cup terminals. Use different silhouette rhythms and scale relationships without adding scientific labels or scenery.",
+    "[FLEX] Recompose portrait and landscape independently. Retain the connecting neck, opening, branch contacts or signal gap while adapting tilt, span, deliberate crop and useful negative space."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions.",
+    "Part 9 content: three-ball juggler, shoe tying, horseshoe magnet and elephant fountain; replace these concepts.",
+    "Part 10 content: rolling pin cook, percussionist, magnifying eye and chameleon; replace these concepts.",
+    "Part 11 content: squeezed citrus, roller skater, lantern carrier and pelican; replace these concepts.",
+    "Part 12 content: paper airplane release, archer, abacus and seal with ball; replace these concepts.",
+    "Part 13 content: conductor, puzzle pieces, mushroom and woodpecker; replace these concepts.",
+    "Part 14 content: zipper, weightlifting, watering a flower and kangaroo; replace these concepts.",
+    "Part 15 content: cello, sweeping broom, yo-yo and flamingo; replace these concepts.",
+    "Part 16 content: pancake flip, handbell, jump rope and whale; replace these concepts.",
+    "Part 17 content: bubble blowing, flag bearer, typewriter and pangolin; replace these concepts.",
+    "Part 18 content: boxing, ice cream cone, combing hair and sea turtle; replace these concepts.",
+    "Part 19 content: tennis, opening mail, wrench and owl; replace these concepts.",
+    "Part 20 content: coffee grinder, ribbon dancer, rubber stamp and walrus; replace these concepts.",
+    "Part 21 content: sleeping face island and boat, palm staircase, cosmic eye and bird shadow; replace these concepts.",
+    "Part 22 content: sound arcs from mouth, wind-worn empty coat, flowing clock and perfume profile; replace these concepts.",
+    "Part 23 content: feather tethering floating stone, twisted face loop, pillow embracing wedge and shared-crown profiles; replace these concepts.",
+    "Part 24 content: bowing tower and house, breathing wave, peeled dune and stream, moon sheltering window; replace these concepts.",
+    "Part 25 content: crocodile trusting a bird, caterpillar carrying a train, jellyfish sheltering a pedestrian, robot inspecting a dandelion; replace these concepts.",
+    "Part 26 content: suitcase containing mountains and river, fish crossing vertical water sheet, person walking on wall, spinning top on leaf tip; replace these concepts.",
+    "Part 27 first-batch content: balloon pinched through square ring, nearly opened flower bud, cassette ribbon ending as a leaf, palm holding a tear; replace these concepts and captions.",
+    "Part 27 second-batch content: rhinoceros with cloud horn, footprint-pip die and trail, hinged heart door, cactus with greeting palms; replace these subjects, transformations and captions.",
+    "Part 28 content: knotted pencil, faucet with upward U-turn water, supple anvil and marionette with severed wrist strings; replace these subjects, interactions and captions.",
+    "Part 29 content: seahorse protecting an empty tail pocket, compass pointer extending into a path, microphone cable forming an empty speech outline, and empty scale pan outweighing a blue sphere; replace these subjects, interactions and captions.",
+    "Part 30 content: toaster rising sun, iron smoothing a folded horizon, spoon holding a tide, bottle containing a lightning bolt; replace these subjects, interactions and captions.",
+    "Part 31 content: weighted comma perch, yielding parentheses and cube, bowing exclamation with dot, loosened woven hash; replace these symbols, interactions and captions."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part32 creative reinterpretation: imagined microscopic life becomes monumental graphic action. Division, breathing, branching connection and signal transfer generate four new organic structures in the reference chromatic print language."
+  },
+  "composition": {
+    "hierarchy": "One clear living process first, monumental organic silhouette second, exact small caption third. Emphasize structural change and scale, keeping the image sparse.",
+    "negative_space": "Use paper around a pinched cell neck, through a single leaf slit, between connected branches and across the signal gap. White space clarifies the action rather than framing a conventional icon.",
+    "ratio_adaptation": "Use the applicable case plan. Portrait may stack or climb; landscape may unfold or stretch. Do not crop a finished portrait to fill the landscape."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside, approximately 4 to 7 percent of image height as a complete text block, subordinate to the illustration",
+    "copy": "Render MAIN_TEXT verbatim once. Line breaks are flexible; no additional punctuation, byline, labels or fabricated logo."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Make the living process visible through stretching, opening, branching contact or transfer; avoid a passive specimen with decorative dots.",
+    "Preserve the case-specific minimal structure and counts: two cell cores, one leaf opening, three connected granules, or one signal packet. No faces, human limbs or gratuitous particles.",
+    "Surreal transformations must be deliberate and readable; avoid random floating accessories or busy fantasy scenery.",
+    "Keep the exact small caption readable, away from the key neck, slit, branch contacts and signal gap.",
+    "Produce a full-bleed artwork on off-white paper, without a framed mockup or photographic scene.",
+    "Keep color count controlled and reduce background detail to marks necessary for the case."
+  ],
+  "do": [
+    "Use monumental asymmetric masses, reduced black graphic accents and clear subject-recognition cues.",
+    "Use white gaps as structural parts of the gesture.",
+    "Recompose both ratios deliberately.",
+    "Keep texture integrated with ink and preserve clean silhouette contours."
+  ],
+  "avoid": [
+    "Copying the source character, angry pose, steam icons or signature.",
+    "Photorealistic people, shiny toy renderings, generic cute mascots or outlined cartoons.",
+    "Huge headline typography, dense labels, decorative stars and extra logos.",
+    "Four identical centered seated poses with different accessories.",
+    "Repeating the prior person-holding-an-oversized-tool format; mere accessory substitution does not meet this brief."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} surreal editorial poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nSPATIAL RELATIONSHIP AND EMOTION: {ACTION}\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: if 9:16, follow this portrait direction: {PORTRAIT_PLAN} If 16:9, follow this landscape direction: {LANDSCAPE_PLAN} Use only the plan appropriate to the requested ratio. Make a coherent single image with natural paper margins.\n\nTEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. The COMPLETE caption block, including all lines, is approximately 4 to 7 percent of image height, a modest small editorial aside. Prefer one or two compact lines; do not interpret the percentage as each letter height. Flexible line breaks in a meaningful empty pocket. No other text, punctuation, numbers, labels or logos. Biology-inspired structures are imagined graphic bodies; do not add diagram annotations.\n\nPRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no additional words, signatures, logos, watermark, angry source character, steam puffs, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, coarse canvas weave, oversized headline or gratuitous decoration.",
+  "negative_prompt": "Source angry man, steam puffs, original caption, creator oval stamp, copied identity, watermark, logo, extra text, added caption punctuation, extra limbs, disconnected grips, glossy 3D toy, photorealism, outlined cartoon, coarse weave, distress scratches, huge headline, clutter, frames, poster mockup; no previous saxophone, pear, umbrella, book, dough, bicycle, dog walker, camera, topiary, diver, chess knight or box-stack concepts. No pottery wheel, kite, accordion or stretching cat. No tea pouring, needle thread, bowling or snail. No paint roller, padlock/key, tightrope or toucan. No origami, headphones, canoe or crab. No folding fan, telescope, hourglass or curled fox. No juggling balls, sneaker tying, magnet or elephant fountain. No rolling pin, drum, magnifying glass or chameleon. No squeezed citrus, roller skates, lantern or pelican. No paper airplane, bow and arrow, abacus or seal. No conductor, jigsaw puzzle, mushroom or woodpecker. No zipper, barbell, watering can or kangaroo. No cello, broom, yo-yo or flamingo. No frying pan, handbell, jump rope or whale. No bubble wand, flag, typewriter or pangolin. No boxing gloves, ice cream cone, comb or sea turtle. No tennis racket, envelope, wrench or owl. No coffee grinder, ribbon dance, rubber stamp or walrus. No ordinary activity-with-prop substitution. No face island, hand staircase, eye orbit or bird shadow. No sound-wave arcs, empty coat, melting clock or perfume plume. No feather-tethered rock, Möbius face loop, pillow and wedge, or joined profiles. No bowed tower, breathing wave, peeled dune or crescent window. No crocodile dentist bird, caterpillar train, jellyfish umbrella or robot dandelion. No repetitive character holding a large prop. No suitcase landscape, fish through upright water, wall walker or leaf-balanced spinning top. No decorative speed marks or motion arcs. No pinched balloon, flower bud, cassette ribbon plant or palm holding a tear. No gratuitous motion marks, scenery, sharp cactus spines or commercial branding. No cloud-horn rhinoceros, footprint dice, hinged heart or greeting cactus. No drawing hands, extra pencil ends, tangled multiple knots, sink or bathroom scene, separate cushion under the anvil, puppet control bar or marionette still suspended from intact overhead strings. No knotted pencil, upward faucet, soft anvil or cut-string marionette. No underwater scenery or bubbles, compass numerals or cardinal letters, additional direction arrows, words inside the cable speech outline, performer holding microphone, equal-height scale pans or extra objects in the empty pan. No seahorse coil, compass route, cable speech outline or paradoxical balance scale. No breakfast table, toast slices or food, steam from the iron, ironing person, ocean scenery, boats, fish, realistic glass reflections, neon glow, lightning outside the bottle, label or product branding. No Part30 toaster sun, ironed horizon, spoon tide or bottled lightning. No extra letters or numbers, word-cloud typography, app or social-media logos, generic unmodified icon, human limbs, multiple floating decorative symbols. No Part31 punctuation bodies, comma, parentheses, exclamation or hash. No microscope apparatus, scientific diagram labels, DNA helix, organelle clutter, realistic medical rendering, translucent jelly or glossy biological 3D. No extra nuclei, scattered spores, stray granules, decorative molecule clouds, broken branches or multiple signal packets.",
+  "examples": [
+    {
+      "case_name": "one-becomes-two",
+      "values": {
+        "SUBJECT": "One giant hot-pink cell-like silhouette stretched into exactly TWO rounded asymmetric lobes joined by one narrow continuous pink neck. Each lobe contains ONE compact cobalt oval core, exactly two cores total. Coral shading at the lobes and a compact emerald accent at the pinched neck. No other cells, organelles, face, human anatomy or diagram labels.",
+        "ACTION": "The single cell body is almost becoming two. Its narrow waist visibly stretches between the larger lobes, with white indentations around the waist but continuous pink tissue still linking them. Both blue cores stay entirely inside their own pink lobe. No detached halves, extra connecting tubes or scattering particles.",
+        "DESIGN_DIRECTION": "Turn becoming into a spatial gesture: two expanding warm masses pull away while one small green-accented neck keeps them connected. Contrast two cool inner ovals with the living outer contour. Use the neck and lobe scale to express growth, not a labeled textbook diagram.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlap shading, compact cobalt and emerald counterweights, reduced near-black contact marks, and open offwhite matte paper. Fine ink grain, crisp silhouette and local dark spray; keep depth graphic and surfaces matte.",
+        "MAIN_TEXT": "ONE BECOMES TWO",
+        "PORTRAIT_PLAN": "Stretch the two lobes diagonally from lower-left to upper-right, filling the tall middle. A narrow pink neck remains clearly visible between them; one blue core in each lobe. Small caption upper-left paper outside the upper lobe and clear of the pinch.",
+        "LANDSCAPE_PLAN": "Spread two broad lobes across the lower-middle from left to right, joined by a narrow central waist with white indentations above and below. One blue core per lobe. Small caption upper-left paper above the lower left mass; do not crop the neck."
+      }
+    },
+    {
+      "case_name": "let-life-breathe",
+      "values": {
+        "SUBJECT": "One monumental hot-pink leaf blade, broad asymmetric oval tapering to a pointed tip, with one short cobalt stem joined at its lower end. Coral local shading and ONE elongated almond-shaped offwhite breathing slit in the solid blade. One lip of the slit lifts slightly, exposing a compact emerald underside. No separate paired arcs, extra holes, vein mesh, flowers, particles or landscape.",
+        "ACTION": "The pink leaf opens one quiet breathing space within its own surface. Keep the paper slit genuinely open and surrounded by continuous pink leaf tissue; the lifted edge belongs to the same blade. The blue stem remains attached. No detached flap, eye, mouth, face, air arrows or smoke.",
+        "DESIGN_DIRECTION": "Make breathing visible through a small opening inside a large living surface. One pointed pink blade remains a broad filled mass; an asymmetrical raised lip, green underside and active paper slit interrupt it. Preserve leaf recognition without realistic botanical detail or copying a pair of parentheses.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlap shading, compact cobalt and emerald counterweights, reduced near-black contact marks, and open offwhite matte paper. Fine ink grain, crisp silhouette and local dark spray; keep depth graphic and surfaces matte.",
+        "MAIN_TEXT": "LET LIFE BREATHE",
+        "PORTRAIT_PLAN": "Leaf rises diagonally from cobalt stem near lower-left toward its pointed upper-right tip. Large filled pink blade occupies middle; one almond slit and lifted emerald lip clear inside it. Small caption upper-left paper, not inside the slit.",
+        "LANDSCAPE_PLAN": "Turn the blade into a long diagonal from short stem at lower-left toward pointed tip at upper-right, across middle-right. Keep generous solid pink tissue around the single elongated paper slit and joined stem. Small caption upper-left paper beside the blade."
+      }
+    },
+    {
+      "case_name": "find-each-other",
+      "values": {
+        "SUBJECT": "One monumental mycelium-like hot-pink branching form with a thick curved main stem and a few smooth connected forks leading to exactly THREE compact cobalt oval granules. Each blue granule is touched by one pink branch tip; none is detached. Coral turns and one compact emerald accent at a central junction. No mushrooms, soil scenery, root hair clutter, extra beads, hands or labels.",
+        "ACTION": "The connected pink network reaches three scattered small granules and brings them into one relationship. Show every branch merging naturally into the main form and every blue granule meeting a branch tip. Leave clear paper between branches. No severed ends, floating fragments, decorative extra particles or tangled knot.",
+        "DESIGN_DIRECTION": "Connection becomes a visible living architecture. Contrast one broad asymmetrical pink forked contour with three small blue nodes at different heights. Sparse branches and paper gaps carry the idea of finding one another; avoid a dense scientific network or generic tree.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlap shading, compact cobalt and emerald counterweights, reduced near-black contact marks, and open offwhite matte paper. Fine ink grain, crisp silhouette and local dark spray; keep depth graphic and surfaces matte.",
+        "MAIN_TEXT": "FIND EACH OTHER",
+        "PORTRAIT_PLAN": "Main pink stem grows from lower-middle and forks toward left-middle, upper-middle and right, with one blue granule at each of three contact tips. Emerald patch at one junction. Space the three nodes irregularly to avoid a symmetrical tree; small caption upper-left paper.",
+        "LANDSCAPE_PLAN": "Main curved stem enters from lower-left and spreads broadly toward three contacted blue granules at different heights across middle/right. Widen the connected path and white branch gaps. Small caption upper-left paper above the entry stem; keep all three contacts visible."
+      }
+    },
+    {
+      "case_name": "pass-it-forward",
+      "values": {
+        "SUBJECT": "Two giant imagined synapse-like hot-pink forms facing one another: a rounded sending bulb on a tapering stem, and a shallow receiving cup on another tapering stem. Coral shading; compact emerald accent inside the receiving cup and near-black local interior shadow. Exactly ONE small cobalt capsule-like signal sits in the paper gap between them. No extra terminals, packets, dots, brain, wires, face or diagram labels.",
+        "ACTION": "The small blue signal crosses the white gap from the rounded sending end toward the open receiving cup. Keep the two pink forms separate, with a clear paper route around the single packet; their stems stay joined to their own terminals. Cup opens toward the sender, not away from it. No connecting bridge, arrow, electric flash or decorative molecule cloud.",
+        "DESIGN_DIRECTION": "A small message travels between two monumental living forms. Give the sender a full rounded bulb and the receiver a contrasting open scoop, so the gap and one cool packet become the focus. Express exchange through opposing contours and scale rather than technical diagrams or text inside the forms.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlap shading, compact cobalt and emerald counterweights, reduced near-black contact marks, and open offwhite matte paper. Fine ink grain, crisp silhouette and local dark spray; keep depth graphic and surfaces matte.",
+        "MAIN_TEXT": "PASS IT FORWARD",
+        "PORTRAIT_PLAN": "Sender enters from lower-left and points into middle; receiver enters from upper-right with its cup facing down-left. One blue packet occupies the diagonal white gap. Keep the green cup interior and both joined stems readable; outer stem ends may exit frame. Small caption upper-left paper outside the route.",
+        "LANDSCAPE_PLAN": "Sender extends from left toward middle, receiver extends from right with cup opening left. One blue packet sits between them on a horizontal white route. Spread the two stems and terminals into a wide exchange, preserving paper around packet. Small caption upper-left paper above sender stem."
+      }
+    }
+  ]
+}

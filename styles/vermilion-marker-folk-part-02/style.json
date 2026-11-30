@@ -1,0 +1,144 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Vermilion Marker Folk — Part 02",
+  "style_slug": "vermilion-marker-folk-part-02",
+  "style_summary": "Part 2 of Vermilion Marker Folk: a second round of vermilion and thick-black hand-drawn community posters. It keeps the naive round-headed figures, two ink colors, local dense dot weave and sans-serif plus italic serif pairing, developing four new compositions around a book bridge, pottery, hand puppets and walking together in the rain.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9; design the composition for the chosen orientation.",
+    "STYLE_FIDELITY_ANCHORS": "Prioritized CORE and FLEX rules injected from the anchor list.",
+    "SOURCE_CONTENT_TO_AVOID": "Source-specific imagery, wording and identity to replace.",
+    "MAIN_TEXT": "Exact two-word event headline.",
+    "SECONDARY_TEXT": "Exact short italic serif phrase.",
+    "EVENT_DETAILS": "Exact short event information; line breaks or dot separators may change.",
+    "SUBJECT_ACTION": "Concrete characters and a theme-defining shared action.",
+    "DESIGN_DIRECTION": "The case's visible design intention.",
+    "LANDSCAPE_PLAN": "Composition and type guidance specific to 16:9.",
+    "PORTRAIT_PLAN": "Composition and type guidance specific to 9:16."
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Use a full-bleed warm vermilion-red ground with near-black ink only; figures are red interiors bounded by black strokes, not pale skin or white-filled drawings.",
+    "[CORE] Draw with broad, blunt, uneven black marker or loaded-brush contours: pressure variation, slight wobble, occasional blunt dry terminals and simple closed loops.",
+    "[CORE] Characters have large irregular rounded heads, minimal dot or curved eyes, a small ring or oval nose, generous smile and simplified mitten-like hands; the tone is sociable and unselfconscious.",
+    "[CORE] Keep the image flat and graphic with no shading, perspective rendering or dimensional lighting; red negative space remains spacious between expressive black forms.",
+    "[CORE] Confine small dense irregular black dots or broken checks to one or two clothing or textile zones; keep the ground and most red interiors clear.",
+    "[FLEX] Let the new event determine the number and arrangement of characters, their gestures, the scale of the shared object and the route of the viewer's eye.",
+    "[FLEX] Pair weighty readable grotesk headline lettering with a short contrasting italic display-serif line; stacking, curvature, placement and scale may respond to the scene.",
+    "[FLEX] Use a few thin black editorial rules to organize concise information where useful; choose separate, purposeful compositions for landscape and portrait."
+  ],
+  "source_content_to_avoid": [
+    "The exact three frontal figures shoulder-to-shoulder, each holding a long vertical churro or pencil-like snack.",
+    "The chocolate-and-churros drawing workshop premise and its particular hand poses.",
+    "All original Spanish event wording, prices, dates, venue, email address and reservations text.",
+    "The source club name, drawn pencil emblem, brand lettering and distinctive identity block.",
+    "The original four-column bottom strip and its exact sequence or proportional layout."
+  ],
+  "visual_deconstruction": {
+    "source_observation": "A landscape red-and-black printed event poster. Three oversized childlike figures dominate the upper area; four narrow text zones occupy the lower band. Broad rough black loops describe hair, faces, hands and long snacks. Stippling is isolated in clothing and one snack. Sans-serif information contrasts with an italic serif event subtitle.",
+    "reusable_system": "Two-ink economy, relaxed brush drawing, happy simplified people, selective patterned fields and legible event typography.",
+    "reinterpretation_scope": "Creative reinterpretation within the extracted style. Case concepts must be visible in interaction and hierarchy, rather than repeating the source with substituted props."
+  },
+  "composition": {
+    "hierarchy": "One shared activity is the focal illustration; a concise headline carries comparable authority; small event details form an orderly subordinate tier.",
+    "negative_space": "Leave continuous red breathing room for text and around black contours; do not fill all gaps with decoration.",
+    "ratio_adaptation": "Use the applicable case plan; recompose positions and title relationships instead of cropping or stretching the companion.",
+    "flexibility": "No universal character count, fixed title corner, mandatory footer band or column count."
+  },
+  "typography": {
+    "headline": "Very bold black grotesk sans-serif, direct and readable. Two-word title can stack, stretch across a space or follow a broad arc without illegible deformation.",
+    "secondary": "Short black italic display-serif phrase, heavier and more expressive than the compact information text.",
+    "information": "Plain medium or bold sans-serif in short lines, with ample enough spacing to remain legible.",
+    "rules": "A few thin black rules support hierarchy; no copied wordmark, seal or invented brand emblem."
+  },
+  "color_palette": {
+    "ground": {
+      "hex": "#E84125",
+      "role": "Warm full-bleed vermilion; approximately 75–85% visible red."
+    },
+    "ink": {
+      "hex": "#080807",
+      "role": "Near-black contours, lettering, small solid fields and stippled clothing; approximately 15–25%."
+    },
+    "relationships": "A strict two-ink appearance. Small variation from raster antialiasing is acceptable; no white, cream, multicolor accents or gradients."
+  },
+  "image_treatment": {
+    "medium": "Hand-drawn marker and brush illustration reproduced as a flat two-color event print.",
+    "texture": "Slight irregularity at black contour edges and occasional dry-brush terminals, visible at stroke scale. Dense hand-made stippling or broken checks at small mark scale only inside one or two textile areas. Very low background texture, no uniform noise overlay.",
+    "lighting": "Flat ink with no light source, shading, cast shadow or 3D relief.",
+    "finish": "Preserve drawing wobble without adding global distress, torn paper or polished vector smoothness."
+  },
+  "design_rules": [
+    "Make the event visible through a coherent shared action rather than placing passive people beside a prop.",
+    "Render exactly the supplied title, subtitle and compact event information without adding contacts, logos or extra slogans.",
+    "Keep type separate enough from busy strokes for every required word to be read.",
+    "Use deliberate simplification: one dominant thematic object or interaction and only supporting marks that explain it.",
+    "Follow the composition plan for the selected ratio; keep the same case concept across its pair.",
+    "Retain the red/black relationship, broad line character and local textile pattern even when layout changes."
+  ],
+  "do": [
+    "Use large rounded characters, blunt smiling features and loose mitten hands.",
+    "Let shared gestures turn the topic into a visual idea.",
+    "Give the headline and illustration clear complementary space.",
+    "Keep patterned regions small relative to clear red surfaces."
+  ],
+  "avoid": [
+    "Photorealism, realistic anatomy, gradients, dimensional objects, shadows or polished 3D.",
+    "Thin vector outlines, uniform geometric contours or cute white-faced clip art.",
+    "Repeated three-person frontal portraits or interchangeable bottom four-column templates.",
+    "Full-page grunge, paper stains, fake registration errors or random decorative confetti.",
+    "Unreadable lettering, duplicated limbs, tangled hand-object junctions or text cut by edges."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished full-bleed illustrated community-event poster in {ASPECT_RATIO}. It must stand alone as a complete raster design. Apply the following visual system in priority order:\n{STYLE_FIDELITY_ANCHORS}\nNew scene and action: {SUBJECT_ACTION}\nDesign intention: {DESIGN_DIRECTION}\nUse only the plan matching the requested ratio. Landscape 16:9 plan: {LANDSCAPE_PLAN}\nPortrait 9:16 plan: {PORTRAIT_PLAN}\nExact visible text, with no other wording: main headline \"{MAIN_TEXT}\"; short italic display-serif phrase \"{SECONDARY_TEXT}\"; event information \"{EVENT_DETAILS}\". Preserve all words and numbers; line breaks and separator dots may change. Make the headline bold black grotesk, subtitle black italic serif and details readable black sans-serif. Compose type and scene together, with calm red space and a few thin organizing rules only where useful. Background warm vermilion #E84125, near-black #080807 ink; every interior including skin, pages, clay, puppet cloth and umbrella remains the same vermilion red as the ground, or solid near-black ink. No object may introduce its natural material color. Broad blunt irregular marker/brush outlines, simple dot/curved eyes, oval ring noses, smiles and mitten hands. Keep occasional dry terminals at stroke scale and small dense irregular black stippling or broken checks only in one or two garment/textile regions; ground stays nearly clean. Everything is flat ink without a light source. Replace these source-specific elements completely:\n{SOURCE_CONTENT_TO_AVOID}\nNo white or pale fills, no gradients, no 3D, no photographic detail, no slick vector finish, no globally distressed paper, no watermarks or brand emblems. Do not let illustration strokes obscure required wording.",
+  "negative_prompt": "photorealistic, 3D, shaded faces, white skin, cream background, extra accent colors, gradients, shadows, thin vector strokes, smooth corporate icon art, repeated frontal trio, long vertical snack props, copied four-column footer, source club logo, fake contact information, unreadable text, cropped wording, extra fingers, detached hands, all-over grunge, random filler marks",
+  "examples": [
+    {
+      "case_name": "book-bridge",
+      "values": {
+        "MAIN_TEXT": "BOOK BRIDGE",
+        "SECONDARY_TEXT": "Pass a story",
+        "EVENT_DETAILS": "12 JUL / 11:00–14:00 / READING ROOM / FREE ENTRY",
+        "SUBJECT_ACTION": "Two happy round-headed readers at opposite ends unfold one enormous accordion book between them. Its broad zigzag pages form a graphic bridge joining the readers, with clear hands holding its outer edges. A few short black page marks suggest print, with no legible additional words. One shirt region has dense irregular black stippling. All book pages are vermilion red inside black outlines.",
+        "DESIGN_DIRECTION": "Make a stepped zigzag of open pages visibly connect two separated readers. Use the alternating book folds to establish a path through the poster, while keeping the title in clear space rather than stamping it across every page.",
+        "LANDSCAPE_PLAN": "Let the accordion book zigzag across the lower half from a seated reader at lower-left to a standing reader at upper-right. A very large one-line or offset two-word title spans the open top field; italic subtitle and compact event details sit in distinct red gaps below the title, with a short thin rule.",
+        "PORTRAIT_PLAN": "Rebuild the book as a descending diagonal cascade of three or four broad folds from an upper-right reader to a lower-left reader. Put the stacked title at upper-left, subtitle close beneath it, and a compact orderly details block at the bottom; no text on the small folds."
+      }
+    },
+    {
+      "case_name": "clay-day",
+      "values": {
+        "MAIN_TEXT": "CLAY DAY",
+        "SECONDARY_TEXT": "Soft shapes",
+        "EVENT_DETAILS": "26 JUL / 14:00–17:00 / OPEN STUDIO / ALL LEVELS",
+        "SUBJECT_ACTION": "Two delighted round-headed potters at different heights gently press the left and right sides of one huge soft vase. The vase has a visibly pinched waist and bulging shoulders, expressing the pressure of their broad mitten hands. Its open lip is a simple black oval with vermilion inside; no wheel, utensils or realistic material. One small apron zone has dense irregular black stippling. The entire vase is the same vermilion as the ground.",
+        "DESIGN_DIRECTION": "Let the hands visibly change the vase's silhouette, so the shared gesture produces the central pinched hourglass shape. Use its inward waist as useful red breathing room for the surrounding lettering, without hiding the object's contour.",
+        "LANDSCAPE_PLAN": "Place the giant vase just left of center. One potter leans in from the upper-left and one crouches against the lower-right of the vase; keep both hand contacts visible. Put a bold stacked title in the open right third, with short italic subtitle and neatly ruled compact information.",
+        "PORTRAIT_PLAN": "Make the giant pinched vase a tall middle-lower form. The two potters reach toward its waist from opposing upper-left and lower-right diagonals. Use a strong title across the top, and subtitle plus short readable details below the base; keep the lip and pressure points unobscured."
+      }
+    },
+    {
+      "case_name": "puppet-club",
+      "values": {
+        "MAIN_TEXT": "PUPPET CLUB",
+        "SECONDARY_TEXT": "Small big voices",
+        "EVENT_DETAILS": "09 AUG / 15:00–17:00 / LITTLE STAGE / EVERYONE WELCOME",
+        "SUBJECT_ACTION": "Two happy round-headed puppeteers peek from opposite sides of a simple wide rectangular hand-puppet stage. Above the sill, one oversized floppy dog hand puppet and one oversized bird hand puppet lean toward one another in friendly conversation. Each person has exactly ONE visible supporting forearm, continuously rising from below the sill into their ONE puppet; the hand is entirely inside the puppet. Each person's other arm and hand remain hidden below the stage. Draw ZERO human hands resting on the sill. Keep the two supporting forearms unambiguous. The puppets have vermilion interiors and bold black features. Only one small curtain panel has dense irregular black stippling.",
+        "DESIGN_DIRECTION": "Play with scale: the dog and bird puppets are larger than the two human heads, and their facing profiles create a lively conversational gap. The stage window is the primary shape, integrating event typography into the surrounding open red poster.",
+        "LANDSCAPE_PLAN": "Build a broad central stage window with the large dog and bird facing inward above its sill. The smaller human heads peek near opposite lower corners. Place the bold title in a clean generous upper band and the italic subtitle plus compact details beneath the sill, using a few thin dividers.",
+        "PORTRAIT_PLAN": "Use a tall stage window filling the lower two-thirds. Put one puppet slightly higher than the other, with two smaller puppeteer heads peeking from opposite lower sides. Stack the title in clear upper red space, subtitle beneath it, and event details in a narrow calm footer below the stage. Keep all text outside the puppet faces."
+      }
+    },
+    {
+      "case_name": "rain-parade",
+      "values": {
+        "MAIN_TEXT": "RAIN PARADE",
+        "SECONDARY_TEXT": "Room for one more",
+        "EVENT_DETAILS": "23 AUG / 16:00–18:00 / RIVER WALK / COME TOGETHER",
+        "SUBJECT_ACTION": "Three happy round-headed neighbors walk in a staggered diagonal procession under one enormous shared umbrella. One holds its clearly connected curved handle while the other two lean in to share the shelter; their legs step in different readable rhythms. Their heads are at different heights and angles, not a frontal portrait row. Only five or six short black rain dashes appear outside the canopy; one coat region has dense irregular stippling. Umbrella, skin and clothing interiors are vermilion red.",
+        "DESIGN_DIRECTION": "Express hospitality through a broad sheltering canopy and a compact procession of staggered bodies and alternating feet. Let the umbrella's sweep and walking rhythm organize the title and red space; keep the rain marks sparse.",
+        "LANDSCAPE_PLAN": "Let the umbrella sweep across the upper-left and the three walkers travel toward the right across the lower area. Fit a large offset two-word title in the upper-right red field outside the canopy. Keep the subtitle and short details in clear lower-left space, with a simple thin rule.",
+        "PORTRAIT_PLAN": "Place a large umbrella high in the frame with three staggered bodies descending through the middle; let the stepped feet emphasize the tall format. Put a bold stacked title in the lower red field, then the italic subtitle and compact details. Keep five or six rain marks outside the umbrella only."
+      }
+    }
+  ]
+}

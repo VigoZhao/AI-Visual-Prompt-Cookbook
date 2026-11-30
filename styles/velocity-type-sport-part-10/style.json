@@ -1,0 +1,145 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Velocity Type Sport — Part 10",
+  "style_slug": "velocity-type-sport-part-10",
+  "style_summary": "Part 10 continues the extreme-perspective sports campaign system with bowling, lacrosse, battle-rope training and pommel-horse gymnastics. A near-lens sphere, mesh pocket, traveling rope wave and supporting grip generate four distinct spatial structures.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime ordered CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime source identities and content to replace",
+    "SUBJECT": "Concrete athlete, sport, action and unmarked clothing",
+    "FOCAL_DETAIL": "Physically connected near-camera contact point or equipment",
+    "DESIGN_DIRECTION": "Case design contribution and independent portrait/landscape composition",
+    "PALETTE": "Dominant hue and dark-to-light atmospheric relationship",
+    "MAIN_TEXT": "Exact large headline",
+    "SERIES_TEXT": "Exact small series label",
+    "SUPPORT_TEXT": "Exact short supporting line"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Photographic athletic action uses an extreme near-to-far scale jump: one physically connected piece of equipment or body part dominates the foreground while the athlete recedes into depth.",
+    "[CORE] Monumental white heavyweight oblique sans-serif typography cuts through the composition; the athlete occludes selected letter areas without destroying the exact headline.",
+    "[CORE] A near-black edge field opens into a luminous single-hue atmospheric band behind the action, producing sharp white-type contrast and dark sculptural human form.",
+    "[CORE] Directional photographic motion softness and colored atmospheric streaks carry the force vector while the critical contact point or equipment retains selective detail.",
+    "[FLEX] Let the discipline determine the force geometry: a bowling sphere held low above a receding lane, a lacrosse mesh pocket cradling a ball across a diagonal shaft, two thick battle ropes carrying traveling waves from a grounded athlete, or a gymnast loading a near pommel while legs circle across space. Explore distinct materials and spatial actions within the series.",
+    "[FLEX] Place, rotate, stagger or stretch the type around the movement; protect complete headline comprehension while allowing scale, selected edge cropping, and controlled overlap.",
+    "[FLEX] Choose one dominant hue per case, with dark and pale related tones; hues may vary across the family.",
+    "[FLEX] Recompose subject, title and negative space independently for portrait and landscape, preserving the same case concept rather than cropping the other ratio."
+  ],
+  "source_content_to_avoid": [
+    "The source Nike swoosh, Nike wordmark, JUST DO IT slogan and any recognizable sportswear brand logo.",
+    "The PEGASUS42 or PEGASUS 42 model wording and the reference advertising paragraph.",
+    "The white running shoe with a teal swoosh as a giant foreground product.",
+    "The exact front-facing male runner, lifted knee, grey long-sleeve top and black shorts combination.",
+    "The source arrangement of fragmented PEG, S42 and giant brand letters; do not trace its composition.",
+    "Part 1 content: track bicycle wheel, chalked climbing hand on rock, freestyle swimming hand, fencing blade, and the headlines BREAK AWAY, HOLD FAST, CUT THROUGH and STRIKE FIRST.",
+    "Part 2 content: raised basketball, snowboard underside, kayak paddle, boxing gloves, and the headlines RISE ABOVE, CARVE WILD, DRIVE DEEP and MAKE IMPACT.",
+    "Part 3 content: tennis racket grid, wooden gymnastics rings, speed-skating blades, recurve bow and arrow; headlines TURN THE MATCH, DEFY GRAVITY, CHASE THE LINE and STAY TRUE.",
+    "Part 4 content: wooden baseball bat, loaded barbell plate, surfboard in a wave barrel, satin rhythmic-gymnastics ribbon; headlines SWING BEYOND, RAISE THE LIMIT, RIDE THE ROAR and TRACE THE AIR.",
+    "Part 5 content: goalkeeper glove and diving save, horse and rider jumping, flexible vaulting pole, breakdancer on a supporting palm; headlines KEEP IT OUT, CLEAR THE WAY, BEND THE LIMIT and SPIN YOUR WORLD.",
+    "Part 6 content: rugby ball carried by a running player, bare kicking sole and taekwondo uniform, steel hammer sphere on wire, skateboard underside and trucks; headlines BREAK THE LINE, STRIKE WITH PURPOSE, GATHER THE FORCE and TAKE THE SPACE.",
+    "Part 7 content: feather shuttlecock and badminton serve, granite curling stone, golf iron and shaft, windsurf sail and boom; headlines RULE THE RALLY, GUIDE THE GLIDE, SHAPE THE SHOT and LEAN INTO THE WIND.",
+    "Part 8 content: near volleyball and airborne overhead strike, discus plate with coiled thrower, paired alpine skis and carving skier, table-tennis paddle and table; headlines OWN THE AIR, RELEASE THE POWER, READ THE SLOPE and SET THE PACE.",
+    "Part 9 content: field-hockey stick and ball on turf, sculling blade on water, judo lapel grip, thin jump-rope U and airborne athlete; headlines MAKE THE TURN, PULL THE HORIZON, OWN THE GRIP and KEEP THE RHYTHM."
+  ],
+  "visual_deconstruction": {
+    "reference_observations": "The supplied portrait uses a huge near-camera shoe, a receding runner, dark green-to-mint glow, monumental slanted white type and broad foreground speed softness. Small white copy acts as a calm secondary layer. These describe the source; exact product, brand, pose and type positions are not retained.",
+    "reusable_system": "Oppose an enlarged near contact point with a receding human figure and giant planar lettering; align haze and letter force with the case-specific movement.",
+    "continuation_scope": "Part 10 continues Parts 1 through 9 while replacing the previous thirty-six sports, focal structures and exact copy. Maintain the visual family while developing independent case and ratio compositions."
+  },
+  "composition": {
+    "hierarchy": "Near contact point or equipment first, athlete and movement second, monumental headline sharing the hero scale, small series label and single supporting line last.",
+    "depth": "Three overlapping planes: atmospheric field, white headline, photographic action, with selected foreground streaks passing in front.",
+    "ratio_adaptation": "Each case includes separate 9:16 and 16:9 plans. Rebalance scale and negative space rather than center-cropping."
+  },
+  "typography": {
+    "headline": "Heavy geometric grotesk, uppercase, oblique or dynamically rotated, white, monumental, exactly spelled and readable as complete words despite selected occlusion.",
+    "secondary": "Small but clearly readable white sans-serif, slightly oblique optional; restrained case series and one supporting line; no body paragraph.",
+    "copy_policy": "Render only the three exact case strings, each once; line breaks are flexible but letters and punctuation are not."
+  },
+  "color_palette": {
+    "relationship": "Near-black edges 35-50%, one luminous case hue 20-35%, white typography and lit photographic surfaces 20-35%; estimates are compositional guidance.",
+    "case_hues": [
+      "molten amber",
+      "electric chartreuse",
+      "arctic cyan",
+      "hot magenta"
+    ]
+  },
+  "image_treatment": {
+    "texture": "Clean commercial photographic compositing without paper grain or halftone. Keep local focal detail on polished bowling resin, lacrosse mesh and smooth molded rim, thick braided battle-rope fibers, and compressed leather with a chalked gymnastics grip. Let receding areas and motion peripheries soften intentionally. Use restrained action-related dust only, no decorative particle clouds or distressed typography.",
+    "lighting": "Sculptural hard/soft mixed lighting: dark athlete with bright rim and light on the near contact surface; light and haze share the case hue."
+  },
+  "design_rules": [
+    "Keep the foreground object physically connected to a coherent athlete and valid sporting action.",
+    "White lettering must function as a large spatial plane interacting with the movement.",
+    "Limit finished artwork to the three exact case text strings; do not add logos, pseudocopy or punctuation.",
+    "Maintain clean separation between sharp focal evidence and intentional directional softness.",
+    "Treat each case concept and each aspect ratio as a designed composition."
+  ],
+  "do": [
+    "Check anatomy, contact and equipment continuity at full size.",
+    "Keep the headline readable and white type dominant at thumbnail scale.",
+    "Preserve atmospheric softness and useful quiet space.",
+    "Use sport-specific force geometry to distinguish the four cases."
+  ],
+  "avoid": [
+    "Copying the source shoe, swoosh, slogan or runner pose.",
+    "Four interchangeable centered figures with only color or props changed.",
+    "Random particles, paper grain, fake film damage or decorative HUD graphics.",
+    "Overblurring the contact point, malformed hands, floating equipment or illegible headline."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished premium sports campaign poster as a {ASPECT_RATIO} full-bleed raster. The visual system is extreme near-to-far athletic photography, monumental white oblique typography and dark-to-luminous colored atmosphere. Prioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\nSubject and action: {SUBJECT}\nNear-camera focal evidence: {FOCAL_DETAIL}\nDesign intention and ratio planning: {DESIGN_DIRECTION}\nPalette: {PALETTE}\nRender exactly three text strings, each once, without quotation marks: large headline \"{MAIN_TEXT}\"; small series label \"{SERIES_TEXT}\"; small supporting line \"{SUPPORT_TEXT}\". The headline must remain completely readable with correct letter order; choose line breaks and bounded overlap to serve the action. Keep small copy clear and comfortably inside the canvas.\nImage treatment: Clean commercial photographic compositing without paper grain or halftone. Keep local focal detail on polished bowling resin, lacrosse mesh and smooth molded rim, thick braided battle-rope fibers, and compressed leather with a chalked gymnastics grip. Let receding areas and motion peripheries soften intentionally. Use restrained action-related dust only, no decorative particle clouds or distressed typography.\nUse sculptural photographic lighting and physically plausible connected anatomy and equipment. All clothing, shoes and equipment are plain and unmarked: no logos, insignia, printed patches, numbers or decorative white accents. Only functional construction seams and joints. No extra words or symbols.\nSource content to replace entirely:\n{SOURCE_CONTENT_TO_AVOID}\nDeliver a polished sparse campaign image with a sport-specific design contribution, not a framed poster mockup.",
+  "negative_prompt": "Nike logo, swoosh, PEGASUS42, JUST DO IT, original running-shoe hero, any brand mark, printed clothing labels, equipment decals, extra words or punctuation, watermarks, QR code, duplicate limbs, fused fingers, detached equipment, fake sharpness, halftone, paper grain, decorative particles, crowded audience, borders, poster mockup, timid title, illegible copy, interchangeable centered layout, extra bowling balls, ball embedded in floor, lacrosse racket strings instead of a pocket, detached mesh, floating battle ropes, rope branches, disconnected pommel supports, unsupported extra gymnast, prior thirty-six sports and headlines",
+  "examples": [
+    {
+      "case_name": "roll-with-intent",
+      "values": {
+        "SUBJECT": "One adult female bowler in a plain charcoal short-sleeve polo, plain black trousers and unmarked bowling shoes, in a low balanced final delivery step on a dark wooden bowling lane. Her forward knee bends, trailing leg sweeps behind, left arm extends for balance, right hand cups a single dark bowling ball just before release. No other people. The ball remains visibly supported by the right hand, close to but above the lane.",
+        "FOCAL_DETAIL": "A large polished deep-charcoal bowling sphere fills the low foreground. The natural right hand supports its rear underside, connected through wrist and forearm to the receding bowler; functional finger holes are largely hidden by the grip. One clean amber reflected light ribbon curves around the resin surface, with no printed numbers or logos. Leave a visible narrow air gap between sphere and wooden floor. Lane-board lines establish extreme depth.",
+        "DESIGN_DIRECTION": "Use the round ball against long converging lane lines and the athlete's sweeping balance arm. Portrait: near sphere occupies bottom-right, bowler recedes to center-left above it, monumental oblique title occupies upper dark field. Landscape: sphere enlarges at lower-left, bowler recedes to center-right, broad title fills upper-left. Keep the supporting hand visible and connected; do not make the ball a separate product floating over a distant athlete. Use sparse lane detail with no scoreboard or signage.",
+        "PALETTE": "Near-black warm brown edges, molten-amber horizontal light haze, white megatype, subtle amber reflections on dark resin and varnished wood.",
+        "MAIN_TEXT": "ROLL WITH INTENT",
+        "SERIES_TEXT": "BOWL SERIES 37",
+        "SUPPORT_TEXT": "POWER MEETS PRECISION"
+      }
+    },
+    {
+      "case_name": "carry-the-play",
+      "values": {
+        "SUBJECT": "One adult female lacrosse player in a plain charcoal sleeveless jersey, dark shorts, unmarked shoes and plain clear single-piece wraparound protective sports glasses with seamless matte-black side arms and NO elastic head strap, cradling one white ball in a single lacrosse stick while turning dynamically. Both natural hands hold separated positions on the same continuous dark shaft. No helmet cage, other player or extra stick.",
+        "FOCAL_DETAIL": "The enlarged near-camera lacrosse head is a smooth off-white open molded frame with visible sidewall holes and a clearly recessed soft woven mesh POCKET containing exactly one small white ball in its lowest belly. Show the ball within the net depth, not hovering and not a flat tennis-string plane. The frame throat connects to one straight unmarked shaft leading diagonally to the player's two hands. Mesh knots and frame edge remain selectively detailed.",
+        "DESIGN_DIRECTION": "Make the concave mesh pocket a near-lens frame for negative space, contrasting with the thin receding shaft and lateral turn. Portrait: head at lower-left, shaft rises toward athlete at middle-right, title leans across upper-left dark space. Landscape: head at lower-right, shaft reaches toward the turning athlete at center-left, giant title spans upper-left and upper center. Avoid placing the head across required words. Sparse dark turf is a low base, no literal stadium stands.",
+        "PALETTE": "Near-black olive field, electric-chartreuse atmospheric band, white typography and off-white mesh, acid-green rim light on the plain dark uniform.",
+        "MAIN_TEXT": "CARRY THE PLAY",
+        "SERIES_TEXT": "LACROSSE SERIES 38",
+        "SUPPORT_TEXT": "CREATE THE OPENING"
+      }
+    },
+    {
+      "case_name": "drive-the-wave",
+      "values": {
+        "SUBJECT": "One adult muscular male athlete in a completely plain charcoal sleeveless training top, black shorts and unmarked shoes, grounded in a wide bent-knee stance on a dark rubber floor, driving alternating waves through two thick battle-rope strands. Exactly one rope end is gripped in each natural hand. Both arms attach normally at the shoulders. The two strands run away from the athlete toward an anchor outside the camera-side frame.",
+        "FOCAL_DETAIL": "Two separate heavy braided black battle-rope strands carry large alternating waves toward the camera. One near wave crest swells into the foreground with visible coarse braided fibers and a cool bright rim; the second strand remains spatially separate, lower and farther left. Each continuous strand leads back to exactly one hand. Their far anchor is beyond the camera and not visible. No closed loops around the body, branches, detached rope fragments or extra ends.",
+        "DESIGN_DIRECTION": "Use traveling rope crests to sculpt deep S-curves through the lower frame while the grounded human remains smaller behind them. Portrait: a thick crest crosses lower-right and sweeps up toward the athlete at upper-middle, a second strand stays lower-left; title dominates upper field with clear word gaps around head. Landscape: two waves sweep horizontally from foreground left into the athlete at right, title commands upper-left. Keep wave geometry plausible and both hand-to-rope paths visible. Small copy sits away from the rope silhouette.",
+        "PALETTE": "Near-black blue shadows, arctic-cyan luminous haze, bright white headline, cyan edge light on braided black fibers and restrained floor sheen.",
+        "MAIN_TEXT": "DRIVE THE WAVE",
+        "SERIES_TEXT": "TRAIN SERIES 39",
+        "SUPPORT_TEXT": "BUILD RELENTLESS POWER"
+      }
+    },
+    {
+      "case_name": "hold-the-center",
+      "values": {
+        "SUBJECT": "One adult male artistic gymnast in a completely plain charcoal fitted singlet and dark straight gymnastics trousers, performing a controlled double-leg circle on one pommel horse. Both straight arms support his elevated body through two separate handles, one hand gripping each pommel. His two straight legs remain together and extend laterally, clearly airborne. One head, two arms, two legs, no other person.",
+        "FOCAL_DETAIL": "The nearer arched pommel and the gymnast's natural chalked gripping hand dominate the foreground. Both ends of the rigid off-white handle mount securely into the top of the real dark-tan leather pommel-horse body. Wrist and muscular forearm rise continuously to the supporting shoulder. A second smaller handle, mounted farther along the same leather horse, carries the other hand. Show compressed leather seams and fine chalk on contact, with no logos, badges or printed numbers.",
+        "DESIGN_DIRECTION": "Make the load-bearing arch and near wrist a strong vertical structure opposed to the long horizontal sweep of paired legs. Portrait: near pommel and gripping hand occupy lower-left, torso recedes above center and legs project diagonally to the right inside the canvas; title occupies upper-left and top with readable controlled overlap. Landscape: leather horse and near grip span lower-left, torso rises near center, paired straight legs sweep right across the luminous field; monumental title fills upper-left dark space. Keep both supports and shoulder-to-wrist ownership coherent; limbs should not emerge from the handle.",
+        "PALETTE": "Near-black plum edges, hot-magenta luminous atmosphere, white monumental letters and plain ivory handles, restrained tan leather and magenta rim lighting.",
+        "MAIN_TEXT": "HOLD THE CENTER",
+        "SERIES_TEXT": "POMMEL SERIES 40",
+        "SUPPORT_TEXT": "CONTROL EVERY CIRCLE"
+      }
+    }
+  ]
+}

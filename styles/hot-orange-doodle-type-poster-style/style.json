@@ -1,0 +1,166 @@
+{
+  "style_name": "Hot Orange Doodle Type Poster Style",
+  "style_slug": "hot-orange-doodle-type-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A loud two-color screenprint poster system built from a hot orange field, oversized distressed black display type, thick cartoon line art, and small hand-cut decorative marks arranged in a dense event-poster hierarchy.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Hot orange background covers nearly the full image, with black ink carrying almost all visual information.",
+    "Huge condensed uppercase headline typography dominates the top or bottom third and feels screenprinted, heavy, and slightly rough on the edges.",
+    "Secondary type is stacked, tilted, and compressed into dense poster blocks rather than set as polite body copy.",
+    "The composition is flat and frontal with no realistic depth, no cast shadows, and no perspective environment.",
+    "A central or side mascot-like subject is drawn in thick uneven black keyline with simplified body shapes and exaggerated gesture.",
+    "Graphic elements are sparse but punchy: chunky stars, oval badges, small marks, curved labels, and isolated icon doodles.",
+    "The layout is crowded and promotional, with large type blocks, small decorative interruptions, and tight margins.",
+    "Black ink has rough halftone or photocopy grain, especially around type edges and line-art contours.",
+    "The image uses a strict two-ink palette and avoids gradients, atmospheric lighting, and full-color rendering.",
+    "The mood is raw street-poster, DIY fair flyer, playful punk, and hand-sold local event energy."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate a record fair, vinyl sale, DJ set announcement, or music-market premise.",
+    "Do not use the words Milano, Record Fair, Sellers Talks, DJ Sets, October, ARCA, Via Rimini, or any close substitute.",
+    "Do not copy the exact date badge, oval date lockup, bottom signature, venue line, or sponsor-style marks.",
+    "Do not recreate the spiky-haired dancing figure, the same pointing hand poses, or the same bent-leg silhouette.",
+    "Do not use music notes, vinyl records, turntables, record crates, or album-shop props as the main visual idea.",
+    "Do not include watermarks, usernames, platform marks, QR codes, logos, signatures, or brand identifiers."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Two-color street flyer, screenprint poster, rough comic doodle event announcement.",
+    "composition_and_layout": "A large top headline block, a compact central badge or label, a mascot illustration offset to the side, and a big lower text stack create a loud vertical hierarchy.",
+    "subject_placement": "The mascot sits in the middle-right or lower-middle area and competes with type rather than occupying a clean hero frame.",
+    "camera_or_perspective": "Flat front-facing illustration with poster-space logic; no camera lens, no horizon, and no realistic room depth.",
+    "typography_style": "Massive block sans lettering, condensed uppercase, uneven ink edge, tight spacing, angled secondary blocks, and small compressed labels.",
+    "color_palette_behavior": "Almost entirely hot orange and black, with orange used as paper and negative space and black used for every letter, line, icon, and badge.",
+    "graphic_elements": "Stars, oval label frames, little icons, doodle marks, heavy outlines, and bottom micro-labels act as visual punctuation.",
+    "texture_and_finish": "Coarse screenprint or photocopy grain, slightly chewed black edges, and a dry ink finish.",
+    "lighting": "No lighting model; contrast comes from the two-ink palette.",
+    "mood_and_reference": "DIY local flyer, punky fair poster, playful street culture, hand-drawn comic energy, and inexpensive print production."
+  },
+  "composition": {
+    "hierarchy": "Use one giant type mass as the first read, one smaller badge or label as the second read, then a thick-line mascot or prop drawing as the playful anchor.",
+    "spacing": "Keep margins tight and allow type to nearly touch the canvas edges; leave only enough orange field for the doodles to breathe.",
+    "balance": "Balance the heavy headline with an offset illustration and an angled lower type stack.",
+    "aspect_ratio_behavior": "For 9:16, stack the headline, badge, mascot, and lower type vertically. For 16:9, stretch the headline across the top, place the mascot to one side, and use dense type blocks across the remaining field."
+  },
+  "typography": {
+    "headline": "Very large, black, condensed uppercase block letters with rough screenprint edges and tight spacing.",
+    "secondary": "Small to medium uppercase labels, sometimes angled, compressed, or placed inside oval badges.",
+    "micro_type": "Tiny bottom marks or location-style captions may appear as abstract poster details, but never as logos or real identity marks.",
+    "legibility": "The main phrase should read as a bold graphic mass even if individual letter edges look handmade."
+  },
+  "color_palette": {
+    "base": "Hot orange or red-orange paper field, approximately 75 to 85 percent of the composition.",
+    "ink": "Deep black ink for all letters, line art, icons, frames, and texture.",
+    "restrictions": "No extra colors, no gradients, no shadows, no metallic effects, and no photographic color."
+  },
+  "image_treatment": {
+    "rendering_mode": "Flat raster poster illustration with thick black ink, rough printed edges, and controlled grain.",
+    "line_quality": "Uneven hand-drawn contour lines, heavy black fills, and simplified comic anatomy or object shapes.",
+    "texture": "Moderate screenprint grain and photocopy roughness, controlled enough that typography and silhouettes stay clean.",
+    "depth": "Flat paper surface only; any subject volume is implied by silhouette and line, not shading."
+  },
+  "design_rules": [
+    "Use exactly a two-color orange-and-black visual system unless a user explicitly asks otherwise.",
+    "Make the first-read text oversized and physically dominant, with rough ink edges.",
+    "Keep the subject simplified, cartoonish, and bounded by thick black keylines.",
+    "Use decorative marks as punctuation, not as a realistic scene background.",
+    "Build a crowded poster hierarchy with deliberate collisions between type, badge, subject, and icons.",
+    "Keep all imagery frontal, graphic, and flat; do not introduce cinematic or photographic space."
+  ],
+  "do": [
+    "Use hot orange negative space as the poster paper.",
+    "Use distressed black type and rough black line art.",
+    "Add small stars, badges, arrows, bursts, or simple icons as graphic punctuation.",
+    "Let type blocks tilt or stack aggressively while still feeling like a printed poster.",
+    "Keep print grain intentional and controlled."
+  ],
+  "avoid": [
+    "Avoid recreating the original record fair, city, date, venue, or music-sale content.",
+    "Avoid photorealism, 3D rendering, gradients, soft shadows, glossy lighting, and full-color illustration.",
+    "Avoid clean corporate vector branding, app UI, QR codes, watermarks, signatures, and real logos.",
+    "Avoid overfilling the poster with many small realistic objects or price-tag clutter.",
+    "Avoid replacing the rough type system with neat digital fonts or polished editorial typography."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Hot Orange Doodle Type Poster Style\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: build a crowded promotional poster on a hot orange field, with a huge black uppercase headline at the top or bottom, a compact badge or label near the center, an offset cartoon subject in thick black line art, sparse star and icon punctuation, tight margins, and no realistic background scene.\n- Typography: use massive condensed uppercase block lettering, rough screenprint edges, tight spacing, stacked and tilted secondary phrases, and small compressed labels that feel hand-set, not polished corporate typography.\n- Color: strict two-color treatment only: hot orange paper and deep black ink. No gradients, no additional color accents, no shadows, no photographic color.\n- Texture and lighting: flat poster-space lighting with controlled screenprint grain, photocopy roughness on black ink, and crisp enough edges for type and line art to remain legible.\n- Graphic elements: add chunky stars, simple doodle icons, oval badges, curved labels, tiny separator marks, and thick black contour lines as visual punctuation.\n\nAvoid: photorealism, 3D render, gradients, soft shadows, glossy effects, full-color illustration, clean vector logo style, corporate branding, QR codes, usernames, watermarks, platform marks, real logos, and any source-specific record fair content.\n\nImportant content rule: match the style fidelity anchors first, then change the source content. Use new subjects, new scene details, new props or products, and new text, while preserving the hot orange two-ink poster system, oversized distressed black type, thick doodle line art, sparse star-badge graphic grammar, and dense DIY flyer layout.",
+  "negative_prompt": "No record fair, no vinyl sale, no DJ set, no music notes, no turntables, no record crates, no Milano text, no October date badge, no ARCA mark, no Via Rimini line, no copied mascot pose, no copied logo or signature. Avoid photorealism, 3D render, gradients, soft shadows, glossy lighting, clean corporate vector marks, app UI, QR codes, usernames, watermarks, real brand logos, and full-color palette drift.",
+  "examples": [
+    {
+      "case_name": "night-bike-repair",
+      "values": {
+        "SUBJECT": "a lanky cartoon bicycle mechanic with oversized gloved hands",
+        "SUBJECT_ACTION": "tightening a giant wrench while stepping over a wobbly bicycle wheel",
+        "PRODUCT_OR_PROP": "a thick black bicycle wheel, hand pump, and chunky wrench",
+        "LOCATION": "late-night sidewalk repair pop-up",
+        "BACKGROUND_ELEMENTS": "bolt stickers, rim-shaped oval badge, little screw heads, and star marks",
+        "MAIN_TEXT": "BIKE FIX NIGHT",
+        "SECONDARY_TEXT": "roll in after dusk",
+        "ACCENT_SYMBOL": "lightning bolt sticker",
+        "WARDROBE_STYLE": "loose shop tee, cuffed work pants, big sneakers, simplified cartoon work gloves",
+        "STYLE_FIDELITY_ANCHORS": "hot orange field, deep black ink, oversized distressed uppercase type, flat frontal poster layout, thick uneven doodle line art, sparse stars and oval badge, controlled screenprint grain",
+        "SOURCE_CONTENT_TO_AVOID": "no record fair, no vinyl objects, no music notes, no Milano text, no October date, no ARCA or venue marks, no copied dancing mascot or pointing-hand pose"
+      }
+    },
+    {
+      "case_name": "midnight-noodle-pop-up",
+      "values": {
+        "SUBJECT": "a walking noodle cup mascot with floppy noodle hair and chunky shoes",
+        "SUBJECT_ACTION": "raising chopsticks like drumsticks while steam curls around the headline",
+        "PRODUCT_OR_PROP": "oversized noodle cup, chopsticks, and little steam icons",
+        "LOCATION": "after-hours alley food pop-up",
+        "BACKGROUND_ELEMENTS": "steam curls, star stamps, oval flavor badge, tiny pepper flakes, and simple arrow marks",
+        "MAIN_TEXT": "MIDNIGHT NOODLES",
+        "SECONDARY_TEXT": "hot bowls after dark",
+        "ACCENT_SYMBOL": "steam swirl badge",
+        "WARDROBE_STYLE": "cartoon cup wrapper as clothing, loose sleeves, rounded gloves, oversized sneakers",
+        "STYLE_FIDELITY_ANCHORS": "hot orange field, black-only ink, huge rough headline type, stacked tilted secondary text, flat comic mascot, heavy keyline, chunky stars, oval badge, screenprint texture",
+        "SOURCE_CONTENT_TO_AVOID": "no record fair, no vinyl records, no DJ set language, no music notes, no Milano or October text, no venue line, no copied spiky figure or hand pose"
+      }
+    },
+    {
+      "case_name": "weekend-plant-swap",
+      "values": {
+        "SUBJECT": "a cheerful potted cactus character with long rubbery arms",
+        "SUBJECT_ACTION": "balancing two small planters while leaning into a playful step",
+        "PRODUCT_OR_PROP": "terracotta pots, seed packets, and a tiny watering can icon",
+        "LOCATION": "neighborhood weekend plant swap",
+        "BACKGROUND_ELEMENTS": "leaf stars, oval swap badge, little seed dots, short curved labels, and chunky separator marks",
+        "MAIN_TEXT": "PLANT SWAP",
+        "SECONDARY_TEXT": "bring a cutting",
+        "ACCENT_SYMBOL": "leaf star",
+        "WARDROBE_STYLE": "simple cartoon pot body, rubber-hose arms, big shoes, glove-like hands, no realistic botanical detail",
+        "STYLE_FIDELITY_ANCHORS": "two-color orange-black poster, giant distressed block typography, tight margins, central flat mascot, thick uneven black contour, sparse decorative stars and badge, controlled photocopy grain",
+        "SOURCE_CONTENT_TO_AVOID": "no record fair, no music-market premise, no vinyl or turntable props, no Milan city name, no copied date badge, no original logo marks, no same dancing silhouette"
+      }
+    },
+    {
+      "case_name": "flash-camera-walk",
+      "values": {
+        "SUBJECT": "a boxy cartoon camera character with bendy arms and oversized sneakers",
+        "SUBJECT_ACTION": "holding up a flash bulb while marching across the poster",
+        "PRODUCT_OR_PROP": "compact camera body, flash bulb, film-strip doodle, and simple starburst icons",
+        "LOCATION": "early morning street photo walk",
+        "BACKGROUND_ELEMENTS": "flash stars, oval meet-up badge, tiny frame corners, curved arrows, and small dot clusters",
+        "MAIN_TEXT": "FLASH WALK",
+        "SECONDARY_TEXT": "meet at sunrise",
+        "ACCENT_SYMBOL": "flash starburst",
+        "WARDROBE_STYLE": "cartoon camera body with strap-like linework, gloved hands, tube arms, big shoes",
+        "STYLE_FIDELITY_ANCHORS": "hot orange paper field, black ink only, huge condensed rough uppercase type, dense flyer hierarchy, flat frontal cartoon line art, oval badge, chunky star marks, screenprinted edge grain",
+        "SOURCE_CONTENT_TO_AVOID": "no record fair, no record shop props, no DJ or seller text, no music notes, no Milano or October wording, no ARCA mark, no copied hand-sign pose or bottom signature"
+      }
+    }
+  ]
+}

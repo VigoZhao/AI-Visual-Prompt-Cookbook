@@ -1,0 +1,146 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Velocity Type Sport — Part 11",
+  "style_slug": "velocity-type-sport-part-11",
+  "style_summary": "Part 11 extends the photographic sports-poster system through cricket, freediving, javelin and kettlebell training. Flat willow, flexible underwater fins, a pointed axial spear and a compact cast-iron mass supply distinct force and depth structures.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime ordered CORE and FLEX style anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime source identities and content to replace",
+    "SUBJECT": "Concrete athlete, sport, action and unmarked clothing",
+    "FOCAL_DETAIL": "Physically connected near-camera contact point or equipment",
+    "DESIGN_DIRECTION": "Case design contribution and independent portrait/landscape composition",
+    "PALETTE": "Dominant hue and dark-to-light atmospheric relationship",
+    "MAIN_TEXT": "Exact large headline",
+    "SERIES_TEXT": "Exact small series label",
+    "SUPPORT_TEXT": "Exact short supporting line"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Photographic athletic action uses an extreme near-to-far scale jump: one physically connected piece of equipment or body part dominates the foreground while the athlete recedes into depth.",
+    "[CORE] Monumental white heavyweight oblique sans-serif typography cuts through the composition; the athlete occludes selected letter areas without destroying the exact headline.",
+    "[CORE] A near-black edge field opens into a luminous single-hue atmospheric band behind the action, producing sharp white-type contrast and dark sculptural human form.",
+    "[CORE] Directional photographic motion softness and colored atmospheric streaks carry the force vector while the critical contact point or equipment retains selective detail.",
+    "[FLEX] Let each discipline choose its own force geometry: a flat cricket blade driving low across a pitch, two long freediving fins bending through an underwater light column, a javelin tip foreshortened toward the camera along a continuous shaft, or a kettlebell projecting from a connected two-hand swing. Distinguish material, space and bodily action while keeping the series identity.",
+    "[FLEX] Place, rotate, stagger or stretch the type around the movement; protect complete headline comprehension while allowing scale, selected edge cropping, and controlled overlap.",
+    "[FLEX] Choose one dominant hue per case, with dark and pale related tones; hues may vary across the family.",
+    "[FLEX] Recompose subject, title and negative space independently for portrait and landscape, preserving the same case concept rather than cropping the other ratio."
+  ],
+  "source_content_to_avoid": [
+    "The source Nike swoosh, Nike wordmark, JUST DO IT slogan and any recognizable sportswear brand logo.",
+    "The PEGASUS42 or PEGASUS 42 model wording and the reference advertising paragraph.",
+    "The white running shoe with a teal swoosh as a giant foreground product.",
+    "The exact front-facing male runner, lifted knee, grey long-sleeve top and black shorts combination.",
+    "The source arrangement of fragmented PEG, S42 and giant brand letters; do not trace its composition.",
+    "Part 1 content: track bicycle wheel, chalked climbing hand on rock, freestyle swimming hand, fencing blade, and the headlines BREAK AWAY, HOLD FAST, CUT THROUGH and STRIKE FIRST.",
+    "Part 2 content: raised basketball, snowboard underside, kayak paddle, boxing gloves, and the headlines RISE ABOVE, CARVE WILD, DRIVE DEEP and MAKE IMPACT.",
+    "Part 3 content: tennis racket grid, wooden gymnastics rings, speed-skating blades, recurve bow and arrow; headlines TURN THE MATCH, DEFY GRAVITY, CHASE THE LINE and STAY TRUE.",
+    "Part 4 content: wooden baseball bat, loaded barbell plate, surfboard in a wave barrel, satin rhythmic-gymnastics ribbon; headlines SWING BEYOND, RAISE THE LIMIT, RIDE THE ROAR and TRACE THE AIR.",
+    "Part 5 content: goalkeeper glove and diving save, horse and rider jumping, flexible vaulting pole, breakdancer on a supporting palm; headlines KEEP IT OUT, CLEAR THE WAY, BEND THE LIMIT and SPIN YOUR WORLD.",
+    "Part 6 content: rugby ball carried by a running player, bare kicking sole and taekwondo uniform, steel hammer sphere on wire, skateboard underside and trucks; headlines BREAK THE LINE, STRIKE WITH PURPOSE, GATHER THE FORCE and TAKE THE SPACE.",
+    "Part 7 content: feather shuttlecock and badminton serve, granite curling stone, golf iron and shaft, windsurf sail and boom; headlines RULE THE RALLY, GUIDE THE GLIDE, SHAPE THE SHOT and LEAN INTO THE WIND.",
+    "Part 8 content: near volleyball and airborne overhead strike, discus plate with coiled thrower, paired alpine skis and carving skier, table-tennis paddle and table; headlines OWN THE AIR, RELEASE THE POWER, READ THE SLOPE and SET THE PACE.",
+    "Part 9 content: field-hockey stick and ball on turf, sculling blade on water, judo lapel grip, thin jump-rope U and airborne athlete; headlines MAKE THE TURN, PULL THE HORIZON, OWN THE GRIP and KEEP THE RHYTHM.",
+    "Part 10 content: bowling sphere over a lane, lacrosse pocket and shaft, thick battle-rope waves, pommel-horse handles and circling gymnast; headlines ROLL WITH INTENT, CARRY THE PLAY, DRIVE THE WAVE and HOLD THE CENTER."
+  ],
+  "visual_deconstruction": {
+    "reference_observations": "The supplied portrait uses a huge near-camera shoe, a receding runner, dark green-to-mint glow, monumental slanted white type and broad foreground speed softness. Small white copy acts as a calm secondary layer. These describe the source; exact product, brand, pose and type positions are not retained.",
+    "reusable_system": "Oppose an enlarged near contact point with a receding human figure and giant planar lettering; align haze and letter force with the case-specific movement.",
+    "continuation_scope": "Part 11 continues Parts 1 through 10 while replacing the previous forty focal structures and exact headlines. Independent case and ratio design remains within the established sports-poster family."
+  },
+  "composition": {
+    "hierarchy": "Near contact point or equipment first, athlete and movement second, monumental headline sharing the hero scale, small series label and single supporting line last.",
+    "depth": "Three overlapping planes: atmospheric field, white headline, photographic action, with selected foreground streaks passing in front.",
+    "ratio_adaptation": "Each case includes separate 9:16 and 16:9 plans. Rebalance scale and negative space rather than center-cropping."
+  },
+  "typography": {
+    "headline": "Heavy geometric grotesk, uppercase, oblique or dynamically rotated, white, monumental, exactly spelled and readable as complete words despite selected occlusion.",
+    "secondary": "Small but clearly readable white sans-serif, slightly oblique optional; restrained case series and one supporting line; no body paragraph.",
+    "copy_policy": "Render only the three exact case strings, each once; line breaks are flexible but letters and punctuation are not."
+  },
+  "color_palette": {
+    "relationship": "Near-black edges 35-50%, one luminous case hue 20-35%, white typography and lit photographic surfaces 20-35%; estimates are compositional guidance.",
+    "case_hues": [
+      "electric vermilion",
+      "deep cobalt blue",
+      "solar yellow",
+      "luminous violet"
+    ]
+  },
+  "image_treatment": {
+    "texture": "Clean commercial photographic compositing, no paper grain or halftone. Preserve fine willow grain on a blank cricket bat, smooth flexible polymer fins in clear water, brushed metal on a plain javelin, or finely pebbled matte cast iron on a kettlebell. Contact surfaces remain selectively detailed while peripheral action and distant atmosphere soften. Use only sparse action-related turf dust, water caustics or chalk; no decorative particle clouds.",
+    "lighting": "Sculptural hard/soft mixed lighting: dark athlete with bright rim and light on the near contact surface; light and haze share the case hue."
+  },
+  "design_rules": [
+    "Keep the foreground object physically connected to a coherent athlete and valid sporting action.",
+    "White lettering must function as a large spatial plane interacting with the movement.",
+    "Limit finished artwork to the three exact case text strings; do not add logos, pseudocopy or punctuation.",
+    "Maintain clean separation between sharp focal evidence and intentional directional softness.",
+    "Treat each case concept and each aspect ratio as a designed composition."
+  ],
+  "do": [
+    "Check anatomy, contact and equipment continuity at full size.",
+    "Keep the headline readable and white type dominant at thumbnail scale.",
+    "Preserve atmospheric softness and useful quiet space.",
+    "Use sport-specific force geometry to distinguish the four cases."
+  ],
+  "avoid": [
+    "Copying the source shoe, swoosh, slogan or runner pose.",
+    "Four interchangeable centered figures with only color or props changed.",
+    "Random particles, paper grain, fake film damage or decorative HUD graphics.",
+    "Overblurring the contact point, malformed hands, floating equipment or illegible headline."
+  ],
+  "prompt_template": "Use case: ads-marketing. Create one finished premium sports campaign poster as a {ASPECT_RATIO} full-bleed raster. The visual system is extreme near-to-far athletic photography, monumental white oblique typography and dark-to-luminous colored atmosphere. Prioritized visual anchors:\n{STYLE_FIDELITY_ANCHORS}\nSubject and action: {SUBJECT}\nNear-camera focal evidence: {FOCAL_DETAIL}\nDesign intention and ratio planning: {DESIGN_DIRECTION}\nPalette: {PALETTE}\nRender exactly three text strings, each once, without quotation marks: large headline \"{MAIN_TEXT}\"; small series label \"{SERIES_TEXT}\"; small supporting line \"{SUPPORT_TEXT}\". Choose line breaks and bounded overlap to serve the action while keeping every complete word readable. Keep small copy clear and comfortably inside the canvas.\nImage treatment: Clean commercial photographic compositing, no paper grain or halftone. Preserve fine willow grain on a blank cricket bat, smooth flexible polymer fins in clear water, brushed metal on a plain javelin, or finely pebbled matte cast iron on a kettlebell. Contact surfaces remain selectively detailed while peripheral action and distant atmosphere soften. Use only sparse action-related turf dust, water caustics or chalk; no decorative particle clouds.\nUse sculptural photographic lighting and connected plausible anatomy/equipment. All garments, protective equipment and objects are completely plain and unmarked: no logos, insignia, labels, numbers, decals or decorative printed accents. Functional seams and joints only. No other words or symbols.\nSource content to replace entirely:\n{SOURCE_CONTENT_TO_AVOID}\nDeliver a sparse polished campaign image with an action-specific focal structure, not a poster mockup.",
+  "negative_prompt": "Nike logo, swoosh, PEGASUS42, JUST DO IT, source running shoe, brand marks, equipment decals, printed patches, extra words, pseudotext, watermark, QR code, extra limbs, fused fingers, detached equipment, halftone, paper grain, decorative particles, crowded audience, borders, poster mockup, illegible copy, flat interchangeable layout, round baseball bat, extra cricket balls, scuba cylinder, more than two fins, fins detached from feet, branching javelin, spear piercing a person, extra kettlebells, handle detached from weight, previous forty focal structures and headlines",
+  "examples": [
+    {
+      "case_name": "drive-beyond",
+      "values": {
+        "SUBJECT": "One adult male cricket batter in an entirely plain charcoal cricket shirt and trousers, dark unmarked batting helmet with a simple metal face guard, plain pale batting gloves and plain dark leg pads. In a forward-drive stance on a sparse dark pitch, both hands grip one cricket bat and the front knee bends toward the low stroke. One small red cricket ball is just beside the bat face. No other player, stadium crowd or signage.",
+        "FOCAL_DETAIL": "The greatly enlarged near-lens cricket bat has one broad FLAT pale willow blade with a squared rounded toe and visible natural wood grain. Its narrow shoulder and one wrapped handle connect continuously to both gloved hands. The toe hovers low above the pitch; one small red seamed ball is adjacent to the striking face, separate from it. The entire wood face is blank with no sticker, logo, signature, stripe or lettering.",
+        "DESIGN_DIRECTION": "Let the broad flat blade cut across a low dusty pitch like a strong diagonal plane. Portrait: blade fills lower-left, handle reaches to the batter at middle-right, oblique headline dominates upper field. Landscape: blade extends toward lower-right foreground, athlete sits center-left in depth, large title spans upper-left and upper-middle. Keep two-hand ownership clear and do not hide letters behind the helmet.",
+        "PALETTE": "Near-black warm charcoal, electric-vermilion atmospheric sweep, pale willow and white megatype, restrained red ball and red edge light.",
+        "MAIN_TEXT": "DRIVE BEYOND",
+        "SERIES_TEXT": "CRICKET SERIES 41",
+        "SUPPORT_TEXT": "TIME THE PERFECT STRIKE"
+      }
+    },
+    {
+      "case_name": "find-the-depth",
+      "values": {
+        "SUBJECT": "One adult female freediver fully underwater in a plain charcoal fitted wetsuit, a simple unmarked black-silicone clear diving mask, and exactly two long plain flexible freediving fins fitted to her two feet. She swims diagonally upward toward a distant bright water surface with arms extended in a streamlined position. No scuba tank, hose or other swimmer. Her receding torso and arms form one connected body.",
+        "FOCAL_DETAIL": "One long dark fin blade dominates the near foreground, flexing gently at its broad tip. BOTH fins are seamless one-piece anonymous prototype designs molded from matte charcoal flexible polymer. Each smooth rounded foot pocket blends directly into its blade: NO separate bridge panel, no top flap, no strap, no embossed area or molded decorative ridge. One foot is visibly enclosed by each foot pocket and each ankle continues into its own leg. The second fin is smaller beside the first. Fin surfaces are visually simple and entirely blank, no logo, text, numbers, symbols or geometric printing. Broad natural cobalt caustics and subtle edge light define shape; no dry floor or airborne splash.",
+        "DESIGN_DIRECTION": "Let two bending fins carve an underwater diagonal toward a small streamlined body and a distant light column. Portrait: one large fin sweeps from lower-left toward legs at center, diver recedes upward-right; title sits high and left in dark open water. Landscape: near fins fill lower-right, body recedes toward upper-left and the surface glow, title occupies left/upper dark water without covering the face or breaking limb continuity. Typography is an opaque white graphic overlay, not submerged floating 3D letters.",
+        "PALETTE": "Near-black navy depth, luminous cobalt-blue water column and pale-blue caustic edges, solid white headline, charcoal wetsuit and fins.",
+        "MAIN_TEXT": "FIND THE DEPTH",
+        "SERIES_TEXT": "DIVE SERIES 42",
+        "SUPPORT_TEXT": "MOVE WITH THE SILENCE"
+      }
+    },
+    {
+      "case_name": "send-it-far",
+      "values": {
+        "SUBJECT": "One adult female javelin thrower in a completely plain charcoal sleeveless athletic top, dark shorts and unmarked track shoes, preparing the final delivery in a balanced braced stance. Her throwing hand holds one javelin at its cord grip near shoulder level; the other arm is extended for balance. One coherent athlete and one straight javelin, with no spectators or lane signs.",
+        "FOCAL_DETAIL": "The single javelin's long tapered metal tip is strongly enlarged by a low near-axis viewpoint. It points diagonally toward the camera from a continuous slender straight shaft leading back to the athlete's natural gripping hand at the cord wrap. Keep a visible length of brushed-metal taper and shaft: it must read as a sporting javelin, not a knife or an arrow. No fletching, branches, telescopic joints or printed marks.",
+        "DESIGN_DIRECTION": "Use one precise axial line to create long compressed depth, countered by the athlete's braced torso and a broad white title plane. Portrait: spear tip occupies lower-left foreground and shaft recedes toward hand at middle-right, athlete remains recognizable above; title fills upper dark field. Landscape: near tip begins at left foreground, shaft extends toward athlete at right, monumental type spans the upper-left. Do not aim the tip at a person; it points into empty space toward camera.",
+        "PALETTE": "Near-black graphite, solar-yellow light band and restrained yellow turf rim, white megatype and neutral brushed-metal highlights.",
+        "MAIN_TEXT": "SEND IT FAR",
+        "SERIES_TEXT": "JAVELIN SERIES 43",
+        "SUPPORT_TEXT": "TURN SPEED INTO DISTANCE"
+      }
+    },
+    {
+      "case_name": "swing-with-strength",
+      "values": {
+        "SUBJECT": "One adult male kettlebell athlete in a plain charcoal fitted short-sleeve top, dark training trousers and unmarked shoes, in a grounded two-hand kettlebell swing. Both hands grip side-by-side on one broad arched handle of a single kettlebell. His arms extend forward at lower-chest height and connect naturally to his shoulders; knees soft, feet apart, torso upright after hip drive. No other weights or person.",
+        "FOCAL_DETAIL": "A large near-camera matte-black cast-iron kettlebell fills the foreground. It has one continuous thick arched handle cast into the same round compact bell, with exactly two natural hands wrapped side-by-side around its upper horizontal grip. Show four curled fingers and natural opposing thumbs per hand with clear ownership, not an extra hand. Fine cast texture and violet rim light reveal mass; no stamped weight number, maker mark, painted panels or logo.",
+        "DESIGN_DIRECTION": "Make the heavy round bell and rigid grip a suspended near mass, connected by two converging forearms to a smaller grounded athlete. Portrait: bell dominates lower-center, hands and arms recede toward athlete behind, title occupies upper field with face in a readable opening. Landscape: bell enlarges at center-left foreground, arms lead to athlete at right, title spans upper-left; low floor reflection and restrained directional softness suggest swing. Keep the single handle visible and do not fuse wrists or make the weight float independently.",
+        "PALETTE": "Near-black plum, luminous violet atmospheric sweep, solid white title, dark iron and controlled violet edge light with small natural skin highlights.",
+        "MAIN_TEXT": "SWING WITH STRENGTH",
+        "SERIES_TEXT": "KETTLEBELL SERIES 44",
+        "SUPPORT_TEXT": "POWER STARTS AT THE CORE"
+      }
+    }
+  ]
+}

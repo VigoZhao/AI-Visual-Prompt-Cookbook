@@ -1,0 +1,160 @@
+{
+  "style_name": "Electric Blue Liquid Frame Product Poster",
+  "style_slug": "electric-blue-liquid-frame-product-poster-style",
+  "style_version": "2.1",
+  "style_summary": "A high-saturation blue commercial poster system that places a clean central product and bold white type inside a crisp tilted window framed by oversized glossy liquid product fragments, bubbles, droplets, and radial blue gradients.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "primary product, object, or featured subject",
+    "SUBJECT_ACTION": "how the subject is positioned or behaving",
+    "PRODUCT_OR_PROP": "specific product, prop, or object being advertised",
+    "LOCATION": "minimal studio environment or abstract product set",
+    "BACKGROUND_ELEMENTS": "cropped foreground panels, droplets, bubbles, and repeated edge graphics",
+    "MAIN_TEXT": "large white headline copy",
+    "SECONDARY_TEXT": "smaller white support copy or microtype",
+    "ACCENT_SYMBOL": "small separator, glyph, or punctuation accent",
+    "WARDROBE_STYLE": "surface styling, material styling, or subject styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "Electric-blue monochrome world with cyan highlights, deep cobalt edges, and a lighter central blue gradient.",
+    "A clean central product hero sits inside a crisp tilted diamond or trapezoid window of negative space.",
+    "Oversized cropped translucent product fragments or liquid panels frame the image from all edges.",
+    "Glossy condensation droplets, bubbles, refracted highlights, and wet plastic texture cover the foreground frame.",
+    "Bold white geometric sans-serif headline sits left of or near the central subject with compact line breaks.",
+    "Small white support copy and microtype feel like ad typography, kept sparse and secondary.",
+    "The product is lit like a polished studio packshot with bright rim highlights and a soft blue floor shadow.",
+    "Foreground frame elements use shallow depth of field and macro-collage scale while the central window remains sharp.",
+    "The layout stays simple, high contrast, and commercial, with generous blue negative space around the hero product.",
+    "Edges are clean and glossy, not hand-drawn, with a premium cold-refreshment advertising mood."
+  ],
+  "source_content_to_avoid": [
+    "The AQUA DELTA name, logo, label design, or any close imitation of that brand mark.",
+    "The exact phrases Stay hydrated, no excuses, or any near-copy of the source headline and subcopy.",
+    "A clear plastic bottled-water hero product or bottled-water campaign premise.",
+    "Cropped water bottles labeled AQUA or DELTA around the frame.",
+    "The exact top-left source logo placement and the same central water bottle pose.",
+    "Blue bottle labels with large white AQUA typography wrapped around plastic bottles.",
+    "A literal hydration instruction message as the main sales idea.",
+    "Low-resolution screenshot artifacts, platform marks, watermarks, or creator signatures."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "High-gloss monochrome blue product advertisement with macro liquid collage framing.",
+    "composition_and_layout": "A central tilted open window creates a clean stage for the product, while enlarged cropped product fragments push in from the perimeter.",
+    "subject_placement": "The hero object is small-to-medium scale, centered or slightly right of headline copy, separated from foreground clutter by negative space.",
+    "camera_or_perspective": "Studio packshot perspective for the hero, with macro close-up foreground pieces adding depth and diagonal movement.",
+    "typography_style": "Heavy white sans-serif headline with tight spacing, stacked lines, and compact support text.",
+    "color_palette_behavior": "Nearly all-blue palette with value contrast doing the work: deep cobalt frame, cyan highlights, pale center glow, and white type.",
+    "graphic_elements": "Tilted window, cropped oversized product-edge typography, droplets, bubbles, refraction streaks, and small punctuation accents.",
+    "texture_and_finish": "Glossy, wet, glassy, condensed, and polished rather than gritty or illustrated.",
+    "lighting": "Bright studio highlights and cool rim light create a fresh chilled effect.",
+    "mood": "Cold, refreshing, premium, direct-response product launch energy."
+  },
+  "composition": {
+    "layout_rule": "Use a tilted diamond or trapezoid negative-space window as the main stage, with large cropped translucent fragments pressing in from the edges.",
+    "hierarchy": "Headline first, product hero second, texture frame third, with support copy reduced to small white microtype.",
+    "subject_scale": "Keep the hero product compact and sharply isolated, never filling the whole frame.",
+    "negative_space": "Preserve a calm central blue area so the type and product remain readable."
+  },
+  "typography": {
+    "headline": "Bold white geometric sans-serif, large, clean, stacked in two or three lines, with firm commercial confidence.",
+    "support_copy": "Small white sans-serif copy placed close to the headline or product, used sparingly.",
+    "edge_type": "Oversized cropped white letters may appear on foreground fragments as abstract label-like texture, but they must not become a real brand logo.",
+    "spacing": "Tight but readable, with simple alignment and no decorative script."
+  },
+  "color_palette": {
+    "base": "Deep electric blue and cobalt dominate the outer frame.",
+    "center": "A lighter cyan-to-sky-blue glow opens the central product window.",
+    "type": "Pure white typography and small highlights.",
+    "accents": "Use only small icy cyan specular highlights, refractions, and bubble glints.",
+    "proportion": "Approximately 85 percent blue, 10 percent white, 5 percent cyan highlight."
+  },
+  "photographic_direction": {
+    "rendering": "Polished studio product photography with clean edges, controlled reflections, and glossy wet surfaces.",
+    "depth": "Macro foreground objects can blur slightly while the central product and headline remain crisp.",
+    "lighting": "Cool high-key studio lighting with rim highlights, glassy refraction, and a soft shadow under the hero.",
+    "finish": "Premium commercial packshot, not lifestyle photography and not illustration."
+  },
+  "design_rules": [
+    "Build every image around a central blue window framed by cropped wet product fragments.",
+    "Keep the palette tightly electric blue with white type; avoid introducing warm colors or multicolor branding.",
+    "Use one clear headline and one small support line only; do not crowd the layout with many labels.",
+    "Make the central object sharply legible and framed by negative space.",
+    "Use droplets, bubbles, condensation, and refracted highlights as texture rather than as extra subjects.",
+    "Let cropped edge typography act as abstract rhythm, not as readable source branding."
+  ],
+  "do": [
+    "Use glossy blue liquid, condensation, and refractive foreground framing.",
+    "Preserve the tilted central window and sparse packshot hierarchy.",
+    "Use bold white sans-serif copy with compact commercial phrasing.",
+    "Keep the generated product or subject new and clearly different from bottled water."
+  ],
+  "avoid": [
+    "Do not recreate Aqua Delta, bottled water, or the Stay hydrated copy.",
+    "Do not add crowded retail labels, price stickers, QR codes, platform marks, or watermarks.",
+    "Do not switch to flat vector art, cartoon illustration, grunge collage, or cinematic lifestyle scenes.",
+    "Do not introduce multicolor packaging that breaks the monochrome blue system."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the \"Electric Blue Liquid Frame Product Poster\" visual style.\n\nSubject: {SUBJECT}\nAction: {SUBJECT_ACTION}\nProp/Product: {PRODUCT_OR_PROP}\nLocation: {LOCATION}\nBackground: {BACKGROUND_ELEMENTS}\nMain text: {MAIN_TEXT}\nSecondary text: {SECONDARY_TEXT}\nAccent symbol: {ACCENT_SYMBOL}\nWardrobe/styling: {WARDROBE_STYLE}\nStyle fidelity anchors: {STYLE_FIDELITY_ANCHORS}\nSource content to avoid: {SOURCE_CONTENT_TO_AVOID}\n\nApply these style rules:\n- Composition: create a crisp tilted diamond or trapezoid central blue window with generous negative space, surrounded by oversized cropped glossy product fragments or liquid panels entering from every edge.\n- Typography: use bold white geometric sans-serif headline copy with compact stacked lines, sparse small white support copy, and occasional cropped oversized white edge lettering as abstract texture.\n- Color: stay inside an electric-blue monochrome palette with deep cobalt edges, cyan highlights, a pale central blue glow, and white typography.\n- Texture and lighting: use premium studio packshot lighting, wet condensation droplets, bubbles, glassy refraction, bright rim highlights, shallow macro depth on the foreground frame, and a soft blue floor shadow under the hero subject.\n- Graphic elements: preserve the liquid-frame collage, diagonal cropping, clear central product stage, small punctuation accent, and clean commercial advertising finish.\n\nAvoid: no Aqua Delta branding, no bottled water campaign, no Stay hydrated wording, no copied source labels, no watermarks, no QR codes, no social platform marks, no busy retail price tags, no cartoon vector art, no grunge, no warm multicolor palette, no lifestyle scene.\n\nImportant content rule: match the reference style first, then change the source content. Use new subjects, new product details, new copy, and new edge graphics while preserving the style fidelity anchors.",
+  "negative_prompt": "Aqua Delta logo, Aqua Delta text, Stay hydrated, no excuses, clear plastic bottled water, source bottle labels, copied source layout, watermark, username, QR code, social platform UI, real brand logos, crowded retail stickers, price tags, warm multicolor palette, cartoon illustration, flat vector poster, grunge collage, low-resolution screenshot artifacts, distorted unreadable headline, cluttered lifestyle scene.",
+  "examples": [
+    {
+      "case_name": "citrus-spark-can",
+      "values": {
+        "SUBJECT": "a slim aluminum citrus sparkling drink can",
+        "SUBJECT_ACTION": "standing upright in the central blue window with fine condensation beads",
+        "PRODUCT_OR_PROP": "icy blue citrus soda can with abstract white diagonal label marks",
+        "LOCATION": "minimal electric-blue studio product set",
+        "BACKGROUND_ELEMENTS": "oversized translucent can silhouettes, liquid blue panels, bubbles, and cropped abstract white edge letters",
+        "MAIN_TEXT": "ZEST MODE",
+        "SECONDARY_TEXT": "bright citrus / zero fuss",
+        "ACCENT_SYMBOL": "///",
+        "WARDROBE_STYLE": "sleek aluminum surface, cold glossy finish, no human wardrobe"
+      }
+    },
+    {
+      "case_name": "midnight-runner-shoe",
+      "values": {
+        "SUBJECT": "a single icy blue performance running shoe",
+        "SUBJECT_ACTION": "floating slightly above a soft blue shadow inside the central window",
+        "PRODUCT_OR_PROP": "technical running shoe with translucent sole and wet rim highlights",
+        "LOCATION": "abstract cobalt launch backdrop",
+        "BACKGROUND_ELEMENTS": "cropped glossy sole fragments, blue refraction panels, droplets, bubbles, and oversized white motion lettering",
+        "MAIN_TEXT": "COOL STRIDE",
+        "SECONDARY_TEXT": "lightweight grip / night run",
+        "ACCENT_SYMBOL": "+",
+        "WARDROBE_STYLE": "technical mesh, molded sole texture, blue-on-blue materials"
+      }
+    },
+    {
+      "case_name": "glacier-serum-dropper",
+      "values": {
+        "SUBJECT": "a frosted glass skincare serum dropper",
+        "SUBJECT_ACTION": "standing centered and sharply lit with a small glossy reflection",
+        "PRODUCT_OR_PROP": "minimal serum vial with chrome cap and abstract white label bars",
+        "LOCATION": "cool blue cosmetic studio surface",
+        "BACKGROUND_ELEMENTS": "cropped translucent glass shards, blue gel panels, tiny bubbles, condensation, and soft macro blur",
+        "MAIN_TEXT": "DEEP CHILL",
+        "SECONDARY_TEXT": "daily reset serum",
+        "ACCENT_SYMBOL": "//",
+        "WARDROBE_STYLE": "frosted glass, chrome cap, clean premium cosmetic styling"
+      }
+    },
+    {
+      "case_name": "portable-speaker-splash",
+      "values": {
+        "SUBJECT": "a compact waterproof portable speaker",
+        "SUBJECT_ACTION": "sitting upright in the central window with a soft oval shadow",
+        "PRODUCT_OR_PROP": "ribbed blue speaker cylinder with white abstract control marks",
+        "LOCATION": "electric-blue studio launch scene",
+        "BACKGROUND_ELEMENTS": "oversized cropped speaker grille fragments, liquid blue panels, beads of water, bubbles, and diagonal white sound lettering",
+        "MAIN_TEXT": "LOUD BLUE",
+        "SECONDARY_TEXT": "clean bass / splash ready",
+        "ACCENT_SYMBOL": "...",
+        "WARDROBE_STYLE": "matte rubber ribs mixed with glossy wet highlights"
+      }
+    }
+  ]
+}

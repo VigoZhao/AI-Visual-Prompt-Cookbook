@@ -1,0 +1,178 @@
+{
+  "style_name": "Cute Pet Pool Party 3D Poster Style",
+  "style_slug": "cute-pet-pool-party-3d-poster-style",
+  "style_version": "1.0.0",
+  "style_summary": "A high-saturation summer event poster style: toy-textured pet characters pushed to the center by an ultra-wide lens, with splashes, swim rings, bubbles and neon yellow doodle lines circling them, and giant white italic headlines, vertical side microcopy and event info at top and bottom. It reads like a polished pet pool party key visual: bright, fresh, sweet and commercially finished.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main subject",
+    "SUBJECT_ACTION": "main action",
+    "PRODUCT_OR_PROP": "object, product, or prop",
+    "LOCATION": "environment or setting",
+    "BACKGROUND_ELEMENTS": "secondary scene details",
+    "MAIN_TEXT": "main headline or graphic text",
+    "SECONDARY_TEXT": "small repeated supporting text",
+    "ACCENT_SYMBOL": "separator or decorative symbol",
+    "WARDROBE_STYLE": "styling direction",
+    "STYLE_FIDELITY_ANCHORS": "observable style traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "High-saturation summer pool-party poster hierarchy with a huge central cute subject, oversized CJK headline, vertical side microcopy, and compact event text blocks.",
+    "Glossy toy-like 3D mascot rendering with rounded forms, soft plush-fur or smooth vinyl texture, oversized eyes, clean catchlights, and friendly expression.",
+    "Ultra-wide low-angle splash perspective: the subject feels close to the lens, water arcs toward the viewer, and foreground droplets are partially cropped.",
+    "Bright sky-blue and aqua pool palette dominates the background, with white title type and neon yellow accent marks creating the loudest graphic contrast.",
+    "Large white italic/block CJK display headline sits over the subject, slightly slanted, condensed, and broken into stacked rhythm with strong festival-poster energy.",
+    "Neon yellow swooshes, quotation marks, underline strokes, curved arcs, and small sparkle symbols orbit the headline and subject like hand-drawn pool-party graphics.",
+    "Transparent water droplets, bubbles, splashes, foam rims, inflatable plastic highlights, and glossy reflections create a crisp wet summer finish.",
+    "Depth is built from blurred tropical foreground pieces, sharp central mascot and float/prop, midground splash ring, and soft colorful pool-party background.",
+    "Micro typography appears as small English event captions, vertical side labels, date-like footer blocks, and compact activity notes, but never as real logos or watermarks.",
+    "Lighting is clean commercial daylight: hard blue sky, bright rim highlights, warm character highlights, sparkling water, and a cheerful vacation mood.",
+    "The layout should feel dense and energetic but not chaotic: the subject, headline, yellow marks, and water splash form a readable circular composition.",
+    "Every sample must preserve the cute 3D aquatic event-poster genre instead of becoming flat vector art, photoreal pet photography, or a generic toy render."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the source corgi puppy, its face markings, wink expression, tongue pose, ear silhouette, or dog-in-blue-ring action.",
+    "Do not reuse the exact pool-float shape, exact life ring placement, same splash crop, same palm arrangement, or identical background composition.",
+    "Do not copy the original Chinese words, English brand text, event title, activity date, copyright mark, hashtag, logo, watermark, or party lockup.",
+    "Do not use the original orange-white dog color pattern, the same blue inflatable donut as the hero prop, or the same rescue-ring corner detail.",
+    "Do not duplicate the original story premise of a corgi swimming at a named pet pool party; change animal, action, prop, scene, and text for every case.",
+    "Do not include recognizable brand marks, creator signatures, QR codes, platform UI, real company names, or source-like identity systems."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Cute glossy 3D aquatic event poster with Chinese display typography and summer social-campaign layout.",
+    "composition_logic": "A central mascot bursts from a pool object or splash prop at close range. Large headline text rides over the upper-middle area, yellow doodle arcs wrap around the type, and microcopy frames the left, right, and bottom edges.",
+    "subject_placement": "The main animal or cute character should fill the middle third to lower-middle of the canvas, cropped close enough that paws, prop edges, or water splashes extend out of frame.",
+    "camera_perspective": "Low-angle ultra-wide event-photo perspective with a fisheye-like sense of closeness, exaggerated foreground droplets, and a dramatic upward view into blue sky.",
+    "typography_behavior": "Massive white CJK title lettering is condensed, slanted, blocky, and slightly dimensional. Small English or Chinese captions act as event-poster texture, while vertical side labels add rhythm.",
+    "color_behavior": "Sky blue, aqua, cyan, and pool turquoise dominate; white type and foam keep the image crisp; neon yellow marks provide kinetic contrast; coral, orange, pink, and lime appear as small summer accents.",
+    "graphic_elements": "Curved neon yellow strokes, quotation-like marks, sparkle stars, arrow hints, vertical side text, corner badges, bubbles, droplets, and water-splash crowns.",
+    "finish": "Polished high-resolution 3D illustration with plush or vinyl material, glossy water simulation, bright commercial lighting, shallow foreground blur, and clean social-ad sharpness."
+  },
+  "composition": {
+    "layout": "Build a circular splash composition around one oversized cute subject, with headline text pressing into the upper-middle, yellow marks orbiting left and right, and small event-copy blocks on the edges.",
+    "scale": "The mascot should occupy roughly 40-55 percent of a vertical canvas and 30-45 percent of a horizontal canvas; the headline should feel almost as dominant as the mascot.",
+    "depth": "Layer the scene as blue sky and tropical blur, distant pool-party props, midground water burst, central toy mascot and prop, foreground droplets, then typography and yellow graphic marks.",
+    "aspect_ratio_behavior": "For 9:16, stack the hero subject in the center with title above and footer copy below. For 16:9, spread the splash ring and headline sideways while keeping the subject large and close."
+  },
+  "typography": {
+    "headline": "Large white CJK display type, bold and condensed, slightly italic or perspective-skewed, with subtle blue shadow or beveled edge so it sits inside the splash scene.",
+    "secondary_text": "Tiny summer campaign captions, date-like notes, activity phrases, and vertical side labels in clean sans-serif uppercase or compact Chinese.",
+    "accent_type": "Neon yellow quote marks, swooshes, arrows, and underline strokes behave like hand-painted marker graphics around the headline.",
+    "text_rule": "Use new short Chinese headlines and supporting copy for every case. Do not reuse or translate the source wording."
+  },
+  "color_palette": {
+    "dominant": [
+      "clear sky blue",
+      "pool aqua",
+      "cyan water",
+      "clean white"
+    ],
+    "accents": [
+      "neon lemon yellow",
+      "coral orange",
+      "lifeguard red",
+      "soft pink",
+      "leaf lime"
+    ],
+    "behavior": "Keep the image mostly blue/aqua and white, then use neon yellow as the graphic voice. Warm animal or prop colors should sit inside the center and never overwhelm the aquatic palette."
+  },
+  "image_treatment": {
+    "rendering": "High-resolution glossy 3D illustration with cute toy-commercial rendering, soft plush/fur or vinyl material, rounded anatomy, bright catchlights, and smooth cinematic water simulation.",
+    "lighting": "Strong daylight from above and side, hard sky-blue reflections, warm highlights on the mascot, sparkling droplets, and crisp white type contrast.",
+    "texture": "Clean glossy surfaces, soft fur detail, wet plastic highlights, transparent splashes, and mild depth-of-field blur on edge droplets.",
+    "finish": "Polished social-campaign poster finish; no paper grain, no grunge, no analog dust, no rough sketch texture."
+  },
+  "design_rules": [
+    "Use one cute non-source animal or character as the hero and make it feel toy-like, glossy, and friendly.",
+    "Keep a strong summer aquatic premise with pool water, splashes, bubbles, foam, inflatable or snack props, and blue-sky daylight.",
+    "Anchor the composition with a huge white Chinese headline and keep the words short enough to read as graphic shapes.",
+    "Add neon yellow swooshes, quote marks, sparkle marks, and marker strokes around the headline without turning them into brand marks.",
+    "Frame the poster with small event-poster microcopy, vertical side labels, and footer text blocks, all using fictional copy.",
+    "Make foreground water droplets and splash arcs feel close to the lens while keeping the central subject and headline crisp.",
+    "Change animal, prop, action, headline, and location for each generated case while preserving the same 3D pool-party visual system."
+  ],
+  "do": [
+    "Use glossy 3D mascot rendering, bright sky-blue pool color, crisp water simulation, and cheerful commercial daylight.",
+    "Use large white CJK type, neon yellow marker accents, vertical side labels, and compact event microcopy.",
+    "Keep the subject close, cute, rounded, and expressive, with strong catchlights and playful motion.",
+    "Use new animals, props, activities, and fictional event text instead of the source content.",
+    "Make both vertical and horizontal layouts feel like finished summer campaign posters."
+  ],
+  "avoid": [
+    "Do not include the source corgi, blue donut float, exact pool-party wording, exact date, logo, copyright, hashtag, or brand lockup.",
+    "Do not include watermarks, QR codes, platform UI, creator handles, real company marks, or app badges.",
+    "Do not shift into flat vector illustration, realistic pet photography, anime cel art, paper collage, grunge zine, or dark moody lighting.",
+    "Do not make the typography small, restrained, minimalist, or purely Latin-only; the style needs loud Chinese display type.",
+    "Do not overcrowd the background with unrelated objects that break the clean circular splash composition."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} finished summer aquatic event poster in the 萌宠泳池派对 3D 海报风格. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Prop or product: {PRODUCT_OR_PROP}. Location: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these visual rules: high-saturation sky-blue and aqua pool palette; glossy toy-like 3D mascot rendering with rounded forms, oversized eyes, clean catchlights, soft plush or vinyl texture; ultra-wide low-angle splash perspective with foreground water droplets and foam arcs cropped by the frame; large white bold condensed slightly italic CJK headline over the upper-middle of the scene; neon lemon-yellow swooshes, quote marks, underlines, arrows, and sparkle marks orbiting the headline and mascot; vertical side microcopy, compact footer event-copy blocks, and small fictional campaign captions; transparent bubbles, sparkling droplets, inflatable-plastic highlights, tropical blur, and clean commercial summer daylight. Important content rule: preserve the style anchors first, then change the content completely from the source. Use no recognizable brands, no platform marks, no watermark, no QR code, no source text, and no source corgi or blue donut float.",
+  "negative_prompt": "source corgi, orange-white dog face, wink tongue pose, blue donut swim ring, exact source pool party wording, original Chinese headline, original English logo text, exact date, copyright mark, hashtag, watermark, QR code, platform UI, creator handle, real brand logo, app badge, copied life ring corner, copied palm composition, flat vector poster, photoreal pet photo, anime cel art, grunge paper collage, dark cyberpunk lighting, muted palette, sparse minimalist layout, tiny restrained typography, pure Latin headline only, cluttered unreadable background",
+  "examples": [
+    {
+      "case_name": "柠檬仓鼠水枪赛",
+      "values": {
+        "SUBJECT": "a round golden hamster mascot with glossy bead eyes and tiny wet whiskers",
+        "SUBJECT_ACTION": "bursting through a crown of water while aiming a translucent lemon-shaped water blaster toward the viewer",
+        "PRODUCT_OR_PROP": "a lemon water blaster and floating citrus slices",
+        "LOCATION": "a mini backyard splash pool under a bright blue sky",
+        "BACKGROUND_ELEMENTS": "soft palm blur, floating lemon slices, foam bubbles, pastel pool toys, sparkling droplets near the lens",
+        "MAIN_TEXT": "柠檬水战",
+        "SECONDARY_TEXT": "summer splash game / cool hour",
+        "ACCENT_SYMBOL": "✦",
+        "WARDROBE_STYLE": "tiny aqua visor, white towel cape, smooth plush-fur toy finish, cheerful party styling",
+        "STYLE_FIDELITY_ANCHORS": "glossy cute 3D pet mascot, sky-blue aqua pool palette, oversized white CJK headline, neon yellow marker swooshes, low-angle splash perspective, vertical event microcopy, bubbles and foreground droplets",
+        "SOURCE_CONTENT_TO_AVOID": "no corgi, no blue donut float, no source pool party wording, no original logo, no copied date, no rescue-ring corner, no watermark"
+      }
+    },
+    {
+      "case_name": "泡泡小猫漂流日",
+      "values": {
+        "SUBJECT": "a fluffy cream kitten mascot with pink cheeks and oversized glossy eyes",
+        "SUBJECT_ACTION": "popping out of a giant transparent bubble raft with paws lifted in surprise",
+        "PRODUCT_OR_PROP": "a clear bubble raft filled with tiny pearl-like water beads",
+        "LOCATION": "a candy-colored rooftop pool with sun umbrellas and distant leaves",
+        "BACKGROUND_ELEMENTS": "transparent bubbles, soft pink pool floats, blurred umbrellas, turquoise water ripples, tiny sparkle stars",
+        "MAIN_TEXT": "泡泡漂流",
+        "SECONDARY_TEXT": "bubble pool day / sweet wave",
+        "ACCENT_SYMBOL": "♡",
+        "WARDROBE_STYLE": "mini pink swim scarf, glossy soft-fur toy rendering, clean cute social-campaign styling",
+        "STYLE_FIDELITY_ANCHORS": "central toy-like pet, large white Chinese display type, neon yellow orbit strokes, bright aqua sky and pool colors, close foreground droplets, event-poster side labels, polished 3D water shine",
+        "SOURCE_CONTENT_TO_AVOID": "no source dog face or tongue pose, no original text, no blue swim ring hero prop, no brand lockup, no copyright footer, no platform mark"
+      }
+    },
+    {
+      "case_name": "西瓜兔喷泉派对",
+      "values": {
+        "SUBJECT": "a white bunny mascot with rounded ears tucked under a tiny green swim cap",
+        "SUBJECT_ACTION": "sliding down a curved watermelon fountain slide into a burst of aqua water",
+        "PRODUCT_OR_PROP": "a watermelon-shaped fountain slide and red seed-shaped splash toys",
+        "LOCATION": "a playful fruit-themed pool garden at noon",
+        "BACKGROUND_ELEMENTS": "lime leaves, watermelon wedges, foam spray, soft orange pool rails, floating seed stickers and bubbles",
+        "MAIN_TEXT": "西瓜喷泉",
+        "SECONDARY_TEXT": "fruit pool party / noon splash",
+        "ACCENT_SYMBOL": "★",
+        "WARDROBE_STYLE": "green swim cap, tiny white swim vest, plush toy surface with bright wet highlights",
+        "STYLE_FIDELITY_ANCHORS": "cute glossy 3D animal, ultra-wide splash crop, saturated blue water and sky, large white slanted CJK headline, neon yellow swoosh marks, micro event captions, crisp transparent droplets",
+        "SOURCE_CONTENT_TO_AVOID": "no corgi, no blue donut float, no source party name, no copied ring in corner, no identical palm layout, no original date or hashtag"
+      }
+    },
+    {
+      "case_name": "雪糕熊猫清凉站",
+      "values": {
+        "SUBJECT": "a baby panda mascot with soft black-and-white plush texture and shiny joyful eyes",
+        "SUBJECT_ACTION": "leaning from a melting popsicle-shaped pool kiosk while splashing a ribbon of icy blue water",
+        "PRODUCT_OR_PROP": "a pastel popsicle pool kiosk and striped paper umbrella",
+        "LOCATION": "a bright resort kiddie pool with colorful inflatable arches",
+        "BACKGROUND_ELEMENTS": "icy mist, rainbow inflatable arches, floating popsicle charms, palm-leaf blur, crystal water bubbles",
+        "MAIN_TEXT": "雪糕清凉",
+        "SECONDARY_TEXT": "ice pop station / summer chill",
+        "ACCENT_SYMBOL": "○",
+        "WARDROBE_STYLE": "tiny yellow lifeguard whistle, aqua towel band, soft plush 3D toy finish, bright vacation styling",
+        "STYLE_FIDELITY_ANCHORS": "high-energy pet pool poster, central glossy mascot, big white Chinese headline, yellow quote and underline graphics, blue aqua palette, splash ring depth, vertical side microcopy, clean commercial daylight",
+        "SOURCE_CONTENT_TO_AVOID": "no orange-white dog, no wink tongue expression, no blue inflatable donut, no source logo text, no copied footer date, no watermark, no hashtag"
+      }
+    }
+  ]
+}

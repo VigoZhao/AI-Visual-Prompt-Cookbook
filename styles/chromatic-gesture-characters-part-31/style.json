@@ -1,0 +1,170 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Chromatic Gesture Characters — Part 31",
+  "style_slug": "chromatic-gesture-characters-part-31",
+  "style_summary": "Part 31 of Chromatic Gesture Characters: punctuation with bodies: a comma as a resting stop, parentheses opening a passage, an exclamation mark bending to soften its voice and a hash sign loosening its woven rules, showing personality through weight, openings, posture and crossings.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Runtime joined CORE and FLEX anchors from this spec",
+    "SOURCE_CONTENT_TO_AVOID": "Runtime joined source-specific content exclusions",
+    "SUBJECT": "A monumental punctuation-shaped graphic body, changed through a clear physical gesture",
+    "ACTION": "Visible support, yielding, bowing or loosening relationship",
+    "DESIGN_DIRECTION": "The case concept and its visible contribution to hierarchy and silhouette",
+    "PALETTE_DIRECTION": "Roles of saturated colors within the shared chromatic system",
+    "MAIN_TEXT": "Only visible wording, exact uppercase spelling without added punctuation",
+    "PORTRAIT_PLAN": "Composition intention for the 9:16 image",
+    "LANDSCAPE_PLAN": "Composition intention for the 16:9 image"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build monumental asymmetric organic silhouettes from interlocking circles, flattened capsules, wedges and flowing contour cuts; exaggerate scale and reduce anatomy into expressive graphic masses.",
+    "[CORE] Use near-black as reduced cut-shape marks and structural weight at contacts and overlaps. If facial marks are used, reduce them radically; do not add faces where they do not serve the concept.",
+    "[CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground.",
+    "[CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic.",
+    "[CORE] Let one clear visual relationship carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space.",
+    "[FLEX] Treat punctuation as a physical body: a comma offers a resting perch, parentheses yield a passage, an exclamation stem bows toward its dot, and a hash loosens one woven crossing. Meaning must change the silhouette or contact, beyond displaying a large glyph.",
+    "[FLEX] Explore a weighted curved mass, two yielding arcs with an open passage, a bent tall stem over a circular dot, and a woven four-strip grid with one lifted crossing. Give the cases different rhythms and use paper as part of their action.",
+    "[FLEX] Recompose portrait and landscape independently. Keep the gesture and recognition cues legible while changing span, tilt, negative-space pockets and useful crop."
+  ],
+  "source_content_to_avoid": [
+    "The original angry seated man with enormous sideways ear, black side-parted hair and crossed short legs",
+    "The two white pointed steam puffs issuing from nostrils",
+    "The exact phrase A LITTLE(BIG) MAD. and all source wording",
+    "The small oval creator stamp, source signature, watermark or brand identity",
+    "The original green sleeves, blue trousers, pink head and large black shoes repeated in the same placement",
+    "Part 1 content: saxophone player and puffed cheek, giant pear embrace, umbrella dance, reclining reader and giant book; replace their subjects, actions and wording.",
+    "Part 2 content: baker stretching dough, bicycle rider, giant dog and walker, frontal photographer and camera; replace their subjects, actions and captions.",
+    "Part 3 content: topiary gardener and shears, freediver with water ribbon, chess player and giant knight, mover with three-box stack; replace these subjects, actions and captions.",
+    "Part 4 content: potter and clay vessel, kite flyer, accordion player and stretching cat; replace these subjects, actions and captions.",
+    "Part 5 content: tea pouring, giant needle and thread, bowling, spiral snail; replace these subjects, actions and captions.",
+    "Part 6 content: paint roller and swath, key and padlock, tightrope walker, toucan with berry; replace these subjects, actions and captions.",
+    "Part 7 content: origami crane folding, headphones listener, canoe paddler and crab; replace these subjects, actions and captions.",
+    "Part 8 content: fan dancer, telescope observer, hourglass holder and sleeping fox; replace subjects, actions and captions.",
+    "Part 9 content: three-ball juggler, shoe tying, horseshoe magnet and elephant fountain; replace these concepts.",
+    "Part 10 content: rolling pin cook, percussionist, magnifying eye and chameleon; replace these concepts.",
+    "Part 11 content: squeezed citrus, roller skater, lantern carrier and pelican; replace these concepts.",
+    "Part 12 content: paper airplane release, archer, abacus and seal with ball; replace these concepts.",
+    "Part 13 content: conductor, puzzle pieces, mushroom and woodpecker; replace these concepts.",
+    "Part 14 content: zipper, weightlifting, watering a flower and kangaroo; replace these concepts.",
+    "Part 15 content: cello, sweeping broom, yo-yo and flamingo; replace these concepts.",
+    "Part 16 content: pancake flip, handbell, jump rope and whale; replace these concepts.",
+    "Part 17 content: bubble blowing, flag bearer, typewriter and pangolin; replace these concepts.",
+    "Part 18 content: boxing, ice cream cone, combing hair and sea turtle; replace these concepts.",
+    "Part 19 content: tennis, opening mail, wrench and owl; replace these concepts.",
+    "Part 20 content: coffee grinder, ribbon dancer, rubber stamp and walrus; replace these concepts.",
+    "Part 21 content: sleeping face island and boat, palm staircase, cosmic eye and bird shadow; replace these concepts.",
+    "Part 22 content: sound arcs from mouth, wind-worn empty coat, flowing clock and perfume profile; replace these concepts.",
+    "Part 23 content: feather tethering floating stone, twisted face loop, pillow embracing wedge and shared-crown profiles; replace these concepts.",
+    "Part 24 content: bowing tower and house, breathing wave, peeled dune and stream, moon sheltering window; replace these concepts.",
+    "Part 25 content: crocodile trusting a bird, caterpillar carrying a train, jellyfish sheltering a pedestrian, robot inspecting a dandelion; replace these concepts.",
+    "Part 26 content: suitcase containing mountains and river, fish crossing vertical water sheet, person walking on wall, spinning top on leaf tip; replace these concepts.",
+    "Part 27 first-batch content: balloon pinched through square ring, nearly opened flower bud, cassette ribbon ending as a leaf, palm holding a tear; replace these concepts and captions.",
+    "Part 27 second-batch content: rhinoceros with cloud horn, footprint-pip die and trail, hinged heart door, cactus with greeting palms; replace these subjects, transformations and captions.",
+    "Part 28 content: knotted pencil, faucet with upward U-turn water, supple anvil and marionette with severed wrist strings; replace these subjects, interactions and captions.",
+    "Part 29 content: seahorse protecting an empty tail pocket, compass pointer extending into a path, microphone cable forming an empty speech outline, and empty scale pan outweighing a blue sphere; replace these subjects, interactions and captions.",
+    "Part 30 content: toaster rising sun, iron smoothing a folded horizon, spoon holding a tide, bottle containing a lightning bolt; replace these subjects, interactions and captions."
+  ],
+  "visual_deconstruction": {
+    "source_observations": "The source enlarges the head and ear into a compressed standing monument. The tiny two-line caption is secondary. Magenta cheeks shift into red forehead; curved black mouth and slanted brows establish anger. Green and cobalt body forms stabilize the composition. White steam marks carve the figure.",
+    "reusable_system": "Emotion becomes shape, not facial detail. Scale contrast, black cut-shape expressions, complementary saturated blocks, grainy localized gradients and sparse paper space are transferable.",
+    "scope": "Part31 creative reinterpretation: punctuation becomes bodily and spatial. Rest, passage, bowing and loosening visibly change four symbol structures within the source chromatic print grammar. No source character or repeated household/nature pairing."
+  },
+  "composition": {
+    "hierarchy": "One readable physical gesture first, recognizable punctuation-shaped body second, exact small caption third. Subject glyphs are pictorial forms, not a large typeset headline.",
+    "negative_space": "Paper makes the comma perch, passage between yielding parentheses, separation of bent stem and dot, and lifted crossing legible. Keep these gaps purposeful and the background spare.",
+    "ratio_adaptation": "Use the applicable case plan. Portrait may stack or climb; landscape may unfold or stretch. Do not crop a finished portrait to fill the landscape."
+  },
+  "typography": {
+    "family": "Compact bold grotesk sans-serif, plain black uppercase",
+    "role": "Small editorial aside, approximately 4 to 7 percent of image height as a complete text block, subordinate to the illustration",
+    "copy": "Render MAIN_TEXT verbatim once. Line breaks are flexible; no additional punctuation, byline, labels or fabricated logo."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "ink": "#10100F",
+    "hot_pink": "#F553D2",
+    "warm_red": "#F42726",
+    "cobalt": "#293EA1",
+    "emerald": "#13785D",
+    "relationships": "Hot pink plus warm gradient against emerald and cobalt; roles may shift per case. Use off-white as active negative space and near-black as graphic weight."
+  },
+  "image_treatment": {
+    "medium": "Raster illustration with the shape economy of cut-paper and airbrushed screen print",
+    "texture": "Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, approximately 1 to 3 pixels at a 1500-pixel short edge. Most visible inside saturated and black shapes; very faint in the off-white background. Dark grain concentrates in shaded overlaps. No large scratches, folds, distress or coarse canvas weave.",
+    "edges_and_light": "Crisp contour silhouettes, softly diffused interior gradient shadows limited to overlaps and volume turns; matte ink, no glossy 3D illumination."
+  },
+  "design_rules": [
+    "Each symbol must visibly perform its action through posture, contour or contact; a flat unmodified giant glyph with decorative accessories is not enough.",
+    "Keep a few clear recognition cues for the comma, paired parentheses, exclamation and hash; no gratuitous human limbs, faces or extra punctuation.",
+    "Surreal transformations must be deliberate and readable; avoid random floating accessories or busy fantasy scenery.",
+    "Keep the exact small caption readable, separate from the large colored pictorial symbol and its key contact or opening.",
+    "Produce a full-bleed artwork on off-white paper, without a framed mockup or photographic scene.",
+    "Keep color count controlled and reduce background detail to marks necessary for the case."
+  ],
+  "do": [
+    "Use monumental asymmetric masses, reduced black graphic accents and clear subject-recognition cues.",
+    "Use white gaps as structural parts of the gesture.",
+    "Recompose both ratios deliberately.",
+    "Keep texture integrated with ink and preserve clean silhouette contours."
+  ],
+  "avoid": [
+    "Copying the source character, angry pose, steam icons or signature.",
+    "Photorealistic people, shiny toy renderings, generic cute mascots or outlined cartoons.",
+    "Huge headline typography, dense labels, decorative stars and extra logos.",
+    "Four identical centered seated poses with different accessories.",
+    "Repeating the prior person-holding-an-oversized-tool format; mere accessory substitution does not meet this brief."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} surreal editorial poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup.\n\nPRIORITIZED STYLE:\n{STYLE_FIDELITY_ANCHORS}\n\nSUBJECT: {SUBJECT}\nSPATIAL RELATIONSHIP AND EMOTION: {ACTION}\nDESIGN INTENTION: {DESIGN_DIRECTION}\nCOLOR ROLES: {PALETTE_DIRECTION}\n\nRATIO ADAPTATION: if 9:16, follow this portrait direction: {PORTRAIT_PLAN} If 16:9, follow this landscape direction: {LANDSCAPE_PLAN} Use only the plan appropriate to the requested ratio. Make a coherent single image with natural paper margins.\n\nTEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. The COMPLETE caption block, including all lines, is approximately 4 to 7 percent of image height, a modest small editorial aside. Prefer one or two compact lines; do not interpret the percentage as each letter height. Flexible line breaks in a meaningful empty pocket. The monumental colored punctuation form named in SUBJECT is an allowed pictorial subject. It is separate from caption typography. Do not add punctuation to the caption, extra written glyphs, numbers, labels or logos.\n\nPRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress.\n\nSOURCE CONTENT TO REPLACE:\n{SOURCE_CONTENT_TO_AVOID}\n\nEXCLUSIONS: no additional words, signatures, logos, watermark, angry source character, steam puffs, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, coarse canvas weave, oversized headline or gratuitous decoration.",
+  "negative_prompt": "Source angry man, steam puffs, original caption, creator oval stamp, copied identity, watermark, logo, extra text, added caption punctuation, extra limbs, disconnected grips, glossy 3D toy, photorealism, outlined cartoon, coarse weave, distress scratches, huge headline, clutter, frames, poster mockup; no previous saxophone, pear, umbrella, book, dough, bicycle, dog walker, camera, topiary, diver, chess knight or box-stack concepts. No pottery wheel, kite, accordion or stretching cat. No tea pouring, needle thread, bowling or snail. No paint roller, padlock/key, tightrope or toucan. No origami, headphones, canoe or crab. No folding fan, telescope, hourglass or curled fox. No juggling balls, sneaker tying, magnet or elephant fountain. No rolling pin, drum, magnifying glass or chameleon. No squeezed citrus, roller skates, lantern or pelican. No paper airplane, bow and arrow, abacus or seal. No conductor, jigsaw puzzle, mushroom or woodpecker. No zipper, barbell, watering can or kangaroo. No cello, broom, yo-yo or flamingo. No frying pan, handbell, jump rope or whale. No bubble wand, flag, typewriter or pangolin. No boxing gloves, ice cream cone, comb or sea turtle. No tennis racket, envelope, wrench or owl. No coffee grinder, ribbon dance, rubber stamp or walrus. No ordinary activity-with-prop substitution. No face island, hand staircase, eye orbit or bird shadow. No sound-wave arcs, empty coat, melting clock or perfume plume. No feather-tethered rock, Möbius face loop, pillow and wedge, or joined profiles. No bowed tower, breathing wave, peeled dune or crescent window. No crocodile dentist bird, caterpillar train, jellyfish umbrella or robot dandelion. No repetitive character holding a large prop. No suitcase landscape, fish through upright water, wall walker or leaf-balanced spinning top. No decorative speed marks or motion arcs. No pinched balloon, flower bud, cassette ribbon plant or palm holding a tear. No gratuitous motion marks, scenery, sharp cactus spines or commercial branding. No cloud-horn rhinoceros, footprint dice, hinged heart or greeting cactus. No drawing hands, extra pencil ends, tangled multiple knots, sink or bathroom scene, separate cushion under the anvil, puppet control bar or marionette still suspended from intact overhead strings. No knotted pencil, upward faucet, soft anvil or cut-string marionette. No underwater scenery or bubbles, compass numerals or cardinal letters, additional direction arrows, words inside the cable speech outline, performer holding microphone, equal-height scale pans or extra objects in the empty pan. No seahorse coil, compass route, cable speech outline or paradoxical balance scale. No breakfast table, toast slices or food, steam from the iron, ironing person, ocean scenery, boats, fish, realistic glass reflections, neon glow, lightning outside the bottle, label or product branding. No Part30 toaster sun, ironed horizon, spoon tide or bottled lightning. No extra letters or numbers, word-cloud typography, app or social-media logos, generic unmodified icon, human limbs, multiple floating decorative symbols. The colored punctuation subject specified by the case is allowed.",
+  "examples": [
+    {
+      "case_name": "take-a-small-pause",
+      "values": {
+        "SUBJECT": "One monumental hot-pink comma-shaped body with a heavy rounded upper bulb and one broad curved tapering tail sweeping down-left. Coral shading turns around the bulb and tail; a compact emerald band accents the inner curve. One small cobalt sphere rests on the upturned tail end, in clear contact. No additional comma, face, legs, chair or written glyph.",
+        "ACTION": "The comma becomes a weighted resting perch. Its heavy upper bulb counterbalances the smaller blue sphere nested on the low curved tail; the tail is part of the same pink silhouette, not a separate bowl. Show the blue sphere touching the pink perch. Preserve the comma bulb-and-tail recognition cue.",
+        "DESIGN_DIRECTION": "A pause can carry a little weight. Contrast the massive warm curved comma with a compact cool resting sphere, using an asymmetric silhouette and a clean white crescent at the perch. Let weight and support alter the glyph; do not simply typeset a comma next to a ball.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlaps, compact cobalt and emerald counterweights, reduced near-black contact accents, and open offwhite matte paper. Fine ink grain, crisp contour and selective dark spray; no glossy rendered plastic.",
+        "MAIN_TEXT": "TAKE A SMALL PAUSE",
+        "PORTRAIT_PLAN": "Heavy comma bulb fills upper-middle/right; its tapering tail sweeps toward lower-left and turns up to support the compact blue sphere. Keep the sphere-tail contact and green inner-curve band visible. Small caption upper-left paper, clear of the bulb.",
+        "LANDSCAPE_PLAN": "Recline and broaden the comma across middle-right: heavy bulb remains higher at right and its long curved tail sweeps left to form the low perch for the blue sphere. Spread the weight relationship horizontally. Small caption upper-left paper, above the open tail area."
+      }
+    },
+    {
+      "case_name": "leave-room-to-pass",
+      "values": {
+        "SUBJECT": "Two monumental hot-pink curved parentheses facing one another, as thick organic arcs with coral local shading and a compact emerald inner-edge accent. The left parenthesis leans outward, lifting its lower tip away from the center, while the right remains more upright. One small cobalt cube is partly traversing the open lower passage between the arcs. No face, limbs, door, frame, enclosure or extra glyphs.",
+        "ACTION": "The paired arcs make room for the blue cube to pass. Their lower tips are visibly separated; the left arc yields outward rather than closing into an oval ring. Place the cube at the lower opening, with paper clearance around it so the passage is visible. Keep two separate recognizable parentheses, not a continuous closed loop.",
+        "DESIGN_DIRECTION": "Parentheses become an accommodating space. The two pink arcs disagree gently in posture, opening an asymmetric route for a small angular cube. Use the active white channel and outward lean to express permission, rather than enclosing an ornament in a symmetrical glyph pair.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlaps, compact cobalt and emerald counterweights, reduced near-black contact accents, and open offwhite matte paper. Fine ink grain, crisp contour and selective dark spray; no glossy rendered plastic.",
+        "MAIN_TEXT": "LEAVE ROOM TO PASS",
+        "PORTRAIT_PLAN": "Two tall arcs fill middle, right arc upright and left arc leaning out toward left. Blue cube straddles the open lower passage with visible paper around its sides; green accent turns along one inner edge. Small caption upper-left paper outside the arc pair.",
+        "LANDSCAPE_PLAN": "Open the two arcs farther across center-right, left one lowered and leaning outward while right one rises taller. Cube occupies the low central route between separated tips. Preserve generous white channel; small caption left-side paper. Do not turn the arcs into a box frame."
+      }
+    },
+    {
+      "case_name": "lower-your-voice",
+      "values": {
+        "SUBJECT": "One giant hot-pink exclamation-shaped body made from a single thick tapered stem and a separate compact cobalt circular dot. The stem has one soft bent joint midway, so its rounded upper half leans forward to the right like a bow while the lower end still points toward the dot below. Coral shaded side and compact emerald inside-fold accent; minimal black overlap at the bend. No upper loop, question mark, face, arms, legs or additional dot.",
+        "ACTION": "The exclamation relaxes its emphatic upright posture and bows. Keep the stem one continuous solid form; its narrow lower end and blue dot are separated by a clear paper gap. The middle bend is visible and deliberate, not a snapped stem. The single dot anchors the softened gesture.",
+        "DESIGN_DIRECTION": "Emphasis learns to listen. Change the vertical force of an exclamation into a bent warm body over its cool circular dot. Use one large kink, no loop, and a small dot to make quieter posture legible without a character face or sound-wave decoration.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlaps, compact cobalt and emerald counterweights, reduced near-black contact accents, and open offwhite matte paper. Fine ink grain, crisp contour and selective dark spray; no glossy rendered plastic.",
+        "MAIN_TEXT": "LOWER YOUR VOICE",
+        "PORTRAIT_PLAN": "Bent stem fills the tall middle; rounded upper half inclines into upper-right while the narrower lower half aims toward one blue dot in lower-middle. Emerald crease and black local overlap mark the bend. Small caption upper-left paper; retain the clean stem-dot gap.",
+        "LANDSCAPE_PLAN": "Stretch the bow diagonally across middle-right, with the long upper half leaning into the right side and a shorter lower segment angled toward its single blue dot below-left. Make a wide gesture rather than a small centered icon. Small caption upper-left paper."
+      }
+    },
+    {
+      "case_name": "unmake-a-hard-rule",
+      "values": {
+        "SUBJECT": "One monumental hash-shaped woven graphic with exactly four continuous strips: left pink upright, right cobalt upright, one pink upper cross-strip and one pink lower cross-strip. The upper cross-strip rises into ONE broad hump near the right upright, passes over it, then descends to ONE rounded right endpoint. Coral local turns and one emerald underside at the raised hump. No curl folding back, extra straight stub, third cross-strip, additional upright, knot, letters, numbers or app logo.",
+        "ACTION": "One upper crossing is loosening through the pink raised hump. The blue upright remains a single uninterrupted strip from top to bottom, hidden only where pink crosses in front, never sliced by a white notch. Show the white clearance under the raised pink hump NEXT TO the blue upright, not through the blue strip itself. Upper cross-strip has only one left end and one right end and no duplicate straight continuation. Keep the lower cross-strip simpler and the four-strip hash recognizable.",
+        "DESIGN_DIRECTION": "A hard rule can release one point of pressure. Contrast three regular contacts with one lifted crossing: the upper pink band forms a single broad bridge-like hump, with a paper wedge beside the unbroken blue upright. Preserve the count and continuity of two uprights and two cross-strips. Put the concept in overlap and paper space, not in an extra loop, fragment or slogan inside the glyph.",
+        "PALETTE_DIRECTION": "Dominant hot pink or magenta with coral-red local turns and overlaps, compact cobalt and emerald counterweights, reduced near-black contact accents, and open offwhite matte paper. Fine ink grain, crisp contour and selective dark spray; no glossy rendered plastic.",
+        "MAIN_TEXT": "UNMAKE A HARD RULE",
+        "PORTRAIT_PLAN": "Large four-strip hash fills middle/lower area with a slightly oblique view. Two uprights and two cross-strips remain countable; upper-right pink-over-blue arch and its paper gap clearly visible. Small caption upper-left paper above the grid, no text inside its openings.",
+        "LANDSCAPE_PLAN": "Broaden and tilt the woven hash across middle-right, allowing the upper pink strip to sweep widely through its raised arch at the blue upright. Keep all four strips continuous and the open crossing readable. Small caption in left-side paper. Avoid a flat platform-logo layout."
+      }
+    }
+  ]
+}

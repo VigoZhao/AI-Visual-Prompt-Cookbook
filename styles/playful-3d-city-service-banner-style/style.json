@@ -1,0 +1,183 @@
+{
+  "style_name": "Playful 3D City Service Banner Style",
+  "style_slug": "playful-3d-city-service-banner-style",
+  "style_version": "1.0.0",
+  "style_summary": "A bright urban-service campaign banner style using toy-like 3D characters, oversized pop signage, cream halftone poster space, glossy candy colors, slanted ground platforms, sticker labels, arrows, exclamation marks, and bold rounded display typography.",
+  "category": "Product + Campaign",
+  "environment_variables": {
+    "SUBJECT": "main toy-like character group or mascot object",
+    "SUBJECT_ACTION": "dynamic action or playful service moment",
+    "PRODUCT_OR_PROP": "featured object, service prop, sign, kit, cart, board, or device",
+    "LOCATION": "stylized city-service setting or campaign stage",
+    "BACKGROUND_ELEMENTS": "secondary signs, arrows, cones, cards, stickers, doodle bursts, and soft halftone marks",
+    "MAIN_TEXT": "large campaign headline",
+    "SECONDARY_TEXT": "small supporting campaign text or short tagline",
+    "ACCENT_SYMBOL": "bright punctuation mark, lightning bolt, arrow, badge, speech mark, or small warning icon",
+    "WARDROBE_STYLE": "rounded playful outfit, toy material styling, soft mascot accessories, or glossy color-blocked gear",
+    "STYLE_FIDELITY_ANCHORS": "observable visual traits that must remain visible",
+    "SOURCE_CONTENT_TO_AVOID": "literal source content that generated samples must not recreate",
+    "ASPECT_RATIO": "9:16 or 16:9"
+  },
+  "style_fidelity_anchors": [
+    "High-saturation 3D toy-rendered subjects with rounded limbs, soft plastic or plush-like surfaces, and exaggerated cute proportions.",
+    "A cream-to-warm-white poster background with faint halftone dots, checker patches, and soft radial light instead of a realistic location.",
+    "A diagonal stage or road-like platform cutting through the lower center, giving the characters a dynamic forward motion.",
+    "Oversized rounded display typography on the right or upper zone, using thick strokes, stacked forms, and bright green, pink, yellow, or blue fills.",
+    "Sticker-like service props around the subjects, including arrows, directional signboards, caution cones, small badges, cards, and pop punctuation.",
+    "Candy palette dominated by hot pink, lime green, cyan blue, lemon yellow, coral red, and clean white, with gray platform accents.",
+    "Glossy studio lighting with soft shadows under objects, high key contrast, and no gritty realism.",
+    "Compressed banner-ad hierarchy: large character cluster, large headline, small supporting copy, and a colored footer or edge band.",
+    "Graphic marks float in shallow 3D space: exclamation marks, lightning bolts, arrows, curved sticks, and small icon badges.",
+    "Playful local-life campaign mood: energetic, toy-store-like, friendly, busy enough to feel festive but still clean and readable."
+  ],
+  "source_content_to_avoid": [
+    "Do not recreate the original pink runner character with oversized turquoise goggles, wink expression, and blue outfit.",
+    "Do not use the original walking-road action, traffic-cone cluster, suitcase, drink stand, or same directional road-sign composition.",
+    "Do not copy the Chinese headline, slogan, platform footer, search bar, logo, or any platform/service brand identity from the source.",
+    "Do not include app watermarks, usernames, QR codes, creator IDs, UI search boxes, or social platform marks.",
+    "Do not repeat the same story premise of a city-player/local-life platform launch banner.",
+    "Do not duplicate the exact red bottom strip, icon layout, or source typography arrangement."
+  ],
+  "visual_deconstruction": {
+    "overall_style_category": "Kawaii 3D toy campaign banner, pop urban-service ad, local-life activity poster, glossy character-led service promotion.",
+    "composition_logic": "The image is built as a staged 3D poster rather than a real scene: a diagonal platform anchors the lower half, a cluster of toy characters and props occupies the left or center, and oversized display text balances the right or upper side.",
+    "subject_placement": "Subjects are large, cropped close enough to feel physical and toy-like. They overlap props and float marks, with soft shadows grounding them on a simplified platform.",
+    "camera_and_perspective": "Use a slightly low, front three-quarter view with a wide-angle promotional feel. Objects can be foreshortened, but remain cute and readable.",
+    "typography_behavior": "Display type is rounded, thick, dimensional or sticker-like, with stacked block arrangement, offset shadow plates, and bright outline colors. Microcopy is short and secondary.",
+    "color_behavior": "Use a warm cream background as the neutral base and push all accents into saturated candy colors. Pink and lime carry headline energy; cyan and blue carry signs and service props; yellow and coral work as attention hits.",
+    "texture_and_finish": "Characters and props are glossy 3D clay, vinyl, or plush-toy surfaces. Background stays flat and printed with light halftone texture.",
+    "lighting": "High-key studio lighting, soft diffuse shadows, bright highlights on toy surfaces, and clean advertising contrast.",
+    "mood": "Energetic, playful, friendly, urban, service-oriented, fast-moving, and family-safe."
+  },
+  "composition": {
+    "layout_rules": [
+      "Use a diagonal platform, pavement strip, table, or service stage through the lower-center area.",
+      "Place the main subject cluster left-center or center-front, with exaggerated scale and overlap.",
+      "Reserve the right or upper-right area for the largest rounded display headline.",
+      "Add small props and signs around the subjects to create a compact campaign ecosystem.",
+      "Use a bright edge band, footer stripe, or rounded label zone when it helps the banner feel complete.",
+      "Keep enough cream negative space around the headline so the composition stays readable."
+    ],
+    "aspect_ratio_behavior": "For 16:9, stretch the action horizontally with subject cluster on one side and headline on the opposite side. For 9:16, stack headline above or behind the subject, keep the platform diagonal, and use side stickers to maintain density."
+  },
+  "typography": {
+    "main_type": "Large rounded block display lettering with thick strokes, inflated sticker-like volume, soft drop shadows, and high color contrast.",
+    "secondary_type": "Tiny pill-label text, short taglines, route-card words, badge copy, and compressed service labels.",
+    "rules": [
+      "Use only short invented campaign text.",
+      "Make the headline a graphic object, not ordinary paragraph text.",
+      "Use stacked or slightly rotated type blocks to echo a promotional activity banner.",
+      "Keep all readable text free of copied source wording and brand identity."
+    ]
+  },
+  "color_palette": {
+    "warm_cream": "#FFF1C7",
+    "hot_pink": "#F72568",
+    "lime_green": "#5CC35D",
+    "cyan_blue": "#1D9CEB",
+    "toy_turquoise": "#23D9C6",
+    "lemon_yellow": "#FFE247",
+    "coral_red": "#FF5B35",
+    "road_gray": "#8F9298",
+    "ink_black": "#101116",
+    "soft_white": "#FFF9EA"
+  },
+  "image_treatment": {
+    "rendering_mode": "Glossy kawaii 3D toy illustration with advertising-poster graphic overlays.",
+    "surface_quality": "Rounded clay, vinyl, plush, and soft rubber materials with visible highlight bands and soft contact shadows.",
+    "background_finish": "Flat cream printed backdrop with faint halftone dots, pale checkerboard patches, and minimal paper grain.",
+    "depth": "Shallow 3D stage depth: dimensional subjects and signs over mostly flat graphic background."
+  },
+  "design_rules": [
+    "Preserve the high-energy banner hierarchy of big toy subject, big headline, service props, and compact support copy.",
+    "Use a cream poster field with halftone or checker texture as the visual breathing space.",
+    "Use slanted platforms and arrows to imply forward motion without recreating the original road scene.",
+    "Keep characters rounded, cute, and toy-like with high-key studio lighting.",
+    "Use sticker-like props and punctuation as floating graphic accents.",
+    "Avoid brand marks and keep text invented, short, and decorative."
+  ],
+  "do": [
+    "Use saturated pink, lime, cyan, yellow, coral, and cream in strong blocks.",
+    "Use glossy 3D toy materials and soft shadows.",
+    "Use large rounded typography as a major design object.",
+    "Use simple service props such as signs, cards, carts, arrows, badges, or cones.",
+    "Use faint halftone dots and checker patches in the background.",
+    "Keep the mood playful, fast, friendly, and promotional."
+  ],
+  "avoid": [
+    "Watermarks, usernames, platform logos, app marks, QR codes, or search-bar UI.",
+    "The source image's exact Chinese text, platform footer, title arrangement, or brand identity.",
+    "The same goggle runner character, suitcase, drink stand, directional west/east sign, or exact road setup.",
+    "Photorealistic urban streets, gritty cinematic lighting, or dark cyberpunk treatment.",
+    "Minimal flat vector poster art without 3D toy surfaces.",
+    "Long readable paragraphs, tiny cluttered UI copy, or corporate brochure typography."
+  ],
+  "prompt_template": "Create a {ASPECT_RATIO} image in the Playful 3D City Service Banner Style. Subject: {SUBJECT}. Action: {SUBJECT_ACTION}. Featured prop or product: {PRODUCT_OR_PROP}. Location or stage: {LOCATION}. Background elements: {BACKGROUND_ELEMENTS}. Main headline text: {MAIN_TEXT}. Secondary text: {SECONDARY_TEXT}. Accent symbol: {ACCENT_SYMBOL}. Wardrobe or material styling: {WARDROBE_STYLE}. Style fidelity anchors: {STYLE_FIDELITY_ANCHORS}. Source content to avoid: {SOURCE_CONTENT_TO_AVOID}. Apply these visual rules: high-saturation kawaii 3D toy-rendered subjects with rounded proportions; warm cream poster background with faint halftone dots and pale checker patches; diagonal stage or platform through the lower center; oversized rounded display typography with thick strokes and bright green, pink, yellow, cyan, or coral fills; sticker-like service signs, arrows, badges, cards, cones, and punctuation floating in shallow 3D space; glossy studio lighting with soft shadows and clean ad contrast; compact promotional hierarchy with large subject cluster, large headline, small support text, and optional colored footer band. Match the extracted style first, then change the content completely. Generate as a polished raster campaign poster, not a UI screenshot.",
+  "negative_prompt": "watermark, username, creator ID, QR code, platform logo, app mark, copied Chinese source text, copied brand identity, copied footer, search-bar UI, exact goggle runner character, suitcase, drink stand, east west road sign, exact traffic cone layout, exact city-player platform premise, photorealistic city street, gritty cinematic lighting, dark cyberpunk, flat vector-only art, corporate brochure, long paragraph layout, low-resolution screenshot",
+  "examples": [
+    {
+      "case_name": "garden-parcel-parade",
+      "values": {
+        "SUBJECT": "a round mint-green seed-packet mascot and two tiny flower courier buddies",
+        "SUBJECT_ACTION": "rolling a miniature garden delivery cart across a diagonal tabletop stage",
+        "PRODUCT_OR_PROP": "soft rubber seed packets, a tiny wheeled planter cart, arrow badges, and colorful parcel cards",
+        "LOCATION": "warm cream garden-service campaign stage",
+        "BACKGROUND_ELEMENTS": "floating route arrows, small leaf stickers, lemon-yellow caution cones, cyan info cards, pale checker patches, and halftone dots",
+        "MAIN_TEXT": "PLANT RUN",
+        "SECONDARY_TEXT": "garden swap day / seed route",
+        "ACCENT_SYMBOL": "lime lightning leaf badge",
+        "WARDROBE_STYLE": "glossy vinyl toy surfaces, rounded leaf caps, pink gloves, cyan shoes, and soft stitched parcel patches",
+        "STYLE_FIDELITY_ANCHORS": "kawaii glossy 3D toy subjects, cream halftone poster field, diagonal stage, giant rounded headline, sticker signs, hot pink lime cyan yellow palette, soft studio shadows, compact service-banner hierarchy",
+        "SOURCE_CONTENT_TO_AVOID": "no source platform logo, no Chinese source headline, no goggle runner, no suitcase, no drink stand, no east-west road sign, no search bar"
+      }
+    },
+    {
+      "case_name": "book-fair-bounce",
+      "values": {
+        "SUBJECT": "a chunky blue book mascot, a pink bookmark character, and a tiny yellow reading lamp helper",
+        "SUBJECT_ACTION": "bouncing between pop-up library service signs on a slanted gray platform",
+        "PRODUCT_OR_PROP": "toy book stack, library stamp cards, arrow placards, and a rounded service kiosk",
+        "LOCATION": "cream poster stage for a weekend reading-fair campaign",
+        "BACKGROUND_ELEMENTS": "cyan direction boards, coral exclamation marks, small star stickers, lime speech badges, pale checker texture, and faint halftone dots",
+        "MAIN_TEXT": "READ HOP",
+        "SECONDARY_TEXT": "book fair route / page party",
+        "ACCENT_SYMBOL": "coral exclamation sticker",
+        "WARDROBE_STYLE": "soft toy book covers, shiny plastic eyes, rounded color-blocked service accessories, and tiny fabric bookmark ribbons",
+        "STYLE_FIDELITY_ANCHORS": "kawaii glossy 3D toy subjects, cream halftone poster field, diagonal stage, giant rounded headline, sticker signs, hot pink lime cyan yellow palette, soft studio shadows, compact service-banner hierarchy",
+        "SOURCE_CONTENT_TO_AVOID": "no source platform logo, no Chinese source headline, no goggle runner, no suitcase, no drink stand, no east-west road sign, no search bar"
+      }
+    },
+    {
+      "case_name": "pet-wash-pop",
+      "values": {
+        "SUBJECT": "a peach soap-bubble mascot guiding a tiny teal puppy-shaped sponge toy",
+        "SUBJECT_ACTION": "skipping through a playful pet-wash service checkpoint",
+        "PRODUCT_OR_PROP": "bubble buckets, paw-print service cards, rounded signboards, and a soft rubber spray nozzle",
+        "LOCATION": "bright cream pet-care campaign set with a diagonal wash platform",
+        "BACKGROUND_ELEMENTS": "floating bubble stickers, blue arrow labels, yellow warning triangles, hot-pink splash marks, halftone dots, and checker patches",
+        "MAIN_TEXT": "BUBBLE GO",
+        "SECONDARY_TEXT": "pet wash pop-up / clean crew",
+        "ACCENT_SYMBOL": "cyan paw-arrow badge",
+        "WARDROBE_STYLE": "glossy soap-bubble material, rounded mascot faces, lime service aprons, pink boots, and toy-like rubber props",
+        "STYLE_FIDELITY_ANCHORS": "kawaii glossy 3D toy subjects, cream halftone poster field, diagonal stage, giant rounded headline, sticker signs, hot pink lime cyan yellow palette, soft studio shadows, compact service-banner hierarchy",
+        "SOURCE_CONTENT_TO_AVOID": "no source platform logo, no Chinese source headline, no goggle runner, no suitcase, no drink stand, no east-west road sign, no search bar"
+      }
+    },
+    {
+      "case_name": "snack-map-sprint",
+      "values": {
+        "SUBJECT": "a smiling dumpling mascot, a cyan sauce-bottle buddy, and a tiny coral delivery ticket character",
+        "SUBJECT_ACTION": "zipping past food-map service markers on a bright diagonal counter stage",
+        "PRODUCT_OR_PROP": "mini snack cart, folded map cards, rounded arrow signs, and soft traffic-marker blocks",
+        "LOCATION": "cream food-discovery campaign poster set",
+        "BACKGROUND_ELEMENTS": "lime map pins, yellow spark stickers, cyan route cards, pink curved sticks, coral punctuation, faint halftone dots, and pale checker texture",
+        "MAIN_TEXT": "SNACK MAP",
+        "SECONDARY_TEXT": "taste route / pop counter",
+        "ACCENT_SYMBOL": "yellow sparkle arrow badge",
+        "WARDROBE_STYLE": "soft dumpling vinyl, glossy sauce-bottle plastic, toy ticket arms, rounded shoes, and bright color-blocked accessories",
+        "STYLE_FIDELITY_ANCHORS": "kawaii glossy 3D toy subjects, cream halftone poster field, diagonal stage, giant rounded headline, sticker signs, hot pink lime cyan yellow palette, soft studio shadows, compact service-banner hierarchy",
+        "SOURCE_CONTENT_TO_AVOID": "no source platform logo, no Chinese source headline, no goggle runner, no suitcase, no drink stand, no east-west road sign, no search bar"
+      }
+    }
+  ]
+}
