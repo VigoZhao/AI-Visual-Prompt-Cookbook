@@ -66,12 +66,20 @@
 
 ### Recommended Image Models
 
-このワークフローは、長い構造化 JSON プロンプトを読み取り、最終画像を一段階で生成できるエンドツーエンドのマルチモーダル画像モデルで最もよく機能します。
+各 `style.json` は、長い構造化プロンプトを読み取り、最終画像を一段階で生成できるマルチモーダル画像モデル向けに書かれています。現時点で最も相性が良いのは次の 2 つです。
 
-- ChatGPT Images 2 (OpenAI, gpt-image-2) — テキスト描画が強く、2K/4K 出力に対応し、生成前の推論が可能
-- Nano Banana Pro (Google, Gemini 3 Pro Image) — 4K 出力、多言語テキスト精度、強い被写体一貫性
+| モデル | 使える場所 | style.json と相性が良い理由 |
+| --- | --- | --- |
+| **GPT Image 2**<br>OpenAI ChatGPT Images 2.0、`gpt-image-2` | ChatGPT、または OpenAI Images API | 描画前に JSON 全体を推論するため、レイアウト規則・配色の固定・テキスト枠がきちんと守られます。文字描画の精度が高く、ポスターや表紙など見出し中心のスタイルに向いています。 |
+| **Nano Banana Pro**<br>Google Gemini 3 Pro Image | Gemini アプリ、Google AI Studio、Vertex AI | 最大 4K 出力、多言語テキストも鮮明。複数の参照画像を受け付けるので、自分の商品・キャラクター・人物写真を加えても JSON がスタイルを保ちます。 |
 
-長い JSON プロンプトを受け取れる他のマルチモーダル LLM でも動作する場合がありますが、主な推奨対象ではありません。
+使い方のコツ：
+
+- `prompt_template` だけでなく JSON 全体を貼り付けてください。`style_fidelity_anchors`、`do` / `avoid`、`negative_prompt` がスタイルの一貫性を支えます。
+- `ASPECT_RATIO` をプレビューと同じ `16:9` か `9:16` に設定してから生成を依頼します。
+- 結果がずれたら、JSON を編集する前にまず一度再生成してください。どちらのモデルも実行ごとに差が出ます。
+
+**Midjourney などテキストのみのツールを使う場合：** JSON は読めません。[docs/copy-prompts](docs/copy-prompts/) にある各スタイルのテキストプロンプト、または[オンラインギャラリー](https://prompts.vigocreativeai.com/site/)の **Copy text prompt** ボタンを使ってください。
 
 ## Complete Example
 

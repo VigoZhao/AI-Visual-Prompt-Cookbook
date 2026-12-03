@@ -66,12 +66,20 @@
 
 ### Recommended Image Models
 
-이 워크플로는 긴 구조화 JSON 프롬프트를 읽고 최종 이미지를 한 번에 생성할 수 있는 엔드투엔드 멀티모달 이미지 모델에서 가장 잘 작동합니다.
+모든 `style.json`은 긴 구조화 프롬프트를 읽고 최종 이미지를 한 번에 생성할 수 있는 멀티모달 이미지 모델을 위해 작성되었습니다. 현재 가장 잘 맞는 모델은 다음 두 가지입니다.
 
-- ChatGPT Images 2 (OpenAI, gpt-image-2) — 텍스트 렌더링이 강하고 2K/4K 출력을 지원하며 생성 전 추론이 가능
-- Nano Banana Pro (Google, Gemini 3 Pro Image) — 4K 출력, 다국어 텍스트 정확도, 강한 주체 일관성
+| 모델 | 사용 위치 | style.json에 잘 맞는 이유 |
+| --- | --- | --- |
+| **GPT Image 2**<br>OpenAI ChatGPT Images 2.0, `gpt-image-2` | ChatGPT 또는 OpenAI Images API | 그리기 전에 JSON 전체를 추론하므로 레이아웃 규칙, 색상 고정, 텍스트 슬롯을 잘 따릅니다. 타이포그래피가 매우 정확해 포스터·커버처럼 헤드라인이 중요한 스타일에 적합합니다. |
+| **Nano Banana Pro**<br>Google Gemini 3 Pro Image | Gemini 앱, Google AI Studio, Vertex AI | 최대 4K 출력과 선명한 다국어 텍스트. 여러 장의 참조 이미지를 받을 수 있어 내 제품·캐릭터·인물 사진을 넣어도 JSON이 스타일을 유지합니다. |
 
-긴 JSON 프롬프트를 받을 수 있는 다른 멀티모달 LLM 도 동작할 수 있지만, 주 추천 대상은 아닙니다.
+사용 팁:
+
+- `prompt_template`만이 아니라 JSON 전체를 붙여 넣으세요. `style_fidelity_anchors`, `do` / `avoid`, `negative_prompt`가 스타일 일관성을 지켜 줍니다.
+- `ASPECT_RATIO`를 미리보기와 같은 `16:9` 또는 `9:16`으로 설정한 뒤 이미지 생성을 요청하세요.
+- 결과가 어긋나면 JSON을 고치기 전에 한 번 더 생성해 보세요. 두 모델 모두 실행마다 차이가 있습니다.
+
+**Midjourney 등 텍스트 전용 도구를 쓰나요?** JSON을 읽지 못합니다. [docs/copy-prompts](docs/copy-prompts/)에 있는 스타일별 텍스트 프롬프트나 [온라인 갤러리](https://prompts.vigocreativeai.com/site/)의 **Copy text prompt** 버튼을 사용하세요.
 
 ## Complete Example
 
