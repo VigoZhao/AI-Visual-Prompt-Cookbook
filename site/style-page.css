@@ -96,6 +96,26 @@ h1 {
   font-size: 1.1rem;
 }
 
+.sp-lede-zh {
+  max-width: 760px;
+  margin: -8px 0 20px;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.sp-lang-tag {
+  display: inline-block;
+  margin-right: 8px;
+  padding: 1px 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  vertical-align: 0.1em;
+  opacity: 0.75;
+}
+
 .sp-actions {
   display: flex;
   flex-wrap: wrap;

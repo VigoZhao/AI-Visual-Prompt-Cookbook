@@ -30,6 +30,13 @@ def _load(name: str) -> dict[str, Any]:
 # Search phrase per style (data/seo-phrases.json) and hub page copy (data/seo-hubs.json).
 PHRASES: dict[str, str] = {k: v for k, v in _load("seo-phrases.json").items() if not k.startswith("_")}
 HUBS: dict[str, Any] = _load("seo-hubs.json")
+# Simplified Chinese one-line summaries (data/catalog.json "summary_i18n"."zh-CN"), shown under
+# the English lede on each style page. Optional: a style without one just has no Chinese line.
+ZH_SUMMARIES: dict[str, str] = {
+    entry["slug"]: entry["summary_i18n"]["zh-CN"].strip()
+    for entry in _load("catalog.json").get("styles", [])
+    if entry.get("summary_i18n", {}).get("zh-CN", "").strip()
+}
 
 
 def phrase_for(style: dict[str, Any]) -> str:
@@ -183,6 +190,8 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
     url = page_url(slug)
     og_image = f"{BASE_URL}/styles/{slug}/preview-16x9.jpg"
 
+    zh = ZH_SUMMARIES.get(slug)
+    zh_lede = f'\n        <p class="sp-lede-zh" lang="zh-Hans"><span class="sp-lang-tag">中文</span>{esc(zh)}</p>' if zh else ""
     anchors = "\n".join(f"          <li>{esc(ANCHOR_TAG.sub('', a))}</li>" for a in style["anchors"])
     variables = "".join(f"<li><code>{esc(v)}</code> <span>{esc(label_for(v))}</span></li>" for v in style["variables"])
     related = "\n".join(
@@ -221,7 +230,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=4">
+    <link rel="stylesheet" href="../../style-page.css?v=5">
     <script type="application/ld+json">
 {json_ld(style)}
     </script>
@@ -239,7 +248,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
       <header class="sp-hero">
         <p class="sp-eyebrow"><a href="../../category/{esc(hub)}/">{esc(style['category'])}</a> · AI image style prompt</p>
         <h1>{esc(name)}<span class="sp-h1-sub">{esc(phrase)} prompt</span></h1>
-        <p class="sp-lede">{esc(style['description'])}</p>
+        <p class="sp-lede">{esc(style['description'])}</p>{zh_lede}
         <div class="sp-actions">
           <button class="sp-button primary" type="button" data-copy-json>Copy style.json</button>
           <a class="sp-button" href="{REPO_URL}" title="Star the repo to get new style drops">★ Star on GitHub</a>
@@ -432,7 +441,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=4">
+    <link rel="stylesheet" href="../../style-page.css?v=5">
     <script type="application/ld+json">
 {ld_text}
     </script>
