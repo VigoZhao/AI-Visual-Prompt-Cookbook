@@ -4,13 +4,15 @@
 - assets/thumbs/<slug>-16x9.jpg: 640px wide q72, from preview-16x9.jpg (README gallery, gallery cards)
 - assets/cards/<slug>.jpg: 360px wide q60, from preview-9x16.jpg (9:16 cards on hub pages)
 
-Uses macOS `sips` to resample.
+Uses macOS `sips` when it is available and falls back to Pillow elsewhere
+(Linux, Windows, CI), so publishing does not require a Mac.
 Skips thumbnails that are already newer than their source. Run after adding or
 updating any style preview, before updating the README galleries.
 """
 
 from __future__ import annotations
 
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -22,14 +24,48 @@ CARDS_DIR = ROOT / "assets" / "cards"
 
 # (source preview, output path pattern, width, JPEG quality)
 JOBS = (
-    ("preview-16x9.jpg", THUMBS_DIR / "{slug}-16x9.jpg", "640", "72"),
-    ("preview-9x16.jpg", CARDS_DIR / "{slug}.jpg", "360", "60"),
+    ("preview-16x9.jpg", THUMBS_DIR / "{slug}-16x9.jpg", 640, 72),
+    ("preview-9x16.jpg", CARDS_DIR / "{slug}.jpg", 360, 60),
 )
+
+
+def resize_with_sips(source: Path, out: Path, width: int, quality: int) -> str | None:
+    result = subprocess.run(
+        [
+            "sips",
+            "--resampleWidth", str(width),
+            "-s", "format", "jpeg",
+            "-s", "formatOptions", str(quality),
+            str(source),
+            "--out", str(out),
+        ],
+        capture_output=True,
+    )
+    if result.returncode != 0:
+        return result.stderr.decode().strip() or f"sips exited with status {result.returncode}"
+    return None
+
+
+def resize_with_pillow(source: Path, out: Path, width: int, quality: int) -> str | None:
+    try:
+        from PIL import Image
+    except ImportError:
+        return "neither macOS sips nor Pillow is available (pip install pillow)"
+    try:
+        with Image.open(source) as im:
+            im = im.convert("RGB")
+            height = round(im.height * width / im.width)
+            im = im.resize((width, height), Image.LANCZOS)
+            im.save(out, "JPEG", quality=quality, optimize=True)
+    except OSError as error:
+        return str(error)
+    return None
 
 
 def main() -> int:
     THUMBS_DIR.mkdir(parents=True, exist_ok=True)
     CARDS_DIR.mkdir(parents=True, exist_ok=True)
+    resize = resize_with_sips if shutil.which("sips") else resize_with_pillow
     generated = skipped = failed = 0
 
     style_dirs = sorted(p for p in STYLES_DIR.iterdir() if p.is_dir())
@@ -44,19 +80,9 @@ def main() -> int:
             if thumb.exists() and thumb.stat().st_mtime >= source.stat().st_mtime:
                 skipped += 1
                 continue
-            result = subprocess.run(
-                [
-                    "sips",
-                    "--resampleWidth", width,
-                    "-s", "format", "jpeg",
-                    "-s", "formatOptions", quality,
-                    str(source),
-                    "--out", str(thumb),
-                ],
-                capture_output=True,
-            )
-            if result.returncode != 0:
-                print(f"FAIL: {style_dir.name}: {result.stderr.decode().strip()}", file=sys.stderr)
+            error = resize(source, thumb, width, quality)
+            if error:
+                print(f"FAIL: {style_dir.name}: {error}", file=sys.stderr)
                 failed += 1
             else:
                 generated += 1
