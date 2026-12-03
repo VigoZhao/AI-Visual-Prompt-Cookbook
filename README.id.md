@@ -66,12 +66,20 @@ Lihat [Complete Example](#complete-example) di bawah untuk walkthrough input-ke-
 
 ### Recommended Image Models
 
-Workflow ini paling cocok dengan model gambar multimodal end-to-end yang bisa membaca prompt JSON terstruktur yang panjang dan menghasilkan gambar final dalam satu langkah.
+Setiap `style.json` ditulis untuk model gambar multimodal yang bisa membaca prompt terstruktur yang panjang dan menghasilkan gambar final dalam satu langkah. Dua model yang paling cocok saat ini:
 
-- ChatGPT Images 2 (OpenAI, gpt-image-2) — rendering teks kuat, output 2K/4K, reasoning sebelum generasi
-- Nano Banana Pro (Google, Gemini 3 Pro Image) — output 4K, akurasi teks multibahasa, konsistensi subjek kuat
+| Model | Tempat memakainya | Kenapa cocok untuk style.json |
+| --- | --- | --- |
+| **GPT Image 2**<br>OpenAI ChatGPT Images 2.0, `gpt-image-2` | ChatGPT, atau OpenAI Images API | Menalar seluruh JSON sebelum menggambar, jadi aturan tata letak, kunci warna, dan slot teks diikuti. Tipografinya sangat akurat, cocok untuk poster, sampul, dan gaya yang mengandalkan judul besar. |
+| **Nano Banana Pro**<br>Google Gemini 3 Pro Image | Aplikasi Gemini, Google AI Studio, Vertex AI | Output hingga 4K dan teks multibahasa yang bersih. Menerima beberapa gambar referensi, jadi kamu bisa menambahkan foto produk, karakter, atau wajahmu sendiri sementara JSON menjaga gayanya. |
 
-LLM multimodal lain yang menerima prompt JSON panjang mungkin juga bisa dipakai, tetapi bukan rekomendasi utama.
+Tips untuk keduanya:
+
+- Tempel seluruh JSON, bukan hanya `prompt_template`: `style_fidelity_anchors`, `do` / `avoid`, dan `negative_prompt` yang menjaga gaya tetap konsisten.
+- Atur `ASPECT_RATIO` ke `16:9` atau `9:16` sesuai preview, lalu minta model membuat gambarnya.
+- Jika hasilnya melenceng, generate ulang sekali sebelum mengubah JSON; kedua model bervariasi di setiap percobaan.
+
+**Memakai Midjourney atau alat yang hanya menerima teks?** Alat itu tidak bisa membaca JSON. Gunakan prompt teks siap pakai untuk setiap gaya di [docs/copy-prompts](docs/copy-prompts/) atau tombol **Copy text prompt** di [galeri online](https://prompts.vigocreativeai.com/site/).
 
 ## Complete Example
 

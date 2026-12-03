@@ -66,12 +66,20 @@
 
 ### Recommended Image Models
 
-這個工作流最適合端到端多模態圖像模型：它們能讀取較長的結構化 JSON 提示詞，並一步生成最終圖像。
+每個 `style.json` 都是為多模態圖像模型寫的：它們能讀完一段很長的結構化提示詞，再一步生成最終圖像。目前效果最好的是這兩個：
 
-- ChatGPT Images 2 (OpenAI, gpt-image-2) — 文字渲染強，支援 2K/4K 輸出，可在生成前進行推理
-- Nano Banana Pro (Google, Gemini 3 Pro Image) — 支援 4K 輸出，多語言文字準確性好，主體一致性強
+| 模型 | 在哪裡用 | 為什麼適合 style.json |
+| --- | --- | --- |
+| **GPT Image 2**<br>OpenAI ChatGPT Images 2.0，`gpt-image-2` | ChatGPT，或 OpenAI Images API | 出圖前會先把整段 JSON 推理一遍，版式規則、配色鎖定和文字位都能照做。文字渲染非常準，適合海報、封面這類大標題風格。 |
+| **Nano Banana Pro**<br>Google Gemini 3 Pro Image | Gemini App、Google AI Studio、Vertex AI | 最高 4K 輸出，多語言文字清晰。支援多張參考圖，可以放入你自己的產品、角色或人像照片，風格仍由 JSON 鎖定。 |
 
-其他能接受長 JSON 提示詞的多模態 LLM 也可能可用，但不是主要推薦。
+使用建議：
+
+- 貼上完整 JSON，不要只貼 `prompt_template`：`style_fidelity_anchors`、`do` / `avoid` 和 `negative_prompt` 才是讓風格穩定的關鍵。
+- 把 `ASPECT_RATIO` 設為 `16:9` 或 `9:16`（和預覽圖一致），再讓模型生成圖片。
+- 結果跑偏時，先重新生成一次再改 JSON，兩個模型每次出圖都會有差異。
+
+**用 Midjourney 或其他只接受文字的工具？** 它們讀不了 JSON。請使用 [docs/copy-prompts](docs/copy-prompts/) 裡每個風格現成的文字提示詞，或[線上畫廊](https://prompts.vigocreativeai.com/site/)裡的 **Copy text prompt** 按鈕。
 
 ## Complete Example
 

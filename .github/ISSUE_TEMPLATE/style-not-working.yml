@@ -16,8 +16,8 @@ body:
     attributes:
       label: Image model
       options:
-        - ChatGPT Images / GPT Image
-        - Nano Banana Pro (Gemini)
+        - ChatGPT Images 2 / GPT Image 2
+        - Nano Banana Pro (Gemini 3 Pro Image)
         - Midjourney
         - Other
     validations:

@@ -1,7 +1,7 @@
 <h1 align="center">AI Visual Prompt Cookbook</h1>
 
 <p align="center">
-  <img src="assets/hero-collage.jpg" alt="AI Visual Prompt Cookbook: collage of AI image style prompts for Nano Banana Pro, GPT Image and Midjourney">
+  <img src="assets/hero-collage.jpg" alt="AI Visual Prompt Cookbook: collage of AI image style prompts for Nano Banana Pro, GPT Image 2 and Midjourney">
 </p>
 
 <p align="center">
@@ -67,12 +67,20 @@ See the [Complete Example](#complete-example) below for a full input-to-output w
 
 ### Recommended Image Models
 
-This workflow works best with end-to-end multimodal image models that can read long structured JSON prompts and generate the final image in one step.
+Every `style.json` is written for multimodal image models that can read a long structured prompt and render the final image in one step. Two models do this best today:
 
-- ChatGPT Images 2 (OpenAI, gpt-image-2) — strong text rendering, 2K/4K output, reasoning before generation
-- Nano Banana Pro (Google, Gemini 3 Pro Image) — 4K output, multilingual text accuracy, strong subject consistency
+| Model | Where to use it | Why it suits style.json |
+| --- | --- | --- |
+| **GPT Image 2**<br>OpenAI ChatGPT Images 2.0, `gpt-image-2` | ChatGPT, or the OpenAI Images API | Thinks through the whole JSON before it draws, so layout rules, colour locks and text slots are followed. Very accurate typography, which matters for posters, covers and headline-heavy styles. |
+| **Nano Banana Pro**<br>Google Gemini 3 Pro Image | Gemini app, Google AI Studio, Vertex AI | Up to 4K output and clean multilingual text. Accepts several reference images, so you can add your own product, character or face photos while the JSON keeps the look. |
 
-Other multimodal LLMs that accept long JSON prompts may also work but are not the primary recommendation.
+Tips for both:
+
+- Paste the whole JSON, not just `prompt_template`: the `style_fidelity_anchors`, `do` / `avoid` and `negative_prompt` fields are what keep the style consistent.
+- Set `ASPECT_RATIO` to `16:9` or `9:16` to match the previews, then ask the model to generate the image.
+- If a result drifts, regenerate once before editing the JSON; both models vary between runs.
+
+**Using Midjourney or another text-only tool?** They cannot read JSON. Use the ready-made text prompt for each style in [docs/copy-prompts](docs/copy-prompts/) or the **Copy text prompt** button in the [online gallery](https://prompts.vigocreativeai.com/site/).
 
 ## Complete Example
 
