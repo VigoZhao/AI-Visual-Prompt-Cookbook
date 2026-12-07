@@ -43,6 +43,8 @@ function loadDetailData() {
           if (style) Object.assign(style, fields);
         }
         detailDataReady = true;
+        // Results shown while this was missing searched card text only; refresh them.
+        if (state.query.trim()) renderResults();
       })
       .catch((error) => {
         detailDataPromise = null;
@@ -955,8 +957,11 @@ function copySucceeded(message) {
   showToast(`✓ ${text}`, { withStar: shouldAskForStar() });
 }
 
+let latestCopyId = 0;
+
 // source is the text, or a promise of it while the style is still loading.
 async function copyText(source, message) {
+  const copyId = ++latestCopyId;
   let text = typeof source === "string" ? source : null;
   if (text === null) {
     // Give the clipboard the pending text so Safari still counts this as the click's copy.
@@ -979,9 +984,11 @@ async function copyText(source, message) {
     try {
       text = await source;
     } catch {
-      showToast("Could not load this style. Check your connection and try again.");
+      if (copyId === latestCopyId) showToast("Could not load this style. Check your connection and try again.");
       return;
     }
+    // A newer copy started while this one waited; don't overwrite it.
+    if (copyId !== latestCopyId) return;
   }
   let copied = false;
   if (navigator.clipboard && window.isSecureContext) {
