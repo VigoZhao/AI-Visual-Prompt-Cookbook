@@ -18,6 +18,7 @@ STYLES_DIR = ROOT / "styles"
 CATALOG_DATA = ROOT / "data" / "catalog.json"
 SITE_DIR = ROOT / "site"
 OUTPUT = SITE_DIR / "styles-data.js"
+DETAIL_OUTPUT = SITE_DIR / "styles-detail.json"
 SAMPLES_DIR = ROOT / "assets" / "samples"
 
 SWITCHABLE_ASPECT_RATIOS = ("16:9", "9:16", "4:5", "5:4")
@@ -25,6 +26,15 @@ RATIO_RE = re.compile(r"\b(\d+:\d+)\b")
 # Whole word plus common endings, so "print" matches "printed" but "tea" does not match "teaser".
 TAG_SUFFIX = r"(?:s|es|ed|ing|able|ables|e)?\b"
 VARIANT_RE = re.compile(r"^(?P<base>.+)-(?:set|part)-\d+$")
+
+# The gallery loads in two steps so the first screen is fast:
+#   styles-data.js     what the cards, filters and tag counts need (render-blocking, small)
+#   styles-detail.json what search and the detail drawer add (fetched right after first render)
+# Each style's full style.json is not embedded at all; site/app.js fetches
+# ../styles/<slug>/style.json when a style is opened or copied. Paths that can be
+# rebuilt from the slug are left out too (see expandStyle in site/app.js).
+CARD_FIELDS = ("name", "slug", "category", "description", "tags", "family")
+DETAIL_FIELDS = ("summary", "anchors", "variables", "aspectRatios", "similar")
 
 GALLERY_CATEGORIES = (
     "Photo + Doodle",
@@ -166,6 +176,24 @@ def assign_similar(styles: list[dict[str, Any]], limit: int = 6) -> None:
         style["similar"] = picked
 
 
+def compact_json(value: Any) -> str:
+    """One line per style: small to download, and git diffs stay readable."""
+    if isinstance(value, dict) and "styles" in value:
+        head = {key: item for key, item in value.items() if key != "styles"}
+        styles = value["styles"]
+        if isinstance(styles, dict):
+            rows = [json.dumps(slug, ensure_ascii=False) + ":" + _dumps(item) for slug, item in styles.items()]
+            body = "{\n" + ",\n".join(rows) + "\n}"
+        else:
+            body = "[\n" + ",\n".join(_dumps(item) for item in styles) + "\n]"
+        return _dumps(head)[:-1] + (',' if head else '') + '"styles":' + body + "}"
+    return _dumps(value)
+
+
+def _dumps(value: Any) -> str:
+    return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
 def build() -> None:
     catalog_order, catalog_descriptions, featured_slugs = read_catalog_order()
     style_paths = {path.parent.name: path for path in STYLES_DIR.glob("*/style.json")}
@@ -216,21 +244,36 @@ def build() -> None:
         "styles": styles,
     }
     SITE_DIR.mkdir(exist_ok=True)
+    detail = {
+        "zhTerms": payload["zhTerms"],
+        "styles": {style["slug"]: {key: style[key] for key in DETAIL_FIELDS} for style in styles},
+    }
+    detail_text = compact_json(detail) + "\n"
+    DETAIL_OUTPUT.write_text(detail_text, encoding="utf-8")
+    detail_digest = hashlib.sha1(detail_text.encode("utf-8")).hexdigest()[:10]
+    cards = []
+    for style in styles:
+        card = {key: style[key] for key in CARD_FIELDS if style.get(key)}
+        card["samples"] = [sample["index"] for sample in style["samples"]]
+        cards.append(card)
+    index_payload = {key: value for key, value in payload.items() if key not in ("zhTerms", "styles")}
+    index_payload["detailUrl"] = f"styles-detail.json?v={detail_digest}"
+    index_payload["styles"] = cards
     OUTPUT.write_text(
-        "window.COOKBOOK_STYLES = "
-        + json.dumps(payload, ensure_ascii=False, indent=2)
-        + ";\n",
+        "window.COOKBOOK_STYLES = " + compact_json(index_payload) + ";\n",
         encoding="utf-8",
     )
     # Cache-bust the data file and keep the hand-written style counts in index.html current.
     digest = hashlib.sha1(OUTPUT.read_bytes()).hexdigest()[:10]
+    app_digest = hashlib.sha1((SITE_DIR / "app.js").read_bytes()).hexdigest()[:10]
     index_html = SITE_DIR / "index.html"
     text = re.sub(r"styles-data\.js\?v=[^\"]+", f"styles-data.js?v={digest}", index_html.read_text(encoding="utf-8"))
+    text = re.sub(r"app\.js\?v=[^\"]+", f"app.js?v={app_digest}", text)
     text = re.sub(r"(Browse )\d+( (?:plug-and-play|reusable))", rf"\g<1>{len(styles)}\2", text)
     text = re.sub(r"(Cookbook — )\d+\+?( )", rf"\g<1>{len(styles)}\2", text)
     index_html.write_text(text, encoding="utf-8")
     seo_pages.build_all(ROOT, SITE_DIR, styles, payload["categories"])
-    print(f"PASS: wrote {OUTPUT.relative_to(ROOT)} with {len(styles)} styles")
+    print(f"PASS: wrote {OUTPUT.relative_to(ROOT)} and {DETAIL_OUTPUT.relative_to(ROOT)} with {len(styles)} styles")
     print(f"PASS: wrote {len(styles)} style pages, sitemap.xml and llms.txt")
 
 
