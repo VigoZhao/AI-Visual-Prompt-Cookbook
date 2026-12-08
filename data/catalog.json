@@ -22,1107 +22,1935 @@
   "styles": [
     {
       "slug": "tourney-cover",
-      "summary": "Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines."
+      "summary": "Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines.",
+      "summary_i18n": {
+        "zh-CN": "虚构中世纪极限运动的仿复古体育杂志封面，披甲运动员身着纹章赛车涂装，上压巨大藏青哥特体刊头和绯红封面标题。"
+      }
     },
     {
       "slug": "thread-bloom",
-      "summary": "Arthouse film key art: black-and-white portrait photos hand-embroidered with scribbly multicolour thread flowers on a flat cobalt field with a vermilion condensed-serif title."
+      "summary": "Arthouse film key art: black-and-white portrait photos hand-embroidered with scribbly multicolour thread flowers on a flat cobalt field with a vermilion condensed-serif title.",
+      "summary_i18n": {
+        "zh-CN": "艺术院线电影主视觉，黑白人像照片上手绣潦草的彩线花朵，衬纯钴蓝底，配朱红窄体衬线片名。"
+      }
     },
     {
       "slug": "loudmouth-gig-ink-h3",
-      "summary": "Hand-drawn underground gig posters: one giant shouting ink cartoon hero in hot pink, lemon and cyan spot colours, with wobbly marker lettering drawn into the picture."
+      "summary": "Hand-drawn underground gig posters: one giant shouting ink cartoon hero in hot pink, lemon and cyan spot colours, with wobbly marker lettering drawn into the picture.",
+      "summary_i18n": {
+        "zh-CN": "手绘地下演出海报，一个呐喊的巨型墨线卡通主角，亮粉、柠檬黄、青色专色，歪扭的马克笔字直接画进画面。"
+      }
     },
     {
       "slug": "roughhouse-pop-h3",
-      "summary": "Loud adult movement campaign mixing colour-band type, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles."
+      "summary": "Loud adult movement campaign mixing colour-band type, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles.",
+      "summary_i18n": {
+        "zh-CN": "喧闹的成人运动活动视觉，混搭色带文字、黑白照片抠图、缠绕身体的扁平涂鸦，以及被荧光乱线涂改的衬线字。"
+      }
     },
     {
       "slug": "modular-current-print",
-      "summary": "Bold two- or three-ink geometric exhibition posters: a dense, flowing modular motif zone fills half the sheet while open ivory paper supplies the silence."
+      "summary": "Bold two- or three-ink geometric exhibition posters: a dense, flowing modular motif zone fills half the sheet while open ivory paper supplies the silence.",
+      "summary_i18n": {
+        "zh-CN": "醒目的双色或三色油墨几何展览海报，密集流动的模块图形占满半张纸，其余象牙色纸面留白，带来安静。"
+      }
     },
     {
       "slug": "scarlet-ink-operative-dossiers",
-      "summary": "Segmented scarlet character dossiers: graphite 3D operatives with cream-on-black archive tabs, Swiss rails and local acid-yellow ink evidence marks."
+      "summary": "Segmented scarlet character dossiers: graphite 3D operatives with cream-on-black archive tabs, Swiss rails and local acid-yellow ink evidence marks.",
+      "summary_i18n": {
+        "zh-CN": "分段式猩红角色档案，石墨色 3D 特工搭配黑底米色档案标签、瑞士式轨线和局部酸性黄墨水证据标记。"
+      }
     },
     {
       "slug": "quiet-vector-operatives",
-      "summary": "Cool-toned cinematic character dossiers with large quiet fields, strong outlines, restrained technical type and local 3D-to-ink-line transitions, built from four fused sources."
+      "summary": "Cool-toned cinematic character dossiers with large quiet fields, strong outlines, restrained technical type and local 3D-to-ink-line transitions, built from four fused sources.",
+      "summary_i18n": {
+        "zh-CN": "冷色调电影感角色档案，大面积安静色块、强轮廓、克制的技术字体和局部 3D 转墨线过渡，由四种来源融合而成。"
+      }
     },
     {
       "slug": "signal-rupture-dossier",
-      "summary": "Cinematic sci-fi character dossiers mixing cold steel space, vermilion black blocks, acid-yellow offset ink lines and oversized narrow name type: ballast pilot, rail courier, archive keeper, orbital rigger."
+      "summary": "Cinematic sci-fi character dossiers mixing cold steel space, vermilion black blocks, acid-yellow offset ink lines and oversized narrow name type: ballast pilot, rail courier, archive keeper, orbital rigger.",
+      "summary_i18n": {
+        "zh-CN": "电影感科幻角色档案，混合冷钢色空间、朱红与黑色块、酸性黄错位墨线和超大窄体名字：压舱驾驶员、铁道信使、档案管理员、轨道装配工。"
+      }
     },
     {
       "slug": "scarlet-diagonal-character",
-      "summary": "Scarlet sci-fi character dossiers with grayscale brush-rendered heroes, giant slanted solid and outline lettering, technical marginalia and forceful layered cropping."
+      "summary": "Scarlet sci-fi character dossiers with grayscale brush-rendered heroes, giant slanted solid and outline lettering, technical marginalia and forceful layered cropping.",
+      "summary_i18n": {
+        "zh-CN": "猩红科幻角色档案，灰阶笔刷绘制的主角、巨大倾斜的实心与描边字、技术旁注和强势的层叠裁切。"
+      }
     },
     {
       "slug": "vermilion-marker-folk-part-02",
-      "summary": "Part 2: book bridge, clay pottery day, puppet club and rain parade in vermilion and black naive marker style with round-headed figures and dot textures."
+      "summary": "Part 2: book bridge, clay pottery day, puppet club and rain parade in vermilion and black naive marker style with round-headed figures and dot textures.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：书桥、陶艺日、木偶社和雨中游行，朱红与黑的童趣马克笔风格，圆头人物配圆点肌理。"
+      }
     },
     {
       "slug": "salvage-signal-editorial",
-      "summary": "White-space industrial editorial posters with tactile salvage machinery and organic life, painted realism, vermilion condensed type and sparse technical marks."
+      "summary": "White-space industrial editorial posters with tactile salvage machinery and organic life, painted realism, vermilion condensed type and sparse technical marks.",
+      "summary_i18n": {
+        "zh-CN": "大留白工业编辑海报，富有触感的回收机械与有机生命，写实绘画质感，朱红窄体字和稀疏技术标记。"
+      }
     },
     {
       "slug": "oxblood-halftone-manifesto",
-      "summary": "Two-color oxblood and gray-white manifesto poster with coarse halftone photography crossing a modular grid, ultra-narrow tall type, generous white space and worn folded-paper texture."
+      "summary": "Two-color oxblood and gray-white manifesto poster with coarse halftone photography crossing a modular grid, ultra-narrow tall type, generous white space and worn folded-paper texture.",
+      "summary_i18n": {
+        "zh-CN": "牛血红与灰白双色宣言海报，粗网点摄影横跨模块网格，超窄高字体、大量留白和磨损折痕纸感。"
+      }
     },
     {
       "slug": "cobalt-lime-run-brand-board",
-      "summary": "Flat-vector sports-nutrition brand board: a black-lined runner crossing a hand-cut cream paper wordmark on cobalt or acid lime, with liquid splashes, sparkle stars and white sticker badges."
+      "summary": "Flat-vector sports-nutrition brand board: a black-lined runner crossing a hand-cut cream paper wordmark on cobalt or acid lime, with liquid splashes, sparkle stars and white sticker badges.",
+      "summary_i18n": {
+        "zh-CN": "扁平矢量运动营养品牌板，黑线跑者穿过手剪米色纸字标，钴蓝或酸性青柠底，配液体飞溅、闪光星和白色贴纸徽章。"
+      }
     },
     {
       "slug": "amber-ring-wearable-campaign",
-      "summary": "Premium sports-wearable launch: low-key studio photos of athletic hands and wrists on an amber-to-black glow, with frosted-glass rings and a geometric wordmark."
+      "summary": "Premium sports-wearable launch: low-key studio photos of athletic hands and wrists on an amber-to-black glow, with frosted-glass rings and a geometric wordmark.",
+      "summary_i18n": {
+        "zh-CN": "高端运动穿戴新品发布视觉，暗调棚拍的运动员手部与手腕，琥珀渐黑光晕，配磨砂玻璃圆环和几何字标。"
+      }
     },
     {
       "slug": "amber-scan-editorial",
-      "summary": "Warm amber photography with horizontal slit-scan smears, giant softened headlines, small crisp white copy, thin orbit lines and light halftone on paper grain."
+      "summary": "Warm amber photography with horizontal slit-scan smears, giant softened headlines, small crisp white copy, thin orbit lines and light halftone on paper grain.",
+      "summary_i18n": {
+        "zh-CN": "暖琥珀色摄影，横向狭缝扫描拖影、巨大柔化标题、小号清晰白字、细轨道线，纸张颗粒上叠轻网点。"
+      }
     },
     {
       "slug": "amber-scan-editorial-part-02",
-      "summary": "Part 2: river landforms, fruit interiors, veiled dance and refracted light in warm amber slit-scan photography with ghost headlines and crisp short titles."
+      "summary": "Part 2: river landforms, fruit interiors, veiled dance and refracted light in warm amber slit-scan photography with ghost headlines and crisp short titles.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：河流地貌、水果内部、面纱之舞和折射光，暖琥珀狭缝扫描摄影，配幽灵标题和清晰短标题。"
+      }
     },
     {
       "slug": "amber-scan-editorial-part-02-set-02",
-      "summary": "Part 2 Set 2: lifting weight, a surging dry ocean, mending weather and rebirth, in warm amber slit-scan photography with two-scale headlines and fine geometric lines."
+      "summary": "Part 2 Set 2: lifting weight, a surging dry ocean, mending weather and rebirth, in warm amber slit-scan photography with two-scale headlines and fine geometric lines.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑第 2 组：举起重量、汹涌的干涸之海、修补天气与重生，暖琥珀狭缝扫描摄影，配两级字号标题和纤细几何线。"
+      }
     },
     {
       "slug": "amber-scan-editorial-part-03",
-      "summary": "Part 3: a jellyfish in a sunken pool, a split night sky, a shadow growing into a tree and a tape turning into a road, in amber slit-scan editorial."
+      "summary": "Part 3: a jellyfish in a sunken pool, a split night sky, a shadow growing into a tree and a tape turning into a road, in amber slit-scan editorial.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：下沉水池里的水母、裂开的夜空、长成树的影子和化作公路的磁带，琥珀狭缝扫描编辑视觉。"
+      }
     },
     {
       "slug": "amber-scan-editorial-part-04",
-      "summary": "Part 4: an iron calming the sea, honey as a ringed planet, a feather bending steel and an umbrella catching starlight, in amber slit-scan editorial."
+      "summary": "Part 4: an iron calming the sea, honey as a ringed planet, a feather bending steel and an umbrella catching starlight, in amber slit-scan editorial.",
+      "summary_i18n": {
+        "zh-CN": "第 4 辑：抚平大海的熨斗、化作环状行星的蜂蜜、压弯钢铁的羽毛和接住星光的雨伞，琥珀狭缝扫描编辑视觉。"
+      }
     },
     {
       "slug": "split-scan-editorial",
-      "summary": "Full-bleed sensuous fashion photography displaced into irregular vertical strips beneath intact white extended grotesk type, applied to music, material, botany and movement."
+      "summary": "Full-bleed sensuous fashion photography displaced into irregular vertical strips beneath intact white extended grotesk type, applied to music, material, botany and movement.",
+      "summary_i18n": {
+        "zh-CN": "满版感官时尚摄影被错位切成不规则竖条，上压完整的白色宽体无衬线字，题材涵盖音乐、材质、植物与运动。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-05",
-      "summary": "Part 5: goalkeeping, equestrian jumping, pole vault and breakdance, framed by latex glove, hoof, bent fiberglass pole and planted palm in perspective."
+      "summary": "Part 5: goalkeeping, equestrian jumping, pole vault and breakdance, framed by latex glove, hoof, bent fiberglass pole and planted palm in perspective.",
+      "summary_i18n": {
+        "zh-CN": "第 5 辑：守门、马术障碍、撑竿跳和霹雳舞，以透视中的乳胶手套、马蹄、弯曲的玻纤撑竿和撑地手掌构图。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-06",
-      "summary": "Part 6: rugby breakthrough, taekwondo side kick, hammer throw and skateboard air, built on oval ball, near foot, steel wire sphere and deck underside."
+      "summary": "Part 6: rugby breakthrough, taekwondo side kick, hammer throw and skateboard air, built on oval ball, near foot, steel wire sphere and deck underside.",
+      "summary_i18n": {
+        "zh-CN": "第 6 辑：橄榄球突破、跆拳道侧踢、链球和滑板腾空，以椭圆球、近处的脚、钢丝球体和板底构成画面。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-07",
-      "summary": "Part 7: badminton serve, curling slide, golf swing and windsurfing, with feather cone, granite stone, metal clubhead and translucent sail as foreground."
+      "summary": "Part 7: badminton serve, curling slide, golf swing and windsurfing, with feather cone, granite stone, metal clubhead and translucent sail as foreground.",
+      "summary_i18n": {
+        "zh-CN": "第 7 辑：羽毛球发球、冰壶滑行、高尔夫挥杆和帆板，以羽毛锥体、花岗岩壶、金属杆头和半透明帆作前景。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-08",
-      "summary": "Part 8: volleyball spike, discus spin, alpine skiing carve and table tennis, shaped by sphere, disc, twin-ski line and rubber paddle face."
+      "summary": "Part 8: volleyball spike, discus spin, alpine skiing carve and table tennis, shaped by sphere, disc, twin-ski line and rubber paddle face.",
+      "summary_i18n": {
+        "zh-CN": "第 8 辑：排球扣杀、铁饼旋转、高山滑雪刻滑和乒乓球，以球体、圆饼、双板线条和胶皮拍面塑造画面。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-09",
-      "summary": "Part 9: field hockey, rowing, judo grip and jump rope, built from curved stick head, long oar on water, contested fabric and continuous rope loops."
+      "summary": "Part 9: field hockey, rowing, judo grip and jump rope, built from curved stick head, long oar on water, contested fabric and continuous rope loops.",
+      "summary_i18n": {
+        "zh-CN": "第 9 辑：曲棍球、赛艇、柔道抓把和跳绳，由弯曲杆头、水面长桨、争抢的衣料和连续绳圈构成。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-10",
-      "summary": "Part 10: bowling, lacrosse, battle-rope training and pommel-horse gymnastics, with near-lens sphere, mesh pocket, traveling rope wave and supporting grip in extreme perspective."
+      "summary": "Part 10: bowling, lacrosse, battle-rope training and pommel-horse gymnastics, with near-lens sphere, mesh pocket, traveling rope wave and supporting grip in extreme perspective.",
+      "summary_i18n": {
+        "zh-CN": "第 10 辑：保龄球、袋棍球、战绳训练和鞍马体操，以极端透视呈现贴近镜头的球体、网兜、传递的绳浪和支撑的握姿。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-11",
-      "summary": "Part 11: cricket, freediving, javelin and kettlebell training, with flat willow, flexible fins, pointed spear and compact cast-iron mass in extreme perspective."
+      "summary": "Part 11: cricket, freediving, javelin and kettlebell training, with flat willow, flexible fins, pointed spear and compact cast-iron mass in extreme perspective.",
+      "summary_i18n": {
+        "zh-CN": "第 11 辑：板球、自由潜水、标枪和壶铃训练，以极端透视呈现扁平柳木球板、柔韧脚蹼、尖头标枪和紧凑的铸铁重块。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-08",
-      "summary": "Part 8: fan dance, stargazing telescope, hourglass and a curled sleeping fox as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 8: fan dance, stargazing telescope, hourglass and a curled sleeping fox as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 8 辑：扇子舞、观星望远镜、沙漏和蜷睡的狐狸，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-09",
-      "summary": "Part 9: ball juggling, tying shoelaces, magnetism and a spraying elephant as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 9: ball juggling, tying shoelaces, magnetism and a spraying elephant as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 9 辑：抛球杂耍、系鞋带、磁力和喷水的大象，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-10",
-      "summary": "Part 10: rolling dough, drumming, a magnifying glass and a chameleon as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 10: rolling dough, drumming, a magnifying glass and a chameleon as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 10 辑：擀面团、打鼓、放大镜和变色龙，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-11",
-      "summary": "Part 11: squeezing lemon, ice skating, a lantern and a pelican as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 11: squeezing lemon, ice skating, a lantern and a pelican as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 11 辑：挤柠檬、滑冰、灯笼和鹈鹕，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-12",
-      "summary": "Part 12: a paper plane, drawing a bow, abacus and a seal balancing a ball as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 12: a paper plane, drawing a bow, abacus and a seal balancing a ball as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 12 辑：纸飞机、拉弓、算盘和顶球的海豹，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-13",
-      "summary": "Part 13: conducting, jigsaw, umbrella mushroom and a woodpecker as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 13: conducting, jigsaw, umbrella mushroom and a woodpecker as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 13 辑：指挥、拼图、伞形蘑菇和啄木鸟，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-14",
-      "summary": "Part 14: a zipper, weightlifting, watering flowers and a kangaroo as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 14: a zipper, weightlifting, watering flowers and a kangaroo as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 14 辑：拉链、举重、浇花和袋鼠，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-15",
-      "summary": "Part 15: cello, broom, yo-yo and a flamingo as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 15: cello, broom, yo-yo and a flamingo as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 15 辑：大提琴、扫帚、悠悠球和火烈鸟，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-16",
-      "summary": "Part 16: flipping pancakes, shaking a bell, skipping rope and a whale as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 16: flipping pancakes, shaking a bell, skipping rope and a whale as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 16 辑：翻煎饼、摇铃、跳绳和鲸鱼，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-17",
-      "summary": "Part 17: blowing bubbles, flag bearer, typewriter and a pangolin as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 17: blowing bubbles, flag bearer, typewriter and a pangolin as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 17 辑：吹泡泡、旗手、打字机和穿山甲，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-18",
-      "summary": "Part 18: boxing, ice cream, combing hair and a sea turtle as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 18: boxing, ice cream, combing hair and a sea turtle as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 18 辑：拳击、冰淇淋、梳头和海龟，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-19",
-      "summary": "Part 19: tennis, opening a letter, a wrench and an owl as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 19: tennis, opening a letter, a wrench and an owl as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 19 辑：网球、拆信、扳手和猫头鹰，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-20",
-      "summary": "Part 20: hand coffee grinder, ribbon dance, a stamp and a walrus as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 20: hand coffee grinder, ribbon dance, a stamp and a walrus as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 20 辑：手摇咖啡磨、彩带舞、印章和海象，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-21",
-      "summary": "Part 21: a sleeping-face island, palm stairs, a universe in the eye and a free bird shadow as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 21: a sleeping-face island, palm stairs, a universe in the eye and a free bird shadow as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 21 辑：沉睡面孔的岛屿、手掌阶梯、眼中的宇宙和自由的鸟影，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-22",
-      "summary": "Part 22: sound as wave rings, wind in an empty coat, time pouring from a clock and a scent as a profile as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 22: sound as wave rings, wind in an empty coat, time pouring from a clock and a scent as a profile as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 22 辑：变成波环的声音、空外套里的风、从钟里倾泻的时间和变成侧脸的气味，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-23",
-      "summary": "Part 23: a feather anchoring a boulder, a one-sided loop, softness wrapping a point and split profiles sharing an outline as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 23: a feather anchoring a boulder, a one-sided loop, softness wrapping a point and split profiles sharing an outline as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 23 辑：羽毛锚住巨石、单面环、柔软包裹尖点和共用轮廓的分裂侧脸，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-24",
-      "summary": "Part 24: a bowing skyscraper, an inhaling wave, an unveiled dune and a moon sheltering a window as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 24: a bowing skyscraper, an inhaling wave, an unveiled dune and a moon sheltering a window as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 24 辑：鞠躬的摩天楼、吸气的海浪、揭开面纱的沙丘和庇护窗户的月亮，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-25",
-      "summary": "Part 25: a crocodile and a dental-checking bird, a caterpillar carrying a train, a jellyfish sheltering a pedestrian and a robot nearing a dandelion as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 25: a crocodile and a dental-checking bird, a caterpillar carrying a train, a jellyfish sheltering a pedestrian and a robot nearing a dandelion as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 25 辑：鳄鱼和为它检查牙齿的小鸟、驮着火车的毛毛虫、为行人遮挡的水母和靠近蒲公英的机器人，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-26",
-      "summary": "Part 26: a suitcase holding mountains, a fish crossing upright water, a person walking sideways along a wall and a spinning top on a leaf tip as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 26: a suitcase holding mountains, a fish crossing upright water, a person walking sideways along a wall and a spinning top on a leaf tip as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 26 辑：装着群山的行李箱、穿过竖立水面的鱼、沿墙横着行走的人和叶尖上的陀螺，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-27",
-      "summary": "Part 27: a pressured balloon, a waiting bud, new leaves on tape and a palm holding a tear as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 27: a pressured balloon, a waiting bud, new leaves on tape and a palm holding a tear as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 27 辑：受压的气球、等待的花苞、胶带上的新叶和托着泪滴的手掌，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-27-set-02",
-      "summary": "Part 27 Set 2: a rhino with cloud horns, dice footprints, an opened heart and a palm cactus as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 27 Set 2: a rhino with cloud horns, dice footprints, an opened heart and a palm cactus as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 27 辑第 2 组：长着云朵角的犀牛、骰子脚印、敞开的心和手掌仙人掌，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-28",
-      "summary": "Part 28: a knotted pencil, water flowing upward, a soft anvil and a dancing puppet as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 28: a knotted pencil, water flowing upward, a soft anvil and a dancing puppet as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 28 辑：打结的铅笔、向上流的水、柔软的铁砧和跳舞的木偶，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-29",
-      "summary": "Part 29: a seahorse gap, a compass path, an empty speech bubble and a heavier empty scale pan as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 29: a seahorse gap, a compass path, an empty speech bubble and a heavier empty scale pan as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 29 辑：海马形缺口、指南针路径、空白对话气泡和更重的空秤盘，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-30",
-      "summary": "Part 30: a toaster sunrise, an iron smoothing the horizon, a spoon of tide and a bottled lightning bolt as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 30: a toaster sunrise, an iron smoothing the horizon, a spoon of tide and a bottled lightning bolt as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 30 辑：烤面包机日出、熨平地平线的熨斗、一勺潮汐和瓶装闪电，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-31",
-      "summary": "Part 31: a comma, parentheses, an exclamation mark and a hash sign with bodies as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 31: a comma, parentheses, an exclamation mark and a hash sign with bodies as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 31 辑：长出身体的逗号、括号、感叹号和井号，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-32",
-      "summary": "Part 32: a two-lobed cell, a leaf breathing stoma, mycelium links and a synapse signal as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 32: a two-lobed cell, a leaf breathing stoma, mycelium links and a synapse signal as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 32 辑：双瓣细胞、叶片呼吸的气孔、菌丝连结和突触信号，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-32-set-02",
-      "summary": "Part 32 Set 2: a reflection walking out of a mirror, a shadow doorway, a fold making volume and a giant balanced on blank space as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 32 Set 2: a reflection walking out of a mirror, a shadow doorway, a fold making volume and a giant balanced on blank space as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 32 辑第 2 组：走出镜子的倒影、影子门洞、折出体积的折痕和立在空白上保持平衡的巨人，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-32-set-03",
-      "summary": "Part 32 Set 3: mixed patchwork, shared load, blank boundaries and a loosened curl as exaggerated geometric figures in pink colour-clash grainy print."
+      "summary": "Part 32 Set 3: mixed patchwork, shared load, blank boundaries and a loosened curl as exaggerated geometric figures in pink colour-clash grainy print.",
+      "summary_i18n": {
+        "zh-CN": "第 32 辑第 3 组：混搭拼布、共担重物、空白边界和松开的卷曲，化作夸张几何人物，粉色撞色颗粒印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-33",
-      "summary": "Part 33: abstract shape events of layers building up, a decisive split, a cut across changed contours and dense form opening into bands, in monumental screen-print."
+      "summary": "Part 33: abstract shape events of layers building up, a decisive split, a cut across changed contours and dense form opening into bands, in monumental screen-print.",
+      "summary_i18n": {
+        "zh-CN": "第 33 辑：抽象形状事件，层层堆叠、果断一裂、横切改变后的轮廓、密实形体展开成条带，纪念碑式丝网印。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-33-set-02",
-      "summary": "Part 33 Set 2: a paperclip bird, candle butterfly, dice stairway and paint doorway as everyday objects with one impossible event, in monumental cut-shape print."
+      "summary": "Part 33 Set 2: a paperclip bird, candle butterfly, dice stairway and paint doorway as everyday objects with one impossible event, in monumental cut-shape print.",
+      "summary_i18n": {
+        "zh-CN": "第 33 辑第 2 组：回形针鸟、蜡烛蝴蝶、骰子阶梯和颜料门洞，日常物件各带一件不可能的事，纪念碑式剪形印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-34",
-      "summary": "Part 34: a burdened smile mask, self-embrace, a gentle stop gesture and a friend holding a heavy head, with oversized body parts in chromatic print."
+      "summary": "Part 34: a burdened smile mask, self-embrace, a gentle stop gesture and a friend holding a heavy head, with oversized body parts in chromatic print.",
+      "summary_i18n": {
+        "zh-CN": "第 34 辑：负重的微笑面具、自我拥抱、温柔的制止手势和托住沉重头颅的朋友，超大身体部位配彩色印刷。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-35",
-      "summary": "Part 35: gigantic pink faces over tiny blue-green bodies with economical black expressions and soft fine-grain print, telling four everyday stories."
+      "summary": "Part 35: gigantic pink faces over tiny blue-green bodies with economical black expressions and soft fine-grain print, telling four everyday stories.",
+      "summary_i18n": {
+        "zh-CN": "第 35 辑：巨大粉色脸庞压在细小蓝绿身体上，寥寥几笔黑色表情，柔和细颗粒印刷，讲述四个日常故事。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-36-set-02",
-      "summary": "Part 36 Set 2: untangling brows, holding back a comment, releasing a breath and opening protective hands, shown through huge pink faces and compact blue-green bodies."
+      "summary": "Part 36 Set 2: untangling brows, holding back a comment, releasing a breath and opening protective hands, shown through huge pink faces and compact blue-green bodies.",
+      "summary_i18n": {
+        "zh-CN": "第 36 辑第 2 组：舒展紧锁的眉头、忍住一句评论、呼出一口气和松开护着的双手，以巨大粉色脸庞和紧凑蓝绿身体呈现。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-36-set-03",
-      "summary": "Part 36 Set 3: stretched human silhouettes pushing a frame open, meeting across distance, stepping out of a circuit and resting across pause bars, in pink, cobalt and emerald."
+      "summary": "Part 36 Set 3: stretched human silhouettes pushing a frame open, meeting across distance, stepping out of a circuit and resting across pause bars, in pink, cobalt and emerald.",
+      "summary_i18n": {
+        "zh-CN": "第 36 辑第 3 组：拉长的人形剪影推开画框、隔着距离相遇、走出回路、横躺在暂停条上休息，粉色、钴蓝与翠绿配色。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-36-set-04",
-      "summary": "Part 36 Set 4: sparse surreal jokes: a reclining shadow, hands wringing a raincloud, a person emerging through paper and an anvil carried like a balloon."
+      "summary": "Part 36 Set 4: sparse surreal jokes: a reclining shadow, hands wringing a raincloud, a person emerging through paper and an anvil carried like a balloon.",
+      "summary_i18n": {
+        "zh-CN": "第 36 辑第 4 组：留白的超现实小玩笑，斜躺的影子、拧干雨云的双手、穿纸而出的人和像气球一样拎着的铁砧。"
+      }
     },
     {
       "slug": "blue-veil-editorial",
-      "summary": "Ice-blue monochrome photography seen through hammered glass: clear apertures cut into diffused midnight-blue masses, with compact white hand-cut lettering."
+      "summary": "Ice-blue monochrome photography seen through hammered glass: clear apertures cut into diffused midnight-blue masses, with compact white hand-cut lettering.",
+      "summary_i18n": {
+        "zh-CN": "透过锤纹玻璃看到的冰蓝单色摄影，弥散的午夜蓝色块中切出清晰的透光开口，配紧凑的白色手剪字。"
+      }
     },
     {
       "slug": "blue-veil-editorial-set-02",
-      "summary": "Part 2: bodily release, marine suspension, mechanical disclosure and distant landscape in icy monochrome hammered glass with white hand-cut type."
+      "summary": "Part 2: bodily release, marine suspension, mechanical disclosure and distant landscape in icy monochrome hammered glass with white hand-cut type.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：身体的释放、海中悬浮、机械的显露和远方风景，冰冷单色锤纹玻璃质感，配白色手剪字。"
+      }
     },
     {
       "slug": "blue-veil-editorial-set-03",
-      "summary": "Part 3: an untamed horse, curling citrus rind, an origami crane and a late train in icy monochrome hammered glass with white hand-cut type."
+      "summary": "Part 3: an untamed horse, curling citrus rind, an origami crane and a late train in icy monochrome hammered glass with white hand-cut type.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：未驯的野马、卷曲的柑橘皮、千纸鹤和晚班列车，冰感单色锤纹玻璃质感，配白色手工剪字。"
+      }
     },
     {
       "slug": "blue-veil-editorial-set-04",
-      "summary": "Part 4: a taut rope knot, a slow milk pour, a pale moth and a high diving platform in icy monochrome hammered glass with bold white type."
+      "summary": "Part 4: a taut rope knot, a slow milk pour, a pale moth and a high diving platform in icy monochrome hammered glass with bold white type.",
+      "summary_i18n": {
+        "zh-CN": "第 4 辑：绷紧的绳结、缓缓倾倒的牛奶、浅色飞蛾和高空跳水台，冰感单色锤纹玻璃质感，配白色粗体字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze",
-      "summary": "High-contrast photography rebuilt from dense CMYK halftone dots, with creamy blurred megatype crossing the subject against sharp tight black text, in sound, force, bloom and concrete themes."
+      "summary": "High-contrast photography rebuilt from dense CMYK halftone dots, with creamy blurred megatype crossing the subject against sharp tight black text, in sound, force, bloom and concrete themes.",
+      "summary_i18n": {
+        "zh-CN": "用密集 CMYK 网点重构的高反差摄影，奶油色模糊巨型字横穿主体，衬以锐利紧凑的黑色文字，涵盖声音、力量、绽放与混凝土主题。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-02",
-      "summary": "Part 2: rolling wave, pomegranate, helmet and dune in CMYK colour halftone dots, near-black photo shadows, milky soft-focus giant type and sharp black text."
+      "summary": "Part 2: rolling wave, pomegranate, helmet and dune in CMYK colour halftone dots, near-black photo shadows, milky soft-focus giant type and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：翻卷海浪、石榴、头盔和沙丘，CMYK 彩色网点、近黑的照片暗部、乳白柔焦巨型字和锐利黑字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-03",
-      "summary": "Part 3: a flying raven, a vintage phone handset, a metal ribbon and an erupting volcano in hot yellow and vermilion halftone with soft-focus giant type."
+      "summary": "Part 3: a flying raven, a vintage phone handset, a metal ribbon and an erupting volcano in hot yellow and vermilion halftone with soft-focus giant type.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：飞翔的渡鸦、老式电话听筒、金属丝带和喷发的火山，炽黄与朱红网点搭配柔焦巨型字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-04",
-      "summary": "Part 4: jellyfish, boxing glove, vinyl record and cantilevered concrete building, FORM STUDY 13-16 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text."
+      "summary": "Part 4: jellyfish, boxing glove, vinyl record and cantilevered concrete building, FORM STUDY 13-16 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 4 辑：水母、拳击手套、黑胶唱片和悬挑混凝土建筑，FORM STUDY 13-16，暖黄与朱红 CMYK 网点，配奶油色模糊标题和锐利黑字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-05",
-      "summary": "Part 5: fern shoot, hourglass, microphone and cable car, FORM STUDY 17-20 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text."
+      "summary": "Part 5: fern shoot, hourglass, microphone and cable car, FORM STUDY 17-20 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 5 辑：蕨类嫩芽、沙漏、麦克风和缆车，FORM STUDY 17-20，暖黄与朱红 CMYK 网点，配奶油色模糊标题和锐利黑字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-06",
-      "summary": "Part 6: horse chess piece, honeycomb, burning match and sailboat, FORM STUDY 21-24 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text."
+      "summary": "Part 6: horse chess piece, honeycomb, burning match and sailboat, FORM STUDY 21-24 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 6 辑：国际象棋的马、蜂巢、燃烧的火柴和帆船，FORM STUDY 21-24，暖黄与朱红 CMYK 网点，配奶油色模糊标题和锐利黑字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-07",
-      "summary": "Part 7: ice cube, zipper, radio telescope and origami crane, FORM STUDY 25-28 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text."
+      "summary": "Part 7: ice cube, zipper, radio telescope and origami crane, FORM STUDY 25-28 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 7 辑：冰块、拉链、射电望远镜和千纸鹤，FORM STUDY 25-28，暖黄与朱红 CMYK 网点，配奶油色模糊标题和锐利黑字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-08",
-      "summary": "Part 8: cactus, cargo parachute, tuning fork and mushroom, FORM STUDY 29-32 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text."
+      "summary": "Part 8: cactus, cargo parachute, tuning fork and mushroom, FORM STUDY 29-32 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 8 辑：仙人掌、货运降落伞、音叉和蘑菇，FORM STUDY 29-32，暖黄与朱红 CMYK 网点，配奶油色模糊标题和锐利黑字。"
+      }
     },
     {
       "slug": "chromatic-halftone-haze-set-09",
-      "summary": "Part 9: pearl shell, rope knot, solar eclipse and badminton shuttlecock, FORM STUDY 33-36 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text."
+      "summary": "Part 9: pearl shell, rope knot, solar eclipse and badminton shuttlecock, FORM STUDY 33-36 in warm yellow and vermilion CMYK halftone with creamy blurred headlines and sharp black text.",
+      "summary_i18n": {
+        "zh-CN": "第 9 辑：珍珠贝、绳结、日食和羽毛球，FORM STUDY 33-36，暖黄与朱红 CMYK 网点，配奶油色模糊标题和锐利黑字。"
+      }
     },
     {
       "slug": "monumental-editorial-set-03",
-      "summary": "Set 3: wet clay, fire, sunlit architecture and airborne silk, in clean condensed white monumental type that shifts material, scale and color field per case."
+      "summary": "Set 3: wet clay, fire, sunlit architecture and airborne silk, in clean condensed white monumental type that shifts material, scale and color field per case.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：湿黏土、火焰、阳光下的建筑和飞扬的丝绸，干净的白色窄体纪念碑式大字，材质、尺度和色场随每个案例变化。"
+      }
     },
     {
       "slug": "slice-signal-editorial-set-02",
-      "summary": "Set 02: botanical macro, architecture, hard-flash still life and full-body dance, in vertical photo slices, giant compressed type and black, white and scarlet."
+      "summary": "Set 02: botanical macro, architecture, hard-flash still life and full-body dance, in vertical photo slices, giant compressed type and black, white and scarlet.",
+      "summary_i18n": {
+        "zh-CN": "第 02 辑：植物微距、建筑、硬闪光静物和全身舞蹈，竖向照片切片、巨型压缩字，黑、白、猩红配色。"
+      }
     },
     {
       "slug": "cream-curve-editorial-set-02",
-      "summary": "Set 2: tearing bread, brass horn, wind-filled kite and hammock, in warm-cream condensed megatype with hard sunlight and deliberate subject-type overlap."
+      "summary": "Set 2: tearing bread, brass horn, wind-filled kite and hammock, in warm-cream condensed megatype with hard sunlight and deliberate subject-type overlap.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：撕开的面包、黄铜号角、鼓满风的风筝和吊床，暖奶油色窄体巨型字，硬朗日光，主体与文字刻意交叠。"
+      }
     },
     {
       "slug": "blurred-speed-megatype",
-      "summary": "Sports gear frozen in sharp close-up while long-exposure streaks, gradient color fields and giant white geometric type convey speed."
+      "summary": "Sports gear frozen in sharp close-up while long-exposure streaks, gradient color fields and giant white geometric type convey speed.",
+      "summary_i18n": {
+        "zh-CN": "运动装备定格在锐利特写中，长曝光拖影、渐变色场和巨大的白色几何字共同传达速度感。"
+      }
     },
     {
       "slug": "elastic-type-aperture",
-      "summary": "Elastic white megatype on black opens a dynamic window around low-angle full-color street-life photography of riders, courts and movement."
+      "summary": "Elastic white megatype on black opens a dynamic window around low-angle full-color street-life photography of riders, courts and movement.",
+      "summary_i18n": {
+        "zh-CN": "黑底上的弹性白色巨型字撑开一扇动态窗口，框住低角度全彩街头生活摄影：骑手、球场与运动瞬间。"
+      }
     },
     {
       "slug": "acid-serif-playground",
-      "summary": "Grainy ground-level lifestyle action layered with monumental white serif words, electric-green calligraphic interruptions and one playful tactile symbol per poster."
+      "summary": "Grainy ground-level lifestyle action layered with monumental white serif words, electric-green calligraphic interruptions and one playful tactile symbol per poster.",
+      "summary_i18n": {
+        "zh-CN": "颗粒感的贴地视角生活方式动态摄影，叠加纪念碑式白色衬线大字，穿插电光绿书法笔触，每张海报配一个俏皮的触感符号。"
+      }
     },
     {
       "slug": "kinetic-ribbon-megatype",
-      "summary": "Dark oversized italic type on cold white with a realistic floating subject and fluorescent 3D ribbons that become motion, scent or sound waves for each theme."
+      "summary": "Dark oversized italic type on cold white with a realistic floating subject and fluorescent 3D ribbons that become motion, scent or sound waves for each theme.",
+      "summary_i18n": {
+        "zh-CN": "冷白底上的深色超大斜体字，写实的悬浮主体搭配荧光 3D 丝带，丝带随主题化作动势、气味或声波。"
+      }
     },
     {
       "slug": "gilded-extrusion-athlete-type",
-      "summary": "Black and warm-metal typography treated as spatial architecture, surfaces or sequential slices around athlete photography of fencers, gymnasts, volleyball and sprinters."
+      "summary": "Black and warm-metal typography treated as spatial architecture, surfaces or sequential slices around athlete photography of fencers, gymnasts, volleyball and sprinters.",
+      "summary_i18n": {
+        "zh-CN": "黑色与暖金属色字体被处理成空间建筑、表面或连续切片，环绕击剑、体操、排球和短跑运动员摄影。"
+      }
     },
     {
       "slug": "cyan-halftone-street-action",
-      "summary": "Playful extreme-wide street-sport photography with cold cyan architecture, white diagonal repeat-text ribbons and oversized condensed type under a fine black halftone screen."
+      "summary": "Playful extreme-wide street-sport photography with cold cyan architecture, white diagonal repeat-text ribbons and oversized condensed type under a fine black halftone screen.",
+      "summary_i18n": {
+        "zh-CN": "俏皮的超广角街头运动摄影，冷青色建筑、白色斜向重复文字带和超大窄体字，覆以细密黑色网点。"
+      }
     },
     {
       "slug": "kraft-interior-perspective-type",
-      "summary": "Immersive inside-package photography where folded kraft walls become the type stage around a bright opening, with a person and meaningful object crossing between outside and lens."
+      "summary": "Immersive inside-package photography where folded kraft walls become the type stage around a bright opening, with a person and meaningful object crossing between outside and lens.",
+      "summary_i18n": {
+        "zh-CN": "沉浸式包装内部视角摄影，折叠牛皮纸内壁化作文字舞台，环绕明亮开口，人物与有寓意的物件穿行于外部与镜头之间。"
+      }
     },
     {
       "slug": "retro-grossout-pop-cartoon",
-      "summary": "Retro American novelty-cartoon poster with one oversized absurd character, elastic anatomy, huge slanted lettering, checkerboard bands, starbursts and a cream-red-yellow palette."
+      "summary": "Retro American novelty-cartoon poster with one oversized absurd character, elastic anatomy, huge slanted lettering, checkerboard bands, starbursts and a cream-red-yellow palette.",
+      "summary_i18n": {
+        "zh-CN": "复古美式搞怪卡通海报，一个超大荒诞角色、弹性肢体、巨大斜向字、棋盘格条带、星爆图形和奶油、红、黄配色。"
+      }
     },
     {
       "slug": "pastel-pulp-triptych-action-poster-style",
-      "summary": "Retro comic poster with overlapping panels, extreme close-ups, a full-body action beat, pastel cyan-pink-mustard blocking, heavy ink contours and distressed screenprint texture."
+      "summary": "Retro comic poster with overlapping panels, extreme close-ups, a full-body action beat, pastel cyan-pink-mustard blocking, heavy ink contours and distressed screenprint texture.",
+      "summary_i18n": {
+        "zh-CN": "复古漫画海报，分格交叠、极端特写、一格全身动作，粉彩青、粉、芥末黄色块，粗重墨线和做旧丝网印质感。"
+      }
     },
     {
       "slug": "neon-liquid-interface-dossier-style",
-      "summary": "Cyber-editorial poster with a monumental monochrome portrait, liquid-metal anatomy, one molten neon color event, geometric type, halftone inspection lenses and fine interface annotations."
+      "summary": "Cyber-editorial poster with a monumental monochrome portrait, liquid-metal anatomy, one molten neon color event, geometric type, halftone inspection lenses and fine interface annotations.",
+      "summary_i18n": {
+        "zh-CN": "赛博编辑风海报，纪念碑式单色肖像、液态金属躯体、一处熔融霓虹色、几何字体、网点检视镜片和精细界面标注。"
+      }
     },
     {
       "slug": "gritty-mint-fisheye-newsstand-editorial",
-      "summary": "Late-1960s counterculture magazine cover with an oversized cream masthead, circular fisheye documentary photo, mint reflective surfaces, angled black captions and a red stamp."
+      "summary": "Late-1960s counterculture magazine cover with an oversized cream masthead, circular fisheye documentary photo, mint reflective surfaces, angled black captions and a red stamp.",
+      "summary_i18n": {
+        "zh-CN": "1960 年代末反文化杂志封面，超大奶油色刊头、圆形鱼眼纪实照片、薄荷色反光表面、倾斜黑色图注和一枚红色印章。"
+      }
     },
     {
       "slug": "mint-low-angle-editorial",
-      "summary": "Photographic editorial poster with a monumental low-angle portrait, fluorescent mint condensed type, smoky grey-lavender haze, masked headline depth and sparse asymmetric event info."
+      "summary": "Photographic editorial poster with a monumental low-angle portrait, fluorescent mint condensed type, smoky grey-lavender haze, masked headline depth and sparse asymmetric event info.",
+      "summary_i18n": {
+        "zh-CN": "摄影编辑海报，纪念碑式低角度肖像、荧光薄荷窄体字、灰紫烟雾、遮罩出纵深的标题和稀疏的不对称活动信息。"
+      }
     },
     {
       "slug": "riot-ink-screenprint-collage",
-      "summary": "Punk-zine poster with an oversized thresholded photo hero, carbon-black, acid-yellow, scarlet and cream spot inks, a monumental lower headline band and hand-painted screenprint distress."
+      "summary": "Punk-zine poster with an oversized thresholded photo hero, carbon-black, acid-yellow, scarlet and cream spot inks, a monumental lower headline band and hand-painted screenprint distress.",
+      "summary_i18n": {
+        "zh-CN": "朋克 Zine 小志海报，超大阈值化照片主体，炭黑、酸性黄、猩红和奶油专色油墨，底部纪念碑式标题带和手绘丝网印做旧。"
+      }
     },
     {
       "slug": "charcoal-volt-open-frame-photo-poster-style",
-      "summary": "Sparse low-key photo poster with a charcoal field, one bottom-centered subject, monumental volt-lime geometric type and a thin interrupted frame linking image and message."
+      "summary": "Sparse low-key photo poster with a charcoal field, one bottom-centered subject, monumental volt-lime geometric type and a thin interrupted frame linking image and message.",
+      "summary_i18n": {
+        "zh-CN": "稀疏的低调摄影海报，炭灰底、一个底部居中的主体、纪念碑式电光青柠几何字，一道断开的细框串联图像与信息。"
+      }
     },
     {
       "slug": "editorial-photo-mask-wordstack",
-      "summary": "Fashion-editorial poster with three stacked rows of monumental rounded grotesk letters clipping one continuous macro photograph, white gutters, vertical metadata and an oxblood-neutral palette."
+      "summary": "Fashion-editorial poster with three stacked rows of monumental rounded grotesk letters clipping one continuous macro photograph, white gutters, vertical metadata and an oxblood-neutral palette.",
+      "summary_i18n": {
+        "zh-CN": "时尚编辑海报，三行堆叠的纪念碑式圆润无衬线字母裁出同一张连续微距照片，白色间隔、竖排元信息和牛血红中性配色。"
+      }
     },
     {
       "slug": "violet-manga-character-dossier",
-      "summary": "Collectible character-profile poster with a dominant cel-ink hero portrait, oversized cropped type, modular dossier panels, a narrow identity rail and violet-black print on warm white."
+      "summary": "Collectible character-profile poster with a dominant cel-ink hero portrait, oversized cropped type, modular dossier panels, a narrow identity rail and violet-black print on warm white.",
+      "summary_i18n": {
+        "zh-CN": "收藏级角色档案海报，赛璐璐墨线主角肖像占据主导，超大裁切字、模块化档案面板、窄条身份栏，暖白底紫黑印刷。"
+      }
     },
     {
       "slug": "white-halftone-megatype-fashion-poster-style",
-      "summary": "High-key fashion poster on a white halftone stage with one monumental ultra-condensed black headline, pale perspective echoes, event microcopy and a full-body subject with a sculptural prop."
+      "summary": "High-key fashion poster on a white halftone stage with one monumental ultra-condensed black headline, pale perspective echoes, event microcopy and a full-body subject with a sculptural prop.",
+      "summary_i18n": {
+        "zh-CN": "高调时尚海报，白色网点舞台上一行纪念碑式超窄黑色标题、浅淡透视回影、活动微文案，以及搭配雕塑感道具的全身人物。"
+      }
     },
     {
       "slug": "editorial-national-team-matchday-collage",
-      "summary": "Refined football matchday poster with warm paper space, an asymmetric stack of hard-edged photo panels, three athlete scales, a partly hidden display-serif word and sparse metadata."
+      "summary": "Refined football matchday poster with warm paper space, an asymmetric stack of hard-edged photo panels, three athlete scales, a partly hidden display-serif word and sparse metadata.",
+      "summary_i18n": {
+        "zh-CN": "精致的足球比赛日海报，暖色纸面留白、不对称堆叠的硬边照片面板、三种尺度的球员、半隐的展示衬线单词和稀疏元信息。"
+      }
     },
     {
       "slug": "noir-type-wall-statue-collage-style",
-      "summary": "Dark streetwear drop poster with a repeated headline stacked into a full-canvas wall of heavy condensed rows, solid and outline, behind a monumental rust-bronze statue photo."
+      "summary": "Dark streetwear drop poster with a repeated headline stacked into a full-canvas wall of heavy condensed rows, solid and outline, behind a monumental rust-bronze statue photo.",
+      "summary_i18n": {
+        "zh-CN": "暗色街头服饰发售海报，重复标题堆叠成铺满画面的厚重窄体字墙，实心与描边相间，衬在纪念碑式锈铜色雕像照片之后。"
+      }
     },
     {
       "slug": "neon-fluid-cyber-diagnostic-poster-style",
-      "summary": "Retro-futurist technical dossier poster: monochrome industrial photo, one liquid-spectrum glow, cropped square type, circular magnifiers, circuit annotations and photocopy grain."
+      "summary": "Retro-futurist technical dossier poster: monochrome industrial photo, one liquid-spectrum glow, cropped square type, circular magnifiers, circuit annotations and photocopy grain.",
+      "summary_i18n": {
+        "zh-CN": "复古未来技术档案海报：单色工业照片、一处液态光谱辉光、裁切的方形字、圆形放大镜、电路标注和复印颗粒。"
+      }
     },
     {
       "slug": "crimson-grid-gloss-macro-tech-poster-style",
-      "summary": "Dense retro-future poster pairing an oversized glossy macro photograph with a narrow technical rail, thin white rounded grids, saturated crimson field and light print grain."
+      "summary": "Dense retro-future poster pairing an oversized glossy macro photograph with a narrow technical rail, thin white rounded grids, saturated crimson field and light print grain.",
+      "summary_i18n": {
+        "zh-CN": "高密度复古未来海报，超大光泽微距照片搭配窄条技术栏、白色细线圆角网格、饱和深红底和轻微印刷颗粒。"
+      }
     },
     {
       "slug": "navy-crimson-halftone-character-dossier-style",
-      "summary": "Dense anime dossier poster with a large cel-shaded portrait, three narrow cinematic panels, cropped crimson lettering, paper-cut symbols and red trajectory lines on navy halftone."
+      "summary": "Dense anime dossier poster with a large cel-shaded portrait, three narrow cinematic panels, cropped crimson lettering, paper-cut symbols and red trajectory lines on navy halftone.",
+      "summary_i18n": {
+        "zh-CN": "高密度动漫档案海报，大幅赛璐璐肖像、三条窄幅电影感分格、裁切深红字、剪纸符号和红色轨迹线，衬海军蓝网点底。"
+      }
     },
     {
       "slug": "electric-blue-selection-fashion-editorial",
-      "summary": "Monochrome fashion-magazine cover with an oversized blurred environmental portrait, a sharp color subject inset, condensed type and an electric-blue dashed selection marquee."
+      "summary": "Monochrome fashion-magazine cover with an oversized blurred environmental portrait, a sharp color subject inset, condensed type and an electric-blue dashed selection marquee.",
+      "summary_i18n": {
+        "zh-CN": "单色时尚杂志封面，超大模糊环境肖像、嵌入的清晰彩色主体小图、窄体字和电光蓝虚线选框。"
+      }
     },
     {
       "slug": "pixel-select-editorial-cover",
-      "summary": "Fashion-magazine cover where a monochrome photo breaks into coarse pixel mosaic while a sharp soft-colored portrait sits in a vivid blue selection marquee, with oversize masthead type."
+      "summary": "Fashion-magazine cover where a monochrome photo breaks into coarse pixel mosaic while a sharp soft-colored portrait sits in a vivid blue selection marquee, with oversize masthead type.",
+      "summary_i18n": {
+        "zh-CN": "时尚杂志封面，单色照片碎成粗颗粒像素马赛克，清晰的柔和彩色肖像置于鲜蓝选框中，配超大刊头字。"
+      }
     },
     {
       "slug": "azure-distorted-serif-anime-editorial",
-      "summary": "Cool anime editorial poster pairing oversized distorted high-fashion serif type with quiet cel-shaded character scenes, cream margins, cyan architectural panels and navy shadows."
+      "summary": "Cool anime editorial poster pairing oversized distorted high-fashion serif type with quiet cel-shaded character scenes, cream margins, cyan architectural panels and navy shadows.",
+      "summary_i18n": {
+        "zh-CN": "冷调动漫编辑海报，超大变形高级时装衬线字搭配安静的赛璐璐角色场景、奶油色边距、青色建筑面板和海军蓝阴影。"
+      }
     },
     {
       "slug": "monumental-cutout-travel-editorial",
-      "summary": "Retro travel-editorial poster with a monumental low-angle photo, oversized pale-blue type, a subject cutout crossing layers, a scenic photo window and aged-paper grain."
+      "summary": "Retro travel-editorial poster with a monumental low-angle photo, oversized pale-blue type, a subject cutout crossing layers, a scenic photo window and aged-paper grain.",
+      "summary_i18n": {
+        "zh-CN": "复古旅行编辑海报，纪念碑式低角度照片、超大淡蓝字、穿越图层的主体抠图、风景照片窗和老纸颗粒。"
+      }
     },
     {
       "slug": "acid-yellow-monument-punk-collage-style",
-      "summary": "Dense underground-editorial poster with a monumental monochrome cutout, one horizontal photo splice, acid-yellow type attacks, technical micrographics and rough photocopy grain."
+      "summary": "Dense underground-editorial poster with a monumental monochrome cutout, one horizontal photo splice, acid-yellow type attacks, technical micrographics and rough photocopy grain.",
+      "summary_i18n": {
+        "zh-CN": "高密度地下编辑海报，纪念碑式单色抠图、一道横向照片拼接、酸性黄文字冲击、技术微图形和粗糙复印颗粒。"
+      }
     },
     {
       "slug": "minimal-grain-speedline-sports-poster",
-      "summary": "Sparse sports poster with an expansive warm-white grain field, one low high-contrast action photo, long horizontal speed bands, tiny tracked uppercase type and one accent color."
+      "summary": "Sparse sports poster with an expansive warm-white grain field, one low high-contrast action photo, long horizontal speed bands, tiny tracked uppercase type and one accent color.",
+      "summary_i18n": {
+        "zh-CN": "稀疏运动海报，大面积暖白颗粒底、一张低位高反差动作照片、横向长速度带、宽字距大写小字和一种点缀色。"
+      }
     },
     {
       "slug": "pink-anime-f1-driver-dossier-style",
-      "summary": "Collectible F1 poster pairing an open-wheel car in low three-quarter view with an anime-cartoon driver holding a helmet, giant italic driver-name type and pink palette."
+      "summary": "Collectible F1 poster pairing an open-wheel car in low three-quarter view with an anime-cartoon driver holding a helmet, giant italic driver-name type and pink palette.",
+      "summary_i18n": {
+        "zh-CN": "收藏级 F1 海报，低角度四分之三视角的开轮赛车搭配手持头盔的动漫卡通车手，巨型斜体车手名和粉色配色。"
+      }
     },
     {
       "slug": "pink-anime-performance-car-spec-poster-style",
-      "summary": "Collectible car dossier poster pairing a glossy low three-quarter performance car with a full-body cel-shaded anime heroine, giant italic model code on cream and hot magenta."
+      "summary": "Collectible car dossier poster pairing a glossy low three-quarter performance car with a full-body cel-shaded anime heroine, giant italic model code on cream and hot magenta.",
+      "summary_i18n": {
+        "zh-CN": "收藏级汽车档案海报，低角度四分之三视角的光泽性能车搭配全身赛璐璐动漫女主角，巨型斜体车型代号，奶油色与亮洋红配色。"
+      }
     },
     {
       "slug": "neon-sky-fisheye-type-poster",
-      "summary": "Photo poster from extreme low-angle fisheye shots, one foreshortened subject, enormous fluorescent-yellow grotesk type on a saturated cyan-blue field with grainy print finish."
+      "summary": "Photo poster from extreme low-angle fisheye shots, one foreshortened subject, enormous fluorescent-yellow grotesk type on a saturated cyan-blue field with grainy print finish.",
+      "summary_i18n": {
+        "zh-CN": "极低角度鱼眼拍摄的摄影海报，一个强透视主体、巨大的荧光黄无衬线字，饱和青蓝底配颗粒印刷质感。"
+      }
     },
     {
       "slug": "neon-teal-crimson-manga-slice-poster",
-      "summary": "Manga poster with a single foreshortened character, cyan-teal cel shading, deep navy shadows, crimson display lettering and thick black diagonal slices on pure black."
+      "summary": "Manga poster with a single foreshortened character, cyan-teal cel shading, deep navy shadows, crimson display lettering and thick black diagonal slices on pure black.",
+      "summary_i18n": {
+        "zh-CN": "漫画海报，单个强透视角色、青绿赛璐璐上色、深海军蓝阴影、深红展示字，纯黑底上配粗黑斜向切片。"
+      }
     },
     {
       "slug": "cyan-cream-barcode-sport-editorial",
-      "summary": "High-energy sport ad poster with saturated low-angle fashion photography, massive black geometric headline type, cream margins, cyan color bands and barcode-like edge marks."
+      "summary": "High-energy sport ad poster with saturated low-angle fashion photography, massive black geometric headline type, cream margins, cyan color bands and barcode-like edge marks.",
+      "summary_i18n": {
+        "zh-CN": "高能量运动广告海报，饱和的低角度时尚摄影、巨大的黑色几何标题字、奶油色边距、青色色带和条形码式边缘标记。"
+      }
     },
     {
       "slug": "electric-blue-liquid-frame-product-poster-style",
-      "summary": "Saturated blue commercial poster placing a clean central product and bold white type in a tilted window framed by glossy liquid product fragments, bubbles and droplets."
+      "summary": "Saturated blue commercial poster placing a clean central product and bold white type in a tilted window framed by glossy liquid product fragments, bubbles and droplets.",
+      "summary_i18n": {
+        "zh-CN": "饱和蓝色商业海报，干净的居中产品和白色粗体字置于倾斜窗口内，四周环绕光泽液态产品碎片、气泡和水滴。"
+      }
     },
     {
       "slug": "skyborne-woven-megasculpt-playground-style",
-      "summary": "Surreal high-altitude 3D poster with floating platforms over a cloud ocean, enormous white woven sculptures, tiny human figures, sky-blue gradients and optimistic advertising light."
+      "summary": "Surreal high-altitude 3D poster with floating platforms over a cloud ocean, enormous white woven sculptures, tiny human figures, sky-blue gradients and optimistic advertising light.",
+      "summary_i18n": {
+        "zh-CN": "超现实高空 3D 海报，云海之上的悬浮平台、巨大的白色编织雕塑、微小人物、天蓝渐变和明朗的广告光感。"
+      }
     },
     {
       "slug": "scarlet-pixel-megatype-product-poster-style",
-      "summary": "Product poster on off-white with colossal scarlet block type, an oversized isometric pixel-art product hero, thick stair-step outlines, arcade color panels and a hard shadow."
+      "summary": "Product poster on off-white with colossal scarlet block type, an oversized isometric pixel-art product hero, thick stair-step outlines, arcade color panels and a hard shadow.",
+      "summary_i18n": {
+        "zh-CN": "米白底产品海报，巨大的猩红块状字、超大等距像素画产品主体、粗阶梯状描边、街机色块面板和硬阴影。"
+      }
     },
     {
       "slug": "saturated-diagonal-poster",
-      "summary": "Editorial poster with a single oversized cropped subject, hard diagonal color panels, monumental compressed type, sparse white icons and print-textured photomontage lighting."
+      "summary": "Editorial poster with a single oversized cropped subject, hard diagonal color panels, monumental compressed type, sparse white icons and print-textured photomontage lighting.",
+      "summary_i18n": {
+        "zh-CN": "编辑海报，单个超大裁切主体、硬朗斜向色块、纪念碑式压缩字、稀疏白色图标和带印刷质感的照片蒙太奇光效。"
+      }
     },
     {
       "slug": "hot-orange-doodle-type-poster-style",
-      "summary": "Loud two-color screenprint poster with a hot orange field, oversized distressed black display type, thick cartoon line art and small hand-cut marks in a dense event hierarchy."
+      "summary": "Loud two-color screenprint poster with a hot orange field, oversized distressed black display type, thick cartoon line art and small hand-cut marks in a dense event hierarchy.",
+      "summary_i18n": {
+        "zh-CN": "张扬的双色丝网印海报，亮橙底、超大做旧黑色展示字、粗线卡通线稿和小块手剪标记，活动信息层级密集。"
+      }
     },
     {
       "slug": "electric-gradient-lowpoly-editorial-poster-style",
-      "summary": "Sparse editorial poster with a rounded field, cobalt-to-violet gradients, one oversized low-poly subject, a heavy black negative-space block and acid-yellow sans type."
+      "summary": "Sparse editorial poster with a rounded field, cobalt-to-violet gradients, one oversized low-poly subject, a heavy black negative-space block and acid-yellow sans type.",
+      "summary_i18n": {
+        "zh-CN": "稀疏编辑海报，圆角画面、钴蓝到紫罗兰渐变、一个超大低多边形主体、厚重的黑色负空间块和酸性黄无衬线字。"
+      }
     },
     {
       "slug": "acid-yellow-brush-comic-zine-style",
-      "summary": "Flat comic-zine poster on acid-yellow paper with huge black brush lettering, gray halftone shapes, pink rubber-hose cartoon figures and one grayscale photocopied prop insert."
+      "summary": "Flat comic-zine poster on acid-yellow paper with huge black brush lettering, gray halftone shapes, pink rubber-hose cartoon figures and one grayscale photocopied prop insert.",
+      "summary_i18n": {
+        "zh-CN": "扁平漫画 Zine 小志海报，酸性黄纸上的巨大黑色毛笔字、灰色网点图形、粉色橡皮管卡通人物和一块灰度复印道具插图。"
+      }
     },
     {
       "slug": "luminous-atlas-bureau",
-      "summary": "Clean editorial poster with oversized black institutional type, pale paper, narrow archival marginalia and a single luminous violet-blue specimen rendered like a dream object."
+      "summary": "Clean editorial poster with oversized black institutional type, pale paper, narrow archival marginalia and a single luminous violet-blue specimen rendered like a dream object.",
+      "summary_i18n": {
+        "zh-CN": "干净的编辑海报，超大黑色机构感字体、浅色纸面、窄条档案边注，以及一件如梦中之物般渲染的紫蓝发光标本。"
+      }
     },
     {
       "slug": "bold-black-type-fisheye-retail-poster-style",
-      "summary": "Clean retail poster with massive black condensed type on white, studio cutout photography, fisheye product reach, saturated wardrobe accents and one circular sale badge."
+      "summary": "Clean retail poster with massive black condensed type on white, studio cutout photography, fisheye product reach, saturated wardrobe accents and one circular sale badge.",
+      "summary_i18n": {
+        "zh-CN": "干净的零售海报，白底巨大黑色窄体字、棚拍抠图摄影、鱼眼下伸向镜头的产品、饱和服装点缀色和一枚圆形促销徽章。"
+      }
     },
     {
       "slug": "grainy-ui-polaroid-lookbook-style",
-      "summary": "Vertical fashion-lookbook collage on a dark gritty field, with an oversized rounded social-card frame, layered instant photos, handwritten callouts, gray-blue type and clean product cutouts."
+      "summary": "Vertical fashion-lookbook collage on a dark gritty field, with an oversized rounded social-card frame, layered instant photos, handwritten callouts, gray-blue type and clean product cutouts.",
+      "summary_i18n": {
+        "zh-CN": "竖版时尚造型册拼贴，暗色粗粝底上的超大圆角社交卡片框、层叠拍立得照片、手写标注、灰蓝字和干净的产品抠图。"
+      }
     },
     {
       "slug": "y2k-fisheye-ui-scribble-collage-style",
-      "summary": "Dense Y2K collage of fisheye flash photos, fictional desktop and mobile UI fragments, thick electric-blue marker contours, white graffiti handwriting and photocopy grain."
+      "summary": "Dense Y2K collage of fisheye flash photos, fictional desktop and mobile UI fragments, thick electric-blue marker contours, white graffiti handwriting and photocopy grain.",
+      "summary_i18n": {
+        "zh-CN": "高密度 Y2K 拼贴，鱼眼闪光照片、虚构的桌面与手机 UI 碎片、电光蓝粗马克笔轮廓、白色涂鸦手写字和复印颗粒。"
+      }
     },
     {
       "slug": "nocturne-luminous-folded-forms",
-      "summary": "Surreal literary-cover illustration with layered nocturnal terrain, glowing folded geometric objects, high-contrast serif type, cool teal grain and magenta-lime edge light."
+      "summary": "Surreal literary-cover illustration with layered nocturnal terrain, glowing folded geometric objects, high-contrast serif type, cool teal grain and magenta-lime edge light.",
+      "summary_i18n": {
+        "zh-CN": "超现实文学封面插画，层叠的夜色地貌、发光的折叠几何物体、高反差衬线字、冷青绿颗粒和洋红、青柠边缘光。"
+      }
     },
     {
       "slug": "blue-photocopy-sticker-zine-poster-style",
-      "summary": "Raw 1990s street-zine poster on faded blue paper with jagged off-white sticker cutouts, crushed black photocopy collage, loose graffiti lettering, CMYK speckle and scanned flyer wear."
+      "summary": "Raw 1990s street-zine poster on faded blue paper with jagged off-white sticker cutouts, crushed black photocopy collage, loose graffiti lettering, CMYK speckle and scanned flyer wear.",
+      "summary_i18n": {
+        "zh-CN": "粗粝的 1990 年代街头 Zine 小志海报，褪色蓝纸上的锯齿边米白贴纸抠图、死黑复印拼贴、松散涂鸦字、CMYK 噪点和扫描传单磨损。"
+      }
     },
     {
       "slug": "blue-slab-photo-editorial-poster-style",
-      "summary": "Grainy editorial poster on warm cream paper with massive cobalt rounded slab type, one hard-edged teal photographic panel, sparse black microcopy and a small red stamp."
+      "summary": "Grainy editorial poster on warm cream paper with massive cobalt rounded slab type, one hard-edged teal photographic panel, sparse black microcopy and a small red stamp.",
+      "summary_i18n": {
+        "zh-CN": "颗粒感编辑海报，暖奶油色纸上的巨大钴蓝圆润粗衬线字、一块硬边青绿照片面板、稀疏黑色微文案和一枚红色小印章。"
+      }
     },
     {
       "slug": "scarlet-cloth-marker-flyer-style",
-      "summary": "Raw handmade flyer on scarlet cloth or paper with one oversized flat cutout-like object, rough black marker lettering, doodle callouts, wrinkles and nightlife-poster grain."
+      "summary": "Raw handmade flyer on scarlet cloth or paper with one oversized flat cutout-like object, rough black marker lettering, doodle callouts, wrinkles and nightlife-poster grain.",
+      "summary_i18n": {
+        "zh-CN": "粗粝手作传单，猩红布面或纸面上一个超大的扁平剪贴感物件，粗糙黑色马克笔字、涂鸦标注、褶皱和夜店海报颗粒。"
+      }
     },
     {
       "slug": "shaggy-burst-ransom-collage-style",
-      "summary": "Outdoor action collage from a low fisheye view with shaggy tactile foreground forms, a tiny airborne subject, particle spray, torn red-blue paper type and screenprint grain."
+      "summary": "Outdoor action collage from a low fisheye view with shaggy tactile foreground forms, a tiny airborne subject, particle spray, torn red-blue paper type and screenprint grain.",
+      "summary_i18n": {
+        "zh-CN": "低位鱼眼视角的户外动作拼贴，蓬乱有触感的前景形体、腾空的微小主体、飞溅颗粒、红蓝撕纸字和丝网印颗粒。"
+      }
     },
     {
       "slug": "cyan-motion-echo-type-poster-style",
-      "summary": "Flat cyan type poster with a tiny information grid, one enormous cropped lowercase word and stacked translucent echo trails falling like offset ink registration."
+      "summary": "Flat cyan type poster with a tiny information grid, one enormous cropped lowercase word and stacked translucent echo trails falling like offset ink registration.",
+      "summary_i18n": {
+        "zh-CN": "扁平青色文字海报，微小信息网格、一个巨大的裁切小写单词，层叠的半透明回声拖影如套印错位的油墨般下坠。"
+      }
     },
     {
       "slug": "mono-red-cutout-type-poster",
-      "summary": "High-contrast monochrome photo poster with one huge deep-red condensed type layer, an extreme close crop and a single angular pasted fragment, like paper photomontage."
+      "summary": "High-contrast monochrome photo poster with one huge deep-red condensed type layer, an extreme close crop and a single angular pasted fragment, like paper photomontage.",
+      "summary_i18n": {
+        "zh-CN": "高反差黑白摄影海报，一层巨大的深红窄体字、极近裁切和一块棱角分明的贴片，像纸本照片蒙太奇。"
+      }
     },
     {
       "slug": "scarlet-shard-photo-type-poster-style",
-      "summary": "Editorial poster on a scarlet grain field with oversized white geometric shards, cyan-tinted cropped photography and stacked modern sans type around a fractured aperture."
+      "summary": "Editorial poster on a scarlet grain field with oversized white geometric shards, cyan-tinted cropped photography and stacked modern sans type around a fractured aperture.",
+      "summary_i18n": {
+        "zh-CN": "猩红颗粒底编辑海报，超大白色几何碎片、青色调裁切摄影，现代无衬线字堆叠在碎裂光圈四周。"
+      }
     },
     {
       "slug": "hot-pink-manga-panel-action-cover-style",
-      "summary": "Cute-heroine action cover mixing a realistic close-lens female lead, black-and-white manga panel collage, oversized hot-pink tabloid type, acid-green scraps and gritty halftone damage."
+      "summary": "Cute-heroine action cover mixing a realistic close-lens female lead, black-and-white manga panel collage, oversized hot-pink tabloid type, acid-green scraps and gritty halftone damage.",
+      "summary_i18n": {
+        "zh-CN": "可爱女主动作封面，写实近镜头女主角混搭黑白漫画分镜拼贴、超大亮粉小报字、酸性绿碎片和粗粝网点破损。"
+      }
     },
     {
       "slug": "dark-polaroid-social-card-collage-style",
-      "summary": "Dark grunge photo collage in a large rounded social-card frame, with layered instant snapshots, small product sketch cards, powder-blue script type and concrete texture."
+      "summary": "Dark grunge photo collage in a large rounded social-card frame, with layered instant snapshots, small product sketch cards, powder-blue script type and concrete texture.",
+      "summary_i18n": {
+        "zh-CN": "暗调颓废照片拼贴，装在大圆角社交卡片框里，层叠拍立得快照、小张产品草图卡、粉蓝手写体和混凝土肌理。"
+      }
     },
     {
       "slug": "blue-ink-riso-photo-collage-style",
-      "summary": "Warm off-white riso poster mixing grainy photographic cutout objects with cobalt circular serif type, wavy contour fields, small red letterpress blocks and checkerboard accents."
+      "summary": "Warm off-white riso poster mixing grainy photographic cutout objects with cobalt circular serif type, wavy contour fields, small red letterpress blocks and checkerboard accents.",
+      "summary_i18n": {
+        "zh-CN": "暖米白 Riso 孔版海报，颗粒感摄影抠图物件配钴蓝环形衬线字、波浪等高线、红色活版小色块和棋盘格点缀。"
+      }
     },
     {
       "slug": "high-end-beverage-torn-paper-collage-style",
-      "summary": "Upscale beverage poster with layered torn paper, fibrous edges, ivory and kraft stock, absorbed drink stains, oversized ghost type, menu microtype and premium drink photography."
+      "summary": "Upscale beverage poster with layered torn paper, fibrous edges, ivory and kraft stock, absorbed drink stains, oversized ghost type, menu microtype and premium drink photography.",
+      "summary_i18n": {
+        "zh-CN": "高端饮品海报，层叠撕纸与纤维毛边、象牙白和牛皮纸、渗入纸面的饮料渍、超大虚影字、菜单微型字和精致饮品摄影。"
+      }
     },
     {
       "slug": "red-studio-sneaker-nameplate-editorial",
-      "summary": "Premium sports-fashion sneaker ad on a saturated red studio cyclorama with glossy reflections, monumental shoe scale, a human-product action and a compact upper-center nameplate."
+      "summary": "Premium sports-fashion sneaker ad on a saturated red studio cyclorama with glossy reflections, monumental shoe scale, a human-product action and a compact upper-center nameplate.",
+      "summary_i18n": {
+        "zh-CN": "高端运动时尚球鞋广告，饱和红色无缝影棚带光泽倒影，鞋款巨幅呈现，人与产品互动，上方居中一枚紧凑名牌。"
+      }
     },
     {
       "slug": "emerald-splash-blockbuster-ad-poster-style",
-      "summary": "High-energy product ad poster in saturated emerald green with giant white extruded block type, a diagonal glossy hero product, frozen transparent splashes and condensed italic headlines."
+      "summary": "High-energy product ad poster in saturated emerald green with giant white extruded block type, a diagonal glossy hero product, frozen transparent splashes and condensed italic headlines.",
+      "summary_i18n": {
+        "zh-CN": "高能量产品广告海报，饱和祖母绿底、巨型白色立体块字、斜置的光泽主产品、凝固的透明水花和窄斜体标题。"
+      }
     },
     {
       "slug": "cloud-carnival-3d-game-banner-style",
-      "summary": "Bright mobile-game key visual with candy-colored cloud worlds, glossy chibi 3D mascots, floating fantasy rides and a left-heavy blue-white-yellow 3D title block."
+      "summary": "Bright mobile-game key visual with candy-colored cloud worlds, glossy chibi 3D mascots, floating fantasy rides and a left-heavy blue-white-yellow 3D title block.",
+      "summary_i18n": {
+        "zh-CN": "明亮手游主视觉，糖果色云端世界、光泽 Q 版 3D 吉祥物、漂浮的奇幻游乐设施，蓝白黄 3D 标题块偏重左侧。"
+      }
     },
     {
       "slug": "cute-pet-pool-party-3d-poster-style",
-      "summary": "Saturated summer event poster with toy-like pets in ultra-wide perspective, splashes, swim rings, neon yellow doodle lines and giant white italic headlines top and bottom."
+      "summary": "Saturated summer event poster with toy-like pets in ultra-wide perspective, splashes, swim rings, neon yellow doodle lines and giant white italic headlines top and bottom.",
+      "summary_i18n": {
+        "zh-CN": "高饱和夏日活动海报，超广角透视下的玩具感宠物、水花、泳圈、荧光黄涂鸦线，上下各一行巨大白色斜体标题。"
+      }
     },
     {
       "slug": "sunny-toy-splash-social-poster-style",
-      "summary": "Mobile youth-campaign poster with glossy toy-like 3D characters, a tilted rounded screen portal, saturated summer colors, thick block headline and playful sticker doodles."
+      "summary": "Mobile youth-campaign poster with glossy toy-like 3D characters, a tilted rounded screen portal, saturated summer colors, thick block headline and playful sticker doodles.",
+      "summary_i18n": {
+        "zh-CN": "手机端青春活动海报，光泽玩具感 3D 角色、倾斜的圆角屏幕传送门、饱和夏日配色、厚重块状标题和俏皮贴纸涂鸦。"
+      }
     },
     {
       "slug": "mint-cyber-gadget-festival-poster-style",
-      "summary": "Glossy C4D tech-festival poster with mint-turquoise gradient, oversized black block type, floating gadget sculptures, jelly bubbles, capsule icons and tiny UI badges."
+      "summary": "Glossy C4D tech-festival poster with mint-turquoise gradient, oversized black block type, floating gadget sculptures, jelly bubbles, capsule icons and tiny UI badges.",
+      "summary_i18n": {
+        "zh-CN": "光泽 C4D 科技节海报，薄荷青绿渐变、超大黑色块字、漂浮的数码装置雕塑、果冻气泡、胶囊图标和微型 UI 徽章。"
+      }
     },
     {
       "slug": "candy-plastic-retro-desk-diorama-style",
-      "summary": "High-saturation miniature tabletop 3D scene with glossy candy-plastic devices, toy-like props, dense desk ephemera, pixel-era nostalgia and bright daylight."
+      "summary": "High-saturation miniature tabletop 3D scene with glossy candy-plastic devices, toy-like props, dense desk ephemera, pixel-era nostalgia and bright daylight.",
+      "summary_i18n": {
+        "zh-CN": "高饱和微缩桌面 3D 场景，光泽糖果塑料设备、玩具感道具、密集的桌面杂物、像素时代的怀旧感和明亮日光。"
+      }
     },
     {
       "slug": "glossy-retro-terminal-toy-3d-style",
-      "summary": "Bright editorial 3D object poster with one oversized toy-like machine floating on neutral gray, glossy orange-red plastics, chunky retro hardware and playful cursor or sticker accents."
+      "summary": "Bright editorial 3D object poster with one oversized toy-like machine floating on neutral gray, glossy orange-red plastics, chunky retro hardware and playful cursor or sticker accents.",
+      "summary_i18n": {
+        "zh-CN": "明亮的编辑感 3D 物件海报，一台超大玩具感机器悬浮在中性灰底上，光泽橙红塑料、厚实复古硬件，点缀俏皮光标或贴纸。"
+      }
     },
     {
       "slug": "acid-lime-cutout-zine-poster-style",
-      "summary": "Loud youth-collage poster with fluorescent acid-lime fields, black torn-paper borders, grayscale photocopy cutouts, ripped newsprint, checkerboard voids, starbursts and heavy gothic-graffiti lettering."
+      "summary": "Loud youth-collage poster with fluorescent acid-lime fields, black torn-paper borders, grayscale photocopy cutouts, ripped newsprint, checkerboard voids, starbursts and heavy gothic-graffiti lettering.",
+      "summary_i18n": {
+        "zh-CN": "张扬的青年拼贴海报，荧光酸性青柠色块、黑色撕纸边框、灰度复印抠图、撕碎的新闻纸、棋盘格镂空、爆炸星和厚重哥特涂鸦字。"
+      }
     },
     {
       "slug": "electric-blue-arcade-screenprint-poster-style",
-      "summary": "High-energy flat comic poster with deep ultramarine backgrounds, acid-lime perspective streaks, distressed hot-red headlines, oversized first-person props and rough screenprint grain."
+      "summary": "High-energy flat comic poster with deep ultramarine backgrounds, acid-lime perspective streaks, distressed hot-red headlines, oversized first-person props and rough screenprint grain.",
+      "summary_i18n": {
+        "zh-CN": "高能量扁平漫画海报，深群青背景、酸性青柠透视速度线、做旧亮红标题、超大第一人称道具和粗糙丝网印颗粒。"
+      }
     },
     {
       "slug": "neon-lime-doodle-photo-collage-poster-style",
-      "summary": "Social poster collage on a full-bleed photo with dark green vignette, neon-lime hand-lettered headline, tilted blue and chartreuse stickers, black-and-white doodle mascots and marker loops."
+      "summary": "Social poster collage on a full-bleed photo with dark green vignette, neon-lime hand-lettered headline, tilted blue and chartreuse stickers, black-and-white doodle mascots and marker loops.",
+      "summary_i18n": {
+        "zh-CN": "社交海报拼贴，满版照片加深绿暗角，荧光青柠手写标题、倾斜的蓝色与黄绿色贴纸、黑白涂鸦吉祥物和马克笔圈线。"
+      }
     },
     {
       "slug": "mint-bold-line-doodle-poster-style",
-      "summary": "Flat cheerful social poster on solid mint green with one oversized mascot-like object, very thick rounded black outlines, pale candy fills and a bold white footer band of condensed type."
+      "summary": "Flat cheerful social poster on solid mint green with one oversized mascot-like object, very thick rounded black outlines, pale candy fills and a bold white footer band of condensed type.",
+      "summary_i18n": {
+        "zh-CN": "扁平欢快的社交海报，纯薄荷绿底上一个超大吉祥物式物件，极粗圆润黑描边、浅糖果色填充，底部一条醒目的白色窄体字横带。"
+      }
     },
     {
       "slug": "red-perspective-type-canyon-style",
-      "summary": "Typographic poster in an extreme one-point perspective corridor: a red central trapezoid carries stacked white display type between black walls packed with warped micro ad text."
+      "summary": "Typographic poster in an extreme one-point perspective corridor: a red central trapezoid carries stacked white display type between black walls packed with warped micro ad text.",
+      "summary_i18n": {
+        "zh-CN": "极端一点透视走廊式字体海报，中央红色梯形承载堆叠的白色标题字，两侧黑墙挤满变形的广告微型字。"
+      }
     },
     {
       "slug": "neon-cutout-type-clash-poster-style",
-      "summary": "Loud flat poster with oversized black CJK-style type blocks, white outlined panels, neon paper-cut characters, sticker arrows and warning labels on a matte gray field."
+      "summary": "Loud flat poster with oversized black CJK-style type blocks, white outlined panels, neon paper-cut characters, sticker arrows and warning labels on a matte gray field.",
+      "summary_i18n": {
+        "zh-CN": "张扬的扁平海报，哑光灰底上超大黑色中日韩风格字块、白色描边面板、荧光剪纸人物、贴纸箭头和警示标签。"
+      }
     },
     {
       "slug": "neon-yellow-doodle-market-banner-style",
-      "summary": "Loud flat banner poster on highlighter yellow with oversized black block type, stacked bilingual text, cartoon object mascots, sticker labels and dense product-banner layout."
+      "summary": "Loud flat banner poster on highlighter yellow with oversized black block type, stacked bilingual text, cartoon object mascots, sticker labels and dense product-banner layout.",
+      "summary_i18n": {
+        "zh-CN": "张扬的扁平横幅海报，荧光笔黄底、超大黑色块字、堆叠的双语文字、卡通物件吉祥物、贴纸标签和密集的商品横幅版式。"
+      }
     },
     {
       "slug": "playful-3d-city-service-banner-style",
-      "summary": "Bright urban-service banner with toy-like 3D characters, oversized pop signage, cream halftone space, glossy candy colors, slanted platforms, sticker labels and rounded display type."
+      "summary": "Bright urban-service banner with toy-like 3D characters, oversized pop signage, cream halftone space, glossy candy colors, slanted platforms, sticker labels and rounded display type.",
+      "summary_i18n": {
+        "zh-CN": "明亮的城市服务横幅，玩具感 3D 角色、超大波普招牌、米色网点留白、光泽糖果色、倾斜平台、贴纸标签和圆润标题字。"
+      }
     },
     {
       "slug": "white-space-plush-interface-poster-style",
-      "summary": "Sparse poster with huge white negative space, tiny black micro-navigation type and one centered plush sculpture cutout in fuzzy fibers, soft foam volume and saturated toy colors."
+      "summary": "Sparse poster with huge white negative space, tiny black micro-navigation type and one centered plush sculpture cutout in fuzzy fibers, soft foam volume and saturated toy colors.",
+      "summary_i18n": {
+        "zh-CN": "极简海报，大片白色留白、极小的黑色微型导航字，中央一件毛绒雕塑抠图，绒毛纤维、柔软泡棉体积和饱和玩具色。"
+      }
     },
     {
       "slug": "noir-engraved-allegory-world-style",
-      "summary": "Monochrome allegorical engraving on a near-black field, one monumental foreground form, tiny narrative architecture and a radiant central object in dense cross-hatching and stipple."
+      "summary": "Monochrome allegorical engraving on a near-black field, one monumental foreground form, tiny narrative architecture and a radiant central object in dense cross-hatching and stipple.",
+      "summary_i18n": {
+        "zh-CN": "近黑底上的单色寓言版画，前景一个纪念碑式巨物、微小的叙事建筑和中央发光体，以密集交叉排线和点刻刻画。"
+      }
     },
     {
       "slug": "lime-blob-doodle-poster-style",
-      "summary": "Sparse flat poster on full-bleed electric lime with oversized black blob-like hand-drawn subjects, thick uneven marker lines, white chunky props and rough handwritten headline blocks."
+      "summary": "Sparse flat poster on full-bleed electric lime with oversized black blob-like hand-drawn subjects, thick uneven marker lines, white chunky props and rough handwritten headline blocks.",
+      "summary_i18n": {
+        "zh-CN": "极简扁平海报，满版电光青柠底上超大黑色团块状手绘主体、粗细不均的马克笔线条、白色敦实道具和粗糙手写标题块。"
+      }
     },
     {
       "slug": "cover-unit",
-      "summary": "Fictional mecha anime film key art laid out like an animation monthly cover: ink-line cel-shaded work-frame robots on white paper, violet brush swashes, vermilion and amber blocks, masthead titles and a full cover info layer."
+      "summary": "Fictional mecha anime film key art laid out like an animation monthly cover: ink-line cel-shaded work-frame robots on white paper, violet brush swashes, vermilion and amber blocks, masthead titles and a full cover info layer.",
+      "summary_i18n": {
+        "zh-CN": "虚构机甲动画电影主视觉，按动画月刊封面排版：白纸上墨线赛璐璐作业机器人、紫罗兰笔刷飞白、朱红与琥珀色块、刊头标题和完整封面信息层。"
+      }
     },
     {
       "slug": "paper-premiere",
-      "summary": "Fictional animated-film posters with cut-paper adult characters in oversized streetwear, a fixed paper-indigo-red-yolk palette, distressed display titles and a full movie-poster credit layer."
+      "summary": "Fictional animated-film posters with cut-paper adult characters in oversized streetwear, a fixed paper-indigo-red-yolk palette, distressed display titles and a full movie-poster credit layer.",
+      "summary_i18n": {
+        "zh-CN": "虚构动画电影海报，剪纸风成年角色身穿超大码街头服饰，固定的纸白、靛蓝、红、蛋黄配色，做旧标题字和完整电影海报演职员层。"
+      }
     },
     {
       "slug": "cobalt-pals",
-      "summary": "Original white blob-animal mascot event posters on solid cobalt blue: thick black marker outlines, flat fills, yolk yellow props, bubblegum pink accents and a different hand-drawn title lettering per case."
+      "summary": "Original white blob-animal mascot event posters on solid cobalt blue: thick black marker outlines, flat fills, yolk yellow props, bubblegum pink accents and a different hand-drawn title lettering per case.",
+      "summary_i18n": {
+        "zh-CN": "纯钴蓝底上的原创白色团子动物吉祥物活动海报：粗黑马克笔描边、平涂色块、蛋黄色道具、泡泡糖粉点缀，每张标题手绘字各不相同。"
+      }
     },
     {
       "slug": "paddock-pop",
-      "summary": "Anime cel-shaded racing posters: ink-line drivers and machines, halftone shading, sticker cutouts with offset shadows, a custom title typeface and rotating bold base color per poster."
+      "summary": "Anime cel-shaded racing posters: ink-line drivers and machines, halftone shading, sticker cutouts with offset shadows, a custom title typeface and rotating bold base color per poster.",
+      "summary_i18n": {
+        "zh-CN": "动画赛璐璐风赛车海报：墨线车手与赛车、网点阴影、带错位投影的贴纸抠图、定制标题字体，每张海报轮换一种醒目底色。"
+      }
     },
     {
       "slug": "soft-giants",
-      "summary": "Plush-and-vinyl 3D toy-mascot giants in wide-angle scale play: creatures peek, hang and loom over tiny worlds with fuzzy acid-lime spray titles, star-highlight eyes and rainbow light leaks."
+      "summary": "Plush-and-vinyl 3D toy-mascot giants in wide-angle scale play: creatures peek, hang and loom over tiny worlds with fuzzy acid-lime spray titles, star-highlight eyes and rainbow light leaks.",
+      "summary_i18n": {
+        "zh-CN": "毛绒加搪胶质感的 3D 玩具吉祥物巨人，以广角玩转比例：它们在微小世界上方探头、悬挂、俯身，配毛茸茸的酸性青柠喷漆标题、星形高光眼睛和彩虹漏光。"
+      }
     },
     {
       "slug": "acid-parallax",
-      "summary": "Acid-yellow fisheye character posters: frame-breaking black type, wet blue brush gestures, magenta splatter, flat flower shapes and hand-drawn RGB misregistration around one adult original character."
+      "summary": "Acid-yellow fisheye character posters: frame-breaking black type, wet blue brush gestures, magenta splatter, flat flower shapes and hand-drawn RGB misregistration around one adult original character.",
+      "summary_i18n": {
+        "zh-CN": "酸性黄鱼眼角色海报：冲破画框的黑色大字、湿润的蓝色笔触、洋红泼溅、扁平花朵形状和手绘 RGB 套印错位，环绕一位成年原创角色。"
+      }
     },
     {
       "slug": "acid-phase-operatives",
-      "summary": "Sci-fi operative key visuals: acid fluorescent fields, cool-grey synthetic humans, coarse local halftone dots and diagonally sliced title tracks."
+      "summary": "Sci-fi operative key visuals: acid fluorescent fields, cool-grey synthetic humans, coarse local halftone dots and diagonally sliced title tracks.",
+      "summary_i18n": {
+        "zh-CN": "科幻特工主视觉：酸性荧光色底、冷灰色合成人、局部粗网点和被斜向切开的标题轨道。"
+      }
     },
     {
       "slug": "kinetic-slice",
-      "summary": "Restrained photographic sports-equipment editorials: soft overcast light, film grain, slow-shutter body ghosts around one sharp worn product, 40% quiet grey field and a small condensed title."
+      "summary": "Restrained photographic sports-equipment editorials: soft overcast light, film grain, slow-shutter body ghosts around one sharp worn product, 40% quiet grey field and a small condensed title.",
+      "summary_i18n": {
+        "zh-CN": "克制的运动装备摄影大片：柔和阴天光、胶片颗粒、慢门人体残影环绕一件清晰的旧损产品，40% 的安静灰底和一行小号窄体标题。"
+      }
     },
     {
       "slug": "oblique-interval",
-      "summary": "White-ground cultural posters with receding saturated colour panels, sliced arc-cut curves and mobile black grotesk type, unified by ultramarine and signal red."
+      "summary": "White-ground cultural posters with receding saturated colour panels, sliced arc-cut curves and mobile black grotesk type, unified by ultramarine and signal red.",
+      "summary_i18n": {
+        "zh-CN": "白底文化海报，向后退去的饱和色面板、切开的弧形曲线和游走的黑色 Grotesk 无衬线字，以群青和信号红统一。"
+      }
     },
     {
       "slug": "nocturne-orbit-manga",
-      "summary": "Playful adult night workers through an extreme circular fisheye: lens-touching faces and hands, densely wrapped workplaces, hard black ink with flat teal, coral and cream cel color."
+      "summary": "Playful adult night workers through an extreme circular fisheye: lens-touching faces and hands, densely wrapped workplaces, hard black ink with flat teal, coral and cream cel color.",
+      "summary_i18n": {
+        "zh-CN": "极端圆形鱼眼里俏皮的成年夜班工作者：贴近镜头的脸和手、密集环绕的工作场所，硬朗黑墨线配青绿、珊瑚、奶油色赛璐璐平涂。"
+      }
     },
     {
       "slug": "toner-riot",
-      "summary": "Electric-green character key art crushed into coarse round screen and acid-lime square dither, with huge industrial titles and straight print splices."
+      "summary": "Electric-green character key art crushed into coarse round screen and acid-lime square dither, with huge industrial titles and straight print splices.",
+      "summary_i18n": {
+        "zh-CN": "电光绿角色主视觉，被压成粗圆网点和酸性青柠方形抖动，配巨大的工业感标题和笔直的印刷拼接。"
+      }
     },
     {
       "slug": "jade-scarlet-panel-press",
-      "summary": "Character-led neighborhood bulletin posters: scarlet comic panels and cream outlined capitals cut across jade grounds with black street-print silhouettes in staggered editorial modules."
+      "summary": "Character-led neighborhood bulletin posters: scarlet comic panels and cream outlined capitals cut across jade grounds with black street-print silhouettes in staggered editorial modules.",
+      "summary_i18n": {
+        "zh-CN": "以角色为主的街区公告海报：猩红漫画分格和奶油色空心大写字母切过翡翠绿底，黑色街头印刷剪影排在错落的编辑模块中。"
+      }
     },
     {
       "slug": "sulphur-shift",
-      "summary": "Sulphur-yellow shift-worker character posters: anime operators, oversized tools and perforated recorder strips colliding with a heavy black slab-serif word in rough riso-like print."
+      "summary": "Sulphur-yellow shift-worker character posters: anime operators, oversized tools and perforated recorder strips colliding with a heavy black slab-serif word in rough riso-like print.",
+      "summary_i18n": {
+        "zh-CN": "硫磺黄轮班工人角色海报：动画风操作员、超大工具和打孔记录纸带，与一个厚重的黑色粗衬线单词相撞，粗糙的类 Riso 孔版印刷质感。"
+      }
     },
     {
       "slug": "ink-orbit-club",
-      "summary": "Flat, naive hand-inked maker posters in dense fisheye workshops: cold teal and grey-green rooms, fluorescent pink katakana and bold blue serif mastheads."
+      "summary": "Flat, naive hand-inked maker posters in dense fisheye workshops: cold teal and grey-green rooms, fluorescent pink katakana and bold blue serif mastheads.",
+      "summary_i18n": {
+        "zh-CN": "扁平童趣的手绘墨线创客海报，密集的鱼眼工坊场景：冷调青绿和灰绿色房间、荧光粉片假名和醒目的蓝色衬线刊头。"
+      }
     },
     {
       "slug": "vermilion-jade-halftone",
-      "summary": "Teal-green paper sci-fi film posters with giant vermilion CJK title glyphs, cream highlights and ink-black halftone, keeping occlusion, misregistration and print wear."
+      "summary": "Teal-green paper sci-fi film posters with giant vermilion CJK title glyphs, cream highlights and ink-black halftone, keeping occlusion, misregistration and print wear.",
+      "summary_i18n": {
+        "zh-CN": "青绿色纸底科幻电影海报，巨大的朱红中日韩标题字、奶油色高光和墨黑网点，保留遮挡、套印错位和印刷磨损。"
+      }
     },
     {
       "slug": "vermilion-marker-folk",
-      "summary": "Full-bleed vermilion folk event posters with uneven thick black marker strokes, naive round-headed figures sharing one action, dense dot textures and a compact two-typeface hierarchy."
+      "summary": "Full-bleed vermilion folk event posters with uneven thick black marker strokes, naive round-headed figures sharing one action, dense dot textures and a compact two-typeface hierarchy.",
+      "summary_i18n": {
+        "zh-CN": "满版朱红民俗活动海报，粗细不均的粗黑马克笔笔触、共做一个动作的圆头童趣人物、密集点状肌理和紧凑的双字体层级。"
+      }
     },
     {
       "slug": "salvage-body-editorial",
-      "summary": "Speculative industrial fashion editorials: altered human silhouettes fused with oversized worn mechanical body interfaces, painterly abrasion, black clothing and signal-orange hardware isolated on white."
+      "summary": "Speculative industrial fashion editorials: altered human silhouettes fused with oversized worn mechanical body interfaces, painterly abrasion, black clothing and signal-orange hardware isolated on white.",
+      "summary_i18n": {
+        "zh-CN": "推想式工业时装大片：改造过的人体轮廓与超大旧损机械身体接口相融，绘画感磨痕、黑色服装和信号橙五金件，孤立在白底上。"
+      }
     },
     {
       "slug": "scarlet-outline-monument",
-      "summary": "Vermilion-red concept posters: grey sculptural paintings in dramatic perspective, giant slanted serif type split into solid letters behind and thin outlines in front, with black annotations."
+      "summary": "Vermilion-red concept posters: grey sculptural paintings in dramatic perspective, giant slanted serif type split into solid letters behind and thin outlines in front, with black annotations.",
+      "summary_i18n": {
+        "zh-CN": "朱红概念海报：戏剧化透视下的灰色雕塑感绘画，巨大的倾斜衬线字拆成后方实心字母和前方细描边，配黑色批注。"
+      }
     },
     {
       "slug": "fisheye-desktop-zine",
-      "summary": "Tactile digital scrapbook: extreme fisheye cutout photos, charcoal grain, loose pencil outlines, clean off-white editorial type and tiny cyan desktop-file fragments."
+      "summary": "Tactile digital scrapbook: extreme fisheye cutout photos, charcoal grain, loose pencil outlines, clean off-white editorial type and tiny cyan desktop-file fragments.",
+      "summary_i18n": {
+        "zh-CN": "有触感的数字剪贴簿：极端鱼眼抠图照片、炭笔颗粒、松散铅笔轮廓、干净的米白编辑排版字和细小的青色桌面文件碎片。"
+      }
     },
     {
       "slug": "orange-type-street-editorial",
-      "summary": "Street-magazine collage on white paper: giant vermilion ultra-condensed type, photoreal figure cutouts, black headline islands, oval callouts and blue marker gestures driven by each action."
+      "summary": "Street-magazine collage on white paper: giant vermilion ultra-condensed type, photoreal figure cutouts, black headline islands, oval callouts and blue marker gestures driven by each action.",
+      "summary_i18n": {
+        "zh-CN": "白纸底街头杂志拼贴：巨大的朱红超窄体字、写实人物抠图、黑色标题块、椭圆标注，以及随每个动作走的蓝色马克笔笔势。"
+      }
     },
     {
       "slug": "pixel-weave-editorial",
-      "summary": "Analog editorial photography with local square pixel displacement, restless ivory cut-out lettering and a fine woven print grid across vinyl, motion, citrus and architecture."
+      "summary": "Analog editorial photography with local square pixel displacement, restless ivory cut-out lettering and a fine woven print grid across vinyl, motion, citrus and architecture.",
+      "summary_i18n": {
+        "zh-CN": "胶片感编辑摄影，局部方形像素位移、跳动的象牙色剪贴字和细密的编织状印刷网格，题材涵盖黑胶、运动、柑橘和建筑。"
+      }
     },
     {
       "slug": "obsidian-signal-motion",
-      "summary": "Near-black photographic forms on cool white silence, one ember-orange translucent signal and stretched optical afterimages, set in restrained futuristic editorial type."
+      "summary": "Near-black photographic forms on cool white silence, one ember-orange translucent signal and stretched optical afterimages, set in restrained futuristic editorial type.",
+      "summary_i18n": {
+        "zh-CN": "冷白静默底上近黑的摄影形体，一道余烬橙半透明信号和拉长的光学残影，配克制的未来感编辑字体。"
+      }
     },
     {
       "slug": "everyday-riso",
-      "summary": "Three-ink risograph posters of one chunky rounded person doing a daily routine with exactly one absurdly oversized object, misregistration, halftone grain and a tiny corner label."
+      "summary": "Three-ink risograph posters of one chunky rounded person doing a daily routine with exactly one absurdly oversized object, misregistration, halftone grain and a tiny corner label.",
+      "summary_i18n": {
+        "zh-CN": "三色 Riso 孔版海报，一个敦实圆润的人做着日常琐事，身边恰好一件大得荒诞的物件，套印错位、网点颗粒和角落的小标签。"
+      }
     },
     {
       "slug": "everyday-riso-part-02",
-      "summary": "Part 2: moving day, morning coffee, an ice-cream treat and a bakery bike ride in three-ink orange, olive and black riso with one oversized object."
+      "summary": "Part 2: moving day, morning coffee, an ice-cream treat and a bakery bike ride in three-ink orange, olive and black riso with one oversized object.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：搬家日、清晨咖啡、冰淇淋小食和面包店骑行，橙、橄榄绿、黑三色 Riso 孔版，各配一件超大物件。"
+      }
     },
     {
       "slug": "everyday-riso-part-03",
-      "summary": "Part 3: a bearded grandfather's mornings — a giant dumbbell, a wall-sized newspaper, a towering tea steam and a tortoise friend — in three-ink orange, olive and black riso."
+      "summary": "Part 3: a bearded grandfather's mornings — a giant dumbbell, a wall-sized newspaper, a towering tea steam and a tortoise friend — in three-ink orange, olive and black riso.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：大胡子爷爷的早晨，巨型哑铃、一面墙大的报纸、高耸的茶气和一位乌龟朋友，橙、橄榄绿、黑三色 Riso 孔版。"
+      }
     },
     {
       "slug": "everyday-riso-part-04",
-      "summary": "Part 4: the grandfather's afternoons — a giant pumpkin, an oversized xiangqi piece, an endless nap blanket and a huge fresh catch — in three-ink orange, olive and black riso."
+      "summary": "Part 4: the grandfather's afternoons — a giant pumpkin, an oversized xiangqi piece, an endless nap blanket and a huge fresh catch — in three-ink orange, olive and black riso.",
+      "summary_i18n": {
+        "zh-CN": "第 4 辑：爷爷的午后，巨型南瓜、超大象棋子、没有尽头的午睡毯和一条刚钓上的大鱼，橙、橄榄绿、黑三色 Riso 孔版。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters",
-      "summary": "Exaggerated geometric character posters with sculptural color blocks, minimal black faces, hot-pink clashes, airbrushed shadows and fine print grain."
+      "summary": "Exaggerated geometric character posters with sculptural color blocks, minimal black faces, hot-pink clashes, airbrushed shadows and fine print grain.",
+      "summary_i18n": {
+        "zh-CN": "夸张几何人物海报，雕塑感色块、极简黑色五官、亮粉撞色、喷枪阴影和细腻印刷颗粒。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-02",
-      "summary": "Part 2: bread baking, cycling, dog walking and photography in exaggerated geometric figures, hot-pink clashes and grainy print texture."
+      "summary": "Part 2: bread baking, cycling, dog walking and photography in exaggerated geometric figures, hot-pink clashes and grainy print texture.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：烤面包、骑行、遛狗和摄影，夸张几何人物、亮粉撞色和颗粒印刷质感。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-03",
-      "summary": "Part 3: topiary gardening, freediving, a chess move and carrying boxes in exaggerated geometric figures and hot-pink clashes."
+      "summary": "Part 3: topiary gardening, freediving, a chess move and carrying boxes in exaggerated geometric figures and hot-pink clashes.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：修剪造型绿植、自由潜水、下一步棋和搬箱子，夸张几何人物配亮粉撞色。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-04",
-      "summary": "Part 4: pottery throwing, kite flying, accordion playing and a stretching cat in large geometric bodies and hot-pink clashes."
+      "summary": "Part 4: pottery throwing, kite flying, accordion playing and a stretching cat in large geometric bodies and hot-pink clashes.",
+      "summary_i18n": {
+        "zh-CN": "第 4 辑：拉坯制陶、放风筝、拉手风琴和一只伸懒腰的猫，大块几何身体配亮粉撞色。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-05",
-      "summary": "Part 5: tea pouring, threading a needle, bowling and a snail in exaggerated geometry, hot-pink clashes and grainy print texture."
+      "summary": "Part 5: tea pouring, threading a needle, bowling and a snail in exaggerated geometry, hot-pink clashes and grainy print texture.",
+      "summary_i18n": {
+        "zh-CN": "第 5 辑：倒茶、穿针、打保龄球和一只蜗牛，夸张几何造型、亮粉撞色和颗粒印刷质感。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-06",
-      "summary": "Part 6: roller painting, turning a key, tightrope balancing and a toucan in geometric exaggeration and hot-pink clashes."
+      "summary": "Part 6: roller painting, turning a key, tightrope balancing and a toucan in geometric exaggeration and hot-pink clashes.",
+      "summary_i18n": {
+        "zh-CN": "第 6 辑：滚筒刷墙、转动钥匙、走钢丝和一只巨嘴鸟，几何夸张造型配亮粉撞色。"
+      }
     },
     {
       "slug": "chromatic-gesture-characters-part-07",
-      "summary": "Part 7: paper folding, headphone listening, canoe paddling and a sideways crab in geometric exaggeration and hot-pink clashes."
+      "summary": "Part 7: paper folding, headphone listening, canoe paddling and a sideways crab in geometric exaggeration and hot-pink clashes.",
+      "summary_i18n": {
+        "zh-CN": "第 7 辑：折纸、戴耳机听歌、划独木舟和一只横行的螃蟹，几何夸张造型配亮粉撞色。"
+      }
     },
     {
       "slug": "velocity-type-sport",
-      "summary": "Extreme-perspective sports photos woven through giant white oblique type, with a bright color haze in a dark field."
+      "summary": "Extreme-perspective sports photos woven through giant white oblique type, with a bright color haze in a dark field.",
+      "summary_i18n": {
+        "zh-CN": "极端透视的运动摄影穿插在巨大的白色倾斜字之间，暗色底上一团明亮的彩色光雾。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-02",
-      "summary": "Part 2: basketball, snowboarding, kayaking and boxing in giant white oblique type and single-color haze."
+      "summary": "Part 2: basketball, snowboarding, kayaking and boxing in giant white oblique type and single-color haze.",
+      "summary_i18n": {
+        "zh-CN": "第 2 辑：篮球、单板滑雪、皮划艇和拳击，配巨大的白色倾斜字和单色光雾。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-03",
-      "summary": "Part 3: tennis, still rings, speed skating and archery, framed as net, ring, blade and bowstring force structures."
+      "summary": "Part 3: tennis, still rings, speed skating and archery, framed as net, ring, blade and bowstring force structures.",
+      "summary_i18n": {
+        "zh-CN": "第 3 辑：网球、吊环、速度滑冰和射箭，以球网、吊环、冰刀和弓弦的受力结构来构图。"
+      }
     },
     {
       "slug": "velocity-type-sport-part-04",
-      "summary": "Part 4: baseball swing, barbell lift, barrel surfing and gymnastics ribbon in giant white oblique type."
+      "summary": "Part 4: baseball swing, barbell lift, barrel surfing and gymnastics ribbon in giant white oblique type.",
+      "summary_i18n": {
+        "zh-CN": "第 4 辑：棒球挥棒、杠铃举重、浪管冲浪和体操彩带，配巨大的白色倾斜字。"
+      }
     },
     {
       "slug": "acid-jolt-photo-collage",
-      "summary": "Punchy portrait posters mixing warm low-fi close-ups, blunt photo fragments, massive lemon-yellow lettering, and loose marker signals."
+      "summary": "Punchy portrait posters mixing warm low-fi close-ups, blunt photo fragments, massive lemon-yellow lettering, and loose marker signals.",
+      "summary_i18n": {
+        "zh-CN": "抓眼的人像海报，暖调低保真特写、生硬的照片碎片、巨大的柠檬黄字和随性的马克笔记号混搭。"
+      }
     },
     {
       "slug": "amber-orbit-editorial",
-      "summary": "Warm amber macros with ivory serif type and fine orbital lines, turning tactile details into quiet editorial stories."
+      "summary": "Warm amber macros with ivory serif type and fine orbital lines, turning tactile details into quiet editorial stories.",
+      "summary_i18n": {
+        "zh-CN": "暖琥珀色微距摄影，配象牙色衬线字和纤细轨道线，把有触感的细节变成安静的编辑故事。"
+      }
     },
     {
       "slug": "felt-motion-brand-campaign",
-      "summary": "Intimate sports photographs with moody warm light, selective focus, and a white original logo plus two-line wordmark at center."
+      "summary": "Intimate sports photographs with moody warm light, selective focus, and a white original logo plus two-line wordmark at center.",
+      "summary_i18n": {
+        "zh-CN": "亲密感运动摄影，暖调情绪光、选择性对焦，画面中央是白色原创标志和两行字标。"
+      }
     },
     {
       "slug": "felt-motion-brand-campaign-set-02",
-      "summary": "A second Felt Motion set: intimate sports photographs, selective focus, and a centered white logo with a tight two-line wordmark."
+      "summary": "A second Felt Motion set: intimate sports photographs, selective focus, and a centered white logo with a tight two-line wordmark.",
+      "summary_i18n": {
+        "zh-CN": "Felt Motion 第二组：亲密感运动摄影、选择性对焦，居中白色标志搭配紧凑的两行字标。"
+      }
     },
     {
       "slug": "monumental-editorial-set-02",
-      "summary": "Giant condensed white lettering colliding with tactile botanical, musical, food, and chrome-product photography."
+      "summary": "Giant condensed white lettering colliding with tactile botanical, musical, food, and chrome-product photography.",
+      "summary_i18n": {
+        "zh-CN": "巨型白色窄体字与富有触感的植物、乐器、食物和镀铬产品摄影相互碰撞。"
+      }
     },
     {
       "slug": "monumental-sport-editorial",
-      "summary": "Athletic photography colliding with monumental condensed white type on warm stone neutrals and deep black shapes."
+      "summary": "Athletic photography colliding with monumental condensed white type on warm stone neutrals and deep black shapes.",
+      "summary_i18n": {
+        "zh-CN": "运动摄影与纪念碑式白色窄体字碰撞，衬以暖石色中性调和深黑色块。"
+      }
     },
     {
       "slug": "slice-signal-editorial",
-      "summary": "Experimental editorial posters with oversized condensed headlines, scarlet blocks, and photograph subjects cut by vertical slices."
+      "summary": "Experimental editorial posters with oversized condensed headlines, scarlet blocks, and photograph subjects cut by vertical slices.",
+      "summary_i18n": {
+        "zh-CN": "实验编辑海报，超大窄体标题、猩红色块，摄影主体被竖向切条切开。"
+      }
     },
     {
       "slug": "chromatic-impact-athlete",
-      "summary": "High-contrast athletic posters colliding grayscale body photography, extreme perspective, and a single red-orange energy accent."
+      "summary": "High-contrast athletic posters colliding grayscale body photography, extreme perspective, and a single red-orange energy accent.",
+      "summary_i18n": {
+        "zh-CN": "高对比运动海报，灰度人体摄影、极端透视，与唯一的红橙色能量点缀相撞。"
+      }
     },
     {
       "slug": "cream-curve-editorial",
-      "summary": "Sunlit editorial posters shaped by monumental condensed cream lettering, elastic curves, and subject/type depth exchanges."
+      "summary": "Sunlit editorial posters shaped by monumental condensed cream lettering, elastic curves, and subject/type depth exchanges.",
+      "summary_i18n": {
+        "zh-CN": "阳光感编辑海报，纪念碑式奶油色窄体字、弹性曲线，主体与文字前后穿插。"
+      }
     },
     {
       "slug": "kinetic-footwear-process",
-      "summary": "Motion-led footwear campaigns showing a shoe mechanism through action, sequential states, and tactile engineering close-ups."
+      "summary": "Motion-led footwear campaigns showing a shoe mechanism through action, sequential states, and tactile engineering close-ups.",
+      "summary_i18n": {
+        "zh-CN": "动态主导的鞋履广告，通过动作、分步状态和富有触感的工程特写展示鞋的运作机制。"
+      }
     },
     {
       "slug": "sensory-footwear-lab",
-      "summary": "Minimal future-sport concepts pairing tactile podded outsoles with quiet athletic gestures, ice-cool architecture, and signal-coral accents."
+      "summary": "Minimal future-sport concepts pairing tactile podded outsoles with quiet athletic gestures, ice-cool architecture, and signal-coral accents.",
+      "summary_i18n": {
+        "zh-CN": "极简未来运动概念，富有触感的凸块大底搭配安静的运动姿态、冰感冷调建筑和信号珊瑚色点缀。"
+      }
     },
     {
       "slug": "vector-atelier",
-      "summary": "Full-bleed future-sport posters isolating one razor-sharp piece of gear against directional motion trails and a giant white slogan."
+      "summary": "Full-bleed future-sport posters isolating one razor-sharp piece of gear against directional motion trails and a giant white slogan.",
+      "summary_i18n": {
+        "zh-CN": "满版未来运动海报，一件锐利清晰的装备独立于方向性动态拖影之上，配巨型白色标语。"
+      }
     },
     {
       "slug": "vector-process-study",
-      "summary": "Premium footwear process boards explaining load, flex, fit, and construction through sequential panels and tactile macros."
+      "summary": "Premium footwear process boards explaining load, flex, fit, and construction through sequential panels and tactile macros.",
+      "summary_i18n": {
+        "zh-CN": "高端鞋履工艺展板，用连续分格和触感微距讲解承重、弯折、贴合与结构。"
+      }
     },
     {
       "slug": "annotated-absence",
-      "summary": "Photographic subjects dissolve into white paper, kept as hand-traced contours, intimate word labels, and sparse gray fragments."
+      "summary": "Photographic subjects dissolve into white paper, kept as hand-traced contours, intimate word labels, and sparse gray fragments.",
+      "summary_i18n": {
+        "zh-CN": "摄影主体消融在白纸中，只留下手描轮廓、私密的词语标签和零星灰色碎片。"
+      }
     },
     {
       "slug": "ink-body-manifesto",
-      "summary": "Figures whose bodies are built from irregular black handwriting on pale paper, with compact heavy titles and sparse red marks."
+      "summary": "Figures whose bodies are built from irregular black handwriting on pale paper, with compact heavy titles and sparse red marks.",
+      "summary_i18n": {
+        "zh-CN": "人物身体由不规则的黑色手写字构成，浅色纸底，配紧凑粗重标题和零星红色记号。"
+      }
     },
     {
       "slug": "memory-fragment-portrait",
-      "summary": "Halftone portraits tiled by a white grid, with cells swapped for faded snapshots, blanks, and one fluorescent-pink memory."
+      "summary": "Halftone portraits tiled by a white grid, with cells swapped for faded snapshots, blanks, and one fluorescent-pink memory.",
+      "summary_i18n": {
+        "zh-CN": "网点肖像被白色网格切成方格，部分格子换成褪色快照、空白和一格荧光粉记忆。"
+      }
     },
     {
       "slug": "portrait-as-terrain",
-      "summary": "Monumental single-color landscapes made from human fragments, inhabited by tiny figures."
+      "summary": "Monumental single-color landscapes made from human fragments, inhabited by tiny figures.",
+      "summary_i18n": {
+        "zh-CN": "由人体局部构成的纪念碑式单色风景，其间栖居着微小人物。"
+      }
     },
     {
       "slug": "acid-burst-motion-type",
-      "summary": "Wide-angle action posters with an enlarged near-lens object, saturated blue environmental depth, an acid-colored angular burst, and oversized lean type sweeping through the foreground."
+      "summary": "Wide-angle action posters with an enlarged near-lens object, saturated blue environmental depth, an acid-colored angular burst, and oversized lean type sweeping through the foreground.",
+      "summary_i18n": {
+        "zh-CN": "广角动作海报，贴近镜头的放大物体、饱和蓝色环境纵深、酸性色尖角爆炸形，超大斜体字横扫前景。"
+      }
     },
     {
       "slug": "cream-megatype-impact-editorial",
-      "summary": "Close wide-angle action photography interlocked with enormous warm-cream condensed type, cobalt depth, and a compact rule-divided editorial rail."
+      "summary": "Close wide-angle action photography interlocked with enormous warm-cream condensed type, cobalt depth, and a compact rule-divided editorial rail.",
+      "summary_i18n": {
+        "zh-CN": "近距广角动作摄影与暖奶油色窄体巨型字相互咬合，钴蓝纵深，配细线分隔的紧凑编辑信息栏。"
+      }
     },
     {
       "slug": "duotone-step-window-editorial",
-      "summary": "Oversized grotesk type and emphatic event numerals over a grainy action photograph selectively re-inked through hard-edged stepped color windows."
+      "summary": "Oversized grotesk type and emphatic event numerals over a grainy action photograph selectively re-inked through hard-edged stepped color windows.",
+      "summary_i18n": {
+        "zh-CN": "超大无衬线字和醒目的赛事数字压在颗粒感动作照片上，硬边阶梯色窗将局部重新套色。"
+      }
     },
     {
       "slug": "halftone-chroma-fragment-editorial",
-      "summary": "High-contrast collages where monumental coarse halftones meet crisp color fragments, heavy display typography, and sparse handwritten marks."
+      "summary": "High-contrast collages where monumental coarse halftones meet crisp color fragments, heavy display typography, and sparse handwritten marks.",
+      "summary_i18n": {
+        "zh-CN": "高对比拼贴，纪念碑式粗网点与利落彩色碎片相遇，配粗重展示字体和零星手写记号。"
+      }
     },
     {
       "slug": "neon-strip-low-angle-campaign",
-      "summary": "Product-led oblique photography on muted grey, with precise highlighter editorial typography and a distinct composition for every product."
+      "summary": "Product-led oblique photography on muted grey, with precise highlighter editorial typography and a distinct composition for every product.",
+      "summary_i18n": {
+        "zh-CN": "以产品为主角的斜角摄影，低饱和灰底、精准的荧光笔色编辑排版，每件产品都有独立构图。"
+      }
     },
     {
       "slug": "op-stripe-card-editorial",
-      "summary": "Playing-card editorial language with optical black ink ribbons, monumental high-contrast serif type, and a crisp colored figure on textured light paper."
+      "summary": "Playing-card editorial language with optical black ink ribbons, monumental high-contrast serif type, and a crisp colored figure on textured light paper.",
+      "summary_i18n": {
+        "zh-CN": "扑克牌式编辑语言，欧普艺术黑墨丝带、纪念碑式高对比衬线字，一个利落的彩色人物落在肌理浅色纸上。"
+      }
     },
     {
       "slug": "skyward-condensed-action",
-      "summary": "Worm-eye airborne sports photography against open cool blue sky, with monumental ultra-condensed fluorescent type occluded by a foreshortened silhouette."
+      "summary": "Worm-eye airborne sports photography against open cool blue sky, with monumental ultra-condensed fluorescent type occluded by a foreshortened silhouette.",
+      "summary_i18n": {
+        "zh-CN": "虫眼仰拍的腾空运动摄影，衬以开阔的冷蓝天空，纪念碑式超窄荧光字被透视压缩的剪影遮挡。"
+      }
     },
     {
       "slug": "color-pop-interlocked-marker-type",
-      "summary": "Playful hand-drawn megatype posters with irregular interlocking colored letters, bold black marker contours, sparse doodles, and neutral paper."
+      "summary": "Playful hand-drawn megatype posters with irregular interlocking colored letters, bold black marker contours, sparse doodles, and neutral paper.",
+      "summary_i18n": {
+        "zh-CN": "俏皮手绘巨型字海报，不规则咬合的彩色字母、粗黑马克笔轮廓、零星涂鸦和中性纸底。"
+      }
     },
     {
       "slug": "grainy-envelope-flyer-collage",
-      "summary": "Tactile event posters with repeated photocopied flyers spilling from a saturated paper envelope, framed by cutout icons and spare black type."
+      "summary": "Tactile event posters with repeated photocopied flyers spilling from a saturated paper envelope, framed by cutout icons and spare black type.",
+      "summary_i18n": {
+        "zh-CN": "触感活动海报，重复的复印传单从高饱和纸信封中涌出，四周是剪贴图标和简洁黑字。"
+      }
     },
     {
       "slug": "monochrome-tech-grid-editorial",
-      "summary": "Severe black-and-white editorial posters with an oversized compressed headline, a dense technical micro-information grid, and one monumentally cropped documentary photograph."
+      "summary": "Severe black-and-white editorial posters with an oversized compressed headline, a dense technical micro-information grid, and one monumentally cropped documentary photograph.",
+      "summary_i18n": {
+        "zh-CN": "冷峻黑白编辑海报，超大压缩标题、密集的技术微信息网格和一张大幅裁切的纪实照片。"
+      }
     },
     {
       "slug": "tangerine-type-helix-fisheye",
-      "summary": "Close wide-angle portraits wrapped by a descending sculptural 3D type helix, with strong near/far letter scale, unobstructed faces, and case-specific materials and palettes."
+      "summary": "Close wide-angle portraits wrapped by a descending sculptural 3D type helix, with strong near/far letter scale, unobstructed faces, and case-specific materials and palettes.",
+      "summary_i18n": {
+        "zh-CN": "近距广角肖像被下旋的雕塑感 3D 文字螺旋环绕，字母近大远小对比强烈、面部无遮挡，材质与配色因案而异。"
+      }
     },
     {
       "slug": "motorsport-technical-editorial",
-      "summary": "High-energy motorsport editorial posters with dramatic racing photography, oversized condensed type, industrial info cards, and signal-yellow technical accents."
+      "summary": "High-energy motorsport editorial posters with dramatic racing photography, oversized condensed type, industrial info cards, and signal-yellow technical accents.",
+      "summary_i18n": {
+        "zh-CN": "高能赛车编辑海报，戏剧性的赛车摄影、超大窄体字、工业信息卡和信号黄技术点缀。"
+      }
     },
     {
       "slug": "split-ink-monumental-editorial",
-      "summary": "High-contrast editorial collage with cream-and-vermilion split fields, monumental cropped black letter architecture, monochrome full-body subjects, and tactile screenprint texture."
+      "summary": "High-contrast editorial collage with cream-and-vermilion split fields, monumental cropped black letter architecture, monochrome full-body subjects, and tactile screenprint texture.",
+      "summary_i18n": {
+        "zh-CN": "高对比编辑拼贴，奶油与朱红分割色域、裁切的纪念碑式黑色字母结构、黑白全身人物和丝网印触感肌理。"
+      }
     },
     {
       "slug": "crimson-vanishing-point-editorial",
-      "summary": "Monochrome ultra-wide forced-perspective corridors with a lone silhouette walker, giant scarlet geometric letter planes receding toward the vanishing point, and motion-blurred crowds."
+      "summary": "Monochrome ultra-wide forced-perspective corridors with a lone silhouette walker, giant scarlet geometric letter planes receding toward the vanishing point, and motion-blurred crowds.",
+      "summary_i18n": {
+        "zh-CN": "黑白超广角强透视走廊，孤身行人剪影，巨型猩红几何字母平面朝灭点退远，人群带运动模糊。"
+      }
     },
     {
       "slug": "retro-pop-sticker-cutout",
-      "summary": "Retro-pop scrapbook posters with oversized yellow headline typography, scarlet offset shadows, thick white die-cut photo cutouts, textured cobalt-blue paper, and playful accent stickers."
+      "summary": "Retro-pop scrapbook posters with oversized yellow headline typography, scarlet offset shadows, thick white die-cut photo cutouts, textured cobalt-blue paper, and playful accent stickers.",
+      "summary_i18n": {
+        "zh-CN": "复古波普剪贴簿海报，超大黄色标题字、猩红错位投影、粗白边模切照片抠图、肌理钴蓝纸和俏皮点缀贴纸。"
+      }
     },
     {
       "slug": "red-monochrome-editorial-grid",
-      "summary": "Confrontational editorial posters with monumental condensed type, red-and-black duotone photography, rigid off-white gutters, and paper-like ink grain treated as equal grid modules."
+      "summary": "Confrontational editorial posters with monumental condensed type, red-and-black duotone photography, rigid off-white gutters, and paper-like ink grain treated as equal grid modules.",
+      "summary_i18n": {
+        "zh-CN": "对峙感编辑海报，纪念碑式窄体字、红黑双色调摄影、严整的米白栏距，纸感油墨颗粒也作为同等的网格模块。"
+      }
     },
     {
       "slug": "split-scorched-editorial-poster",
-      "summary": "High-contrast editorial campaign posters with a dark ember-lit cropped hero, an oversized foreground prop that breaks the dark-versus-paper seam, and a quiet warm-paper type field."
+      "summary": "High-contrast editorial campaign posters with a dark ember-lit cropped hero, an oversized foreground prop that breaks the dark-versus-paper seam, and a quiet warm-paper type field.",
+      "summary_i18n": {
+        "zh-CN": "高对比编辑广告海报，余烬光照亮的暗调裁切主角、冲破暗部与纸面接缝的超大前景道具，以及安静的暖纸色文字区。"
+      }
     },
     {
       "slug": "neon-scribble-editorial-poster",
-      "summary": "Confrontational editorial posters with monumental ultra-condensed red type, a cropped black-and-white halftone portrait, offset photo fragments, and electric-blue and acid-green marker scribbles."
+      "summary": "Confrontational editorial posters with monumental ultra-condensed red type, a cropped black-and-white halftone portrait, offset photo fragments, and electric-blue and acid-green marker scribbles.",
+      "summary_i18n": {
+        "zh-CN": "对峙感编辑海报，纪念碑式超窄红字、裁切的黑白网点肖像、错位照片碎片，以及电蓝和酸性绿马克笔涂鸦。"
+      }
     },
     {
       "slug": "vermilion-folk-screenprint-character-poster",
-      "summary": "Hand-pulled theatrical screenprint posters with a monumental front-facing character, a limited vermilion-to-rose ink family, carved folk-pattern fills, and integrated hand-lettered type."
+      "summary": "Hand-pulled theatrical screenprint posters with a monumental front-facing character, a limited vermilion-to-rose ink family, carved folk-pattern fills, and integrated hand-lettered type.",
+      "summary_i18n": {
+        "zh-CN": "手工刮印的戏剧感丝网印海报，纪念碑式正面角色、朱红到玫瑰的有限墨色、刻刀感民间纹样填充和融入画面的手写字。"
+      }
     },
     {
       "slug": "primary-block-isometric-editorial-poster-style",
-      "summary": "Crisp editorial posters built from a diagonal cluster of oversized rounded cuboids in oblique isometric depth, with primary-color top planes, oversized grotesk labels, and Swiss-style perimeter copy."
+      "summary": "Crisp editorial posters built from a diagonal cluster of oversized rounded cuboids in oblique isometric depth, with primary-color top planes, oversized grotesk labels, and Swiss-style perimeter copy.",
+      "summary_i18n": {
+        "zh-CN": "利落的编辑海报，一组超大圆角长方体沿对角线以斜轴测纵深排布，顶面为三原色，配超大无衬线标签和瑞士风格的边缘文案。"
+      }
     },
     {
       "slug": "signal-red-contour-poster",
-      "summary": "Severe two-ink public-information posters with a near-black field, a monumental flat silhouette traced by an agitated signal-red contour, and detached white grotesk text fragments."
+      "summary": "Severe two-ink public-information posters with a near-black field, a monumental flat silhouette traced by an agitated signal-red contour, and detached white grotesk text fragments.",
+      "summary_i18n": {
+        "zh-CN": "冷峻的双色公共信息海报，近黑底色，纪念碑式平涂剪影由躁动的信号红轮廓线勾出，配零散的白色无衬线文字片段。"
+      }
     },
     {
       "slug": "electric-yellow-cutout-megatype-poster-style",
-      "summary": "High-impact pop ad posters placing an oversized photoreal cutout over monumental warped display lettering, on an electric-yellow field with black-and-cobalt type and severe cropping."
+      "summary": "High-impact pop ad posters placing an oversized photoreal cutout over monumental warped display lettering, on an electric-yellow field with black-and-cobalt type and severe cropping.",
+      "summary_i18n": {
+        "zh-CN": "高冲击波普广告海报，超大写实抠图压在纪念碑式变形展示字上，电光黄底、黑与钴蓝文字，裁切凌厉。"
+      }
     },
     {
       "slug": "burnt-orange-halftone-hero-collage",
-      "summary": "Dense celebratory editorial posters with a flash-lit photographic hero cutout, burnt-orange screenprint panels, monumental condensed headlines, coarse halftone diagrams, and dry-brush lettering."
+      "summary": "Dense celebratory editorial posters with a flash-lit photographic hero cutout, burnt-orange screenprint panels, monumental condensed headlines, coarse halftone diagrams, and dry-brush lettering.",
+      "summary_i18n": {
+        "zh-CN": "密集的庆典感编辑海报，闪光灯直打的摄影主角抠图、焦橙丝网印色块、纪念碑式窄体标题、粗网点图解和干笔刷字。"
+      }
     },
     {
       "slug": "signal-red-petal-profile-editorial-cover",
-      "summary": "Maximal indie-magazine covers with a fragmented signal-red masthead, a monumental flat-color side-profile portrait, and a right-heavy mantle of overlapping cobalt, coral, and pink petal lobes."
+      "summary": "Maximal indie-magazine covers with a fragmented signal-red masthead, a monumental flat-color side-profile portrait, and a right-heavy mantle of overlapping cobalt, coral, and pink petal lobes.",
+      "summary_i18n": {
+        "zh-CN": "极繁独立杂志封面，碎裂的信号红刊头、纪念碑式平涂侧脸肖像，右侧披覆层叠的钴蓝、珊瑚和粉色花瓣形。"
+      }
     },
     {
       "slug": "cobalt-pop-cutout-editorial",
-      "summary": "High-saturation editorial posters pairing a low-angle photographic cutout with oversized irregular orange lettering, a cobalt-to-sky-blue field, and flat green organic shapes."
+      "summary": "High-saturation editorial posters pairing a low-angle photographic cutout with oversized irregular orange lettering, a cobalt-to-sky-blue field, and flat green organic shapes.",
+      "summary_i18n": {
+        "zh-CN": "高饱和编辑海报，低机位摄影抠图搭配超大不规则橙色字、钴蓝到天蓝的底色和平涂绿色有机形。"
+      }
     },
     {
       "slug": "crimson-noir-newsprint-editorial-style",
-      "summary": "Prestige culture-magazine covers with a monumental grayscale portrait, narrow Didone display type, selective deep-crimson fragments, and a fibrous newsprint finish."
+      "summary": "Prestige culture-magazine covers with a monumental grayscale portrait, narrow Didone display type, selective deep-crimson fragments, and a fibrous newsprint finish.",
+      "summary_i18n": {
+        "zh-CN": "高格调文化杂志封面，纪念碑式灰度肖像、窄体 Didone 衬线展示字、局部深绯红碎片和纤维感新闻纸质地。"
+      }
     },
     {
       "slug": "electric-cobalt-motion-type-poster-style",
-      "summary": "High-energy event posters with a full-bleed motion-smeared photo, a cobalt field, fluorescent-green ultra-condensed type, oversized lower-edge numerals, and analog print texture."
+      "summary": "High-energy event posters with a full-bleed motion-smeared photo, a cobalt field, fluorescent-green ultra-condensed type, oversized lower-edge numerals, and analog print texture.",
+      "summary_i18n": {
+        "zh-CN": "高能活动海报，满版动态拖影照片、钴蓝底色、荧光绿超窄字、底边超大数字和模拟印刷肌理。"
+      }
     },
     {
       "slug": "cobalt-torn-didone-portrait-editorial-style",
-      "summary": "Sparse fashion-editorial posters with a warm paper field, a centered halftone portrait, monumental cobalt Didone type, and an irregular torn-paper reveal."
+      "summary": "Sparse fashion-editorial posters with a warm paper field, a centered halftone portrait, monumental cobalt Didone type, and an irregular torn-paper reveal.",
+      "summary_i18n": {
+        "zh-CN": "疏朗的时装编辑海报，暖纸色底、居中网点肖像、纪念碑式钴蓝 Didone 衬线字和不规则撕纸露底。"
+      }
     },
     {
       "slug": "foreshortened-gradient-impact-ad-style",
-      "summary": "Kinetic worm's-eye ad posters with a monumental foreground product, a receding figure, giant edge-cropped diagonal neo-grotesk type, and a dark-to-luminous gradient field."
+      "summary": "Kinetic worm's-eye ad posters with a monumental foreground product, a receding figure, giant edge-cropped diagonal neo-grotesk type, and a dark-to-luminous gradient field.",
+      "summary_i18n": {
+        "zh-CN": "动感的虫眼视角广告海报，纪念碑式前景产品、向后退远的人物、被边缘裁切的巨型斜向新无衬线字，底色由暗渐变至明亮。"
+      }
     },
     {
       "slug": "vermilion-photocopy-tension-editorial",
-      "summary": "Confrontational posters built from one monumentally cropped near-binary photocopy photograph, a vertical condensed headline rail, compact annotations, and a single vermilion ink layer of sharp shards and edge-born organic forms."
+      "summary": "Confrontational posters built from one monumentally cropped near-binary photocopy photograph, a vertical condensed headline rail, compact annotations, and a single vermilion ink layer of sharp shards and edge-born organic forms.",
+      "summary_i18n": {
+        "zh-CN": "对峙感海报，一张大幅裁切、近乎纯黑白的复印照片，配竖排窄体标题栏、紧凑注释，以及由锐利碎片和自边缘生出的有机形组成的单层朱红油墨。"
+      }
     },
     {
       "slug": "cobalt-xerox-script-editorial-poster-style",
-      "summary": "Compressed cobalt posters where fragmented grotesk headlines, two enormous repeated outline-script words, an ambiguous macro halftone photo, a dark flat Xerox cutout, and dense microcopy collide edge to edge."
+      "summary": "Compressed cobalt posters where fragmented grotesk headlines, two enormous repeated outline-script words, an ambiguous macro halftone photo, a dark flat Xerox cutout, and dense microcopy collide edge to edge.",
+      "summary_i18n": {
+        "zh-CN": "压缩感钴蓝海报，碎裂的无衬线标题、两个重复的巨型空心手写体单词、含混难辨的微距网点照片、深色平涂复印抠图和密集微文案边贴边相撞。"
+      }
     },
     {
       "slug": "coral-window-megatype-motion-poster-style",
-      "summary": "Tactile motion posters built from a coral-red paper field, one pale-blue photographic window, colossal black condensed type crossing the image boundary, a single action subject, sparse micro labels, and one bold direction symbol."
+      "summary": "Tactile motion posters built from a coral-red paper field, one pale-blue photographic window, colossal black condensed type crossing the image boundary, a single action subject, sparse micro labels, and one bold direction symbol.",
+      "summary_i18n": {
+        "zh-CN": "触感动态海报，珊瑚红纸底、一扇淡蓝色摄影窗口、越过图像边界的巨型黑色窄体字、单一动作主体、零星微标签和一个醒目的方向符号。"
+      }
     },
     {
       "slug": "cobalt-megatype-roadside-travel-editorial-style",
-      "summary": "Nostalgic roadside-travel posters combining cropped cobalt megatype, sparse locator graphics, warm straight-on architectural photography, cream uncoated paper, and one loose hand-painted word across the dark foreground."
+      "summary": "Nostalgic roadside-travel posters combining cropped cobalt megatype, sparse locator graphics, warm straight-on architectural photography, cream uncoated paper, and one loose hand-painted word across the dark foreground.",
+      "summary_i18n": {
+        "zh-CN": "怀旧公路旅行海报，裁切的钴蓝巨型字、零星定位图形、暖调正面建筑摄影、奶油色非涂布纸，深色前景上横跨一个随性手绘单词。"
+      }
     },
     {
       "slug": "surreal-megatype-dossier-collage",
-      "summary": "Dense neo-editorial posters layering monumental white typography behind a centered surreal photographic cutout, framed by technical microcopy, ruled panels, celestial symbols, and coarse vintage grain on black."
+      "summary": "Dense neo-editorial posters layering monumental white typography behind a centered surreal photographic cutout, framed by technical microcopy, ruled panels, celestial symbols, and coarse vintage grain on black.",
+      "summary_i18n": {
+        "zh-CN": "密集的新编辑风海报，纪念碑式白字叠在居中的超现实摄影抠图之后，四周是技术微文案、线框面板、天体符号，黑底带粗粝复古颗粒。"
+      }
     },
     {
       "slug": "urban-photo-ink-beast-collage-style",
-      "summary": "Surreal collage posters layering monumental flat-ink beasts and tiny figures over faded archival city photography, with cut-paper masses, hand-drawn contours, and sparse bright accents."
+      "summary": "Surreal collage posters layering monumental flat-ink beasts and tiny figures over faded archival city photography, with cut-paper masses, hand-drawn contours, and sparse bright accents.",
+      "summary_i18n": {
+        "zh-CN": "超现实拼贴海报，纪念碑式平涂墨色巨兽和微小人物叠在褪色的城市档案照片上，配剪纸色块、手绘轮廓和零星亮色点缀。"
+      }
     },
     {
       "slug": "prismatic-glass-animal-weekend-editorial",
-      "summary": "Sparse black posters built around one oversized translucent glass animal with smoky depth, liquid-chrome edges, rainbow refractions, and futuristic micro-editorial weekend copy."
+      "summary": "Sparse black posters built around one oversized translucent glass animal with smoky depth, liquid-chrome edges, rainbow refractions, and futuristic micro-editorial weekend copy.",
+      "summary_i18n": {
+        "zh-CN": "疏朗的黑底海报，以一只超大半透明玻璃动物为中心，烟雾般的纵深、液态镀铬边缘、彩虹折射和未来感的周末主题编辑微文案。"
+      }
     },
     {
       "slug": "sun-faded-scenic-editorial-poster",
-      "summary": "Nostalgic scenic travel posters with enormous warm-ivory condensed headlines, a flowing tangerine script accent, tiny magazine microcopy, and sun-faded analog film grain."
+      "summary": "Nostalgic scenic travel posters with enormous warm-ivory condensed headlines, a flowing tangerine script accent, tiny magazine microcopy, and sun-faded analog film grain.",
+      "summary_i18n": {
+        "zh-CN": "怀旧风景旅行海报，巨大的暖象牙色窄体标题、流畅的橘色手写体点缀、细小杂志微文案和日晒褪色的胶片颗粒。"
+      }
     },
     {
       "slug": "cyan-grain-macro-megatype-poster-style",
-      "summary": "Sparse experimental posters built from one radically enlarged macro photograph, a saturated cyan field, monumental interlocking white letterforms, and tactile analog print grain."
+      "summary": "Sparse experimental posters built from one radically enlarged macro photograph, a saturated cyan field, monumental interlocking white letterforms, and tactile analog print grain.",
+      "summary_i18n": {
+        "zh-CN": "疏朗的实验海报，一张极度放大的微距照片、饱和青色底、纪念碑式咬合白色字形和触感模拟印刷颗粒。"
+      }
     },
     {
       "slug": "retro-future-chrome-portrait-dossier",
-      "summary": "Retro-futurist editorial portrait posters with a technical dossier sidebar, an edge-cropped posterized face, liquid-chrome interruptions, optical diagrams, and coarse halftone print grain."
+      "summary": "Retro-futurist editorial portrait posters with a technical dossier sidebar, an edge-cropped posterized face, liquid-chrome interruptions, optical diagrams, and coarse halftone print grain.",
+      "summary_i18n": {
+        "zh-CN": "复古未来编辑肖像海报，技术档案侧栏、被边缘裁切的色调分离面孔、液态镀铬穿插、光学图解和粗网点印刷颗粒。"
+      }
     },
     {
       "slug": "pink-anime-motorcycle-spec-poster-style",
-      "summary": "Anime motorsport dossier posters pairing an original rider with a hero motorcycle, oversized italic model codes, a cream-and-magenta editorial grid, and a compact spec card."
+      "summary": "Anime motorsport dossier posters pairing an original rider with a hero motorcycle, oversized italic model codes, a cream-and-magenta editorial grid, and a compact spec card.",
+      "summary_i18n": {
+        "zh-CN": "动漫摩托赛事档案海报，原创骑手搭配主角摩托车，超大斜体型号代码、奶油与洋红编辑网格和紧凑规格卡。"
+      }
     },
     {
       "slug": "xerox-neon-editorial-collage-style",
-      "summary": "Photocopied editorial collage posters with a distressed black headline, a halftone photo cutout, cyan-green misregistration, fluorescent paint swashes, and marker scribbles."
+      "summary": "Photocopied editorial collage posters with a distressed black headline, a halftone photo cutout, cyan-green misregistration, fluorescent paint swashes, and marker scribbles.",
+      "summary_i18n": {
+        "zh-CN": "复印质感编辑拼贴海报，做旧黑色标题、网点照片抠图、青绿套印错位、荧光颜料笔触和马克笔涂鸦。"
+      }
     },
     {
       "slug": "crimson-ink-manga-dossier",
-      "summary": "High-density manga dossier posters with a foreshortened hero, distressed condensed headlines, newspaper sidebars, and a crimson-black-paper palette."
+      "summary": "High-density manga dossier posters with a foreshortened hero, distressed condensed headlines, newspaper sidebars, and a crimson-black-paper palette.",
+      "summary_i18n": {
+        "zh-CN": "高密度漫画档案海报，透视压缩的主角、做旧窄体标题、报纸式侧栏和绯红、黑与纸色的配色。"
+      }
     },
     {
       "slug": "lime-loop-megatype-action-poster-style",
-      "summary": "Studio action posters with an overhead subject, stacked dark-green megatype, a fluorescent-lime motion loop, and clean white space."
+      "summary": "Studio action posters with an overhead subject, stacked dark-green megatype, a fluorescent-lime motion loop, and clean white space.",
+      "summary_i18n": {
+        "zh-CN": "棚拍动作海报，俯拍主体、堆叠的深绿巨型字、荧光青柠色动态环线和干净留白。"
+      }
     },
     {
       "slug": "yellow-graffiti-fisheye-manga-street-poster-style",
-      "summary": "Fisheye street posters mixing manga ink cutouts, sprayed yellow graffiti type, pavement tag texture, and anxious character energy."
+      "summary": "Fisheye street posters mixing manga ink cutouts, sprayed yellow graffiti type, pavement tag texture, and anxious character energy.",
+      "summary_i18n": {
+        "zh-CN": "鱼眼街头海报，混合漫画墨线抠图、喷漆黄色涂鸦字、路面签名涂鸦肌理和焦躁的角色能量。"
+      }
     },
     {
       "slug": "red-yellow-product-trophy-collage-style",
-      "summary": "Fast-food billboard collages with red-and-yellow blocks, glossy cutout products, and a trophy silhouette built from product objects."
+      "summary": "Fast-food billboard collages with red-and-yellow blocks, glossy cutout products, and a trophy silhouette built from product objects.",
+      "summary_i18n": {
+        "zh-CN": "快餐广告牌式拼贴，红黄色块、光泽产品抠图，以及由产品物件拼成的奖杯剪影。"
+      }
     },
     {
       "slug": "manga-dossier-blueprint-poster",
-      "summary": "Manga dossier posters with cream margins, grayscale ink portraits, cobalt-blue technical panels, and editorial annotation rails."
+      "summary": "Manga dossier posters with cream margins, grayscale ink portraits, cobalt-blue technical panels, and editorial annotation rails.",
+      "summary_i18n": {
+        "zh-CN": "漫画档案海报，奶油色边距、灰度墨线肖像、钴蓝技术面板和编辑注释栏。"
+      }
     },
     {
       "slug": "red-black-manga-tabloid-poster-style",
-      "summary": "Dense red-black manga tabloids with cropped ink characters, editorial metadata blocks, halftone shading, and photocopy paper texture."
+      "summary": "Dense red-black manga tabloids with cropped ink characters, editorial metadata blocks, halftone shading, and photocopy paper texture.",
+      "summary_i18n": {
+        "zh-CN": "密集的红黑漫画小报，裁切的墨线角色、编辑元信息块、网点阴影和复印纸质感。"
+      }
     },
     {
       "slug": "ice-cyan-megatype-action-poster-style",
-      "summary": "Ice-white action posters with oversized cyan megatype, ghost text layers, a cutout action photo, and chartreuse motion blur."
+      "summary": "Ice-white action posters with oversized cyan megatype, ghost text layers, a cutout action photo, and chartreuse motion blur.",
+      "summary_i18n": {
+        "zh-CN": "冰白动作海报，超大青色巨型字、幽灵文字叠层、动作照片抠图和黄绿色运动模糊。"
+      }
     },
     {
       "slug": "scarlet-megatype-action-collage-style",
-      "summary": "Scarlet action key-art with diagonal block megatype, layered cutout subjects, hard graphic shadows, and controlled print grain."
+      "summary": "Scarlet action key-art with diagonal block megatype, layered cutout subjects, hard graphic shadows, and controlled print grain.",
+      "summary_i18n": {
+        "zh-CN": "猩红动作主视觉，斜向块状巨型字、层叠的抠图主体、硬朗的图形阴影和克制的印刷颗粒。"
+      }
     },
     {
       "slug": "jagged-red-street-photo-event-poster-style",
-      "summary": "High-impact street posters with black-and-white photo cores, jagged red-and-black display type, thick white gutters, and three-color print energy."
+      "summary": "High-impact street posters with black-and-white photo cores, jagged red-and-black display type, thick white gutters, and three-color print energy.",
+      "summary_i18n": {
+        "zh-CN": "高冲击力街头海报，以黑白照片为核心，搭配红黑锯齿标题字、粗白色间隔和三色印刷的张力。"
+      }
     },
     {
       "slug": "neon-stadium-3d-hero-type-poster-style",
-      "summary": "Hyper-saturated 3D stadium posters with toy-like heroes, cropped condensed type, lime-and-purple fields, and motion-blurred debris."
+      "summary": "Hyper-saturated 3D stadium posters with toy-like heroes, cropped condensed type, lime-and-purple fields, and motion-blurred debris.",
+      "summary_i18n": {
+        "zh-CN": "高饱和 3D 球场海报，玩具感主角、裁切的窄体大字、青柠与紫色色块和运动模糊的碎屑。"
+      }
     },
     {
       "slug": "dusk-cyan-layered-type-poster-style",
-      "summary": "Full-bleed dusk photo posters with navy silhouettes, oversized cyan-and-white type, script swashes, and crisp vector icons."
+      "summary": "Full-bleed dusk photo posters with navy silhouettes, oversized cyan-and-white type, script swashes, and crisp vector icons.",
+      "summary_i18n": {
+        "zh-CN": "满版黄昏摄影海报，藏青剪影、超大青色与白色字、花体飘饰线和利落的矢量图标。"
+      }
     },
     {
       "slug": "electric-blue-cutout-manga-poster-style",
-      "summary": "Electric-blue manga posters with white cutout geometry, rounded modular type, orange microtype, and a cel-shaded subject in exaggerated perspective."
+      "summary": "Electric-blue manga posters with white cutout geometry, rounded modular type, orange microtype, and a cel-shaded subject in exaggerated perspective.",
+      "summary_i18n": {
+        "zh-CN": "电蓝漫画海报，白色剪贴几何、圆角模块字、橙色微型字和夸张透视的赛璐璐上色主体。"
+      }
     },
     {
       "slug": "y2k-streetwear-sticker-collage-style",
-      "summary": "Dense Y2K street collages with cutout subjects, sticker props, comic typography, and saturated yellow-blue-green accents."
+      "summary": "Dense Y2K street collages with cutout subjects, sticker props, comic typography, and saturated yellow-blue-green accents.",
+      "summary_i18n": {
+        "zh-CN": "高密度 Y2K 街头拼贴，抠图主体、贴纸道具、漫画字体和高饱和黄蓝绿点缀。"
+      }
     },
     {
       "slug": "cream-smoke-city-manga-poster-style",
-      "summary": "Manga ink city scenes with cream cloud masses, sparse teal frames, peach accents, and precise miniature urban architecture."
+      "summary": "Manga ink city scenes with cream cloud masses, sparse teal frames, peach accents, and precise miniature urban architecture.",
+      "summary_i18n": {
+        "zh-CN": "漫画墨线城市场景，奶油色云团、稀疏的青绿边框、蜜桃色点缀和精细的微缩城市建筑。"
+      }
     },
     {
       "slug": "red-yellow-grunge-skate-cover-style",
-      "summary": "Raw red-and-yellow action-culture covers with flash-lit cutouts, warped headline type, boxed callouts, and analog print grit."
+      "summary": "Raw red-and-yellow action-culture covers with flash-lit cutouts, warped headline type, boxed callouts, and analog print grit.",
+      "summary_i18n": {
+        "zh-CN": "粗粝的红黄极限文化封面，闪光灯直打的抠图、扭曲标题字、方框标注和模拟印刷的颗粒感。"
+      }
     },
     {
       "slug": "monochrome-xerox-sports-dossier",
-      "summary": "Black-and-white xerox sports dossiers with cropped subjects, inset photo panels, distressed condensed type, and press-kit grain."
+      "summary": "Black-and-white xerox sports dossiers with cropped subjects, inset photo panels, distressed condensed type, and press-kit grain.",
+      "summary_i18n": {
+        "zh-CN": "黑白复印体育档案，裁切主体、嵌入式照片面板、做旧窄体字和新闻资料包般的颗粒。"
+      }
     },
     {
       "slug": "liquid-chrome-clearance-poster-style",
-      "summary": "High-impact clearance posters with glossy liquid-chrome 3D type, acid-lime gradients, sale-interface microcopy, and barcode-style retail panels."
+      "summary": "High-impact clearance posters with glossy liquid-chrome 3D type, acid-lime gradients, sale-interface microcopy, and barcode-style retail panels.",
+      "summary_i18n": {
+        "zh-CN": "高冲击力清仓海报，光亮液态铬 3D 字、酸性青柠渐变、促销界面微文案和条码式零售面板。"
+      }
     },
     {
       "slug": "hot-ink-comic-poster",
-      "summary": "Loud underground comic flyers with mustard fields, coral cutouts, heavy marker outlines, hand-lettered bubble type, and dense comic symbols."
+      "summary": "Loud underground comic flyers with mustard fields, coral cutouts, heavy marker outlines, hand-lettered bubble type, and dense comic symbols.",
+      "summary_i18n": {
+        "zh-CN": "张扬的地下漫画传单，芥末黄底色、珊瑚色剪贴、粗马克笔轮廓、手写泡泡字和密集漫画符号。"
+      }
     },
     {
       "slug": "kinetic-editorial-photo-collage-style",
-      "summary": "High-energy action posters built from staggered photo tiles, a cutout motion subject, bold black condensed type, loose ink speed marks, and sparse line-art scaffolding."
+      "summary": "High-energy action posters built from staggered photo tiles, a cutout motion subject, bold black condensed type, loose ink speed marks, and sparse line-art scaffolding.",
+      "summary_i18n": {
+        "zh-CN": "高能动感海报，由错落照片拼块、抠图运动主体、黑色窄体粗字、松散墨迹速度线和稀疏线稿骨架构成。"
+      }
     },
     {
       "slug": "sunlit-coastal-product-blitz",
-      "summary": "Sunlit photoreal coastal product ads with tropical botanicals, ocean-blue depth, distressed white brush type, dense label blocks, curved callouts, and gold seal badges."
+      "summary": "Sunlit photoreal coastal product ads with tropical botanicals, ocean-blue depth, distressed white brush type, dense label blocks, curved callouts, and gold seal badges.",
+      "summary_i18n": {
+        "zh-CN": "阳光感写实海岸产品广告，热带植物、海蓝纵深、做旧白色笔刷字、密集标签块、弧形标注和金色印章徽标。"
+      }
     },
     {
       "slug": "monochrome-grid-sneaker-tech-spec",
-      "summary": "Black-and-white footwear tech-spec posters with an oversized sneaker hero, engineering grid, evidence panels, macro callouts, pixelated uppercase type, and coarse halftone print."
+      "summary": "Black-and-white footwear tech-spec posters with an oversized sneaker hero, engineering grid, evidence panels, macro callouts, pixelated uppercase type, and coarse halftone print.",
+      "summary_i18n": {
+        "zh-CN": "黑白鞋履技术规格海报，超大球鞋主体、工程网格、证据面板、微距标注、像素化大写字和粗网点印刷。"
+      }
     },
     {
       "slug": "sky-blue-lucky-tag-doodle-poster-style",
-      "summary": "Sky-blue doodle posters with chunky white type, a hanging lucky-tag plaque, thick black outlines, and one big playful mascot."
+      "summary": "Sky-blue doodle posters with chunky white type, a hanging lucky-tag plaque, thick black outlines, and one big playful mascot.",
+      "summary_i18n": {
+        "zh-CN": "天蓝涂鸦海报，厚实白色大字、悬挂的幸运签牌、粗黑轮廓和一只俏皮的大吉祥物。"
+      }
     },
     {
       "slug": "neon-type-photo-scribble-poster",
-      "summary": "Neon event posters with huge condensed type, documentary photo crops, and raw white scribble gestures."
+      "summary": "Neon event posters with huge condensed type, documentary photo crops, and raw white scribble gestures.",
+      "summary_i18n": {
+        "zh-CN": "荧光活动海报，巨型窄体字、纪实照片裁切和粗放的白色涂写笔触。"
+      }
     },
     {
       "slug": "loose-scribble-riso-print-style",
-      "summary": "Sparse riso posters with wavering contours, overprint accents, handwritten margins, and visible paper grain."
+      "summary": "Sparse riso posters with wavering contours, overprint accents, handwritten margins, and visible paper grain.",
+      "summary_i18n": {
+        "zh-CN": "留白的 Riso 孔版海报，颤动的轮廓线、叠印点缀、页边手写字和清晰可见的纸张颗粒。"
+      }
     },
     {
       "slug": "jade-glyph-grocer-collage-poster-style",
-      "summary": "Cream grocer posters with jade glyphs, vegetable silhouettes, and glossy produce-photo centerpieces."
+      "summary": "Cream grocer posters with jade glyphs, vegetable silhouettes, and glossy produce-photo centerpieces.",
+      "summary_i18n": {
+        "zh-CN": "米色杂货铺海报，翠玉色字符、蔬菜剪影和居中的光泽蔬果摄影。"
+      }
     },
     {
       "slug": "scarlet-court-photo-type-poster-style",
-      "summary": "Scarlet action posters with blue sports panels, cutout athletes, cream typography, and gritty print texture."
+      "summary": "Scarlet action posters with blue sports panels, cutout athletes, cream typography, and gritty print texture.",
+      "summary_i18n": {
+        "zh-CN": "猩红动感海报，蓝色运动面板、抠图运动员、米色字体和粗粝印刷质感。"
+      }
     },
     {
       "slug": "sunlit-kinetic-block-type-photo-poster-style",
-      "summary": "Sunlit sports editorials with oversized cream block type, diagonal photo crops, and bright sky fields."
+      "summary": "Sunlit sports editorials with oversized cream block type, diagonal photo crops, and bright sky fields.",
+      "summary_i18n": {
+        "zh-CN": "阳光感体育编辑版面，超大米色块状字、斜向照片裁切和明亮的天空色块。"
+      }
     },
     {
       "slug": "scarlet-block-cutout-doodle-book-cover-style",
-      "summary": "Literary white-paper covers with scarlet letterforms, central cutout objects, marker contours, and asymmetrical space."
+      "summary": "Literary white-paper covers with scarlet letterforms, central cutout objects, marker contours, and asymmetrical space.",
+      "summary_i18n": {
+        "zh-CN": "文学感白纸封面，猩红字形、居中的抠图物件、马克笔轮廓和不对称留白。"
+      }
     },
     {
       "slug": "halftone-assemblage-metaphor-psa-poster-style",
@@ -1423,167 +2251,290 @@
     },
     {
       "slug": "blue-lime-kinetic-comic-type-poster-style",
-      "summary": "Electric-blue comic posters with lime speech panels and massive black type."
+      "summary": "Electric-blue comic posters with lime speech panels and massive black type.",
+      "summary_i18n": {
+        "zh-CN": "电蓝漫画海报，搭配青柠色对话框面板和巨型黑字。"
+      }
     },
     {
       "slug": "blue-chinese-perspective-type-canyon-style",
-      "summary": "Blue perspective corridors with stacked Chinese display type."
+      "summary": "Blue perspective corridors with stacked Chinese display type.",
+      "summary_i18n": {
+        "zh-CN": "蓝色透视长廊，层层堆叠中文标题大字。"
+      }
     },
     {
       "slug": "rough-ink-music-doodle-poster-style",
-      "summary": "Hand-inked music posters with brush lettering and playful doodles."
+      "summary": "Hand-inked music posters with brush lettering and playful doodles.",
+      "summary_i18n": {
+        "zh-CN": "手绘墨线音乐海报，搭配笔刷字和俏皮涂鸦。"
+      }
     },
     {
       "slug": "mono-noir-type-portrait-poster-style",
-      "summary": "Black-and-white editorial portraits with massive lowercase type."
+      "summary": "Black-and-white editorial portraits with massive lowercase type.",
+      "summary_i18n": {
+        "zh-CN": "黑白编辑风人像，搭配巨型小写字母。"
+      }
     },
     {
       "slug": "bold-block-mascot-poster-style",
-      "summary": "Flat mascot posters with chunky block type and sticker figures."
+      "summary": "Flat mascot posters with chunky block type and sticker figures.",
+      "summary_i18n": {
+        "zh-CN": "扁平吉祥物海报，厚实块状字搭配贴纸感角色。"
+      }
     },
     {
       "slug": "blue-hud-macro-product-poster",
-      "summary": "Glossy macro product posters with blue HUD launch graphics."
+      "summary": "Glossy macro product posters with blue HUD launch graphics.",
+      "summary_i18n": {
+        "zh-CN": "光泽微距产品海报，搭配蓝色 HUD 发布图形。"
+      }
     },
     {
       "slug": "warm-fisheye-product-impact-ad-style",
-      "summary": "Warm fisheye product ads with bold Chinese social-commerce type."
+      "summary": "Warm fisheye product ads with bold Chinese social-commerce type.",
+      "summary_i18n": {
+        "zh-CN": "暖调鱼眼产品广告，搭配醒目的中文社交电商大字。"
+      }
     },
     {
       "slug": "olive-scribble-sports-poster-style",
-      "summary": "Handmade sports posters with olive blocks and kinetic scribbles."
+      "summary": "Handmade sports posters with olive blocks and kinetic scribbles.",
+      "summary_i18n": {
+        "zh-CN": "手工感体育海报，橄榄绿色块配上动感涂写线条。"
+      }
     },
     {
       "slug": "bold-anime-reaction-thumbnail-style",
-      "summary": "High-impact anime thumbnails with bold yellow reaction typography."
+      "summary": "High-impact anime thumbnails with bold yellow reaction typography.",
+      "summary_i18n": {
+        "zh-CN": "高冲击力动漫缩略图，搭配醒目的黄色反应大字。"
+      }
     },
     {
       "slug": "turquoise-red-techno-manga-poster-style",
-      "summary": "Retro techno-manga posters with turquoise hardware and red lettering."
+      "summary": "Retro techno-manga posters with turquoise hardware and red lettering.",
+      "summary_i18n": {
+        "zh-CN": "复古科技漫画海报，松石绿硬件搭配红色字。"
+      }
     },
     {
       "slug": "chromatic-fisheye-orbit-pop-poster-style",
-      "summary": "Pop fisheye posters with orbiting type and chromatic arcs."
+      "summary": "Pop fisheye posters with orbiting type and chromatic arcs.",
+      "summary_i18n": {
+        "zh-CN": "波普鱼眼海报，搭配环绕排布的文字和彩色弧线。"
+      }
     },
     {
       "slug": "naive-marker-psa-poster-style",
-      "summary": "Friendly civic PSA posters with naive marker drawings."
+      "summary": "Friendly civic PSA posters with naive marker drawings.",
+      "summary_i18n": {
+        "zh-CN": "亲切的市民公益海报，配以稚拙的马克笔手绘。"
+      }
     },
     {
       "slug": "blue-bubble-fisheye-action-poster-style",
-      "summary": "Youth action posters with blue bubble type and fisheye photos."
+      "summary": "Youth action posters with blue bubble type and fisheye photos.",
+      "summary_i18n": {
+        "zh-CN": "青春动感海报，蓝色泡泡字搭配鱼眼照片。"
+      }
     },
     {
       "slug": "cozy-bedroom-doodle-companion-snapshot-style",
-      "summary": "Low-light bedroom snapshots with quiet doodle companion energy."
+      "summary": "Low-light bedroom snapshots with quiet doodle companion energy.",
+      "summary_i18n": {
+        "zh-CN": "低光卧室随手拍，有涂鸦小伙伴安静相伴。"
+      }
     },
     {
       "slug": "surreal-fish-doodle-landmark-photo-collage-style",
-      "summary": "Landmark travel photos remixed with folk-art fish doodles."
+      "summary": "Landmark travel photos remixed with folk-art fish doodles.",
+      "summary_i18n": {
+        "zh-CN": "地标旅行照片，混入民间艺术风的鱼形涂鸦重新演绎。"
+      }
     },
     {
       "slug": "plush-comic-toy-product-poster-style",
-      "summary": "Toy-product posters with fuzzy plush heroes and comic typography."
+      "summary": "Toy-product posters with fuzzy plush heroes and comic typography.",
+      "summary_i18n": {
+        "zh-CN": "玩具产品海报，毛茸茸的毛绒主角搭配漫画字体。"
+      }
     },
     {
       "slug": "rough-animation-pet-sketch-storyboard-style",
-      "summary": "Loose pet-comedy storyboard frames with warm sketch texture."
+      "summary": "Loose pet-comedy storyboard frames with warm sketch texture.",
+      "summary_i18n": {
+        "zh-CN": "松散的宠物喜剧分镜画面，带着温暖的速写质感。"
+      }
     },
     {
       "slug": "tri-color-hardcut-portrait-poster-style",
-      "summary": "Three-color portrait posters built from hard-edged cutout planes."
+      "summary": "Three-color portrait posters built from hard-edged cutout planes.",
+      "summary_i18n": {
+        "zh-CN": "三色人像海报，由硬边剪贴色面拼构而成。"
+      }
     },
     {
       "slug": "clean-triptych-travel-vlog-thumbnail-style",
-      "summary": "Clean travel thumbnails with three photo panels and soft notes."
+      "summary": "Clean travel thumbnails with three photo panels and soft notes.",
+      "summary_i18n": {
+        "zh-CN": "干净的旅行缩略图，三联照片面板搭配柔和的注记。"
+      }
     },
     {
       "slug": "playful-mascot-doodle-snapshot-style",
-      "summary": "Real-life snapshots layered with mascot stickers and doodles."
+      "summary": "Real-life snapshots layered with mascot stickers and doodles.",
+      "summary_i18n": {
+        "zh-CN": "真实生活随手拍，叠加吉祥物贴纸和涂鸦。"
+      }
     },
     {
       "slug": "teenage-skate-scribble-screenprint-poster-style",
-      "summary": "Retro skate posters with scribbled borders and screenprint grit."
+      "summary": "Retro skate posters with scribbled borders and screenprint grit.",
+      "summary_i18n": {
+        "zh-CN": "复古滑板海报，涂写边框搭配丝网印的粗粝颗粒。"
+      }
     },
     {
       "slug": "impact-burst-halftone-comic-poster-style",
-      "summary": "Loud comic posters with impact type and halftone bursts."
+      "summary": "Loud comic posters with impact type and halftone bursts.",
+      "summary_i18n": {
+        "zh-CN": "张扬的漫画海报，冲击感大字搭配网点爆炸图形。"
+      }
     },
     {
       "slug": "sunburst-fisheye-bubble-type-poster-style",
-      "summary": "Summer fisheye posters with sunny bubble typography."
+      "summary": "Summer fisheye posters with sunny bubble typography.",
+      "summary_i18n": {
+        "zh-CN": "夏日鱼眼海报，搭配阳光感的泡泡字。"
+      }
     },
     {
       "slug": "backseat-transit-doodle-letter-poster-style",
-      "summary": "Transit photos turned into energetic hand-lettered travel posters."
+      "summary": "Transit photos turned into energetic hand-lettered travel posters.",
+      "summary_i18n": {
+        "zh-CN": "把交通出行照片变成充满活力的手写字旅行海报。"
+      }
     },
     {
       "slug": "analog-sticker-diary-portrait-poster-style",
-      "summary": "Nostalgic diary portraits with stickers and distressed lettering."
+      "summary": "Nostalgic diary portraits with stickers and distressed lettering.",
+      "summary_i18n": {
+        "zh-CN": "怀旧日记风人像，搭配贴纸和做旧字体。"
+      }
     },
     {
       "slug": "folded-diamond-perspective-type-poster-style",
-      "summary": "Minimal diamond-aperture posters with folded perspective typography."
+      "summary": "Minimal diamond-aperture posters with folded perspective typography.",
+      "summary_i18n": {
+        "zh-CN": "极简菱形窗口海报，搭配折叠透视的文字排版。"
+      }
     },
     {
       "slug": "gothic-cat-doodle-photo-collage-style",
-      "summary": "Dramatic architecture photos with playful cartoon creature overlays."
+      "summary": "Dramatic architecture photos with playful cartoon creature overlays.",
+      "summary_i18n": {
+        "zh-CN": "戏剧感建筑照片，叠加俏皮的卡通小生物。"
+      }
     },
     {
       "slug": "k-pop-apocalypse-ransom-zine-style",
-      "summary": "Maximal K-pop zines with ransom type and sticker blocks."
+      "summary": "Maximal K-pop zines with ransom type and sticker blocks.",
+      "summary_i18n": {
+        "zh-CN": "极繁 K-pop Zine 小志，勒索信式拼贴字搭配贴纸块。"
+      }
     },
     {
       "slug": "metro-doodle-snapshot-diary-style",
-      "summary": "Crowded transit snapshots layered with marker doodles and oversized comic faces."
+      "summary": "Crowded transit snapshots layered with marker doodles and oversized comic faces.",
+      "summary_i18n": {
+        "zh-CN": "拥挤的通勤随手拍，叠加马克笔涂鸦和超大漫画脸。"
+      }
     },
     {
       "slug": "mountain-trail-monster-doodle-poster-style",
-      "summary": "Outdoor hiking photos remixed with monster companions and annotations."
+      "summary": "Outdoor hiking photos remixed with monster companions and annotations.",
+      "summary_i18n": {
+        "zh-CN": "户外徒步照片，加入怪物同伴和批注重新演绎。"
+      }
     },
     {
       "slug": "neon-doodle-gallery-snapshot-style",
-      "summary": "Phone photos covered in hot neon diary doodles."
+      "summary": "Phone photos covered in hot neon diary doodles.",
+      "summary_i18n": {
+        "zh-CN": "手机照片上画满鲜亮的荧光日记涂鸦。"
+      }
     },
     {
       "slug": "neon-kinetic-typographic-poster-style",
-      "summary": "Outdoor editorial posters with warped neon kinetic typography."
+      "summary": "Outdoor editorial posters with warped neon kinetic typography.",
+      "summary_i18n": {
+        "zh-CN": "户外编辑风海报，搭配扭曲的荧光动态字体。"
+      }
     },
     {
       "slug": "orange-brush-mascot-action-poster-style",
-      "summary": "Sparse mascot illustrations with orange brush texture and print grain."
+      "summary": "Sparse mascot illustrations with orange brush texture and print grain.",
+      "summary_i18n": {
+        "zh-CN": "留白的吉祥物插画，带橙色笔刷肌理和印刷颗粒。"
+      }
     },
     {
       "slug": "photo-illustration-overlay-poster-style",
-      "summary": "City photos composited with saturated 2D character overlays."
+      "summary": "City photos composited with saturated 2D character overlays.",
+      "summary_i18n": {
+        "zh-CN": "城市照片，合成叠加高饱和的 2D 角色。"
+      }
     },
     {
       "slug": "plush-city-festival-mobile-poster-style",
-      "summary": "Mobile city-event posters with fuzzy mascots and app-card framing."
+      "summary": "Mobile city-event posters with fuzzy mascots and app-card framing.",
+      "summary_i18n": {
+        "zh-CN": "移动端城市活动海报，毛绒吉祥物搭配应用卡片式边框。"
+      }
     },
     {
       "slug": "pop-bubble-letter-photo-poster-style",
-      "summary": "Fashion photo posters framed by candy-colored bubble letters."
+      "summary": "Fashion photo posters framed by candy-colored bubble letters.",
+      "summary_i18n": {
+        "zh-CN": "时尚摄影海报，四周环绕糖果色泡泡字。"
+      }
     },
     {
       "slug": "soft-analog-future-editorial-poster-style",
-      "summary": "Quiet analog-future editorials with grids and retro technology."
+      "summary": "Quiet analog-future editorials with grids and retro technology.",
+      "summary_i18n": {
+        "zh-CN": "安静的模拟未来编辑视觉，搭配网格和复古科技元素。"
+      }
     },
     {
       "slug": "subway-doodle-photo-hybrid-style",
-      "summary": "Subway photos overlaid with social-media-style cartoon doodles and handwritten notes."
+      "summary": "Subway photos overlaid with social-media-style cartoon doodles and handwritten notes.",
+      "summary_i18n": {
+        "zh-CN": "地铁照片，叠加社交媒体风的卡通涂鸦和手写注记。"
+      }
     },
     {
       "slug": "tokyo-kawaii-travel-collage-poster-style",
-      "summary": "Maximal Tokyo travel collages with manga bubbles and stickers."
+      "summary": "Maximal Tokyo travel collages with manga bubbles and stickers.",
+      "summary_i18n": {
+        "zh-CN": "极繁东京旅行拼贴，搭配漫画对话框和贴纸。"
+      }
     },
     {
       "slug": "urban-transit-doodle-diary-style",
-      "summary": "Public-space photos remixed with bold foreground gestures and travel diary notes."
+      "summary": "Public-space photos remixed with bold foreground gestures and travel diary notes.",
+      "summary_i18n": {
+        "zh-CN": "公共空间照片，加入醒目的前景手势和旅行日记注记重新演绎。"
+      }
     },
     {
       "slug": "y2k-grunge-hiphop-cutout-poster-style",
-      "summary": "Y2K hip-hop collage posters with acid type and photocopy grit."
+      "summary": "Y2K hip-hop collage posters with acid type and photocopy grit.",
+      "summary_i18n": {
+        "zh-CN": "Y2K 嘻哈拼贴海报，酸性风字体搭配复印颗粒。"
+      }
     }
   ]
 }
