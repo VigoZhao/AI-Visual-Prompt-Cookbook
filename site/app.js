@@ -1,5 +1,97 @@
 const data = window.COOKBOOK_STYLES || { styles: [], categories: [], styleCount: 0 };
 
+// styles-data.js only carries what the cards need (see scripts/build-pages-mvp.py).
+// Paths are rebuilt from the slug here; search and drawer fields arrive from
+// styles-detail.json, and each style.json is fetched when it is first needed.
+function expandStyle(style) {
+  const slug = style.slug;
+  style.preview16 = `../styles/${slug}/preview-16x9.jpg`;
+  style.preview9 = `../styles/${slug}/preview-9x16.jpg`;
+  style.thumb16 = `../assets/thumbs/${slug}-16x9.jpg`;
+  style.styleJson = `../styles/${slug}/style.json`;
+  style.copyPromptDoc = `../docs/copy-prompts/${slug}.md`;
+  style.folder = `../styles/${slug}/`;
+  style.tags = style.tags || [];
+  style.samples = (style.samples || []).map((index) => {
+    const stem = String(index + 1).padStart(2, "0");
+    return {
+      index,
+      img16: `../assets/samples/${slug}/${stem}-16x9.webp`,
+      img9: `../assets/samples/${slug}/${stem}-9x16.webp`,
+    };
+  });
+}
+
+data.styles.forEach(expandStyle);
+const stylesBySlug = new Map(data.styles.map((style) => [style.slug, style]));
+
+let detailDataReady = false;
+let detailDataPromise = null;
+
+// Search text, anchors, variables, ratios and similar styles for every style.
+function loadDetailData() {
+  if (!detailDataPromise) {
+    detailDataPromise = fetch(data.detailUrl || "styles-detail.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`styles-detail.json: ${response.status}`);
+        return response.json();
+      })
+      .then((extra) => {
+        data.zhTerms = extra.zhTerms || {};
+        for (const [slug, fields] of Object.entries(extra.styles || {})) {
+          const style = stylesBySlug.get(slug);
+          if (style) Object.assign(style, fields);
+        }
+        detailDataReady = true;
+        // Results shown while this was missing searched card text only; refresh them.
+        if (state.query.trim()) renderResults();
+      })
+      .catch((error) => {
+        detailDataPromise = null;
+        throw error;
+      });
+  }
+  return detailDataPromise;
+}
+
+const jsonTextPromises = new Map();
+
+function loadJsonText(style) {
+  if (typeof style.jsonText === "string") return Promise.resolve(style.jsonText);
+  let promise = jsonTextPromises.get(style.slug);
+  if (!promise) {
+    promise = fetch(style.styleJson)
+      .then((response) => {
+        if (!response.ok) throw new Error(`${style.styleJson}: ${response.status}`);
+        return response.text();
+      })
+      .then((text) => {
+        style.jsonText = text;
+        return text;
+      })
+      .catch((error) => {
+        jsonTextPromises.delete(style.slug);
+        throw error;
+      });
+    jsonTextPromises.set(style.slug, promise);
+  }
+  return promise;
+}
+
+function isStyleReady(style) {
+  return detailDataReady && typeof style.jsonText === "string";
+}
+
+function loadStyle(style) {
+  if (isStyleReady(style)) return Promise.resolve(hydrate(style));
+  return Promise.all([loadDetailData(), loadJsonText(style)]).then(() => hydrate(style));
+}
+
+// Run make() now if the style is loaded, otherwise once it is.
+function whenStyleReady(style, make) {
+  return isStyleReady(style) ? make() : loadStyle(style).then(make);
+}
+
 const RESERVED_HASHES = new Set(["", "curator", "featuredTitle", "galleryTitle", "howto"]);
 const REPO_URL = "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook";
 const CJK = /[\u3400-\u9fff]/;
@@ -194,12 +286,13 @@ function termPattern(term) {
 
 function haystackFor(style) {
   // Variable names are left out on purpose: every style declares PRODUCT_OR_PROP etc.
-  if (!style.haystack) {
-    style.haystack = normalize(
-      [style.name, style.slug, style.category, style.description, style.summary, style.anchors.join(" "), style.tags.join(" ")].join(" "),
-    );
-  }
-  return style.haystack;
+  if (style.haystack) return style.haystack;
+  const haystack = normalize(
+    [style.name, style.slug, style.category, style.description, style.summary || "", (style.anchors || []).join(" "), style.tags.join(" ")].join(" "),
+  );
+  // Only cache once styles-detail.json has added the summary and anchors.
+  if (detailDataReady) style.haystack = haystack;
+  return haystack;
 }
 
 // Each query word becomes a group of alternatives; a style must match every group.
@@ -300,7 +393,7 @@ function miniCards(slugs, activeSlug = "", family = null) {
 }
 
 function findStyle(slug) {
-  return data.styles.find((style) => style.slug === slug);
+  return stylesBySlug.get(slug);
 }
 
 function hydrate(style) {
@@ -420,6 +513,7 @@ function shortCopyPrompt(style, example, ratio) {
   return lines.join("\n").trim();
 }
 
+// Needs the style loaded first (see loadStyle).
 function selectionFor(slug) {
   const style = hydrate(findStyle(slug));
   if (!style) return null;
@@ -439,12 +533,14 @@ function selectionFor(slug) {
 
 function cardTemplate(style, featured = false, collapsed = false) {
   const cardClass = featured ? "style-card featured" : "style-card";
+  // Featured cards sit near the top of the page, so their images load right away.
+  const loading = featured ? "eager" : "lazy";
   const family = collapsed ? familyOf(style) : null;
   const familyBadge = family ? `<span class="family-badge">${family.members.length} sets</span>` : "";
   return `
     <article class="${cardClass}" data-slug="${escapeHtml(style.slug)}">
       <button class="preview-button" type="button" data-open-detail="${escapeHtml(style.slug)}" aria-label="Open ${escapeHtml(style.name)}">
-        <img src="${escapeHtml(style.thumb16 || style.preview16)}" alt="${escapeHtml(style.name)} preview" width="640" height="360" loading="lazy">
+        <img src="${escapeHtml(style.thumb16 || style.preview16)}" alt="${escapeHtml(style.name)} preview" width="640" height="360" loading="${loading}" decoding="async">
         ${style.samples && style.samples.length > 1 ? `<span class="sample-badge">${style.samples.length} examples</span>` : ""}
         ${familyBadge}
       </button>
@@ -491,6 +587,16 @@ function renderFeatured() {
 }
 
 function renderGrid() {
+  // Searching needs the summaries and anchors from styles-detail.json; wait for them
+  // (usually already here), or search the card text alone if they fail to load.
+  if (state.query.trim() && !detailDataReady) {
+    loadDetailData().then(renderGrid, renderResults);
+    return;
+  }
+  renderResults();
+}
+
+function renderResults() {
   const styles = visibleStyles();
   const filtering = isFiltering();
   const cards = filtering ? styles : collapseFamilies(styles);
@@ -700,15 +806,60 @@ function setDetailOpen(open) {
 
 function renderDetail() {
   const style = findStyle(detailState.slug);
-  if (!style) return;
+  if (!style || !isStyleReady(style)) return;
   const scroll = detailSheet ? detailSheet.scrollTop : 0;
   detailContent.innerHTML = detailTemplate(style);
   if (detailSheet) detailSheet.scrollTop = scroll;
 }
 
+let detailRequest = 0;
+
+// Shown while style.json loads; the preview images start downloading right away.
+function detailPlaceholder(style, message) {
+  const sample = sampleFor(style, 0);
+  return `
+    <div class="detail-content">
+      <span class="category-label">${escapeHtml(style.category)}</span>
+      <h2>${escapeHtml(style.name)}</h2>
+      <p>${escapeHtml(style.summary || style.description)}</p>
+      <p class="empty-note" role="status">${message}</p>
+      <div class="detail-images">
+        <figure class="preview-frame">
+          <img src="${escapeHtml(sample ? sample.img16 : style.preview16)}" alt="${escapeHtml(style.name)}, 16:9">
+        </figure>
+        <figure class="preview-frame preview-frame--portrait">
+          <img src="${escapeHtml(sample ? sample.img9 : style.preview9)}" alt="${escapeHtml(style.name)}, 9:16">
+        </figure>
+      </div>
+    </div>
+  `;
+}
+
 function openDetail(slug, options = {}) {
   const style = findStyle(slug);
   if (!style) return;
+  const request = ++detailRequest;
+  if (!isStyleReady(style)) {
+    // Open the drawer at once and fill it when style.json arrives.
+    detailState.slug = "";
+    detailContent.innerHTML = detailPlaceholder(style, "Loading…");
+    if (detailSheet) detailSheet.scrollTop = 0;
+    setDetailOpen(true);
+    if (!options.fromUrl) writeStyleUrl(slug, options.replace);
+    loadStyle(style).then(
+      () => {
+        if (request === detailRequest) openDetail(slug, { fromUrl: true });
+      },
+      () => {
+        if (request !== detailRequest) return;
+        detailContent.innerHTML = detailPlaceholder(
+          style,
+          `Could not load this style. Check your connection and try again, or <a href="${escapeHtml(style.styleJson)}">open style.json</a>.`,
+        );
+      },
+    );
+    return;
+  }
   hydrate(style);
   const sameStyle = detailState.slug === slug && detailPanel.classList.contains("is-open");
   detailState.slug = slug;
@@ -726,6 +877,7 @@ function openDetail(slug, options = {}) {
 }
 
 function closeDetail(options = {}) {
+  detailRequest++;
   setDetailOpen(false);
   detailState.slug = "";
   if (!options.fromUrl) writeStyleUrl("", options.replace);
@@ -800,7 +952,44 @@ function fallbackCopy(text) {
   }
 }
 
-async function copyText(text, message) {
+function copySucceeded(message) {
+  const text = typeof message === "function" ? message() : message;
+  showToast(`✓ ${text}`, { withStar: shouldAskForStar() });
+}
+
+let latestCopyId = 0;
+
+// source is the text, or a promise of it while the style is still loading.
+async function copyText(source, message) {
+  const copyId = ++latestCopyId;
+  let text = typeof source === "string" ? source : null;
+  if (text === null) {
+    // Give the clipboard the pending text so Safari still counts this as the click's copy.
+    if (window.isSecureContext && navigator.clipboard && navigator.clipboard.write && typeof ClipboardItem !== "undefined") {
+      try {
+        const blob = Promise.resolve(source).then((value) => new Blob([value], { type: "text/plain" }));
+        blob.catch(() => {}); // A load failure is reported below, not as an unhandled rejection.
+        await Promise.race([
+          navigator.clipboard.write([new ClipboardItem({ "text/plain": blob })]),
+          new Promise((_, reject) => {
+            window.setTimeout(() => reject(new Error("clipboard timeout")), 10000);
+          }),
+        ]);
+        copySucceeded(message);
+        return;
+      } catch {
+        // Fall back to waiting for the text and copying it the usual way.
+      }
+    }
+    try {
+      text = await source;
+    } catch {
+      if (copyId === latestCopyId) showToast("Could not load this style. Check your connection and try again.");
+      return;
+    }
+    // A newer copy started while this one waited; don't overwrite it.
+    if (copyId !== latestCopyId) return;
+  }
   let copied = false;
   if (navigator.clipboard && window.isSecureContext) {
     try {
@@ -826,31 +1015,70 @@ async function copyText(text, message) {
     showToast("Copy failed. Please copy the text manually.");
     return;
   }
-  showToast(`✓ ${message}`, { withStar: shouldAskForStar() });
+  copySucceeded(message);
 }
 
 async function copyJson(slug) {
   const style = findStyle(slug);
   if (!style) return;
-  await copyText(style.jsonText, `Copied ${style.name} style.json`);
+  const source = typeof style.jsonText === "string" ? style.jsonText : loadJsonText(style);
+  await copyText(source, `Copied ${style.name} style.json`);
 }
 
 async function copyFilled(slug) {
-  const selection = selectionFor(slug);
-  if (!selection) return;
+  const style = findStyle(slug);
+  if (!style) return;
+  let ratio = "";
   await copyText(
-    filledPrompt(selection.style, selection.example, selection.ratio),
-    `Copied ${selection.style.name} text prompt (${selection.ratio})`,
+    whenStyleReady(style, () => {
+      const selection = selectionFor(slug);
+      ratio = selection.ratio;
+      return filledPrompt(selection.style, selection.example, selection.ratio);
+    }),
+    () => `Copied ${style.name} text prompt (${ratio})`,
   );
 }
 
 async function copyPrompt(slug) {
-  const selection = selectionFor(slug);
-  if (!selection) return;
+  const style = findStyle(slug);
+  if (!style) return;
   await copyText(
-    shortCopyPrompt(selection.style, selection.example, selection.ratio),
-    `Copied short brief for ${selection.style.name}`,
+    whenStyleReady(style, () => {
+      const selection = selectionFor(slug);
+      return shortCopyPrompt(selection.style, selection.example, selection.ratio);
+    }),
+    `Copied short brief for ${style.name}`,
   );
+}
+
+// Start loading a style as soon as the visitor points at, focuses or touches it,
+// so it is usually ready by the time they click.
+const PREFETCH_TARGET = "[data-slug], [data-open-detail], [data-copy-json], [data-copy-filled], [data-copy-prompt]";
+let hoverTimer = 0;
+
+function slugAt(target) {
+  const element = target instanceof Element ? target.closest(PREFETCH_TARGET) : null;
+  if (!element) return "";
+  const { slug, openDetail: open, copyJson: json, copyFilled: filled, copyPrompt: prompt } = element.dataset;
+  return slug || open || json || filled || prompt || "";
+}
+
+function prefetchStyle(slug) {
+  const style = findStyle(slug);
+  if (style && !isStyleReady(style)) loadStyle(style).catch(() => {});
+}
+
+document.addEventListener("pointerover", (event) => {
+  window.clearTimeout(hoverTimer);
+  const slug = slugAt(event.target);
+  if (slug) hoverTimer = window.setTimeout(() => prefetchStyle(slug), 80);
+});
+
+for (const type of ["pointerdown", "touchstart", "focusin"]) {
+  document.addEventListener(type, (event) => {
+    const slug = slugAt(event.target);
+    if (slug) prefetchStyle(slug);
+  }, { passive: true });
 }
 
 function syncDetailFromUrl() {
@@ -945,6 +1173,10 @@ document.addEventListener("keydown", (event) => {
 window.addEventListener("hashchange", syncDetailFromUrl);
 window.addEventListener("popstate", syncDetailFromUrl);
 
+searchInput.addEventListener("focus", () => {
+  loadDetailData().catch(() => {});
+});
+
 searchInput.addEventListener("input", () => {
   state.query = searchInput.value;
   renderGrid();
@@ -961,3 +1193,7 @@ renderFeatured();
 renderGrid();
 syncDetailFromUrl();
 loadStarCount();
+
+// Fetch the search and drawer data once the first screen has loaded.
+if (document.readyState === "complete") loadDetailData().catch(() => {});
+else window.addEventListener("load", () => loadDetailData().catch(() => {}), { once: true });
