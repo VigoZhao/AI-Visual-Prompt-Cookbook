@@ -1,8 +1,78 @@
 # Style Catalog — Full Details
 
-Complete descriptions and all file links for each of the 344 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
+Complete descriptions and all file links for each of the 351 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
 
 [← Back to README](../README.md)
+
+### December Moods
+
+<a href="../styles/december-moods"><img src="../assets/thumbs/december-moods-16x9.jpg" width="720" alt="December Moods preview"></a>
+
+Chromatic Gesture Characters posters about December moods: a figure built from a few big colour shapes on off-white paper, where the sense organ that belongs to the mood is drawn largest (an eavesdropping ear, a nose that smells pie, a yawning mouth, feet sticking out of a short blanket). Instantly readable and friendly, never grotesque. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.
+
+Files: [style.json](../styles/december-moods/style.json) · [Copy Prompt](copy-prompts/december-moods.md) · [16:9 preview](../styles/december-moods/preview-16x9.jpg) · [9:16 preview](../styles/december-moods/preview-9x16.jpg) · [Folder](../styles/december-moods)
+
+---
+
+### December Oversized
+
+<a href="../styles/december-oversized"><img src="../assets/thumbs/december-oversized-16x9.jpg" width="720" alt="December Oversized preview"></a>
+
+Chromatic Gesture Characters posters about small December moments: a figure built from a few big colour shapes on off-white paper, where the hand or body part doing the job is drawn gigantic and the object it deals with is tiny. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.
+
+Files: [style.json](../styles/december-oversized/style.json) · [Copy Prompt](copy-prompts/december-oversized.md) · [16:9 preview](../styles/december-oversized/preview-16x9.jpg) · [9:16 preview](../styles/december-oversized/preview-9x16.jpg) · [Folder](../styles/december-oversized)
+
+---
+
+### Small Comforts
+
+<a href="../styles/small-comforts"><img src="../assets/thumbs/small-comforts-16x9.jpg" width="720" alt="Small Comforts preview"></a>
+
+Warm, cute everyday-life risograph posters about winter comforts: one ordinary person at normal size does a small cosy thing while exactly one winter object is absurdly oversized (a scarf, a quilt, a mandarin, a sock). Three inks on cream paper (warm orange, olive green, near-black details), brown only where orange overprints olive, and one tiny two-line black label.
+
+Files: [style.json](../styles/small-comforts/style.json) · [Copy Prompt](copy-prompts/small-comforts.md) · [16:9 preview](../styles/small-comforts/preview-16x9.jpg) · [9:16 preview](../styles/small-comforts/preview-9x16.jpg) · [Folder](../styles/small-comforts)
+
+---
+
+### Said vs. Did
+
+<a href="../styles/said-vs-did"><img src="../assets/thumbs/said-vs-did-16x9.jpg" width="720" alt="Said vs. Did preview"></a>
+
+Warm, funny everyday-life risograph posters about year-end claims: one small deadpan person poses with the proof of what they say they did this year, while their gigantic cobalt blue shadow shows what they actually did. Three inks on cream paper, and one tiny label that is the claim, plus the year.
+
+Files: [style.json](../styles/said-vs-did/style.json) · [Copy Prompt](copy-prompts/said-vs-did.md) · [16:9 preview](../styles/said-vs-did/preview-16x9.jpg) · [9:16 preview](../styles/said-vs-did/preview-9x16.jpg) · [Folder](../styles/said-vs-did)
+
+---
+
+### December Oversized 2
+
+<a href="../styles/december-oversized-2"><img src="../assets/thumbs/december-oversized-2-16x9.jpg" width="720" alt="December Oversized 2 preview"></a>
+
+Chromatic Gesture Characters posters about small December moments: a figure built from a few big colour shapes on off-white paper, where the one body part doing the job is drawn gigantic and the object it deals with is tiny. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.
+
+Files: [style.json](../styles/december-oversized-2/style.json) · [Copy Prompt](copy-prompts/december-oversized-2.md) · [16:9 preview](../styles/december-oversized-2/preview-16x9.jpg) · [9:16 preview](../styles/december-oversized-2/preview-9x16.jpg) · [Folder](../styles/december-oversized-2)
+
+---
+
+### On My Way
+
+<a href="../styles/on-my-way"><img src="../assets/thumbs/on-my-way-16x9.jpg" width="720" alt="On My Way preview"></a>
+
+Warm, funny everyday-life risograph posters about the small lies we text: one small deadpan person, fully dressed, calmly types on a phone while their gigantic cobalt blue shadow shows where they really still are (asleep, in the shower, half dressed, on the sofa). Three inks on cream paper, and one tiny label that is the message they just sent, plus the time.
+
+Files: [style.json](../styles/on-my-way/style.json) · [Copy Prompt](copy-prompts/on-my-way.md) · [16:9 preview](../styles/on-my-way/preview-16x9.jpg) · [9:16 preview](../styles/on-my-way/preview-9x16.jpg) · [Folder](../styles/on-my-way)
+
+---
+
+### Honest Shadows
+
+<a href="../styles/honest-shadows"><img src="../assets/thumbs/honest-shadows-16x9.jpg" width="720" alt="Honest Shadows preview"></a>
+
+Warm, funny everyday-life risograph posters: one small deadpan person does something boring and well-behaved while their gigantic cobalt blue shadow does what they would really like to be doing. Three inks on cream paper, and one tiny label that states the boring reality.
+
+Files: [style.json](../styles/honest-shadows/style.json) · [Copy Prompt](copy-prompts/honest-shadows.md) · [16:9 preview](../styles/honest-shadows/preview-16x9.jpg) · [9:16 preview](../styles/honest-shadows/preview-9x16.jpg) · [Folder](../styles/honest-shadows)
+
+---
 
 ### Tourney Cover
 

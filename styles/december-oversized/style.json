@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "December Oversized",
+  "style_slug": "december-oversized",
+  "style_summary": "Chromatic Gesture Characters posters about small December moments: a figure built from a few big colour shapes on off-white paper, where the hand or body part doing the job is drawn gigantic and the object it deals with is tiny. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact small caption, 2 to 4 words",
+    "SUBJECT": "The figure: hair, clothing colours, posture and mood",
+    "SUBJECT_ACTION": "The one body part drawn gigantic, what it is doing and the tiny object it touches",
+    "DESIGN_DIRECTION": "Where the figure and the giant body part sit, what is cropped, caption position and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One idea per image: the body part that does the job is drawn gigantic; the object it deals with is tiny and at true scale.",
+    "[CORE] Figures are built from a few bold asymmetric cut-paper-like shapes: broad curves, wedges and rounded folded masses. Anatomy is elastically exaggerated but connected and legible.",
+    "[CORE] Palette on neutral off-white paper #F3F1EB: hot pink #F553D2 shifting into coral red #F42726 for exposed skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes.",
+    "[CORE] Economical faces: black eye or eyelid marks, brows and a small mouth. No white eye shapes, no detailed modelling. The head is small.",
+    "[CORE] Matte screen-print finish: fine low-contrast stipple inside colour blocks, smooth local pink-to-coral gradients, soft darkening only at overlaps. Clean contours; no glossy 3D or toy shading.",
+    "[CORE] Exactly one small bold black uppercase grotesk caption of 2 to 4 words in free paper. No other wording.",
+    "[FLEX] Which body part is enlarged changes per case: an arm reaching for the alarm clock, a finger closing a laptop, two hands hugging a badly wrapped gift, a hand holding a remote.",
+    "[FLEX] Posture, crop and viewpoint change per case; the giant part may bleed off an edge. Caption position moves to whichever corner is free.",
+    "[FLEX] Small seasonal props are allowed when they are the object of the action: an alarm clock, a laptop, a gift with a cream ribbon, a remote control. A huge duvet or blanket in cobalt or emerald may cover the rest of the body."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos, shop names or readable screens.",
+    "More than one enlarged body part in the same picture, or an enlarged head.",
+    "White eye shapes, realistic faces, realistic skin, glossy 3D or toy rendering.",
+    "Santa figures, religious imagery or licensed holiday characters.",
+    "Extra captions, speech bubbles, arrows, signatures, watermarks, platform marks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No new reference images. The series applies the house style Chromatic Gesture Characters to December moments.",
+      "mechanism": "Scale follows effort: whatever part of the body is doing the work takes over the picture.",
+      "print_language": "Flat editorial screen-print: big colour shapes, local pink-to-coral gradients, fine stipple, one quiet caption."
+    },
+    "energy": {
+      "density": "About 50 to 65 percent active, the rest calm off-white paper",
+      "layering": "Paper, a few interlocking colour masses, one tiny object, one caption",
+      "disorder": "Fine print stipple only; contours stay clean",
+      "tension": "Scale contrast between one gigantic body part and one tiny object"
+    },
+    "signature": {
+      "three_second_test": "Cover the caption and the action still reads from the giant body part alone.",
+      "label_logic": "The caption is a short phrase people say to themselves in December (FIVE MORE MINUTES). It names the moment, not the picture."
+    },
+    "series_constants": "Off-white paper, pink-to-coral skin, cobalt and emerald clothing, one gigantic body part, one tiny object, one small black caption."
+  },
+  "composition": {
+    "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+    "structure": "The giant body part crosses most of the canvas, often on a diagonal, and leads the eye to the tiny object. The small head sits at one end. 16:9 lays the same gesture out across the width.",
+    "contact": "The contact between the giant part and the tiny object must be visible; the face is never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one caption of 2 to 4 words on one line, small, in free paper near a corner, spelled exactly, once, no punctuation."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "hot_pink": "#F553D2",
+    "coral_red": "#F42726",
+    "cobalt_blue": "#293EA1",
+    "emerald": "#13785D",
+    "near_black": "#0E0F0E"
+  },
+  "image_treatment": "Flat expressive editorial screen-print: fine low-contrast ink grain inside colour and black forms, nearly plain paper, local soft pink-to-coral gradients and restrained darkening at overlaps. No global 3D volume, no toy gloss.",
+  "design_rules": [
+    "Enlarge exactly one body part: the one doing the job.",
+    "Keep the object tiny and at true scale.",
+    "Build the figure from a few large shapes; no small details on clothing.",
+    "Skin is pink to coral; clothing is cobalt and emerald only.",
+    "A set of four never repeats the enlarged body part."
+  ],
+  "do": [
+    "Let the giant part bleed off an edge when it helps the gesture.",
+    "Pick moments a stranger recognises in one second.",
+    "Check the caption spelling at full resolution."
+  ],
+  "avoid": [
+    "Enlarging the head or several parts at once.",
+    "White eyes, realistic anatomy, glossy 3D.",
+    "Extra props, extra words, seasonal clichés as decoration."
+  ],
+  "prompt_template": "Create ONE finished {ASPECT_RATIO} editorial art poster on neutral off-white paper #F3F1EB; if 16:9, compose it natively as a wide landscape. FIGURE: {SUBJECT} Built from a few bold cut-paper-like shapes: hot pink #F553D2 shifting into coral red #F42726 for skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes. THE EXAGGERATION: {SUBJECT_ACTION} Everything else stays small; the object involved is tiny and at true scale. LAYOUT: {DESIGN_DIRECTION} Calm empty paper around the figure, at most one thin ground line. TEXT: exactly \"{MAIN_TEXT}\" once, small bold black uppercase grotesk caption in free paper, no punctuation. No other words or logos. PRINT FINISH: crisp cut-shape contours, flat broad colour masses, smooth local pink-to-coral gradients, soft darkening only at overlaps, fine low-contrast print stipple. No glossy 3D, no toy shading, no realistic anatomy, no white eye shapes. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "white sclera, glossy 3D toy, realistic anatomy, realistic skin, clothing seams, clutter, arrows, speech bubble, extra wording, misspelled caption, brand, logo, watermark, signature, disconnected hands, extra limbs, more than one exaggerated body part, grotesque or scary distortion, coarse distressed texture, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "five-more-minutes",
+      "values": {
+        "MAIN_TEXT": "FIVE MORE MINUTES",
+        "SUBJECT": "A person with dark wavy hair asleep on a cream pillow, eyes closed, smiling, buried under a huge cobalt duvet.",
+        "SUBJECT_ACTION": "one arm is gigantic and impossibly long, stretching out from under the duvet to press a tiny green alarm clock with one fingertip.",
+        "DESIGN_DIRECTION": "In 9:16: the head at the bottom left, the duvet filling the bottom half, the pink arm rising diagonally to the alarm clock near the top right; caption in the top left corner. In 16:9: the head at the top left, the duvet filling the left and bottom, the pink arm stretching across the width to the alarm clock at the bottom right; caption on the right, above the arm."
+      }
+    },
+    {
+      "case_name": "out-of-office",
+      "values": {
+        "MAIN_TEXT": "OUT OF OFFICE",
+        "SUBJECT": "A person with short black hair leaning back with one hand behind their head, eyes closed, smiling, in an emerald top and cobalt trousers, black shoes.",
+        "SUBJECT_ACTION": "one hand is gigantic and a single huge finger presses a tiny cream laptop shut on the floor.",
+        "DESIGN_DIRECTION": "In 9:16: the figure reclines at the top left; the giant finger comes down the right side to the laptop at the bottom centre; caption at the left edge, mid height. In 16:9: the figure reclines at the left; the arm extends to the right into the giant hand, the finger pressing the laptop at the bottom right; caption in the top right corner, in two lines."
+      }
+    },
+    {
+      "case_name": "wrap-it-anyway",
+      "values": {
+        "MAIN_TEXT": "WRAP IT ANYWAY",
+        "SUBJECT": "A woman with curly black hair, smiling with her tongue out, in a cobalt sweater, her small head peeking over the top of the gift.",
+        "SUBJECT_ACTION": "her two hands are huge and hug a gigantic lumpy gift wrapped in crumpled emerald paper, tied with a thin cream ribbon and a bow, one loose ribbon end trailing away.",
+        "DESIGN_DIRECTION": "In 9:16: the gift fills the centre and bottom, the head at the top, the hands wrapping around the front, the ribbon end curling at the bottom right; caption in the top right corner. In 16:9: the gift fills the left and centre, the head at the top, the ribbon end trailing off the right edge; caption on the right, in two lines."
+      }
+    },
+    {
+      "case_name": "one-more-episode",
+      "values": {
+        "MAIN_TEXT": "ONE MORE EPISODE",
+        "SUBJECT": "A person with a black hair bun, wide awake eyes, wrapped up completely in a huge emerald blanket so that only the small pink face peeks out.",
+        "SUBJECT_ACTION": "one hand is gigantic and comes out of the blanket holding a tiny cobalt remote control, a soft cream beam of screen light falling across it.",
+        "DESIGN_DIRECTION": "In 9:16: the blanket fills the canvas from the bottom, the face at the top left, the giant hand at the right pointing the remote off the right edge; caption in the top right corner. In 16:9: the blanket rolls across the full width, the face at the top centre, the giant hand at the right holding the remote; caption at the top, right of the face, in two lines."
+      }
+    }
+  ]
+}

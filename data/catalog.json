@@ -1,25 +1,74 @@
 {
   "featured": [
     {
-      "slug": "tourney-cover"
+      "slug": "december-moods"
     },
     {
-      "slug": "thread-bloom"
+      "slug": "december-oversized"
     },
     {
-      "slug": "loudmouth-gig-ink-h3"
+      "slug": "small-comforts"
     },
     {
-      "slug": "roughhouse-pop-h3"
+      "slug": "said-vs-did"
     },
     {
-      "slug": "modular-current-print"
+      "slug": "december-oversized-2"
     },
     {
-      "slug": "scarlet-ink-operative-dossiers"
+      "slug": "on-my-way"
     }
   ],
   "styles": [
+    {
+      "slug": "december-moods",
+      "summary": "Geometric colour-block character posters of December moods: the sense organ behind each mood is drawn largest, in hot pink, cobalt and emerald with one small black caption.",
+      "summary_i18n": {
+        "zh-CN": "十二月情绪主题的几何色块角色海报，把对应情绪的感官器官画得最大，亮粉、钴蓝、翠绿配一行小黑字。"
+      }
+    },
+    {
+      "slug": "december-oversized",
+      "summary": "Colour-block character posters of small December moments: a gigantic hand or body part handles one tiny object, in hot pink, cobalt and emerald on off-white paper.",
+      "summary_i18n": {
+        "zh-CN": "十二月小瞬间的色块角色海报，一只巨大的手或身体部位对付一个极小的物件，亮粉、钴蓝、翠绿印在米白纸上。"
+      }
+    },
+    {
+      "slug": "small-comforts",
+      "summary": "Cosy three-ink risograph posters of winter comforts: an ordinary person beside one absurdly oversized scarf, quilt, mandarin or sock, in warm orange and olive on cream.",
+      "summary_i18n": {
+        "zh-CN": "冬日小确幸的三色孔版印刷海报，普通人身边只有一件被放大到离谱的围巾、被子、橘子或袜子，暖橙与橄榄绿印在奶油色纸上。"
+      }
+    },
+    {
+      "slug": "said-vs-did",
+      "summary": "Funny three-ink risograph posters of year-end claims: a small deadpan person poses with proof while a giant cobalt shadow shows what they actually did.",
+      "summary_i18n": {
+        "zh-CN": "年终总结主题的三色孔版印刷海报，面无表情的小人摆出“证据”，巨大的钴蓝影子却照出今年真正干了什么。"
+      }
+    },
+    {
+      "slug": "december-oversized-2",
+      "summary": "Second set of December colour-block character posters: one gigantic body part does the job on a tiny object, from gift runs to tangled lights, with a small black caption.",
+      "summary_i18n": {
+        "zh-CN": "十二月色块角色海报第二组，一个巨大的身体部位对付极小的物件，从最后一刻买礼物到解灯串，配一行小黑字。"
+      }
+    },
+    {
+      "slug": "on-my-way",
+      "summary": "Funny three-ink risograph posters about the small lies we text: a dressed, deadpan person types while a giant cobalt shadow shows where they really still are.",
+      "summary_i18n": {
+        "zh-CN": "关于消息里小谎话的三色孔版印刷海报，穿戴整齐的小人淡定打字，巨大的钴蓝影子却露出他其实还在哪里。"
+      }
+    },
+    {
+      "slug": "honest-shadows",
+      "summary": "Warm three-ink risograph posters: a small deadpan person behaves while a gigantic cobalt blue shadow does what they would rather do, with one tiny label stating the boring reality.",
+      "summary_i18n": {
+        "zh-CN": "温暖幽默的三色孔版印刷海报，面无表情的小人规规矩矩，巨大的钴蓝影子却在做他真正想做的事，配一个陈述无聊现实的小标签。"
+      }
+    },
     {
       "slug": "tourney-cover",
       "summary": "Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines.",

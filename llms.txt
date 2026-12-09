@@ -1,6 +1,6 @@
 # AI Visual Prompt Cookbook
 
-> 344 plug-and-play visual style packs for AI image generation (Nano Banana Pro, GPT Image 2, Midjourney, ChatGPT, Gemini, Claude).
+> 351 plug-and-play visual style packs for AI image generation (Nano Banana Pro, GPT Image 2, Midjourney, ChatGPT, Gemini, Claude).
 > Each style is one structured style.json: paste it into an LLM image workflow, replace the variables, keep the look.
 
 Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook
@@ -98,6 +98,13 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Type Posters
 
+- [December Moods](https://prompts.vigocreativeai.com/site/styles/december-moods/): Geometric colour-block character posters of December moods: the sense organ behind each mood is drawn largest, in hot pink, cobalt and emerald with one small black caption. Raw JSON: https://prompts.vigocreativeai.com/styles/december-moods/style.json
+- [December Oversized](https://prompts.vigocreativeai.com/site/styles/december-oversized/): Colour-block character posters of small December moments: a gigantic hand or body part handles one tiny object, in hot pink, cobalt and emerald on off-white paper. Raw JSON: https://prompts.vigocreativeai.com/styles/december-oversized/style.json
+- [Small Comforts](https://prompts.vigocreativeai.com/site/styles/small-comforts/): Cosy three-ink risograph posters of winter comforts: an ordinary person beside one absurdly oversized scarf, quilt, mandarin or sock, in warm orange and olive on cream. Raw JSON: https://prompts.vigocreativeai.com/styles/small-comforts/style.json
+- [Said vs. Did](https://prompts.vigocreativeai.com/site/styles/said-vs-did/): Funny three-ink risograph posters of year-end claims: a small deadpan person poses with proof while a giant cobalt shadow shows what they actually did. Raw JSON: https://prompts.vigocreativeai.com/styles/said-vs-did/style.json
+- [December Oversized 2](https://prompts.vigocreativeai.com/site/styles/december-oversized-2/): Second set of December colour-block character posters: one gigantic body part does the job on a tiny object, from gift runs to tangled lights, with a small black caption. Raw JSON: https://prompts.vigocreativeai.com/styles/december-oversized-2/style.json
+- [On My Way](https://prompts.vigocreativeai.com/site/styles/on-my-way/): Funny three-ink risograph posters about the small lies we text: a dressed, deadpan person types while a giant cobalt shadow shows where they really still are. Raw JSON: https://prompts.vigocreativeai.com/styles/on-my-way/style.json
+- [Honest Shadows](https://prompts.vigocreativeai.com/site/styles/honest-shadows/): Warm three-ink risograph posters: a small deadpan person behaves while a gigantic cobalt blue shadow does what they would rather do, with one tiny label stating the boring reality. Raw JSON: https://prompts.vigocreativeai.com/styles/honest-shadows/style.json
 - [Loudmouth Gig Ink H3](https://prompts.vigocreativeai.com/site/styles/loudmouth-gig-ink-h3/): Hand-drawn underground gig posters: one giant shouting ink cartoon hero in hot pink, lemon and cyan spot colours, with wobbly marker lettering drawn into the picture. Raw JSON: https://prompts.vigocreativeai.com/styles/loudmouth-gig-ink-h3/style.json
 - [Scarlet Ink Operative Dossiers](https://prompts.vigocreativeai.com/site/styles/scarlet-ink-operative-dossiers/): Segmented scarlet character dossiers: graphite 3D operatives with cream-on-black archive tabs, Swiss rails and local acid-yellow ink evidence marks. Raw JSON: https://prompts.vigocreativeai.com/styles/scarlet-ink-operative-dossiers/style.json
 - [Quiet Vector Operatives](https://prompts.vigocreativeai.com/site/styles/quiet-vector-operatives/): Cool-toned cinematic character dossiers with large quiet fields, strong outlines, restrained technical type and local 3D-to-ink-line transitions, built from four fused sources. Raw JSON: https://prompts.vigocreativeai.com/styles/quiet-vector-operatives/style.json

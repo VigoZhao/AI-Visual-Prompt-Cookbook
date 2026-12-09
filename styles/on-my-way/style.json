@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "On My Way",
+  "style_slug": "on-my-way",
+  "style_summary": "Warm, funny everyday-life risograph posters about the small lies we text: one small deadpan person, fully dressed, calmly types on a phone while their gigantic cobalt blue shadow shows where they really still are (asleep, in the shower, half dressed, on the sofa). Three inks on cream paper, and one tiny label that is the message they just sent, plus the time.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact tiny label in two lines: the message that was just sent, then a time",
+    "SUBJECT": "The small person: hair or hat, red outerwear, bag, typing calmly on a phone",
+    "SUBJECT_ACTION": "Where the shadow really still is and what it is doing there",
+    "DESIGN_DIRECTION": "Person position, shadow direction, bleed edges, label corner and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One idea per image: the person says they are on their way; the shadow shows where they really still are. The shadow never copies the person's pose, and only the shadow moves.",
+    "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the shadow, tomato red #EF4A2B for the person's clothes, near-black #1E1E1E only for hair, tiny eyes, shoes, the phone, a bag and the label.",
+    "[CORE] It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+    "[CORE] One small ordinary adult with the series build: rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone. Fully dressed for outdoors in tomato red, standing still, looking down at a small black phone held in both hands. About one fifth of the canvas height in 9:16, about one third in 16:9.",
+    "[CORE] The shadow is the hero: ONE gigantic flat solid cobalt blue silhouette attached to the person's shoes, with clearly the same hair, filling most of the canvas and bleeding off one or two edges. Details inside it are thin bare-paper lines.",
+    "[CORE] Exactly one tiny bold black sans-serif uppercase label in a free top corner, two lines: the message that was sent, then a time. No headline and no other wording.",
+    "[CORE] Open cream paper with no room; one thin stipple ground line.",
+    "[FLEX] Hair or hat, outerwear, bag and position change per case, while the three inks and the character build stay fixed.",
+    "[FLEX] The place the shadow is still in changes per case (bed, shower, getting dressed, sofa). Small blue accents that belong to it are allowed: Z shapes, water drops, soap bubbles, a music note, steam, a flying sock.",
+    "[FLEX] In 16:9 the shadow starts at the person's shoes on the ground line and stretches sideways. Landscape versions are recomposed natively, never cropped from the vertical."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos, real apps, chat interfaces or readable message bubbles.",
+    "Children; the person is always an ordinary adult.",
+    "A shadow that mirrors the person's pose, a shadow in any colour other than cobalt blue, or more than one shadow.",
+    "Rooms, walls, bathrooms, bedrooms or furniture drawn outside the shadow.",
+    "Headlines, slogans, speech bubbles, captions, signatures, watermarks, platform marks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The series applies the Honest Shadows drawing system to a new rule.",
+      "mechanism": "The shadow tells the truth the text message hides: it is still where the person really is.",
+      "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label, as in Honest Shadows."
+    },
+    "energy": {
+      "density": "About 55 to 65 percent active, the rest calm cream paper",
+      "layering": "Paper, one flat blue shadow with bare-paper line details, the small red person in front, one tiny label",
+      "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+      "tension": "Scale and behaviour contrast: a tiny composed person against a giant shadow that is nowhere near ready"
+    },
+    "signature": {
+      "three_second_test": "Cover the label and it still reads: a small dressed person typing, a huge shadow that is still in bed.",
+      "label_logic": "The label is the lie itself, stated flatly with a time (ON MY WAY 9:02 AM). The image contradicts it."
+    },
+    "series_constants": "Three inks on cream paper, small dressed red person typing on a phone, giant cobalt shadow still somewhere else, one tiny black two-line label, one stipple ground line."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "9:16: person at the bottom, shadow rises behind them and fills the upper three quarters. 16:9: person in the bottom left corner area, shadow stretches from the shoes across the middle and right and bleeds off the right edge.",
+    "contact": "The join between the person's shoes and the shadow must stay visible; the person's face, hands and phone are never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one label in two flush lines (the sent message, then a time), very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once."
+  },
+  "color_palette": {
+    "cobalt_blue": "#2740D9",
+    "tomato_red": "#EF4A2B",
+    "near_black": "#1E1E1E",
+    "cream_paper": "#F3EADB"
+  },
+  "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration that leaves a thin red edge on the blue, fibrous cream paper. No gradients, no photographic texture.",
+  "design_rules": [
+    "The shadow shows a place the person plainly has not left yet.",
+    "The person is fully dressed and calm; only the shadow is busy.",
+    "The shadow keeps the person's hair or hat so the two read as one person.",
+    "Blue belongs to the shadow, red to the person, black to details and the label.",
+    "A set of four never repeats the place the shadow is still in."
+  ],
+  "do": [
+    "Keep the person small and the shadow huge.",
+    "Use messages everyone has sent: on my way, leaving now, five minutes.",
+    "Check the label spelling and the person-to-shadow join at full resolution."
+  ],
+  "avoid": [
+    "A big headline or a mood word as the label.",
+    "A shadow that only enlarges the person's pose.",
+    "Readable chat bubbles or app screens.",
+    "Extra scenery, extra colours, gradients, 3D or photographic rendering."
+  ],
+  "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary adult with a rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. {SUBJECT} THE SHADOW: the person's shadow is ONE gigantic flat solid cobalt blue silhouette, clearly the same person. The shadow does NOT copy the person: {SUBJECT_ACTION} It shows where the person really still is. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, one thin stipple ground line. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines reading {MAIN_TEXT}, very small. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, shadow copying the pose, black or grey shadow, two shadows, room interior, bathroom tiles, bedroom, chat interface, message bubble, app screen, headline, slogan, speech bubble, extra words, misspelled label, logo, brand, child, nudity detail, signature, watermark, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "on-my-way-902am",
+      "values": {
+        "MAIN_TEXT": "\"ON MY WAY\" and \"9:02 AM\"",
+        "SUBJECT": "Messy black hair, a tomato red coat and red trousers, a black shoulder bag, black shoes. The person stands still and types on a small black phone.",
+        "SUBJECT_ACTION": "it is still in bed, fast asleep on its side under a big duvet, hugging a pillow, with three small blue Z shapes above its head.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises to the right and fills the upper three quarters, bleeding off the right edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the middle and right and bleeds off the top and right edges; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "leaving-now-715pm",
+      "values": {
+        "MAIN_TEXT": "\"LEAVING NOW\" and \"7:15 PM\"",
+        "SUBJECT": "A black bob, a tomato red puffer jacket with a striped scarf, red trousers, a small black bag, black shoes. The person stands still and types on a small black phone.",
+        "SUBJECT_ACTION": "it is still in the shower, head covered in foam, mouth wide open singing, under a blue shower head with falling drops, soap bubbles and one music note.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height; the shadow rises to the left and fills the canvas, bleeding off the top and left edges; label in the top right corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes to the right and fills the right half, bleeding off the top and right edges; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "5-min-away-840pm",
+      "values": {
+        "MAIN_TEXT": "\"5 MIN AWAY\" and \"8:40 PM\"",
+        "SUBJECT": "A black beanie, a tomato red duffle coat and red trousers, a black backpack, black shoes. The person stands still and types on a small black phone.",
+        "SUBJECT_ACTION": "it is still getting dressed, hair wild, a toothbrush in its mouth, hopping on one leg while pulling on trousers, one striped sock flying in the air.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises straight up behind them and fills the upper three quarters, bleeding off the top edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the middle and right and bleeds off the top and right edges; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "stuck-in-traffic-630pm",
+      "values": {
+        "MAIN_TEXT": "\"STUCK IN TRAFFIC\" and \"6:30 PM\"",
+        "SUBJECT": "Curly black hair, round glasses, a tomato red jacket and red trousers, a cream tote bag, red shoes. The person stands still and types on a small black phone.",
+        "SUBJECT_ACTION": "it is still on the sofa, slouched deep in the cushions, eating noodles from a bowl with chopsticks, steam rising, a remote control resting on its belly.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises to the right and fills the upper two thirds, bleeding off the right edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the middle and right and bleeds off the top and right edges; label in the top left corner."
+      }
+    }
+  ]
+}

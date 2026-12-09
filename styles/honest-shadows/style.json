@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Honest Shadows",
+  "style_slug": "honest-shadows",
+  "style_summary": "Warm, funny everyday-life risograph posters: one small deadpan person does something boring and well-behaved while their gigantic cobalt blue shadow does what they would really like to be doing. Three inks on cream paper, and one tiny label that states the boring reality.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact tiny label: the boring reality (a time, a place or a number), 2 to 3 words",
+    "SUBJECT": "The small person: hair or hat, red wardrobe, boring pose and the prop in their hands",
+    "SUBJECT_ACTION": "What the shadow does instead: the thing the person would really like to be doing",
+    "DESIGN_DIRECTION": "Person position, shadow direction, bleed edges, label corner and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One idea per image: the person does the boring thing, the shadow does the wanted thing. The shadow never copies the person's pose, and only the shadow moves.",
+    "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the shadow, tomato red #EF4A2B for the person's clothes, near-black #1E1E1E only for hair, tiny eyes, shoes, small props and the label.",
+    "[CORE] It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+    "[CORE] One small ordinary adult with the series build: rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. The person is small: about one fifth of the canvas height in 9:16, about one third in 16:9.",
+    "[CORE] The shadow is the hero of the poster: ONE gigantic flat solid cobalt blue silhouette, attached to the person, with clearly the same body shape, hair or hat, filling most of the canvas and bleeding off one or two edges.",
+    "[CORE] Exactly one tiny bold black sans-serif uppercase label of 2 to 3 words in a free top corner, set in two lines. It names the boring reality; the picture supplies the joke. No headline and no other wording.",
+    "[CORE] Open cream paper with no room and no furniture beyond what the boring action needs; one thin stipple ground line.",
+    "[FLEX] The person's position (bottom left, bottom centre, bottom right), hair or hat, garment type and prop change per case, while the three inks and the character build stay fixed.",
+    "[FLEX] The shadow's action, its direction and which edges it bleeds off change per case. Small blue accents that belong to the shadow's action are allowed (Z shapes, splash drops, speed lines, a cape).",
+    "[FLEX] In 16:9 the shadow starts at the person's shoes on the ground line and stretches sideways across the wall. In 9:16 it may rise from directly behind the person. Landscape versions are recomposed natively, never cropped from the vertical."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos, company names, transit system names or existing characters; no named superhero, emblem or costume details on the caped shadow.",
+    "Children; the person is always an ordinary adult.",
+    "A shadow that mirrors the person's pose, a shadow in any colour other than cobalt blue, or more than one shadow.",
+    "Rooms, walls, windows, train interiors, office interiors or extra props that are not needed to read the boring action.",
+    "Headlines, slogans, speech bubbles, captions, signatures, watermarks, platform marks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The style was written from an idea, not extracted from a reference set.",
+      "mechanism": "An object and its shadow that are not the same thing, after Shigeo Fukuda's shadow works: the shadow tells the truth the object hides.",
+      "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label continue the house style Everyday Riso."
+    },
+    "energy": {
+      "density": "About 55 to 65 percent active, the rest calm cream paper",
+      "layering": "Paper, one flat blue shadow, the small red person in front, one tiny label",
+      "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+      "tension": "Scale and behaviour contrast: a tiny still person against a giant moving shadow cropped by the edges"
+    },
+    "signature": {
+      "three_second_test": "Cover the label and the joke still reads: a small still person, a huge shadow doing something else.",
+      "label_logic": "The label is never a mood word. It is a flat fact of daily life (QUEUE NO. 47, MONDAY 8:59), so the image contradicts it."
+    },
+    "series_constants": "Three inks on cream paper, small deadpan red person, giant cobalt shadow doing something else, one tiny black label, one stipple ground line."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "9:16: person at the bottom, shadow fills the upper three quarters and bleeds off the top or a side. 16:9: person in a bottom corner, shadow stretches sideways from the shoes across the middle and the far side and bleeds off the far edge.",
+    "contact": "The join between person and shadow must stay visible; the person's face, hands and prop are never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one label, 2 to 3 words in two flush lines, very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once."
+  },
+  "color_palette": {
+    "cobalt_blue": "#2740D9",
+    "tomato_red": "#EF4A2B",
+    "near_black": "#1E1E1E",
+    "cream_paper": "#F3EADB"
+  },
+  "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration that leaves a thin red edge on the blue, fibrous cream paper. No gradients, no photographic texture.",
+  "design_rules": [
+    "The shadow's action must be something the person plainly would rather do in that exact situation.",
+    "Only the shadow moves; the person stays still and deadpan.",
+    "The shadow keeps the person's body shape and hair or hat so the two read as one person.",
+    "Blue belongs to the shadow, red to the person, black to details and the label.",
+    "A set of four never repeats a person position or a shadow direction."
+  ],
+  "do": [
+    "Keep the person small and the shadow huge.",
+    "Pick everyday situations a stranger recognises in one second: queues, commutes, desks, chores.",
+    "Check the label spelling and the person-to-shadow join at full resolution."
+  ],
+  "avoid": [
+    "A big headline or a mood word as the label.",
+    "A shadow that only enlarges the person's pose.",
+    "Extra scenery, extra colours, grey halftone fills inside the shadow.",
+    "Gradients, 3D or photographic rendering."
+  ],
+  "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary person with a rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone. {SUBJECT} THE SHADOW: the person's shadow is ONE gigantic flat solid cobalt blue silhouette, clearly the same body shape. The shadow does NOT copy the person: {SUBJECT_ACTION} Only the shadow moves; the person stays still. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, no furniture, only a thin stipple ground line. TEXT: exactly one tiny bold black sans-serif uppercase label reading \"{MAIN_TEXT}\" in two lines, very small. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, shadow copying the pose, black or grey shadow, two shadows, room interior, train interior, extra furniture, headline, slogan, speech bubble, extra words, misspelled label, logo, brand, named superhero emblem, child, signature, watermark, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "queue-no-47",
+      "values": {
+        "MAIN_TEXT": "QUEUE NO. 47",
+        "SUBJECT": "Short black hair, a tomato red buttoned coat, red trousers and black shoes. The person stands perfectly still and bored, holding a small paper queue ticket, arms at their sides.",
+        "SUBJECT_ACTION": "it is dancing wildly, one leg kicked high, both arms thrown wide, head tilted back.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises on the wall behind and fills the upper three quarters, bleeding off the top and side edges; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow starts at their shoes on the ground line and stretches sideways and up across the whole middle and right, bleeding off the top and right edges; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "monday-859",
+      "values": {
+        "MAIN_TEXT": "MONDAY 8:59",
+        "SUBJECT": "Short black hair, a tomato red suit jacket, red trousers, a tiny black tie and black shoes. The person stands stiff and upright, holding a small black briefcase in one hand and a paper coffee cup in the other.",
+        "SUBJECT_ACTION": "it is fast asleep, lying horizontally full length on its side, hugging a pillow that is also solid cobalt blue, with three small blue Z shapes floating above its head.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises behind them and lies across the upper three quarters, bleeding off the right edge; label in the top right corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow starts at their shoes on the ground line and lies along the ground across the whole middle and right, bleeding off the right edge; label in the top right corner."
+      }
+    },
+    {
+      "case_name": "desk-lunch",
+      "values": {
+        "MAIN_TEXT": "DESK LUNCH",
+        "SUBJECT": "Short black bob hair, a tomato red sweater, red trousers and black shoes. The person sits hunched on a small stool at a tiny desk, staring at a small laptop and holding a sandwich.",
+        "SUBJECT_ACTION": "it is diving like a swimmer, body stretched out long, arms pointed forward, legs straight, with a few blue splash drops, clearly the same bob hair.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height; the shadow rises from the stool in a long diagonal across the upper three quarters, bleeding off the top and left edges; label in the top right corner. In 16:9: the person in the bottom right corner area, about one third of the canvas height; the shadow starts at the stool legs on the ground line and stretches horizontally across the whole middle and left, arms pointing left, bleeding off the left edge; label in the top right corner."
+      }
+    },
+    {
+      "case_name": "last-train",
+      "values": {
+        "MAIN_TEXT": "LAST TRAIN",
+        "SUBJECT": "A black beanie, a sleepy face, a tomato red puffer jacket, red trousers and black shoes. The person stands slumped and tired, one hand holding a hanging train strap above their head, the other holding a cream tote bag.",
+        "SUBJECT_ACTION": "it is flying like a superhero, body horizontal, one fist punched forward, a long plain cape streaming behind, with a few blue speed lines, clearly the same beanie.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises behind them and flies across the upper three quarters, bleeding off the top and right edges; label in the top left corner; no train interior. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow starts at their shoes on the ground line and flies to the right across the whole middle and right, bleeding off the top and right edges; label in the top left corner."
+      }
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Said vs. Did",
+  "style_slug": "said-vs-did",
+  "style_summary": "Warm, funny everyday-life risograph posters about year-end claims: one small deadpan person poses with the proof of what they say they did this year, while their gigantic cobalt blue shadow shows what they actually did. Three inks on cream paper, and one tiny label that is the claim, plus the year.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact tiny label in two lines: the claim, then the year or a duration",
+    "SUBJECT": "The small person: hair or hat, red wardrobe, and the prop that proves the claim",
+    "SUBJECT_ACTION": "What the shadow actually did all year",
+    "DESIGN_DIRECTION": "Person position, shadow direction, bleed edges, label corner and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One idea per image: the person poses with what they say they did; the shadow shows what they actually did. The shadow never copies the person's pose, and only the shadow moves.",
+    "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the shadow, tomato red #EF4A2B for the person's clothes, near-black #1E1E1E only for hair, tiny eyes, shoes, small props and the label.",
+    "[CORE] It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+    "[CORE] One small ordinary adult with the series build: rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red, standing still and holding one small prop as proof. About one fifth of the canvas height in 9:16, about one third in 16:9.",
+    "[CORE] The shadow is the hero: ONE gigantic flat solid cobalt blue silhouette attached to the person's shoes, with clearly the same hair or hat, filling most of the canvas and bleeding off one or two edges.",
+    "[CORE] Exactly one tiny bold black sans-serif uppercase label in a free top corner, two lines: the claim, then the year or a duration. No headline and no other wording.",
+    "[CORE] Open cream paper with no room; one thin stipple ground line.",
+    "[FLEX] Hair or hat, garment, proof prop and position change per case, while the three inks and the character build stay fixed.",
+    "[FLEX] What the shadow did changes per case. Objects that belong to it are drawn in blue with halftone and bare-paper lines: a phone, a sofa, a tower of takeaway boxes, shopping bags.",
+    "[FLEX] In 16:9 the shadow starts at the person's shoes on the ground line and stretches sideways. Landscape versions are recomposed natively, never cropped from the vertical."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos, shop names, delivery company names, gym names or real apps.",
+    "Children; the person is always an ordinary adult.",
+    "A shadow that mirrors the person's pose, a shadow in any colour other than cobalt blue, or more than one shadow.",
+    "Rooms, walls, kitchens, gyms or furniture drawn outside the shadow.",
+    "Headlines, slogans, speech bubbles, captions, signatures, watermarks, platform marks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The series applies the Honest Shadows drawing system to a new rule.",
+      "mechanism": "The shadow keeps the honest record of the year while the person presents the official one.",
+      "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label, as in Honest Shadows."
+    },
+    "energy": {
+      "density": "About 55 to 65 percent active, the rest calm cream paper",
+      "layering": "Paper, one flat blue shadow with its objects, the small red person in front, one tiny label",
+      "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+      "tension": "Scale and behaviour contrast: a tiny proud person against a giant shadow doing the opposite"
+    },
+    "signature": {
+      "three_second_test": "Cover the label and it still reads: a small person holding a book, a huge shadow scrolling a phone.",
+      "label_logic": "The label is the claim, stated like a line in a year-end summary (READ 24 BOOKS 2026). The image contradicts it."
+    },
+    "series_constants": "Three inks on cream paper, small red person holding proof, giant cobalt shadow doing what really happened, one tiny black two-line label, one stipple ground line."
+  },
+  "composition": {
+    "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+    "structure": "9:16: person at the bottom, shadow rises behind them and fills the upper three quarters. 16:9: person in a bottom corner, shadow stretches from the shoes across the rest of the width and bleeds off the far edge.",
+    "contact": "The join between the person's shoes and the shadow must stay visible; the person's face, hands and prop are never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one label in two flush lines (the claim, then the year or a duration), very small (cap height about 1.5 percent of canvas height), in a free top corner, spelled exactly, once, no slash or other punctuation."
+  },
+  "color_palette": {
+    "cobalt_blue": "#2740D9",
+    "tomato_red": "#EF4A2B",
+    "near_black": "#1E1E1E",
+    "cream_paper": "#F3EADB"
+  },
+  "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration that leaves a thin red edge on the blue, fibrous cream paper. No gradients, no photographic texture.",
+  "design_rules": [
+    "The shadow's action must be the plain opposite of the claim.",
+    "The person stands still with the proof; only the shadow is busy.",
+    "The shadow keeps the person's hair or hat so the two read as one person.",
+    "Blue belongs to the shadow, red to the person, black to details and the label.",
+    "A set of four never repeats a claim or a shadow action."
+  ],
+  "do": [
+    "Keep the person small and the shadow huge.",
+    "Use claims people really make at the end of a year.",
+    "Check the label spelling and the person-to-shadow join at full resolution."
+  ],
+  "avoid": [
+    "A big headline or a mood word as the label.",
+    "A shadow that only enlarges the person's pose.",
+    "Brand names on boxes, bags or screens.",
+    "Extra scenery, extra colours, gradients, 3D or photographic rendering."
+  ],
+  "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary adult with a rounded blocky body, soft thick limbs, small head, minimal deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. {SUBJECT} THE SHADOW: the person's shadow is ONE gigantic flat solid cobalt blue silhouette, clearly the same person. The shadow does NOT copy the person: {SUBJECT_ACTION} It shows what the person actually did. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, one thin stipple ground line. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines reading {MAIN_TEXT}, very small. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, shadow copying the pose, black or grey shadow, two shadows, room interior, kitchen, gym, brand, logo, shop name, delivery brand, app screen, headline, slogan, speech bubble, extra words, misspelled label, slash in the label, child, signature, watermark, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "read-24-books",
+      "values": {
+        "MAIN_TEXT": "\"READ 24 BOOKS\" and \"2026\"",
+        "SUBJECT": "Short black hair, round glasses, a tomato red jacket and red trousers, black shoes. The person stands upright, hugging one small black book to their chest.",
+        "SUBJECT_ACTION": "it is lying on its back with its knees up, holding a phone above its face with both hands, scrolling, clearly the same hair and glasses.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises to the right and fills the upper three quarters, bleeding off the top and right edges; label in the top left corner. In 16:9: the person at the bottom, left of centre, about one third of the canvas height; the shadow stretches from their shoes across the right half, bleeding off the top and right edges; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "gym-member",
+      "values": {
+        "MAIN_TEXT": "\"GYM MEMBER\" and \"12 MONTHS\"",
+        "SUBJECT": "A black ponytail with a red headband, a tomato red tracksuit with side stripes, a towel over one shoulder and a water bottle in one hand, black trainers. The person stands upright.",
+        "SUBJECT_ACTION": "it is fast asleep face down on a big sofa, one arm hanging off the edge, mouth open, with three small blue Z shapes above its head, clearly the same ponytail and headband.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height; the shadow rises to the left and fills the upper three quarters, bleeding off the top and left edges; label in the top right corner. In 16:9: the person in the bottom right corner area, about one third of the canvas height; the shadow stretches from their shoes to the left across the whole width, bleeding off the left edge; label in the top right corner."
+      }
+    },
+    {
+      "case_name": "cooked-at-home",
+      "values": {
+        "MAIN_TEXT": "\"COOKED AT HOME\" and \"2026\"",
+        "SUBJECT": "A white chef hat, a tomato red apron over a white top, black shoes. The person stands upright, holding a small black frying pan.",
+        "SUBJECT_ACTION": "it is walking while hugging a wobbling tower of takeaway boxes and food containers, a delivery bag hanging from one hand, sweat drops flying, clearly the same chef hat.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the shadow rises behind them and fills the upper three quarters, the tower bleeding off the top edge; label in the top left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes to the right half, the tower bleeding off the top edge; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "saved-money",
+      "values": {
+        "MAIN_TEXT": "\"SAVED MONEY\" and \"2026\"",
+        "SUBJECT": "A black bob, a tomato red buttoned coat, black shoes. The person stands upright, hugging a small pink piggy bank.",
+        "SUBJECT_ACTION": "it is striding along with both arms raised high, each hand holding a bunch of shopping bags, clearly the same bob.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height; the shadow rises behind them and fills the canvas, bleeding off the top and right edges; label in the top right corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the shadow stretches from their shoes across the centre and right, arms spread wide, bleeding off the top edge; label in the top right corner."
+      }
+    }
+  ]
+}

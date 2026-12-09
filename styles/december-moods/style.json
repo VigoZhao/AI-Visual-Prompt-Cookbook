@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "December Moods",
+  "style_slug": "december-moods",
+  "style_summary": "Chromatic Gesture Characters posters about December moods: a figure built from a few big colour shapes on off-white paper, where the sense organ that belongs to the mood is drawn largest (an eavesdropping ear, a nose that smells pie, a yawning mouth, feet sticking out of a short blanket). Instantly readable and friendly, never grotesque. Hot pink to coral skin, cobalt and emerald clothing, and one small black caption.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact small caption, 2 to 3 words",
+    "SUBJECT": "The figure: hair, clothing colours, posture and mood",
+    "SUBJECT_ACTION": "The one sense organ drawn largest, what it is sensing and the tiny thing it reacts to",
+    "DESIGN_DIRECTION": "Where the figure and the giant body part sit, what is cropped, caption position and ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One idea per image: the sense organ that belongs to the mood is drawn largest (ear, nose, mouth, feet). It must be recognisable at a glance and friendly, never grotesque.",
+    "[CORE] Figures are built from a few bold asymmetric cut-paper-like shapes: broad curves, wedges and rounded folded masses. Anatomy is elastically exaggerated but connected and legible.",
+    "[CORE] Palette on neutral off-white paper #F3F1EB: hot pink #F553D2 shifting into coral red #F42726 for exposed skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes.",
+    "[CORE] Economical faces: black eye or eyelid marks, brows and a small mouth. No white eye shapes, no detailed modelling. The head is small.",
+    "[CORE] Matte screen-print finish: fine low-contrast stipple inside colour blocks, smooth local pink-to-coral gradients, soft darkening only at overlaps. Clean contours; no glossy 3D or toy shading.",
+    "[CORE] Exactly one small bold black uppercase grotesk caption of 2 to 4 words in free paper. No other wording.",
+    "[FLEX] Which organ is enlarged changes per case: an ear turned toward a whisper, a nose following a smell, a mouth wide open in a yawn, two feet out in the cold.",
+    "[FLEX] Posture, crop and viewpoint change per case; the giant part may bleed off an edge. Caption position moves to whichever corner is free.",
+    "[FLEX] One tiny cause or companion object is allowed: two tiny whispering figures, a small steaming pie, a small mug, a blanket that is too short. Small black motion marks (a scent line, shiver marks) are allowed."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos, shop names or readable screens.",
+    "More than one enlarged organ in the same picture; realistic or anatomical detail inside the ear, nose or mouth; anything scary or disgusting.",
+    "White eye shapes, realistic faces, realistic skin, glossy 3D or toy rendering.",
+    "Santa figures, religious imagery or licensed holiday characters.",
+    "Extra captions, speech bubbles, arrows, signatures, watermarks, platform marks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No new reference images. The series applies the house style Chromatic Gesture Characters to December moments.",
+      "mechanism": "Scale follows attention: the sense that the mood runs on takes over the picture.",
+      "print_language": "Flat editorial screen-print: big colour shapes, local pink-to-coral gradients, fine stipple, one quiet caption."
+    },
+    "energy": {
+      "density": "About 50 to 65 percent active, the rest calm off-white paper",
+      "layering": "Paper, a few interlocking colour masses, one tiny object, one caption",
+      "disorder": "Fine print stipple only; contours stay clean",
+      "tension": "Scale contrast between one gigantic sense organ and the tiny thing it is reacting to"
+    },
+    "signature": {
+      "three_second_test": "Cover the caption and the mood still reads from the giant organ alone.",
+      "label_logic": "The caption is what the person would mutter in that moment (I HEARD THAT, COLD FEET). It names the mood, not the picture."
+    },
+    "series_constants": "Off-white paper, pink-to-coral skin, cobalt and emerald clothing, one gigantic sense organ, one tiny cause, one small black caption."
+  },
+  "composition": {
+    "ratios": "Native 9:16 and native 16:9; recompose rather than crop",
+    "structure": "The giant organ takes up to half of the canvas and points at the tiny thing it senses, usually across a diagonal or along the ground line. 16:9 lays the same relation out across the width.",
+    "contact": "The organ stays attached to the figure and reads as part of them; the face is never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one caption of 2 to 4 words on one line, small, in free paper near a corner, spelled exactly, once, no punctuation."
+  },
+  "color_palette": {
+    "paper": "#F3F1EB",
+    "hot_pink": "#F553D2",
+    "coral_red": "#F42726",
+    "cobalt_blue": "#293EA1",
+    "emerald": "#13785D",
+    "near_black": "#0E0F0E"
+  },
+  "image_treatment": "Flat expressive editorial screen-print: fine low-contrast ink grain inside colour and black forms, nearly plain paper, local soft pink-to-coral gradients and restrained darkening at overlaps. No global 3D volume, no toy gloss.",
+  "design_rules": [
+    "Enlarge exactly one sense organ: the one the mood runs on.",
+    "It must read at a glance and stay friendly.",
+    "Show the tiny thing it reacts to, at true scale.",
+    "Skin is pink to coral; clothing is cobalt and emerald only.",
+    "A set of four never repeats the enlarged organ."
+  ],
+  "do": [
+    "Keep the inside of the ear, nose or mouth as simple flat shapes.",
+    "Pick moods a stranger recognises in one second.",
+    "Check the caption spelling at full resolution."
+  ],
+  "avoid": [
+    "Enlarging several organs at once.",
+    "Realistic or unpleasant anatomical detail.",
+    "White eyes, glossy 3D.",
+    "Extra props, extra words."
+  ],
+  "prompt_template": "Create ONE finished {ASPECT_RATIO} editorial art poster on neutral off-white paper #F3F1EB; if 16:9, compose it natively as a wide landscape. FIGURE: {SUBJECT} Built from a few bold cut-paper-like shapes: hot pink #F553D2 shifting into coral red #F42726 for skin, cobalt blue #293EA1 and emerald #13785D for clothing, near-black for compact hair, tiny eye marks and shoes. THE EXAGGERATION: {SUBJECT_ACTION} Only this one sense organ is enlarged; it is instantly recognisable and friendly, never grotesque. Everything else stays small. LAYOUT: {DESIGN_DIRECTION} Calm empty paper around the figure, at most one thin ground line. TEXT: exactly \"{MAIN_TEXT}\" once, small bold black uppercase grotesk caption in free paper, no punctuation. No other words or logos. PRINT FINISH: crisp cut-shape contours, flat broad colour masses, smooth local pink-to-coral gradients, soft darkening only at overlaps, fine low-contrast print stipple. No glossy 3D, no toy shading, no realistic anatomy, no white eye shapes. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "white sclera, glossy 3D toy, realistic anatomy, realistic skin, clothing seams, clutter, arrows, speech bubble, extra wording, misspelled caption, brand, logo, watermark, signature, disconnected hands, extra limbs, more than one enlarged organ, realistic ear canal, nostril hair, teeth detail, saliva, grotesque or scary distortion, coarse distressed texture, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "i-heard-that",
+      "values": {
+        "MAIN_TEXT": "I HEARD THAT",
+        "SUBJECT": "A man with short black hair seen in profile facing left, a flat suspicious expression, arms crossed, in an emerald sweater and cobalt trousers, black shoes.",
+        "SUBJECT_ACTION": "his ear is gigantic, taller than his torso, a smooth pink shell turned toward two tiny cobalt figures who stand far behind him whispering to each other.",
+        "DESIGN_DIRECTION": "In 9:16: he sits on a low black block at the bottom left, facing left; the giant ear rises behind his head into the upper right; the two tiny figures stand at the bottom right on the ground line; caption in the top left corner. In 16:9: he sits on the ground hugging his knees, left of centre, facing left; the giant ear fills the centre; the two tiny figures stand at the bottom right; caption in the top left corner."
+      }
+    },
+    {
+      "case_name": "something-is-baking",
+      "values": {
+        "MAIN_TEXT": "SOMETHING IS BAKING",
+        "SUBJECT": "A person with short black hair, eyes closed and a small smile, in a cobalt coat with an emerald scarf flying behind, leaning forward on tiptoe with hands clasped behind the back.",
+        "SUBJECT_ACTION": "the nose is gigantic and stretches far out in front of the face like a long pink club, following one thin black scent line that rises from a tiny golden pie on the ground.",
+        "DESIGN_DIRECTION": "In 9:16: the figure leans in from the left at mid height; the nose extends to the right edge; the scent line drops to the pie at the bottom right; caption at the top, above the figure. In 16:9: the figure leans in from the left; the nose stretches across the centre to the right; the pie sits at the bottom right; caption in the top left corner."
+      }
+    },
+    {
+      "case_name": "one-big-yawn",
+      "values": {
+        "MAIN_TEXT": "ONE BIG YAWN",
+        "SUBJECT": "A person with messy black hair, eyes shut, in cobalt pyjamas with thin white piping and buttons, one fist stretched up and the other hand holding a tiny green mug.",
+        "SUBJECT_ACTION": "the mouth is gigantic, wide open in a yawn bigger than the whole head, a smooth coral red inside with a simple round tongue.",
+        "DESIGN_DIRECTION": "In 9:16: the figure stands and fills the height, the fist at the top left, the open mouth at the upper right, the mug at the lower right; caption in the bottom left corner. In 16:9: the figure leans back diagonally across the width, the fist at the left, the open mouth at the top centre, the mug at the right; caption in the bottom left corner."
+      }
+    },
+    {
+      "case_name": "cold-feet",
+      "values": {
+        "MAIN_TEXT": "COLD FEET",
+        "SUBJECT": "A person with dark hair lying on their back, an emerald blanket pulled up to the nose, worried eyes peeking over it, cobalt pyjama trousers showing at the ankles.",
+        "SUBJECT_ACTION": "the two feet are gigantic, sticking straight up out of the end of the short blanket with their soles toward the viewer, toes spread, with small black shiver marks beside them.",
+        "DESIGN_DIRECTION": "In 9:16: the head at the bottom left, the body lying along the bottom, the two giant feet rising at the right to mid height; caption in the top left corner. In 16:9: the head at the left, the blanket stretching along the bottom, the two giant feet at the right filling the height; caption in the top left corner."
+      }
+    }
+  ]
+}
