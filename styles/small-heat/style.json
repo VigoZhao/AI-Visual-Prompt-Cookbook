@@ -1,0 +1,118 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Small Heat",
+  "style_slug": "small-heat",
+  "style_summary": "Photographs of hand-painted blue-and-white ceramic tile panels showing one small winter moment of a person getting warm. The whole scene is cobalt brushwork on white glaze, and the only warm colour, a small touch of orange glaze, goes to the warm thing.",
+  "category": "Editorial + Minimal",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Caption of two or three words painted on the bottom row",
+    "SUBJECT": "One person doing one small thing to get warm, with the setting",
+    "WARM_ACCENT": "The one warm thing that takes the orange glaze",
+    "DESIGN_DIRECTION": "Figure size, scene spread and caption position per ratio"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] It is a photograph of a panel of hand-painted glazed ceramic tiles: a grid of square tiles with thin grout lines, the drawing continuing across the grout.",
+    "[CORE] Cobalt blue brushwork on white glaze like old blue-and-white tiles, with visible brush strokes and pooled glaze.",
+    "[CORE] Exactly one small accent of orange glaze, only on the warm thing.",
+    "[CORE] One person, full figure, doing one small thing to get warm, with snowy details around.",
+    "[CORE] The caption is painted in blue capitals on the bottom row of tiles with a small blue star ornament on each side.",
+    "[FLEX] Tiny crackle in the glaze and soft reflections of daylight on the glossy surface.",
+    "[FLEX] Street or interior details may fill the scene as long as they stay blue."
+  ],
+  "source_content_to_avoid": [
+    "Real brands, logos, readable shop signs or existing characters.",
+    "A second warm colour or orange anywhere except the warm thing.",
+    "Printed or digital-looking lettering; any text besides the caption.",
+    "Flat illustration without tile grid, grout and glaze.",
+    "Named traditional tile patterns copied as borders."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The form is the painted tile panel; the subject is a small private moment instead of a grand scene.",
+      "mechanism": "A cold blue world where the one orange spot is where the heat is, so the eye goes there first."
+    },
+    "energy": {
+      "density": "About 70 to 80 percent painted, the caption row calmer",
+      "layering": "Tile grid and grout, blue scene, one orange accent, caption row",
+      "tension": "One warm dot against a whole cold panel"
+    }
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "9:16: full figure about half the height, scene around, caption row at the bottom. 16:9: person slightly off centre, the street or room stretches sideways, caption centred on the bottom row.",
+    "contact": "The hands and the warm thing are never cut by the frame; grout lines may cross them."
+  },
+  "typography": {
+    "families": "Hand-painted blue serif capitals",
+    "rules": "One caption, two or three words, on the bottom row of tiles, a small star on each side, spelled exactly."
+  },
+  "color_palette": {
+    "cobalt_blue": "#1F3FA8",
+    "pale_blue_wash": "#9DB4DE",
+    "white_glaze": "#F4F3EE",
+    "orange_glaze": "#E8822B",
+    "grout": "#D8D3C8"
+  },
+  "image_treatment": "Glossy glazed ceramic photographed straight on in daylight: brush strokes, pooled darker glaze in the strokes, fine crackle, soft window reflections, thin slightly uneven grout lines.",
+  "design_rules": [
+    "Only the warm thing is orange.",
+    "One person and one action per panel.",
+    "The caption names the greedy little move, not the object.",
+    "A set of four keeps the same tile size, blue and caption row."
+  ],
+  "do": [
+    "Describe the pose plainly so the action reads in a thumbnail.",
+    "Keep the orange accent small.",
+    "Check the caption spelling at full size."
+  ],
+  "avoid": [
+    "Orange in the sky, lamps or clothes.",
+    "Two people.",
+    "A photo-real person standing in front of the tiles.",
+    "Extra slogans or dates."
+  ],
+  "prompt_template": "Photograph of a panel of hand-painted glazed ceramic tiles, {ASPECT_RATIO}, a grid of square tiles with thin grout lines. One small winter moment: {SUBJECT} Caption: {MAIN_TEXT}. Layout: {DESIGN_DIRECTION} Painted in cobalt blue brushwork on white glaze like old blue-and-white tiles, with one small accent of orange glaze ONLY for {WARM_ACCENT}. Visible brush strokes, pooled glaze, tiny crackle in the glaze, soft reflections of daylight on the glossy surface, the drawing continues across the grout lines. The caption is painted in blue capitals on the bottom row of tiles, with a small blue star ornament on each side, spelled exactly as given, no other text. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "second warm colour, orange sky, orange lamps, two people, printed text, digital font, extra words, misspelled caption, logo, brand, readable shop sign, flat vector, no grout, matte paper, 3D render, watermark, signature",
+  "examples": [
+    {
+      "case_name": "both-hands",
+      "values": {
+        "MAIN_TEXT": "BOTH HANDS",
+        "SUBJECT": "a person in a big coat and scarf standing on a cold street at dusk, holding a hot roasted sweet potato in both bare hands close to the face, eyes closed, steam rising.",
+        "WARM_ACCENT": "the sweet potato",
+        "DESIGN_DIRECTION": "In 9:16: full figure, the person fills about half the height, caption on the bottom row of tiles. In 16:9: a wide panel, the person slightly off centre, the snowy scene stretching sideways, caption centred on the bottom row."
+      }
+    },
+    {
+      "case_name": "last-sip",
+      "values": {
+        "MAIN_TEXT": "LAST SIP",
+        "SUBJECT": "a person in a big coat and scarf at a snowy bus stop, head tipped far back, holding a paper coffee cup completely upside down over the open mouth to get the last drop.",
+        "WARM_ACCENT": "the coffee cup",
+        "DESIGN_DIRECTION": "In 9:16: full figure, the person fills about half the height, caption on the bottom row of tiles. In 16:9: a wide panel, the person slightly off centre, the snowy scene stretching sideways, caption centred on the bottom row."
+      }
+    },
+    {
+      "case_name": "too-close",
+      "values": {
+        "MAIN_TEXT": "TOO CLOSE",
+        "SUBJECT": "a person in a thick sweater sitting on a low stool indoors by a window with snow outside, leaning much too close to a small glowing electric heater, both palms held out to it, socks almost touching it.",
+        "WARM_ACCENT": "the glowing heater",
+        "DESIGN_DIRECTION": "In 9:16: full figure, the person fills about half the height, caption on the bottom row of tiles. In 16:9: a wide panel, the person slightly off centre, the snowy scene stretching sideways, caption centred on the bottom row."
+      }
+    },
+    {
+      "case_name": "dont-let-go",
+      "values": {
+        "MAIN_TEXT": "DON'T LET GO",
+        "SUBJECT": "a person in pajamas and a cardigan standing in a cold hallway, hugging a rubber hot water bottle tightly to the chest with both arms, chin resting on it, eyes closed, snow at the window.",
+        "WARM_ACCENT": "the hot water bottle",
+        "DESIGN_DIRECTION": "In 9:16: full figure, the person fills about half the height, caption on the bottom row of tiles. In 16:9: a wide panel, the person slightly off centre, the snowy scene stretching sideways, caption centred on the bottom row."
+      }
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Cold Hands",
+  "style_slug": "cold-hands",
+  "style_summary": "Editorial character posters about how people keep their hands warm in winter. The hands, forearms or sleeves are drawn enormous and the person stays small, in hot pink, cobalt and emerald on off-white paper, with one small black caption.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact caption, 2 to 3 words, the hand-warming move",
+    "SUBJECT": "The small person, their clothes, the oversized body part and the one small prop",
+    "SUBJECT_ACTION": "What the oversized hands or sleeves are doing and the feeling",
+    "DESIGN_DIRECTION": "What must read at once, placement in 9:16 and in 16:9",
+    "COLOR_ROLES": "Which shapes take hot pink, cobalt, emerald, coral and near-black"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Build a monumental, asymmetric character silhouette from few interlocking circles, flattened capsules, wedges, tapered limbs and large flowing contour cuts; enlarge anatomy according to the emotional gesture.",
+    "[CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing.",
+    "[CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground.",
+    "[CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic.",
+    "[CORE] Let the character-object interaction carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space.",
+    "[FLEX] Change pose, gaze, crop, size relationships and title location to make the action legible; a full body, profile crop, enclosing gesture or reclining arrangement are equally valid.",
+    "[FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement.",
+    "[CORE] The oversized part is always a hand, a forearm or a sleeve, and it must read at once: clear wrist, palm, one thumb and four separate fingers.",
+    "[FLEX] One small warm object (a cup, a pocket, a breath cloud) may sit inside the big gesture."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos or existing characters.",
+    "Rooms, furniture, streets or any dense background.",
+    "Hands that read as blobs, mittens or balloons; extra fingers or limbs.",
+    "Outlined cartoon drawing, realistic skin, 3D plastic rendering.",
+    "Headlines, slogans, speech bubbles, signatures, watermarks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. This is a winter subject set inside the house style Chromatic Gesture Characters.",
+      "mechanism": "Scale follows feeling: the body part that does the warming is the biggest thing in the frame."
+    },
+    "energy": {
+      "density": "About 60 to 70 percent active colour, the rest open off-white paper",
+      "layering": "Paper, two or three large flat colour shapes, small face and prop, one caption",
+      "tension": "Tiny head and prop against monumental hands or sleeves"
+    }
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "9:16: the big gesture rises through the page with the small head above or beside it. 16:9: the gesture spreads sideways and the caption moves to a free corner.",
+    "contact": "The point where the big hands meet the cup, pocket or mouth stays visible and uncropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one caption, 2 to 3 words, small editorial size, in an empty paper pocket, spelled exactly, once."
+  },
+  "color_palette": {
+    "hot_pink": "#FF2D87",
+    "coral": "#FF5A4D",
+    "cobalt_blue": "#1F3FD6",
+    "emerald": "#12905A",
+    "near_black": "#161616",
+    "off_white_paper": "#F4F0E6"
+  },
+  "image_treatment": "Flat matte colour shapes with crisp edges, soft dark-to-colour airbrushed shading only where shapes overlap or bend, and a fine stochastic ink stipple with paper tooth. No glossy 3D, no coarse distress.",
+  "design_rules": [
+    "Only the warming body part is oversized; the face and the prop stay small.",
+    "Every hand shows a wrist, a palm, one thumb and four fingers.",
+    "One gesture and one caption per image.",
+    "A set of four never repeats the same gesture or caption corner."
+  ],
+  "do": [
+    "Describe the ordinary grip in plain words so the hands come out as hands.",
+    "Keep the background empty off-white paper.",
+    "Check the caption spelling and the finger count at full size."
+  ],
+  "avoid": [
+    "Rooms, streets or furniture.",
+    "A second oversized element.",
+    "Outlines, realistic skin, 3D rendering.",
+    "A big headline instead of a small caption."
+  ],
+  "prompt_template": "Use case: stylized-concept. Create one finished {ASPECT_RATIO} editorial character poster in the Chromatic Gesture Characters visual system; if 16:9, compose it natively as a wide landscape. Standalone raster artwork, edge-to-edge off-white paper, no surrounding mockup. SUBJECT: {SUBJECT} ACTION AND EMOTION: {SUBJECT_ACTION} DESIGN INTENTION: {DESIGN_DIRECTION} COLOR ROLES: {COLOR_ROLES} TEXT: Render exactly \"{MAIN_TEXT}\" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline, in a meaningful empty pocket. No other text or logo. PRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, most visible inside saturated and black shapes, very faint in the off-white background. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms. Every hand has one thumb and four fingers, with a clear wrist and palm. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "additional words, signature, logo, watermark, extra fingers, extra limbs, realistic skin, outlined cartoon look, 3D plastic, glossy render, photographic set, room, furniture, street, border, dense background, oversized headline, decoration",
+  "examples": [
+    {
+      "case_name": "hold-the-cup",
+      "values": {
+        "MAIN_TEXT": "HOLD THE CUP",
+        "SUBJECT": "A small adult with a tiny hot-pink face, closed crescent eyes and short near-black hair, wearing a cobalt jumper, with two enormous simplified hot-pink hands, and one tiny emerald cup with a thin curl of steam.",
+        "SUBJECT_ACTION": "The two gigantic hands wrap around the tiny cup from both sides in an ordinary warming grip: palms facing each other, four fingers of each hand curled around the back of the cup, both thumbs resting on the rim. The small face leans in close above the cup, content.",
+        "DESIGN_DIRECTION": "The two huge hands are the poster; the tiny cup between them is the joke. The hands must read at once as hands: clear wrists, palms and separate fingers. No room, no furniture, no street. In 9:16: The two giant hands fill the middle and upper two thirds, meeting at the center around the tiny cup. The small head peeks over the hands at the top center, the small cobalt body sits at the bottom. Caption in the upper left paper pocket. In 16:9: spread the figure and the oversized hands or sleeves across the width and keep the caption in an empty paper pocket.",
+        "COLOR_ROLES": "Hot-pink hands and face warmed with coral at the knuckles; cobalt jumper as a small body below; tiny emerald cup; near-black hair and facial marks."
+      }
+    },
+    {
+      "case_name": "pockets-only",
+      "values": {
+        "MAIN_TEXT": "POCKETS ONLY",
+        "SUBJECT": "A tall adult with a small hot-pink face, flat unimpressed eyes, a near-black beanie, wearing one enormous cobalt puffer coat with two small emerald pockets, with two huge hot-pink forearms.",
+        "SUBJECT_ACTION": "Both gigantic forearms plunge down into the two tiny coat pockets, hands completely hidden inside up to the wrists, elbows sticking far out to both sides. Shoulders are raised up to the ears, chin tucked into the collar. The person refuses to take the hands out.",
+        "DESIGN_DIRECTION": "The giant cobalt coat is one monumental block and the two pink forearms are two thick diagonals disappearing into pockets far too small for them. The elbows sticking out make the silhouette. No room, no furniture, no street. In 9:16: The coat fills the middle of the poster, the small head at the top center, thin legs and black shoes at the bottom on a thin ground line. Elbows nearly touch the left and right edges. Caption in the upper right paper pocket. In 16:9: spread the figure and the oversized hands or sleeves across the width and keep the caption in an empty paper pocket.",
+        "COLOR_ROLES": "Dominant cobalt coat with dark grain in the folds; hot-pink forearms and face warmed with coral at the elbows; small emerald pockets and thin emerald legs; near-black beanie, shoes and facial marks."
+      }
+    },
+    {
+      "case_name": "sleeves-down",
+      "values": {
+        "MAIN_TEXT": "SLEEVES DOWN",
+        "SUBJECT": "A small adult with a tiny hot-pink face, closed smiling eyes and a near-black bun, wearing one enormous emerald knitted jumper whose two sleeves are absurdly long and wide, hands invisible inside them.",
+        "SUBJECT_ACTION": "The person stands with both arms raised a little, the two giant empty sleeve ends flopping down far past the hidden hands like two long soft tubes that reach the floor. Only two pink fingertips peek out of one cuff.",
+        "DESIGN_DIRECTION": "The two oversized emerald sleeves are the poster: two long drooping shapes with ribbed cuffs. The tiny peeking fingertips are the joke. No room, no furniture, no street. In 9:16: The small head at the upper center, the jumper body below it, the two giant sleeves hanging down the left and right sides to a thin ground line at the bottom. Caption in the upper left paper pocket. In 16:9: spread the figure and the oversized hands or sleeves across the width and keep the caption in an empty paper pocket.",
+        "COLOR_ROLES": "Dominant emerald jumper with dark grain in the folds and ribbed cuffs; hot-pink face and fingertips warmed with coral; cobalt trousers as a small shape; near-black hair, shoes and facial marks."
+      }
+    },
+    {
+      "case_name": "blow-on-it",
+      "values": {
+        "MAIN_TEXT": "BLOW ON IT",
+        "SUBJECT": "A small adult with a hot-pink face in profile, puffed cheeks, closed eyes and near-black hair under a cobalt hat, wearing an emerald scarf, with two enormous simplified hot-pink hands.",
+        "SUBJECT_ACTION": "The two gigantic hands are cupped together in front of the mouth in the ordinary way people warm their hands: palms together, fingers side by side pointing up, thumbs toward the face. The person blows into the gap between the thumbs, and one small pale cloud of breath escapes above the fingertips.",
+        "DESIGN_DIRECTION": "The cupped pair of giant hands is one monumental shape rising through the poster; the small puffed face pressed against the thumbs is the joke. The hands must read at once as hands: clear wrists, palms and separate fingers. No room, no furniture, no street. In 9:16: The giant cupped hands fill the center and right, rising from wrists at the bottom to fingertips near the top. The small head in profile at the left middle, mouth against the thumbs. Caption in the upper left paper pocket. In 16:9: spread the figure and the oversized hands or sleeves across the width and keep the caption in an empty paper pocket.",
+        "COLOR_ROLES": "Hot-pink hands and face warmed with coral at the fingertips; cobalt hat and small cobalt body; emerald scarf; one pale cream breath cloud; near-black hair and facial marks."
+      }
+    }
+  ]
+}

@@ -1,8 +1,88 @@
 # Style Catalog — Full Details
 
-Complete descriptions and all file links for each of the 351 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
+Complete descriptions and all file links for each of the 359 styles. Parts of a series are collapsed under the first style of the series. For a visual gallery, see the [main README](../README.md#all-styles).
 
 [← Back to README](../README.md)
+
+### Giant Visitors
+
+<a href="../styles/giant-visitors"><img src="../assets/thumbs/giant-visitors-16x9.jpg" width="720" alt="Giant Visitors preview"></a>
+
+Advertising-poster images in which one gigantic flat hand-drawn animal has settled into a real documentary winter street photograph. Real snow lies on its back, people walk around its paws, and huge fluorescent yellow capitals sit behind its ears.
+
+Files: [style.json](../styles/giant-visitors/style.json) · [Copy Prompt](copy-prompts/giant-visitors.md) · [16:9 preview](../styles/giant-visitors/preview-16x9.jpg) · [9:16 preview](../styles/giant-visitors/preview-9x16.jpg) · [Folder](../styles/giant-visitors)
+
+---
+
+### Small Heat
+
+<a href="../styles/small-heat"><img src="../assets/thumbs/small-heat-16x9.jpg" width="720" alt="Small Heat preview"></a>
+
+Photographs of hand-painted blue-and-white ceramic tile panels showing one small winter moment of a person getting warm. The whole scene is cobalt brushwork on white glaze, and the only warm colour, a small touch of orange glaze, goes to the warm thing.
+
+Files: [style.json](../styles/small-heat/style.json) · [Copy Prompt](copy-prompts/small-heat.md) · [16:9 preview](../styles/small-heat/preview-16x9.jpg) · [9:16 preview](../styles/small-heat/preview-9x16.jpg) · [Folder](../styles/small-heat)
+
+---
+
+### Honest Samplers
+
+<a href="../styles/honest-samplers"><img src="../assets/thumbs/honest-samplers-16x9.jpg" width="720" alt="Honest Samplers preview"></a>
+
+Photographs of hand-embroidered linen samplers in the manner of an old family motto sampler, except the motto is an honest modern excuse. One small stitched motif, a two-line motto in backstitch capitals, a border of tiny crosses, four thread colours.
+
+Files: [style.json](../styles/honest-samplers/style.json) · [Copy Prompt](copy-prompts/honest-samplers.md) · [16:9 preview](../styles/honest-samplers/preview-16x9.jpg) · [9:16 preview](../styles/honest-samplers/preview-9x16.jpg) · [Folder](../styles/honest-samplers)
+
+---
+
+### Winter Mornings
+
+<a href="../styles/winter-mornings"><img src="../assets/thumbs/winter-mornings-16x9.jpg" width="720" alt="Winter Mornings preview"></a>
+
+Three-ink risograph posters about dark winter mornings: one small sleepy person in tomato red and the single thing that rules their morning drawn as one gigantic flat cobalt object, with a tiny two-line label giving the thing and the time.
+
+Files: [style.json](../styles/winter-mornings/style.json) · [Copy Prompt](copy-prompts/winter-mornings.md) · [16:9 preview](../styles/winter-mornings/preview-16x9.jpg) · [9:16 preview](../styles/winter-mornings/preview-9x16.jpg) · [Folder](../styles/winter-mornings)
+
+---
+
+### Cold Hands
+
+<a href="../styles/cold-hands"><img src="../assets/thumbs/cold-hands-16x9.jpg" width="720" alt="Cold Hands preview"></a>
+
+Editorial character posters about how people keep their hands warm in winter. The hands, forearms or sleeves are drawn enormous and the person stays small, in hot pink, cobalt and emerald on off-white paper, with one small black caption.
+
+Files: [style.json](../styles/cold-hands/style.json) · [Copy Prompt](copy-prompts/cold-hands.md) · [16:9 preview](../styles/cold-hands/preview-16x9.jpg) · [9:16 preview](../styles/cold-hands/preview-9x16.jpg) · [Folder](../styles/cold-hands)
+
+---
+
+### Hot Cold Figure-Ground
+
+<a href="../styles/hot-cold-figure-ground"><img src="../assets/thumbs/hot-cold-figure-ground-16x9.jpg" width="720" alt="Hot Cold Figure-Ground preview"></a>
+
+One warm everyday object drawn as a flat orange-red silhouette; the pale background left inside or between its parts reads as a second, cold object. Two colours, one contradiction, nothing else.
+
+Files: [style.json](../styles/hot-cold-figure-ground/style.json) · [Copy Prompt](copy-prompts/hot-cold-figure-ground.md) · [16:9 preview](../styles/hot-cold-figure-ground/preview-16x9.jpg) · [9:16 preview](../styles/hot-cold-figure-ground/preview-9x16.jpg) · [Folder](../styles/hot-cold-figure-ground)
+
+---
+
+### I'll Reply Later
+
+<a href="../styles/small-avoidances"><img src="../assets/thumbs/small-avoidances-16x9.jpg" width="720" alt="I'll Reply Later preview"></a>
+
+Warm, funny everyday-life risograph posters about small avoidances: one small deadpan person busies themselves with anything else while the thing they are avoiding (an unanswered chat bubble, a ringing phone, a wave of paperwork) looms over them as one gigantic cobalt blue shape. Three inks on cream paper, and one tiny label that states the excuse as a fact. Same drawing hand as Honest Shadows, but not a shadow.
+
+Files: [style.json](../styles/small-avoidances/style.json) · [Copy Prompt](copy-prompts/small-avoidances.md) · [16:9 preview](../styles/small-avoidances/preview-16x9.jpg) · [9:16 preview](../styles/small-avoidances/preview-9x16.jpg) · [Folder](../styles/small-avoidances)
+
+---
+
+### Pocket Worlds
+
+<a href="../styles/pocket-worlds"><img src="../assets/thumbs/pocket-worlds-16x9.jpg" width="720" alt="Pocket Worlds preview"></a>
+
+Warm, witty everyday-life risograph posters: one ordinary container (fridge, bag, drawer, pocket) drawn huge and plain in a single flat teal ink is open, and inside it, instead of its usual contents, is a whole miniature landscape in full colour with one tiny person resting in it. Three inks on cream paper, and one tiny label that only names the container and a time.
+
+Files: [style.json](../styles/pocket-worlds/style.json) · [Copy Prompt](copy-prompts/pocket-worlds.md) · [16:9 preview](../styles/pocket-worlds/preview-16x9.jpg) · [9:16 preview](../styles/pocket-worlds/preview-9x16.jpg) · [Folder](../styles/pocket-worlds)
+
+---
 
 ### December Moods
 

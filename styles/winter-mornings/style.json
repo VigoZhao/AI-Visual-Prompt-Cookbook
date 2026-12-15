@@ -1,0 +1,117 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Winter Mornings",
+  "style_slug": "winter-mornings",
+  "style_summary": "Three-ink risograph posters about dark winter mornings: one small sleepy person in tomato red and the single thing that rules their morning drawn as one gigantic flat cobalt object, with a tiny two-line label giving the thing and the time.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Tiny label in two lines: the thing, then a clock time",
+    "SUBJECT": "What the small person is wearing and doing",
+    "SUBJECT_ACTION": "The one gigantic cobalt object and how it looms over the person",
+    "DESIGN_DIRECTION": "Person position, where the object bleeds, label corner, ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the giant object, tomato red #EF4A2B for the person, near-black #1E1E1E for tiny details and the label only.",
+    "[CORE] Exactly one object is oversized; the person, about one fifth of the poster height, and everything else stay at normal size.",
+    "[CORE] It must look physically printed: slight misregistration, fine ink grain with patchy coverage, coarse halftone dots for all shading, matte ink on fibrous paper.",
+    "[CORE] One small ordinary adult with a rounded blocky body, soft thick limbs, small head, deadpan sleepy face with tiny dot eyes, skin as pale red halftone.",
+    "[CORE] Open cream paper, no room, no walls, one thin stipple ground line.",
+    "[FLEX] Inner details of the giant object are left as bare cream paper; a few small cobalt or red marks (stars, ringing lines, drips) may sit around it.",
+    "[FLEX] The object may bleed off one or two edges."
+  ],
+  "source_content_to_avoid": [
+    "Real people, brands, logos or existing characters; children.",
+    "A second oversized object, or a person drawn large.",
+    "Rooms, walls, furniture beyond what the action needs.",
+    "Any fourth colour, smooth gradients, 3D, glow, photorealism.",
+    "Headlines, slogans, speech bubbles, signatures, watermarks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. Same drawing hand as Small Avoidances and Honest Shadows, with a winter-morning subject.",
+      "mechanism": "The thing that bothers you in the morning is as big as it feels."
+    },
+    "energy": {
+      "density": "About 50 to 60 percent active, the rest calm cream paper",
+      "layering": "Paper, one flat cobalt object, the small red person in front, one tiny label",
+      "tension": "Scale: a fifth-height person against an object that fills the poster"
+    }
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "9:16: person at the bottom, object above and behind. 16:9: object fills the height, person beside or under it, open paper on one side.",
+    "contact": "Person and object touch or nearly touch; the person's face is never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one label in two flush lines, very small, in the top right corner, spelled exactly, never with a slash."
+  },
+  "color_palette": {
+    "cobalt_blue": "#2740D9",
+    "tomato_red": "#EF4A2B",
+    "near_black": "#1E1E1E",
+    "cream_paper": "#F3EADB"
+  },
+  "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration between blue and red, fibrous cream paper. No gradients, no photographic texture.",
+  "design_rules": [
+    "One oversized object per image, always cobalt.",
+    "The object must be named by its outline alone: describe its parts in the prompt.",
+    "Red belongs to the person, blue to the object, black to details and the label.",
+    "A set of four uses four different objects and person positions."
+  ],
+  "do": [
+    "Pick a morning nuisance a stranger recognises in one second.",
+    "Write the label as two lines, first line and second line, never with a slash.",
+    "Check the tiny label at full size."
+  ],
+  "avoid": [
+    "Green, orange or pink.",
+    "A room or a street scene.",
+    "Two people.",
+    "A big headline."
+  ],
+  "prompt_template": "Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday winter life; if 16:9, compose it natively as a wide landscape. PRINT: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. Skin is pale red halftone. Slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for all shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one small ordinary adult with a rounded blocky body, soft thick limbs, small head, deadpan sleepy face with tiny dot eyes, short messy black hair, dressed in tomato red, about one fifth of the poster height. ACTION: {SUBJECT} THE ONE OVERSIZED OBJECT: {SUBJECT_ACTION} Only this one object is oversized. LAYOUT: {DESIGN_DIRECTION} Open cream paper, no room, no walls, one thin stipple ground line. One person only. TEXT: exactly one tiny bold black sans-serif uppercase label in two lines: {MAIN_TEXT}. No other text, no headline, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "photography, 3D render, smooth gradient, glow, green, orange, pink, fourth ink colour, room, walls, furniture, two people, second giant object, headline, slogan, slash in label, misspelled label, logo, brand, child, signature, watermark, border",
+  "examples": [
+    {
+      "case_name": "snooze-again",
+      "values": {
+        "MAIN_TEXT": "SNOOZE AGAIN / 6:40 AM (two lines, no slash in the image)",
+        "SUBJECT": "The person lies in a small tomato-red bed at the bottom of the poster, eyes shut, only the head and one arm out of the duvet. The arm stretches straight up and one flat hand presses the big button on top of the clock.",
+        "SUBJECT_ACTION": "one gigantic flat solid cobalt blue classic twin-bell alarm clock standing right behind the bed, filling most of the poster, its two bells and little hammer near the top edge, its round face left as bare cream paper with two simple black hands and small tick marks, a few short tomato-red ringing lines beside the bells. The clock looms over the tiny bed.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom, the giant object fills most of the page above and behind them. In 16:9: the giant object fills most of the height and may bleed off an edge, the person stays next to it with open cream paper on one side. Label in the top right corner."
+      }
+    },
+    {
+      "case_name": "still-dark",
+      "values": {
+        "MAIN_TEXT": "STILL DARK / 7:05 AM (two lines, no slash in the image)",
+        "SUBJECT": "The person stands at the bottom left in tomato-red pyjamas and slippers, brushing teeth with one hand, the other hand hanging, staring blankly forward, hair sticking up.",
+        "SUBJECT_ACTION": "one gigantic flat solid cobalt blue crescent moon, clearly a crescent with two sharp points, filling most of the poster above and behind the person and bleeding off the top right edge, with a few small cobalt stars around it. The lower point of the crescent almost touches the person's head.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom, the giant object fills most of the page above and behind them. In 16:9: the giant object fills most of the height and may bleed off an edge, the person stays next to it with open cream paper on one side. Label in the top right corner."
+      }
+    },
+    {
+      "case_name": "one-glove",
+      "values": {
+        "MAIN_TEXT": "ONE GLOVE / 8:02 AM (two lines, no slash in the image)",
+        "SUBJECT": "The person stands at the bottom center in a tomato-red coat and hat, wearing one small glove on the left hand, the bare right hand held up and open, head turned to look for the missing glove, shoulders dropped.",
+        "SUBJECT_ACTION": "one gigantic flat solid cobalt blue knitted glove standing upright behind the person like a building, clearly a glove with a wide ribbed cuff at the bottom, a palm, four separate fingers and one thumb, filling most of the poster and bleeding off the top edge, rib lines on the cuff left as bare cream paper.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom, the giant object fills most of the page above and behind them. In 16:9: the giant object fills most of the height and may bleed off an edge, the person stays next to it with open cream paper on one side. Label in the top right corner."
+      }
+    },
+    {
+      "case_name": "foggy-glasses",
+      "values": {
+        "MAIN_TEXT": "FOGGY GLASSES / 8:15 AM (two lines, no slash in the image)",
+        "SUBJECT": "The person stands at the bottom center in a tomato-red coat and scarf, arms slightly out for balance, mouth a small flat line, seeing nothing.",
+        "SUBJECT_ACTION": "one gigantic pair of round glasses with thick flat solid cobalt blue frames, worn on the person's small face and far wider than the whole body, the two huge round lenses side by side filling the middle of the poster, a clear bridge over the nose and two temple arms going back to the ears. Both lenses are completely fogged: filled with pale cobalt halftone dots with two or three drips running down, no eyes visible through them.",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom, the giant object fills most of the page above and behind them. In 16:9: the giant object fills most of the height and may bleed off an edge, the person stays next to it with open cream paper on one side. Label in the top right corner."
+      }
+    }
+  ]
+}

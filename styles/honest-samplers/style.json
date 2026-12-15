@@ -1,0 +1,113 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Honest Samplers",
+  "style_slug": "honest-samplers",
+  "style_summary": "Photographs of hand-embroidered linen samplers in the manner of an old family motto sampler, except the motto is an honest modern excuse. One small stitched motif, a two-line motto in backstitch capitals, a border of tiny crosses, four thread colours.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "The motto in two short lines, an honest modern excuse",
+    "SUBJECT": "The small stitched motif that shows the excuse",
+    "DESIGN_DIRECTION": "Motif and motto placement and how the bare linen is distributed per ratio"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] It is a photograph of a real hand-embroidered sampler on natural oatmeal linen: flat lay, soft daylight, no hoop, no frame.",
+    "[CORE] Everything is thick cotton thread: satin stitch for filled shapes, backstitch outlines, French knots for dots; individual stitches, thread sheen, slight puckering and the cloth weave are visible.",
+    "[CORE] Thread colours only: forest green, rust, cream, charcoal.",
+    "[CORE] One small motif in the centre with a large calm area of bare linen around it.",
+    "[CORE] The motto is stitched in neat charcoal backstitch capitals under the motif, two lines, spelled exactly.",
+    "[FLEX] A thin stitched border of tiny rust crosses near the edges.",
+    "[FLEX] One small secondary detail inside the motif (a spider web, a sleeping cat, a sprig)."
+  ],
+  "source_content_to_avoid": [
+    "Real brands, logos or readable screens on stitched devices.",
+    "Printed or digital-looking lettering; any text besides the motto.",
+    "An embroidery hoop, a frame, hands, needles or a styled tabletop.",
+    "More than four thread colours, gradients, glossy or 3D rendering.",
+    "A motif so large that the linen stops being the calm ground."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The form is the traditional motto sampler; the wit is in swapping the moral for an honest excuse.",
+      "mechanism": "A solemn, slow craft carrying a lazy modern sentence."
+    },
+    "energy": {
+      "density": "About 20 to 30 percent stitched, the rest bare linen",
+      "layering": "Linen weave, border crosses, motif, motto",
+      "tension": "Hours of careful stitching spent on a sentence about not doing something"
+    }
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "Motif centred, motto directly under it, border parallel to the edges; in 16:9 the empty linen moves to the sides.",
+    "contact": "Motif and motto read as one block; the border is never cropped unevenly."
+  },
+  "typography": {
+    "families": "Hand-stitched backstitch capitals in charcoal thread",
+    "rules": "Two short lines under the motif, letters about the height of the motif's small details, spelled exactly, full stops allowed."
+  },
+  "color_palette": {
+    "forest_green": "#2F5D45",
+    "rust": "#B5482A",
+    "cream": "#F1E9D6",
+    "charcoal": "#33312E",
+    "oatmeal_linen": "#D9CDB8"
+  },
+  "image_treatment": "Close product-style photograph in soft daylight: visible linen weave, raised thread with a slight sheen, tiny shadows under the stitches, slight puckering around dense satin stitch.",
+  "design_rules": [
+    "One motif, one motto.",
+    "The motto is a sentence someone would actually say to get out of something.",
+    "The stitched object shows the excuse, not the virtue.",
+    "A set of four keeps the same linen, border and four threads."
+  ],
+  "do": [
+    "Leave more than half of the cloth bare.",
+    "Name the stitches in the prompt.",
+    "Check the motto spelling letter by letter at full size."
+  ],
+  "avoid": [
+    "Hoops, frames, hands, needles.",
+    "Extra slogans or dates.",
+    "Bright or pastel extra colours.",
+    "Flat vector embroidery look without thread relief."
+  ],
+  "prompt_template": "Close photograph of a hand-embroidered sampler on natural oatmeal linen, {ASPECT_RATIO}, flat lay, soft daylight, no hoop, no frame. Motif: {SUBJECT} Motto on two lines: {MAIN_TEXT}. Everything is stitched in thick cotton thread: satin stitch for filled shapes, backstitch outlines, French knots for small dots. Visible individual stitches, thread sheen, slight puckering of the linen, cloth weave clearly visible. Thread colours only: forest green, rust, cream, charcoal. Layout: {DESIGN_DIRECTION} A thin stitched border of tiny rust crosses near the edges like an old family sampler. The motto is stitched in neat charcoal backstitch capitals under the motif, spelled exactly as given, no other text. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "embroidery hoop, frame, hands, needle, printed text, digital font, extra words, misspelled motto, logo, brand, bright colours, pastel colours, gradient, 3D render, flat vector, cluttered tabletop, watermark, signature",
+  "examples": [
+    {
+      "case_name": "ill-start-in-january",
+      "values": {
+        "MAIN_TEXT": "I'LL START / IN JANUARY. (two lines)",
+        "SUBJECT": "a pair of running shoes standing side by side, a small spider web stitched between them.",
+        "DESIGN_DIRECTION": "In 9:16: motif in the centre, motto under it, tall calm linen above and below. In 16:9: the same small motif and motto in the centre with wide bare linen left and right. The cross-stitch border follows the edges in both."
+      }
+    },
+    {
+      "case_name": "camera-off-today",
+      "values": {
+        "MAIN_TEXT": "CAMERA OFF / TODAY. (two lines)",
+        "SUBJECT": "an open laptop on a bed, a pair of feet in striped socks sticking out from under a blanket beside it.",
+        "DESIGN_DIRECTION": "In 9:16: motif in the centre, motto under it, tall calm linen above and below. In 16:9: the same small motif and motto in the centre with wide bare linen left and right. The cross-stitch border follows the edges in both."
+      }
+    },
+    {
+      "case_name": "seen-it-will-reply",
+      "values": {
+        "MAIN_TEXT": "SEEN IT. / WILL REPLY. (two lines)",
+        "SUBJECT": "a phone lying face down next to a steaming cup of tea.",
+        "DESIGN_DIRECTION": "In 9:16: motif in the centre, motto under it, tall calm linen above and below. In 16:9: the same small motif and motto in the centre with wide bare linen left and right. The cross-stitch border follows the edges in both."
+      }
+    },
+    {
+      "case_name": "plans-cancelled",
+      "values": {
+        "MAIN_TEXT": "PLANS CANCELLED. / SOCKS ON. (two lines)",
+        "SUBJECT": "two feet in thick wool socks resting on a footstool, a small cat asleep beside them.",
+        "DESIGN_DIRECTION": "In 9:16: motif in the centre, motto under it, tall calm linen above and below. In 16:9: the same small motif and motto in the centre with wide bare linen left and right. The cross-stitch border follows the edges in both."
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Pocket Worlds",
+  "style_slug": "pocket-worlds",
+  "style_summary": "Warm, witty everyday-life risograph posters: one ordinary container (fridge, bag, drawer, pocket) drawn huge and plain in a single flat teal ink is open, and inside it, instead of its usual contents, is a whole miniature landscape in full colour with one tiny person resting in it. Three inks on cream paper, and one tiny label that only names the container and a time.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact tiny label in two lines: the container, then a time or a day",
+    "SUBJECT": "The everyday container, how it is opened and the viewing angle",
+    "SUBJECT_ACTION": "The landscape inside and what the tiny person is doing there",
+    "DESIGN_DIRECTION": "Container scale and crop, where the opening sits, where light spills, label corner"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] One idea per image: the outside is ordinary, the inside is somewhere else. The container never shows its usual contents.",
+    "[CORE] Strict three-ink risograph on cream paper #F3EADB: deep teal #0E6B63, marigold yellow #F4B21B, coral red #F2644E; near-black #1E1E1E only for tiny details and the label.",
+    "[CORE] The container is drawn huge, flat and plain as one solid deep teal shape with almost no detail, filling most of the canvas, often cropped by the edges.",
+    "[CORE] All colour and detail live inside the opening: a miniature landscape with real depth and a horizon, with exactly one tiny person in coral doing something restful.",
+    "[CORE] The edge of the opening frames the landscape like a window; marigold light spills out of the opening as coarse halftone dots.",
+    "[CORE] It must look physically printed: slight misregistration, ink grain with patchy coverage, coarse halftone shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow, no photorealism.",
+    "[CORE] Exactly one tiny bold black uppercase sans-serif label in the top left corner, two lines: the container, then a time or a day. No headline, no other wording.",
+    "[CORE] Outside the container: calm empty cream paper, at most one thin stipple floor line.",
+    "[FLEX] Container, opening type (door, top, drawer, pocket pulled by a coral hand) and viewing angle change per case.",
+    "[FLEX] Landscape and time of day change per case (snow mountains at sunrise, beach cove at noon, forest lake at sunset, desert at night); a night sky may be solid teal with marigold stars."
+  ],
+  "source_content_to_avoid": [
+    "Real brands, logos or product names on the container.",
+    "The container's real contents (food, laptop, stationery, keys).",
+    "More than one person inside; children; faces in close-up.",
+    "Extra text, captions, borders or a fourth colour.",
+    "Smooth gradients, 3D rendering, glow effects, photorealism."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The style was written from an idea, not extracted from a reference set.",
+      "mechanism": "Inside and outside disagree: a plain everyday container opens onto a whole landscape.",
+      "print_language": "Three-ink risograph on cream paper with a tiny corner label, continuing the house riso series."
+    },
+    "energy": {
+      "density": "About 60 to 70 percent active; the detail is concentrated inside the opening",
+      "layering": "Paper, one flat teal container, a detailed landscape inside the opening, marigold halftone light spilling out, one tiny label",
+      "disorder": "Print grain, halftone and misregistration only; the container stays clean",
+      "tension": "Detail contrast: an almost blank teal shape around a dense, deep miniature landscape"
+    },
+    "signature": {
+      "three_second_test": "Cover the label and it still reads: an ordinary container with a whole world inside.",
+      "label_logic": "The label only names the container and a time (FRIDGE 11:48 PM). It never mentions the landscape."
+    },
+    "series_constants": "Three inks on cream paper, one huge plain teal container, a miniature landscape with one tiny resting person, marigold light spill, one tiny black two-line label in the top left."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "The container fills most of the canvas and may be cropped by the edges; the opening sits near the centre and holds all the detail. In 16:9 the container sits centre or right, leaving calm paper on the left under the label.",
+    "contact": "The edge of the opening frames the landscape like a window; the tiny person is never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one label in two flush-left lines (the container, then a time or a day), very small (cap height about 1.5 percent of canvas height), in the top left corner, spelled exactly, once."
+  },
+  "color_palette": {
+    "deep_teal": "#0E6B63",
+    "marigold_yellow": "#F4B21B",
+    "coral_red": "#F2644E",
+    "near_black": "#1E1E1E",
+    "cream_paper": "#F3EADB"
+  },
+  "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone dots for the light spill and all shading, small misregistration, fibrous cream paper. No gradients, no photographic texture.",
+  "design_rules": [
+    "The container must be something opened many times a day without looking.",
+    "The outside stays one flat teal shape; all colour and detail live inside the opening.",
+    "Exactly one tiny person inside, doing something restful.",
+    "The landscape has real depth and a horizon, and never shows the container's usual contents.",
+    "A set of four never repeats a container, an opening type or a landscape."
+  ],
+  "do": [
+    "Keep the container huge and plain.",
+    "Let marigold light spill out of the opening as halftone dots.",
+    "Check the label spelling at full resolution."
+  ],
+  "avoid": [
+    "Showing the container's real contents.",
+    "Detail, brands or patterns on the outside of the container.",
+    "More than one person inside, or a person in close-up.",
+    "A fourth colour, gradients, 3D or photographic rendering."
+  ],
+  "prompt_template": "A finished {ASPECT_RATIO} risograph illustration poster, warm and witty everyday life. Print: strictly three inks on cream paper #F3EADB: deep teal #0E6B63, marigold yellow #F4B21B and coral red #F2644E, with near-black #1E1E1E only for tiny details and the label. Slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for shading, matte ink on fibrous paper. No smooth gradients, no 3D, no glow effects, no photorealism. Idea: {SUBJECT}, drawn huge, flat and plain as one solid deep teal shape with almost no detail, filling most of the canvas. It is open. Inside, instead of its usual contents, it holds {SUBJECT_ACTION} in miniature with real depth and a horizon, and one tiny person in coral. The edge of the opening frames the landscape like a window. Marigold light spills out of the opening as coarse halftone dots. {DESIGN_DIRECTION} Outside the container everything is calm, empty cream paper. All the detail and colour live inside. Label: exactly one tiny bold black uppercase sans-serif label in the top left corner, set in two lines: {MAIN_TEXT}. No other text, no logos. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "photography, 3D render, smooth gradient, glow effect, fourth ink colour, grey wash, brand, logo, product name, food inside the fridge, laptop or papers inside the bag, stationery inside the drawer, keys inside the pocket, several people, child, face close-up, headline, slogan, extra words, misspelled label, signature, watermark, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "fridge-1148pm",
+      "values": {
+        "MAIN_TEXT": "\"FRIDGE\" and \"11:48 PM\"",
+        "SUBJECT": "An ordinary household fridge seen from the front with its door wide open",
+        "SUBJECT_ACTION": "a snowy mountain range at sunrise with a coral sky, a marigold sun and dark pine trees, and one tiny skier going down the slope",
+        "DESIGN_DIRECTION": "In 9:16: the fridge fills the canvas from top to bottom with the open door on the right; marigold light spills onto the floor below; label in the top left corner. In 16:9: the fridge stands right of centre with its door open to the right, about nine tenths of the canvas height; the left third is calm paper; light spills onto the floor; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "work-bag-monday",
+      "values": {
+        "MAIN_TEXT": "\"WORK BAG\" and \"MONDAY\"",
+        "SUBJECT": "A plain canvas work tote standing on the floor, seen from above into its open top",
+        "SUBJECT_ACTION": "a beach cove with teal water, coral rocks, marigold sand and a striped parasol, and one tiny sunbather on a towel",
+        "DESIGN_DIRECTION": "In 9:16: the tote fills the canvas, one handle rising off the top edge, the opening in the upper half; label in the top left corner. In 16:9: the tote sits in the centre and fills the height, handles hanging in front, the opening across the top; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "drawer-315pm",
+      "values": {
+        "MAIN_TEXT": "\"DRAWER\" and \"3:15 PM\"",
+        "SUBJECT": "A plain office desk with one drawer pulled open toward the viewer",
+        "SUBJECT_ACTION": "a forest lake at sunset with coral hills, a marigold sun and its reflection, dark pines on both banks, and one tiny person fishing from a rowboat",
+        "DESIGN_DIRECTION": "In 9:16: the desk is cropped by the top and right edges, the open drawer runs diagonally across the middle; label in the top left corner. In 16:9: the desk and its open drawer fill the right two thirds and bleed off the top and right edges, seen from the front; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "left-pocket-640pm",
+      "values": {
+        "MAIN_TEXT": "\"LEFT POCKET\" and \"6:40 PM\"",
+        "SUBJECT": "A close-up of a winter coat with a large coral hand pulling its patch pocket open",
+        "SUBJECT_ACTION": "a desert at night with a teal sky, marigold stars and a crescent moon, coral mesas, a small tent, and one tiny person sitting by a campfire",
+        "DESIGN_DIRECTION": "In 9:16: the coat fills the right three quarters and bleeds off three edges, the hand enters from the left and pulls the pocket open in the centre; label in the top left corner. In 16:9: the coat fills the centre and right and bleeds off the top and bottom edges, the hand comes down from the top and pulls the pocket open in the centre; label in the top left corner."
+      }
+    }
+  ]
+}

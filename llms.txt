@@ -1,6 +1,6 @@
 # AI Visual Prompt Cookbook
 
-> 351 plug-and-play visual style packs for AI image generation (Nano Banana Pro, GPT Image 2, Midjourney, ChatGPT, Gemini, Claude).
+> 359 plug-and-play visual style packs for AI image generation (Nano Banana Pro, GPT Image 2, Midjourney, ChatGPT, Gemini, Claude).
 > Each style is one structured style.json: paste it into an LLM image workflow, replace the variables, keep the look.
 
 Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook
@@ -38,6 +38,7 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Photo + Doodle
 
+- [Giant Visitors](https://prompts.vigocreativeai.com/site/styles/giant-visitors/): Advertising posters where one gigantic flat hand-drawn animal settles into a real documentary winter street photo, snow on its back, huge fluorescent yellow capitals behind. Raw JSON: https://prompts.vigocreativeai.com/styles/giant-visitors/style.json
 - [Thread Bloom](https://prompts.vigocreativeai.com/site/styles/thread-bloom/): Arthouse film key art: black-and-white portrait photos hand-embroidered with scribbly multicolour thread flowers on a flat cobalt field with a vermilion condensed-serif title. Raw JSON: https://prompts.vigocreativeai.com/styles/thread-bloom/style.json
 - [Roughhouse Pop H3](https://prompts.vigocreativeai.com/site/styles/roughhouse-pop-h3/): Loud adult movement campaign mixing colour-band type, monochrome photo cutouts, body-entangled flat doodles and serif lettering hijacked by neon scribbles. Raw JSON: https://prompts.vigocreativeai.com/styles/roughhouse-pop-h3/style.json
 - [Sky Blue Lucky Tag Doodle Poster Style](https://prompts.vigocreativeai.com/site/styles/sky-blue-lucky-tag-doodle-poster-style/): Sky-blue doodle posters with chunky white type, a hanging lucky-tag plaque, thick black outlines, and one big playful mascot. Raw JSON: https://prompts.vigocreativeai.com/styles/sky-blue-lucky-tag-doodle-poster-style/style.json
@@ -98,6 +99,11 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Type Posters
 
+- [Honest Samplers](https://prompts.vigocreativeai.com/site/styles/honest-samplers/): Photographs of hand-embroidered linen samplers stitching an honest modern excuse as the family motto: one small motif, backstitch capitals, a cross-stitch border, four thread colours. Raw JSON: https://prompts.vigocreativeai.com/styles/honest-samplers/style.json
+- [Winter Mornings](https://prompts.vigocreativeai.com/site/styles/winter-mornings/): Three-ink risograph posters of dark winter mornings: a small sleepy person in tomato red beside one gigantic flat cobalt object, with a tiny two-line label. Raw JSON: https://prompts.vigocreativeai.com/styles/winter-mornings/style.json
+- [Cold Hands](https://prompts.vigocreativeai.com/site/styles/cold-hands/): Colour-block character posters of keeping hands warm in winter: enormous hands, forearms or sleeves and a small person, in hot pink, cobalt and emerald with one small caption. Raw JSON: https://prompts.vigocreativeai.com/styles/cold-hands/style.json
+- [I'll Reply Later](https://prompts.vigocreativeai.com/site/styles/small-avoidances/): Funny three-ink risograph posters of small avoidances: a deadpan person busies themselves while the thing they avoid looms as one gigantic cobalt shape. Raw JSON: https://prompts.vigocreativeai.com/styles/small-avoidances/style.json
+- [Pocket Worlds](https://prompts.vigocreativeai.com/site/styles/pocket-worlds/): Witty three-ink risograph posters: an ordinary fridge, bag, drawer or pocket drawn huge in flat teal opens onto a full-colour miniature landscape with one tiny resting person. Raw JSON: https://prompts.vigocreativeai.com/styles/pocket-worlds/style.json
 - [December Moods](https://prompts.vigocreativeai.com/site/styles/december-moods/): Geometric colour-block character posters of December moods: the sense organ behind each mood is drawn largest, in hot pink, cobalt and emerald with one small black caption. Raw JSON: https://prompts.vigocreativeai.com/styles/december-moods/style.json
 - [December Oversized](https://prompts.vigocreativeai.com/site/styles/december-oversized/): Colour-block character posters of small December moments: a gigantic hand or body part handles one tiny object, in hot pink, cobalt and emerald on off-white paper. Raw JSON: https://prompts.vigocreativeai.com/styles/december-oversized/style.json
 - [Small Comforts](https://prompts.vigocreativeai.com/site/styles/small-comforts/): Cosy three-ink risograph posters of winter comforts: an ordinary person beside one absurdly oversized scarf, quilt, mandarin or sock, in warm orange and olive on cream. Raw JSON: https://prompts.vigocreativeai.com/styles/small-comforts/style.json
@@ -285,6 +291,8 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 
 ## Editorial + Minimal
 
+- [Small Heat](https://prompts.vigocreativeai.com/site/styles/small-heat/): Photographs of hand-painted blue-and-white ceramic tile panels showing small winter moments of getting warm, with one touch of orange glaze on the warm thing. Raw JSON: https://prompts.vigocreativeai.com/styles/small-heat/style.json
+- [Hot Cold Figure-Ground](https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/): Two-colour figure-ground posters: a warm everyday object as a flat orange-red silhouette whose leftover pale space reads as a second, cold object. Raw JSON: https://prompts.vigocreativeai.com/styles/hot-cold-figure-ground/style.json
 - [Tourney Cover](https://prompts.vigocreativeai.com/site/styles/tourney-cover/): Fake vintage sports-magazine covers for invented medieval extreme sports: armoured athletes in heraldic racing livery under a huge navy blackletter masthead with crimson cover lines. Raw JSON: https://prompts.vigocreativeai.com/styles/tourney-cover/style.json
 - [Modular Current Print](https://prompts.vigocreativeai.com/site/styles/modular-current-print/): Bold two- or three-ink geometric exhibition posters: a dense, flowing modular motif zone fills half the sheet while open ivory paper supplies the silence. Raw JSON: https://prompts.vigocreativeai.com/styles/modular-current-print/style.json
 - [Salvage Signal Editorial](https://prompts.vigocreativeai.com/site/styles/salvage-signal-editorial/): White-space industrial editorial posters with tactile salvage machinery and organic life, painted realism, vermilion condensed type and sparse technical marks. Raw JSON: https://prompts.vigocreativeai.com/styles/salvage-signal-editorial/style.json

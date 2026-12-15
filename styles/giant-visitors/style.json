@@ -1,0 +1,119 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "Giant Visitors",
+  "style_slug": "giant-visitors",
+  "style_summary": "Advertising-poster images in which one gigantic flat hand-drawn animal has settled into a real documentary winter street photograph. Real snow lies on its back, people walk around its paws, and huge fluorescent yellow capitals sit behind its ears.",
+  "category": "Photo + Doodle",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Two words in huge yellow capitals",
+    "SUBJECT": "The real winter city photograph: place, people, light",
+    "SUBJECT_ACTION": "The one giant hand-drawn animal: kind, size, pose, its single flat colour, face",
+    "DESIGN_DIRECTION": "Which part of the animal overlaps the letters, and the type layout per ratio"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] The base is a real documentary photograph of a winter city scene with people, shot on a 35mm lens with natural grain.",
+    "[CORE] Exactly ONE gigantic hand-drawn animal, several storeys tall, as a completely flat single-colour shape with a thick rough black marker outline and a simple sleepy face: no shading, no fur texture, no 3D.",
+    "[CORE] The animal belongs to the scene: real snow has settled on its back, it casts a soft real shadow, and the real people carry on around it as if it were normal.",
+    "[CORE] Huge fluorescent yellow condensed capitals across the upper part of the frame, with part of the animal overlapping in front so the type sits behind it.",
+    "[CORE] One saturated colour per animal: hot pink, cobalt blue, emerald green or bright orange.",
+    "[FLEX] A small white line of text in a bottom corner for a series mark.",
+    "[FLEX] The animal may wrap around a tram, a building or a platform."
+  ],
+  "source_content_to_avoid": [
+    "Real brands, logos, readable shop signs, transit system names or recognisable existing characters.",
+    "Recognisable real individuals; the people are anonymous passers-by.",
+    "A shaded, furry or 3D animal, or more than one drawn creature.",
+    "An illustrated or painted background instead of a photograph.",
+    "Extra slogans, speech bubbles, signatures, watermarks."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. Built from a review of this account's best-liked posts: real photographs with one bold graphic crashing into them.",
+      "mechanism": "The photograph supplies the real, the marker drawing supplies the unreasonable; shared snow and shadow glue them together."
+    },
+    "energy": {
+      "density": "Full-bleed photograph, about a third of it covered by the animal and a fifth by the type",
+      "layering": "Photograph, yellow type, animal in front of the type, real people in front of the animal",
+      "tension": "Flat childlike drawing against gritty documentary realism"
+    }
+  },
+  "composition": {
+    "ratios": "Native 16:9 first, then native 9:16; recompose rather than crop",
+    "structure": "16:9: the animal lies across the middle, type across the top. 9:16: the scene recedes in depth, the animal towers upward, type stacked in two lines in the upper third.",
+    "contact": "At least one real person or vehicle overlaps the animal, and one ear or the back overlaps the letters."
+  },
+  "typography": {
+    "families": "Heavy condensed grotesk capitals in fluorescent yellow",
+    "rules": "Two words, huge, flat and perfectly sharp, behind the animal; optional tiny white series line in a bottom corner; no other text."
+  },
+  "color_palette": {
+    "fluorescent_yellow": "#F4FF1A",
+    "hot_pink": "#FF3E96",
+    "cobalt_blue": "#2148E8",
+    "emerald_green": "#17B84A",
+    "bright_orange": "#FF6A1A",
+    "marker_black": "#111111"
+  },
+  "image_treatment": "High-contrast, slightly gritty magazine-ad look: natural film grain and real light in the photograph, dead-flat colour and rough marker line on the animal, flat sharp type.",
+  "design_rules": [
+    "One animal, one colour, one pair of words.",
+    "The animal is asleep or resting; the words say what it is doing.",
+    "Real snow and a real shadow on the drawing in every image.",
+    "A set of four uses four animals, four colours and four places."
+  ],
+  "do": [
+    "Describe the photograph first, as a photograph.",
+    "Say what overlaps the letters.",
+    "Ask for blank unreadable signs."
+  ],
+  "avoid": [
+    "Shading or fur on the animal.",
+    "A cute illustrated city.",
+    "Readable shop names.",
+    "Type in front of the animal."
+  ],
+  "prompt_template": "Advertising poster, {ASPECT_RATIO}. Base image: a real documentary photograph, shot on a 35mm lens, natural grain: {SUBJECT} Into this real photo intrudes {SUBJECT_ACTION} The creature is drawn as a completely flat single-colour shape with a thick rough black marker outline, no shading, no fur texture, no 3D, simple face, like a marker drawing pasted into the photograph. The real people carry on around it as if it were normal, real snow has settled on its back, and it casts a soft real shadow. Huge fluorescent yellow condensed capitals read: {MAIN_TEXT}. {DESIGN_DIRECTION} High contrast, slightly gritty magazine ad look. No readable shop signs, no brand names, no logos, no other text. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "shaded animal, fur texture, 3D creature, two creatures, illustrated background, painted city, readable shop sign, brand name, logo, extra text, type in front of the animal, misspelled words, speech bubble, watermark, signature, border",
+  "examples": [
+    {
+      "case_name": "stay-in",
+      "values": {
+        "MAIN_TEXT": "STAY IN.",
+        "SUBJECT": "a snowy city intersection at blue dusk in winter, real people in dark coats crossing with umbrellas, a real tram and wet tram tracks, glowing shop windows with blank unreadable signs, falling snow, cold blue light.",
+        "SUBJECT_ACTION": "ONE gigantic hand-drawn cat, five storeys tall, curled up asleep across the whole street and wrapped around the tram, flat hot pink, closed eyes and whiskers.",
+        "DESIGN_DIRECTION": "The cat's ear overlaps in front of the letters so the type sits behind it. In 16:9: the capitals run in one or two lines across the upper part of the frame. In 9:16: the street runs away in depth, the animal towers upward and the capitals are stacked in two lines across the upper third."
+      }
+    },
+    {
+      "case_name": "go-slow",
+      "values": {
+        "MAIN_TEXT": "GO SLOW",
+        "SUBJECT": "a frozen city park pond used as an outdoor ice rink on a bright cold winter afternoon, real skaters in coats and scarves circling, bare trees, low sun, long shadows on the ice.",
+        "SUBJECT_ACTION": "ONE gigantic hand-drawn bear, four storeys tall, sitting flat on the ice in the middle of the rink with its legs stretched out, flat cobalt blue, sleepy half-closed eyes, the skaters circle around its feet.",
+        "DESIGN_DIRECTION": "The bear's round ears overlap in front of the letters so the type sits behind it. In 16:9: the capitals run in one or two lines across the upper part of the frame. In 9:16: the street runs away in depth, the animal towers upward and the capitals are stacked in two lines across the upper third."
+      }
+    },
+    {
+      "case_name": "not-today",
+      "values": {
+        "MAIN_TEXT": "NOT TODAY",
+        "SUBJECT": "a crowded underground metro platform at morning rush hour in winter, real commuters in puffer jackets and scarves waiting, a real train arriving with motion blur, tiled walls, fluorescent light.",
+        "SUBJECT_ACTION": "ONE gigantic hand-drawn dog, as long as the whole platform, lying flat on its belly along the platform with its chin on the floor and tail hanging over the edge, flat emerald green, droopy ears, eyes shut, commuters step over its paws.",
+        "DESIGN_DIRECTION": "The dog's back overlaps the bottom of the letters so the type sits behind it. In 16:9: the capitals run in one or two lines across the upper part of the frame. In 9:16: the street runs away in depth, the animal towers upward and the capitals are stacked in two lines across the upper third."
+      }
+    },
+    {
+      "case_name": "sleep-in",
+      "values": {
+        "MAIN_TEXT": "SLEEP IN",
+        "SUBJECT": "a row of ordinary apartment blocks on a snowy winter morning seen from across the street, real balconies with laundry and satellite dishes, a few lit windows, parked cars under snow, one real person shovelling snow, pale pink sunrise sky.",
+        "SUBJECT_ACTION": "ONE gigantic hand-drawn rabbit, eight storeys tall, hugging the middle apartment block like a pillow with its cheek resting on the roof and long ears flopped over the next building, flat bright orange, eyes closed.",
+        "DESIGN_DIRECTION": "One rabbit ear overlaps in front of the letters so the type sits behind it. In 16:9: the capitals run in one or two lines across the upper part of the frame. In 9:16: the street runs away in depth, the animal towers upward and the capitals are stacked in two lines across the upper third."
+      }
+    }
+  ]
+}

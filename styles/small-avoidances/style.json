@@ -1,0 +1,127 @@
+{
+  "schema_version": "2.2",
+  "style_version": "1.0.0",
+  "style_name": "I'll Reply Later",
+  "style_slug": "small-avoidances",
+  "style_summary": "Warm, funny everyday-life risograph posters about small avoidances: one small deadpan person busies themselves with anything else while the thing they are avoiding (an unanswered chat bubble, a ringing phone, a wave of paperwork) looms over them as one gigantic cobalt blue shape. Three inks on cream paper, and one tiny label that states the excuse as a fact. Same drawing hand as Honest Shadows, but not a shadow.",
+  "category": "Type Posters",
+  "environment_variables": {
+    "ASPECT_RATIO": "9:16 or 16:9",
+    "STYLE_FIDELITY_ANCHORS": "Joined core and flex anchors",
+    "SOURCE_CONTENT_TO_AVOID": "Exclusions",
+    "MAIN_TEXT": "Exact tiny label in two lines: the excuse or status, then a time",
+    "SUBJECT": "The small person: hair or hat, red wardrobe, and what they do instead",
+    "SUBJECT_ACTION": "The avoided thing as one gigantic cobalt object and how it looms",
+    "DESIGN_DIRECTION": "Person position, where the giant object bleeds off, label corner, ratio adaptation"
+  },
+  "style_fidelity_anchors": [
+    "[CORE] Start from a feeling people recognise in themselves (not replying, pretending to be busy, putting it off), then find the picture.",
+    "[CORE] One idea per image: the person stays tiny and occupied with something else; the avoided thing is huge, blue and impossible to miss.",
+    "[CORE] Strict three-ink risograph on cream paper #F3EADB: cobalt blue #2740D9 for the avoided thing, tomato red #EF4A2B for the person's clothes or blanket, near-black #1E1E1E only for hair, tiny eyes, shoes, small props and the label.",
+    "[CORE] The series character: rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone; about one fifth of the canvas height in 9:16, one third in 16:9.",
+    "[CORE] The avoided thing is ONE gigantic flat solid cobalt shape filling most of the canvas and bleeding off edges; its inner details (dots, handset icon, lines, paper sheets) are left as bare cream paper. No readable words inside it.",
+    "[CORE] Printed look: slight misregistration, ink grain with patchy coverage, coarse halftone, matte ink on fibrous paper. No gradients, no 3D, no glow, no photorealism.",
+    "[CORE] Exactly one tiny bold black uppercase sans-serif label in a free corner, two lines: the excuse or status stated as a fact, then a time. The label is the punchline.",
+    "[CORE] Open cream paper, no room, only the furniture the action needs, one thin stipple ground line.",
+    "[FLEX] The avoided thing changes per case: typing-indicator bubble, ringing phone monolith, paper wave, cobwebbed message bubble.",
+    "[FLEX] The person's displacement activity, hair or hat and position change per case; 16:9 versions are recomposed natively with the person to one side."
+  ],
+  "source_content_to_avoid": [
+    "Real apps, brands, logos, UI screenshots or readable message text.",
+    "Children; the person is always an ordinary adult.",
+    "A cast shadow as the main device (that is the Honest Shadows series).",
+    "Extra text, captions, borders, a fourth colour, gradients, 3D, photorealism."
+  ],
+  "visual_deconstruction": {
+    "fusion": {
+      "note": "No external reference images. The style was written from a feeling (the small guilt of not replying), not extracted from a reference set.",
+      "mechanism": "Scale as honesty: the avoided thing grows into one gigantic object while the person shrinks and looks away.",
+      "print_language": "Three-ink risograph, rounded blocky everyday character and tiny corner label continue the house style of Honest Shadows and Everyday Riso."
+    },
+    "energy": {
+      "density": "About 55 to 65 percent active, the rest calm cream paper",
+      "layering": "Paper, one flat blue object with bare-paper details, the small red person in front, one tiny label",
+      "disorder": "Print grain, halftone and misregistration only; shapes stay clean",
+      "tension": "Scale and attention contrast: a tiny person busy with something else beside a giant object cropped by the edges"
+    },
+    "signature": {
+      "three_second_test": "Cover the label and the picture still reads: a small person not looking at a huge blue thing.",
+      "label_logic": "The label is never a mood word. It is the excuse or status stated as a fact, then a time (IN A MEETING 3:47 PM), so the image contradicts it."
+    },
+    "series_constants": "Three inks on cream paper, small deadpan red person, one giant cobalt object that is being avoided, one tiny black two-line label, one stipple ground line."
+  },
+  "composition": {
+    "ratios": "Native 9:16 first, then native 16:9; recompose rather than crop",
+    "structure": "9:16: person at the bottom, the giant object fills the upper two thirds or one whole side and bleeds off the top or a side. 16:9: person in a bottom corner, the giant object fills the opposite side and the middle and bleeds off the top or far edge.",
+    "contact": "The object looms over or sits right next to the person without covering them; the person's face, hands and prop are never cropped."
+  },
+  "typography": {
+    "families": "Bold black grotesk sans-serif capitals",
+    "rules": "Exactly one label in two flush lines (excuse or status, then a time), very small (cap height about 1.5 percent of canvas height), in a free corner, spelled exactly, once."
+  },
+  "color_palette": {
+    "cobalt_blue": "#2740D9",
+    "tomato_red": "#EF4A2B",
+    "near_black": "#1E1E1E",
+    "cream_paper": "#F3EADB"
+  },
+  "image_treatment": "Risograph print: matte ink with visible grain and patchy coverage, coarse halftone for skin and soft shading, small misregistration, fibrous cream paper. Details inside the blue object are knocked out to bare paper. No gradients, no photographic texture.",
+  "design_rules": [
+    "The giant object must be something the person is plainly avoiding in that exact moment.",
+    "The person is busy with anything else and never looks at the object.",
+    "Blue belongs to the avoided thing, red to the person, black to details and the label.",
+    "Details inside the object are icons or blank bars, never readable words.",
+    "A set of four never repeats the avoided object or the person's displacement activity."
+  ],
+  "do": [
+    "Keep the person small and the avoided thing huge.",
+    "Start from a feeling a stranger recognises in themselves: not replying, pretending to be busy, putting it off.",
+    "Check the label spelling at full resolution."
+  ],
+  "avoid": [
+    "A big headline or a mood word as the label.",
+    "A cast shadow as the main device.",
+    "Readable message text, app UI, extra scenery or extra colours.",
+    "Gradients, 3D or photographic rendering."
+  ],
+  "prompt_template": "ONE finished {ASPECT_RATIO} risograph illustration poster, warm and funny everyday life. Print: strict three inks on cream paper #F3EADB: cobalt blue #2740D9, tomato red #EF4A2B, near-black #1E1E1E for tiny details only. Slight misregistration, ink grain with patchy coverage, coarse halftone dots, matte ink on fibrous paper. No gradients, no 3D, no glow, no photo. Character: one small ordinary adult, rounded blocky body, soft thick limbs, small head, deadpan face with tiny dot eyes, skin as pale red halftone, dressed in tomato red. {SUBJECT} The thing they are avoiding: ONE gigantic flat solid cobalt blue {SUBJECT_ACTION}, filling most of the poster and bleeding off the edges, its inner details left as bare cream paper. {DESIGN_DIRECTION} Open cream paper, no room, no furniture, one thin stipple ground line. Text: exactly one tiny bold black sans-serif uppercase label in a corner, in two lines: {MAIN_TEXT}. No other text, no logo, no border. Style anchors: {STYLE_FIDELITY_ANCHORS} Exclude: {SOURCE_CONTENT_TO_AVOID}",
+  "negative_prompt": "photography, 3D render, smooth gradient, glow, fourth ink colour, grey wash, cast shadow as the main device, readable message text, app interface, screenshot, room interior, extra furniture, headline, slogan, speech text, extra words, misspelled label, logo, brand, child, signature, watermark, border, mockup frame",
+  "examples": [
+    {
+      "case_name": "typing-23-min",
+      "values": {
+        "MAIN_TEXT": "\"TYPING\" and \"23 MIN\"",
+        "SUBJECT": "Short black hair, a tomato red sweatshirt and red trousers. The person sits cross-legged on the ground, staring down at a small black phone held in both hands, thumbs hovering.",
+        "SUBJECT_ACTION": "chat bubble with three round typing dots, hanging overhead with its tail pointing down at the person",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom centre, about one fifth of the canvas height; the bubble fills the upper two thirds and bleeds off the top, left and right edges; label in the bottom left corner. In 16:9: the person in the bottom left corner area, about one third of the canvas height; the bubble fills the middle and right and bleeds off the top and right edges, its tail pointing down left at the person; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "in-a-meeting-347pm",
+      "values": {
+        "MAIN_TEXT": "\"IN A MEETING\" and \"3:47 PM\"",
+        "SUBJECT": "A short black bob, a tomato red jacket and red trousers, black shoes. The person stands with their back half turned, calmly watering a small potted plant with a tiny red watering can.",
+        "SUBJECT_ACTION": "ringing smartphone leaning like a monolith, a handset icon on its screen, with blue vibration arcs and small lightning marks around it",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom right, about one fifth of the canvas height, facing away from the phone; the phone fills the left and centre from the ground line up and bleeds off the top edge; label in the bottom left corner. In 16:9: the person in the bottom right corner area, about one third of the canvas height; the phone leans across the left and middle and bleeds off the top and left edges; label in the top right corner."
+      }
+    },
+    {
+      "case_name": "tomorrow-sun-1158pm",
+      "values": {
+        "MAIN_TEXT": "\"TOMORROW\" and \"SUN 11:58 PM\"",
+        "SUBJECT": "Messy black hair. The person lies in a small bed under a tomato red blanket pulled up to the chin, head on a pillow, eyes wide open.",
+        "SUBJECT_ACTION": "curling wave made of papers, envelopes and checklists, its crest about to crash onto the bed",
+        "DESIGN_DIRECTION": "In 9:16: the bed at the bottom centre; the wave rises from the left, curls over the bed, fills the upper three quarters and bleeds off the top and right edges; label in the top left corner. In 16:9: the bed in the bottom left corner area; the wave fills the middle and right, curls back toward the bed and bleeds off the top and right edges; label in the top left corner."
+      }
+    },
+    {
+      "case_name": "seen-3-days-ago",
+      "values": {
+        "MAIN_TEXT": "\"SEEN\" and \"3 DAYS AGO\"",
+        "SUBJECT": "A black beanie, a tomato red puffer jacket and red trousers, black shoes. The person tiptoes away whistling, hands in pockets, eyes glancing sideways, one tiny black music note beside their head.",
+        "SUBJECT_ACTION": "message bubble with three blank text bars, sitting on the ground like a boulder, with thin cobwebs in its corners and one tiny black spider hanging from a thread",
+        "DESIGN_DIRECTION": "In 9:16: the person at the bottom left, about one fifth of the canvas height, walking away to the left; the bubble fills the right side and upper area and bleeds off the top and right edges; label in the top left corner. In 16:9: the person at the bottom centre left, about one third of the canvas height, walking left; the bubble fills the right half and bleeds off the top and right edges; label in the top left corner."
+      }
+    }
+  ]
+}

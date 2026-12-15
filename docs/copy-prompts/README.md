@@ -106,6 +106,7 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Cobalt Pop Cutout Editorial | [Copy Prompt](cobalt-pop-cutout-editorial.md) | [style.json](../../styles/cobalt-pop-cutout-editorial/style.json) |
 | Cobalt Torn Didone Portrait Editorial | [Copy Prompt](cobalt-torn-didone-portrait-editorial-style.md) | [style.json](../../styles/cobalt-torn-didone-portrait-editorial-style/style.json) |
 | Cobalt Xerox Script Editorial Poster | [Copy Prompt](cobalt-xerox-script-editorial-poster-style.md) | [style.json](../../styles/cobalt-xerox-script-editorial-poster-style/style.json) |
+| Cold Hands | [Copy Prompt](cold-hands.md) | [style.json](../../styles/cold-hands/style.json) |
 | Color Pop Interlocked Marker Type | [Copy Prompt](color-pop-interlocked-marker-type.md) | [style.json](../../styles/color-pop-interlocked-marker-type/style.json) |
 | Coral Window Megatype Motion Poster | [Copy Prompt](coral-window-megatype-motion-poster-style.md) | [style.json](../../styles/coral-window-megatype-motion-poster-style/style.json) |
 | Cover Unit | [Copy Prompt](cover-unit.md) | [style.json](../../styles/cover-unit/style.json) |
@@ -154,6 +155,7 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Folded Diamond Perspective Type Poster Style | [Copy Prompt](folded-diamond-perspective-type-poster-style.md) | [style.json](../../styles/folded-diamond-perspective-type-poster-style/style.json) |
 | Folded Newspaper Product Ad Style | [Copy Prompt](folded-newspaper-product-ad-style.md) | [style.json](../../styles/folded-newspaper-product-ad-style/style.json) |
 | Foreshortened Gradient Impact Ad Style | [Copy Prompt](foreshortened-gradient-impact-ad-style.md) | [style.json](../../styles/foreshortened-gradient-impact-ad-style/style.json) |
+| Giant Visitors | [Copy Prompt](giant-visitors.md) | [style.json](../../styles/giant-visitors/style.json) |
 | Gilded Extrusion Athlete Type | [Copy Prompt](gilded-extrusion-athlete-type.md) | [style.json](../../styles/gilded-extrusion-athlete-type/style.json) |
 | Glossy Retro Terminal Toy 3D Style | [Copy Prompt](glossy-retro-terminal-toy-3d-style.md) | [style.json](../../styles/glossy-retro-terminal-toy-3d-style/style.json) |
 | Gothic Cat Doodle Photo Collage Style | [Copy Prompt](gothic-cat-doodle-photo-collage-style.md) | [style.json](../../styles/gothic-cat-doodle-photo-collage-style/style.json) |
@@ -163,7 +165,9 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Halftone Assemblage Metaphor PSA Poster Style | [Copy Prompt](halftone-assemblage-metaphor-psa-poster-style.md) | [style.json](../../styles/halftone-assemblage-metaphor-psa-poster-style/style.json) |
 | Halftone Chroma Fragment Editorial | [Copy Prompt](halftone-chroma-fragment-editorial.md) | [style.json](../../styles/halftone-chroma-fragment-editorial/style.json) |
 | High End Beverage Torn Paper Collage Style | [Copy Prompt](high-end-beverage-torn-paper-collage-style.md) | [style.json](../../styles/high-end-beverage-torn-paper-collage-style/style.json) |
+| Honest Samplers | [Copy Prompt](honest-samplers.md) | [style.json](../../styles/honest-samplers/style.json) |
 | Honest Shadows | [Copy Prompt](honest-shadows.md) | [style.json](../../styles/honest-shadows/style.json) |
+| Hot Cold Figure-Ground | [Copy Prompt](hot-cold-figure-ground.md) | [style.json](../../styles/hot-cold-figure-ground/style.json) |
 | Hot Ink Comic Poster | [Copy Prompt](hot-ink-comic-poster.md) | [style.json](../../styles/hot-ink-comic-poster/style.json) |
 | Hot Orange Doodle Type Poster Style | [Copy Prompt](hot-orange-doodle-type-poster-style.md) | [style.json](../../styles/hot-orange-doodle-type-poster-style/style.json) |
 | Hot Pink Manga Panel Cute Action Cover Style | [Copy Prompt](hot-pink-manga-panel-action-cover-style.md) | [style.json](../../styles/hot-pink-manga-panel-action-cover-style/style.json) |
@@ -254,6 +258,7 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Playful Mascot Doodle Snapshot Style | [Copy Prompt](playful-mascot-doodle-snapshot-style.md) | [style.json](../../styles/playful-mascot-doodle-snapshot-style/style.json) |
 | Plush City Festival Mobile Poster | [Copy Prompt](plush-city-festival-mobile-poster-style.md) | [style.json](../../styles/plush-city-festival-mobile-poster-style/style.json) |
 | Plush Comic Toy Product Poster Style | [Copy Prompt](plush-comic-toy-product-poster-style.md) | [style.json](../../styles/plush-comic-toy-product-poster-style/style.json) |
+| Pocket Worlds | [Copy Prompt](pocket-worlds.md) | [style.json](../../styles/pocket-worlds/style.json) |
 | Pop Bubble Letter Photo Poster Style | [Copy Prompt](pop-bubble-letter-photo-poster-style.md) | [style.json](../../styles/pop-bubble-letter-photo-poster-style/style.json) |
 | Portrait as Terrain | [Copy Prompt](portrait-as-terrain.md) | [style.json](../../styles/portrait-as-terrain/style.json) |
 | Primary Block Isometric Editorial Poster Style | [Copy Prompt](primary-block-isometric-editorial-poster-style.md) | [style.json](../../styles/primary-block-isometric-editorial-poster-style/style.json) |
@@ -299,7 +304,9 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Skyward Condensed Action | [Copy Prompt](skyward-condensed-action.md) | [style.json](../../styles/skyward-condensed-action/style.json) |
 | Slice Signal Editorial | [Copy Prompt](slice-signal-editorial.md) | [style.json](../../styles/slice-signal-editorial/style.json) |
 | Slice Signal Editorial — Set 02 | [Copy Prompt](slice-signal-editorial-set-02.md) | [style.json](../../styles/slice-signal-editorial-set-02/style.json) |
+| I'll Reply Later | [Copy Prompt](small-avoidances.md) | [style.json](../../styles/small-avoidances/style.json) |
 | Small Comforts | [Copy Prompt](small-comforts.md) | [style.json](../../styles/small-comforts/style.json) |
+| Small Heat | [Copy Prompt](small-heat.md) | [style.json](../../styles/small-heat/style.json) |
 | Soft Analog Future Editorial Poster | [Copy Prompt](soft-analog-future-editorial-poster-style.md) | [style.json](../../styles/soft-analog-future-editorial-poster-style/style.json) |
 | Soft Giants | [Copy Prompt](soft-giants.md) | [style.json](../../styles/soft-giants/style.json) |
 | Split Ink Monumental Editorial | [Copy Prompt](split-ink-monumental-editorial.md) | [style.json](../../styles/split-ink-monumental-editorial/style.json) |
@@ -349,6 +356,7 @@ Use them when you want a short copy-and-paste entry point; use `style.json` when
 | Warm Fisheye Product Impact Ad Style | [Copy Prompt](warm-fisheye-product-impact-ad-style.md) | [style.json](../../styles/warm-fisheye-product-impact-ad-style/style.json) |
 | White Halftone Megatype Fashion Poster | [Copy Prompt](white-halftone-megatype-fashion-poster-style.md) | [style.json](../../styles/white-halftone-megatype-fashion-poster-style/style.json) |
 | White Space Plush Interface Poster Style | [Copy Prompt](white-space-plush-interface-poster-style.md) | [style.json](../../styles/white-space-plush-interface-poster-style/style.json) |
+| Winter Mornings | [Copy Prompt](winter-mornings.md) | [style.json](../../styles/winter-mornings/style.json) |
 | Xerox Neon Editorial Collage | [Copy Prompt](xerox-neon-editorial-collage-style.md) | [style.json](../../styles/xerox-neon-editorial-collage-style/style.json) |
 | Y2K Fisheye UI Scribble Collage Style | [Copy Prompt](y2k-fisheye-ui-scribble-collage-style.md) | [style.json](../../styles/y2k-fisheye-ui-scribble-collage-style/style.json) |
 | Y2K Grunge Hip-Hop Cutout Poster Style | [Copy Prompt](y2k-grunge-hiphop-cutout-poster-style.md) | [style.json](../../styles/y2k-grunge-hiphop-cutout-poster-style/style.json) |
