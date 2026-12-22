@@ -148,6 +148,12 @@ h1 {
   color: #111111;
 }
 
+.sp-dates {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 .sp-previews {
   display: grid;
   grid-template-columns: minmax(0, 3.2fr) minmax(0, 1fr);
@@ -162,6 +168,7 @@ h1 {
 .sp-previews img {
   display: block;
   width: 100%;
+  height: auto;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);

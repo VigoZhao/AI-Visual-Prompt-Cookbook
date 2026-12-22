@@ -8,7 +8,8 @@ JPGs and thumbnails are in place. It:
      previews with optimize-images.py;
   2. adds each style to the top of "styles" in data/catalog.json (in the order
      given, so pass a series' part 1 first), or updates its summary if it is
-     already listed;
+     already listed, and records the date ("published" or "updated"), which the
+     website shows and puts in sitemap.xml;
   3. optionally moves styles to the front of "featured" (keeping six);
   4. runs validate-style-json.py, optimize-images.py --check, generate-readme.py,
      build-pages-mvp.py and generate-copy-prompts.py.
@@ -30,6 +31,7 @@ import argparse
 import json
 import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -76,6 +78,7 @@ def check_style_folder(slug: str) -> None:
 
 def update_catalog(data: dict, additions: list[tuple[str, str]], featured: list[str]) -> list[str]:
     changes = []
+    today = date.today().isoformat()
     styles = data["styles"]
     listed = {entry["slug"]: entry for entry in styles}
     new_entries = []
@@ -83,9 +86,10 @@ def update_catalog(data: dict, additions: list[tuple[str, str]], featured: list[
         if slug in listed:
             if listed[slug]["summary"] != summary:
                 listed[slug]["summary"] = summary
+                listed[slug]["updated"] = today
                 changes.append(f"updated summary: {slug}")
             continue
-        new_entries.append({"slug": slug, "summary": summary})
+        new_entries.append({"slug": slug, "published": today, "summary": summary})
         changes.append(f"added to top of gallery: {slug}")
     data["styles"] = new_entries + styles
 

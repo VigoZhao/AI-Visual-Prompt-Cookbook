@@ -44,7 +44,7 @@ The template should preserve the reusable visual system while requiring new subj
 
 The Featured and All Styles sections in all six READMEs, the badge counts, and `docs/CATALOG.md` are generated from `data/catalog.json` plus each `style.json`. Do not edit those sections by hand; CI regenerates them and fails if they differ.
 
-- `styles`: gallery order, newest first. Each entry has `slug`, a short `summary`, and optional `summary_i18n` translations keyed by `zh-CN`, `zh-TW`, `ja`, `ko`, `id`.
+- `styles`: gallery order, newest first. Each entry has `slug`, a `published` date (`publish-style.py` fills it in), an `updated` date once the style has changed, a short `summary`, and optional `summary_i18n` translations keyed by `zh-CN`, `zh-TW`, `ja`, `ko`, `id`.
 - `featured`: exactly six styles. `description` is optional and defaults to the style's `style_summary`.
 
 ## Validation
