@@ -280,7 +280,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=6">
+    <link rel="stylesheet" href="../../style-page.css?v=7">
     <script type="application/ld+json">
 {json_ld(style)}
     </script>
@@ -407,6 +407,15 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         (f"Free style.json files for {MODELS}.", "Free style.json files."),
     )
     og_image = f"{BASE_URL}/styles/{members[0]['slug']}/preview-16x9.jpg"
+    # First sentence on top, the rest below the grid, so phones show images on the first screen.
+    lede, _, more = hub["intro"].partition(". ")
+    lede = lede.rstrip(".") + "."
+    about = f"""
+      <section class="sp-about">
+        <h2>About these prompts</h2>
+        <p>{esc(more)}</p>
+      </section>
+""" if more else ""
     faqs = hub["faqs"] + [HUBS["shared_faq"]]
     cards = "\n".join(
         f"""        <a class="related-card" href="../../styles/{esc(s['slug'])}/">
@@ -494,7 +503,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=6">
+    <link rel="stylesheet" href="../../style-page.css?v=7">
     <script type="application/ld+json">
 {ld_text}
     </script>
@@ -507,10 +516,10 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         <span aria-current="page">{esc(key)}</span>
       </nav>
 
-      <header class="sp-hero">
+      <header class="sp-hero hub-hero">
         <p class="sp-eyebrow">{len(members)} styles · copy-paste style.json</p>
         <h1>{esc(hub['h1'])}</h1>
-        <p class="sp-lede">{esc(hub['intro'])}</p>
+        <p class="sp-lede">{esc(lede)}</p>
         <div class="sp-actions">
           <a class="sp-button primary" href="../../">Browse all {len(styles)} styles</a>
           <a class="sp-button" href="{REPO_URL}" title="Star the repo to get new style drops">★ Star on GitHub</a>
@@ -523,7 +532,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
 {cards}
         </div>
       </section>
-
+{about}
       <section class="sp-faq">
         <h2>FAQ</h2>
 {faq_html}
