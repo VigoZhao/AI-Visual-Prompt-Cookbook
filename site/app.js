@@ -92,7 +92,7 @@ function whenStyleReady(style, make) {
   return isStyleReady(style) ? make() : loadStyle(style).then(make);
 }
 
-const RESERVED_HASHES = new Set(["", "curator", "featuredTitle", "galleryTitle", "howto"]);
+const RESERVED_HASHES = new Set(["", "curator", "featuredTitle", "aboutTitle", "galleryTitle", "faqTitle", "howto"]);
 const REPO_URL = "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook";
 const CJK = /[\u3400-\u9fff]/;
 const PORTRAIT_RATIOS = new Set(["9:16", "4:5"]);
@@ -124,6 +124,7 @@ const searchInput = document.querySelector("#searchInput");
 const categoryStrip = document.querySelector("#categoryStrip");
 const tagStrip = document.querySelector("#tagStrip");
 const featuredSection = document.querySelector(".featured-section");
+const aboutSection = document.querySelector(".about-section");
 const galleryTitle = document.querySelector("#galleryTitle");
 const featuredGrid = document.querySelector("#featuredGrid");
 const styleGrid = document.querySelector("#styleGrid");
@@ -546,7 +547,7 @@ function cardTemplate(style, featured = false, collapsed = false) {
       </button>
       <div class="card-body">
         <span class="category-label">${escapeHtml(style.category)}</span>
-        <h3><button class="card-title" type="button" data-open-detail="${escapeHtml(style.slug)}">${escapeHtml(style.name)}</button></h3>
+        <h3><a class="card-title" href="styles/${escapeHtml(style.slug)}/" data-open-detail="${escapeHtml(style.slug)}">${escapeHtml(style.name)}</a></h3>
         <p class="card-description">${escapeHtml(style.description)}</p>
         <div class="card-actions">
           <button class="action-button primary" type="button" data-copy-json="${escapeHtml(style.slug)}" title="For ChatGPT, Gemini or Claude">Copy style.json</button>
@@ -580,6 +581,8 @@ function renderTags() {
 }
 
 function renderFeatured() {
+  // Already in index.html (featured_cards in scripts/seo_pages.py, same markup as cardTemplate).
+  if (featuredGrid.querySelector(".style-card")) return;
   // Curated in data/catalog.json "featured"; fall back to the six newest families.
   const curated = (data.featured || []).map(findStyle).filter(Boolean);
   const picks = curated.length ? curated : collapseFamilies(data.styles).slice(0, 6);
@@ -605,6 +608,7 @@ function renderResults() {
   const filters = [state.category === "All" ? "" : state.category, state.tag].filter(Boolean);
   activeFilter.textContent = filters.length ? filters.join(" · ") : "All categories";
   if (featuredSection) featuredSection.hidden = filtering;
+  if (aboutSection) aboutSection.hidden = filtering;
   if (galleryTitle) galleryTitle.textContent = filtering ? "Results" : "All Styles";
   emptyState.hidden = styles.length > 0;
   emptyState.textContent = CJK.test(state.query)
@@ -1139,6 +1143,12 @@ document.addEventListener("click", (event) => {
 
   const detailButton = event.target.closest("[data-open-detail]");
   if (detailButton) {
+    // Card titles are links to the style page: a plain click opens the drawer,
+    // a modified click opens the page in a new tab as usual.
+    if (detailButton.matches("a[href]")) {
+      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+    }
     openDetail(detailButton.dataset.openDetail);
     return;
   }

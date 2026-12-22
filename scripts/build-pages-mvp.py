@@ -272,7 +272,7 @@ def build() -> None:
     text = re.sub(r"(Browse )\d+( (?:plug-and-play|reusable))", rf"\g<1>{len(styles)}\2", text)
     text = re.sub(r"(Cookbook — )\d+\+?( )", rf"\g<1>{len(styles)}\2", text)
     index_html.write_text(text, encoding="utf-8")
-    seo_pages.build_all(ROOT, SITE_DIR, styles, payload["categories"])
+    seo_pages.build_all(ROOT, SITE_DIR, styles, payload["categories"], payload["featured"], families)
     print(f"PASS: wrote {OUTPUT.relative_to(ROOT)} and {DETAIL_OUTPUT.relative_to(ROOT)} with {len(styles)} styles")
     print(f"PASS: wrote {len(styles)} style pages, sitemap.xml and llms.txt")
 
