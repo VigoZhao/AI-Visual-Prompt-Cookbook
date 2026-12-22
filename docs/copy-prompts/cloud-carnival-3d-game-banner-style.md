@@ -53,6 +53,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/cloud-carnival-3d-game-banner-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/cloud-carnival-3d-game-banner-style/style.json)
 - [Open style folder](../../styles/cloud-carnival-3d-game-banner-style/)
 

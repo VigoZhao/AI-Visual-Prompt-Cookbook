@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/sunlit-coastal-product-blitz/): previews, example cases and one-click copy
 - [Open style.json](../../styles/sunlit-coastal-product-blitz/style.json)
 - [Open style folder](../../styles/sunlit-coastal-product-blitz/)
 

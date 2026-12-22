@@ -218,7 +218,7 @@ def build() -> None:
                 "summary": summary,
                 "preview16": f"../styles/{slug}/preview-16x9.jpg",
                 "preview9": f"../styles/{slug}/preview-9x16.jpg",
-                "thumb16": f"../assets/thumbs/{slug}-16x9.jpg",
+                "thumb16": f"../assets/thumbs/{slug}-16x9.webp",
                 "samples": samples_for(slug, len(data.get("examples") or [])),
                 "tags": tags_for(slug, name, summary),
                 "styleJson": f"../styles/{slug}/style.json",

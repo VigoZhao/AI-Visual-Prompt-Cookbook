@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/candy-plastic-retro-desk-diorama-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/candy-plastic-retro-desk-diorama-style/style.json)
 - [Open style folder](../../styles/candy-plastic-retro-desk-diorama-style/)
 

@@ -43,6 +43,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/ink-orbit-club/): previews, example cases and one-click copy
 - [Open style.json](../../styles/ink-orbit-club/style.json)
 - [Open style folder](../../styles/ink-orbit-club/)
 

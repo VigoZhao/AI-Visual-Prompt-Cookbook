@@ -48,6 +48,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/monumental-editorial-set-02/): previews, example cases and one-click copy
 - [Open style.json](../../styles/monumental-editorial-set-02/style.json)
 - [Open style folder](../../styles/monumental-editorial-set-02/)
 

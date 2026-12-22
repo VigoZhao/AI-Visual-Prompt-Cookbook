@@ -43,6 +43,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/pocket-worlds/): previews, example cases and one-click copy
 - [Open style.json](../../styles/pocket-worlds/style.json)
 - [Open style folder](../../styles/pocket-worlds/)
 

@@ -10,13 +10,14 @@ This script rewrites, in every README*.md:
   - the "styles" and "previews" badge counts
   - the region between the BEGIN/END GENERATED: featured markers
   - the region between the BEGIN/END GENERATED: all-styles markers
-    (README.md gets every style; the translated READMEs get the newest few
-    and link to the full gallery, so they stay small)
+    (README.md shows the newest few of each category as cards and lists every
+    style as text; the translated READMEs get the newest few and link to the
+    full gallery. Images are kept few on purpose: GitHub loads all of them.)
 and rewrites docs/CATALOG.md completely.
 
 Multi-part series (<base>-part-NN / <base>-set-NN, the same rule the online
-gallery uses) are folded: one card for the series in the READMEs, and the
-parts collapsed under the base style in docs/CATALOG.md.
+gallery uses) are folded: one card or list line for the series in the READMEs,
+and the parts collapsed under the base style in docs/CATALOG.md.
 
 To publish a new style, add it to the top of "styles" in data/catalog.json
 (and to "featured" if it should be featured), then run this script. Never edit
@@ -39,18 +40,29 @@ CATALOG_MD = ROOT / "docs" / "CATALOG.md"
 FEATURED_COUNT = 6
 COLUMNS = 3
 LATEST_COUNT = 9
+PER_CATEGORY_COUNT = 3
+# Same order as the online gallery (GALLERY_CATEGORIES in scripts/build-pages-mvp.py).
+CATEGORIES = (
+    "Photo + Doodle",
+    "Zine + Collage",
+    "Type Posters",
+    "Travel + City",
+    "Editorial + Minimal",
+    "Product + Campaign",
+)
 GALLERY_URL = "https://prompts.vigocreativeai.com/site/"
 VARIANT_RE = re.compile(r"^(?P<base>.+)-(?P<kind>set|part)-(?P<number>\d+)$")
 
 LANGS: dict[str, dict[str, str]] = {
     "en": {
         "file": "README.md",
-        "featured_intro": "Six visual systems to start with. Every style ships as one JSON plus two preview images. Browse the complete set of {count} in the [All Styles](#all-styles) gallery below.",
-        "all_intro": "Browse all {count} styles below.\n\nThe complete library, including the featured styles above. Parts of a series share one card. For full descriptions and all file links per style, see [docs/CATALOG.md](docs/CATALOG.md).",
+        "featured_intro": "Six visual systems to start with. Every style ships as one JSON plus two preview images. Browse all {count} in the [online gallery]({gallery}), or by name under [All Styles](#all-styles).",
+        "all_intro": "The newest styles in each category, then every style by name. To see all {count} with previews and search, open the [online gallery]({gallery}). For full descriptions and all file links, see [docs/CATALOG.md](docs/CATALOG.md).",
         "series": "Series: ",
         "open": "Open style.json",
         "copy": "Copy Prompt",
         "folder": "Folder",
+        "page": "Web page",
     },
     "zh-CN": {
         "file": "README.zh-CN.md",
@@ -60,6 +72,7 @@ LANGS: dict[str, dict[str, str]] = {
         "open": "打开 style.json",
         "copy": "复制提示词",
         "folder": "目录",
+        "page": "网页",
     },
     "zh-TW": {
         "file": "README.zh-TW.md",
@@ -69,6 +82,7 @@ LANGS: dict[str, dict[str, str]] = {
         "open": "打開 style.json",
         "copy": "複製提示詞",
         "folder": "目錄",
+        "page": "網頁",
     },
     "ja": {
         "file": "README.ja.md",
@@ -78,6 +92,7 @@ LANGS: dict[str, dict[str, str]] = {
         "open": "style.json を開く",
         "copy": "プロンプトをコピー",
         "folder": "フォルダ",
+        "page": "ウェブページ",
     },
     "ko": {
         "file": "README.ko.md",
@@ -87,6 +102,7 @@ LANGS: dict[str, dict[str, str]] = {
         "open": "style.json 열기",
         "copy": "프롬프트 복사",
         "folder": "폴더",
+        "page": "웹페이지",
     },
     "id": {
         "file": "README.id.md",
@@ -96,6 +112,7 @@ LANGS: dict[str, dict[str, str]] = {
         "open": "Buka style.json",
         "copy": "Salin Prompt",
         "folder": "Folder",
+        "page": "Halaman web",
     },
 }
 
@@ -179,6 +196,10 @@ def rows(cells: list[str]) -> list[str]:
     return lines
 
 
+def page_url(slug: str) -> str:
+    return f"{GALLERY_URL}styles/{slug}/"
+
+
 def featured_block(lang: dict[str, str], data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
     cells = []
     for entry in data["featured"]:
@@ -194,6 +215,7 @@ def featured_block(lang: dict[str, str], data: dict[str, Any], styles: dict[str,
                     f"<p>{description}</p>",
                     f'<p><a href="styles/{slug}/style.json"><strong>{lang["open"]}</strong></a>'
                     f' · <a href="docs/copy-prompts/{slug}.md">{lang["copy"]}</a>'
+                    f' · <a href="{page_url(slug)}">{lang["page"]}</a>'
                     f' · <a href="styles/{slug}">{lang["folder"]}</a></p>',
                     "</td>",
                 ]
@@ -204,35 +226,68 @@ def featured_block(lang: dict[str, str], data: dict[str, Any], styles: dict[str,
     return "\n".join([intro, "", TABLE_COMMENT, "", *rows(cells)])
 
 
-def all_styles_block(lang_code: str, lang: dict[str, str], data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+def style_card(members: list[dict[str, Any]], lang_code: str, styles: dict[str, dict[str, Any]], anchors: bool) -> str:
+    """One gallery cell; a series shows its first style and links its other parts."""
+    lang = LANGS[lang_code]
+    slug = members[0]["slug"]
+    name = styles[slug]["style_name"]
+    summary = members[0].get("summary_i18n", {}).get(lang_code, members[0]["summary"])
+    lines = [
+        '<td width="33%" valign="top">',
+        *(f'<a id="{entry["slug"]}"></a>' for entry in members if anchors),
+        f'<a href="styles/{slug}"><img src="assets/thumbs/{slug}-16x9.jpg" alt="{name} preview"></a>',
+        f'<p><strong><a href="styles/{slug}">{name}</a></strong><br>',
+        f"<em>{summary}</em><br>",
+        f'<a href="styles/{slug}/style.json">style.json</a>'
+        f' · <a href="docs/copy-prompts/{slug}.md">prompt</a>'
+        f' · <a href="{page_url(slug)}">{lang["page"]}</a></p>',
+    ]
+    if len(members) > 1:
+        parts = " · ".join(f'<a href="styles/{entry["slug"]}">{part_label(entry["slug"])}</a>' for entry in members[1:])
+        lines.append(f'<p>{lang["series"]}{parts}</p>')
+    lines.append("</td>")
+    return "\n".join(lines)
+
+
+def style_list_item(members: list[dict[str, Any]], styles: dict[str, dict[str, Any]]) -> str:
+    """One text line per series: page link, style.json link, and links to the other parts."""
+    slug = members[0]["slug"]
+    # Every style keeps its #<slug> anchor, so older links into this README still land on it.
+    anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in members)
+    line = f"- {anchors}[{styles[slug]['style_name']}]({page_url(slug)}) · [style.json](styles/{slug}/style.json)"
+    if len(members) > 1:
+        line += " · " + ", ".join(f"[{part_label(entry['slug'])}]({page_url(entry['slug'])})" for entry in members[1:])
+    return line
+
+
+def all_styles_en(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
     groups = series_groups(data)
-    if lang_code != "en":
-        groups = groups[:LATEST_COUNT]
-    cells = []
-    for members in groups:
-        slug = members[0]["slug"]
-        name = styles[slug]["style_name"]
-        summary = members[0].get("summary_i18n", {}).get(lang_code, members[0]["summary"])
-        lines = [
-            '<td width="33%" valign="top">',
-            *(f'<a id="{entry["slug"]}"></a>' for entry in members),
-            f'<a href="styles/{slug}"><img src="assets/thumbs/{slug}-16x9.jpg" alt="{name} preview"></a>',
-            f'<p><strong><a href="styles/{slug}">{name}</a></strong><br>',
-            f"<em>{summary}</em><br>",
-            f'<a href="styles/{slug}/style.json">style.json</a>'
-            f' · <a href="docs/copy-prompts/{slug}.md">prompt</a>'
-            f' · <a href="styles/{slug}/preview-9x16.jpg">9:16</a></p>',
-        ]
-        if len(members) > 1:
-            parts = " · ".join(f'<a href="styles/{entry["slug"]}">{part_label(entry["slug"])}</a>' for entry in members[1:])
-            lines.append(f'<p>{lang["series"]}{parts}</p>')
-        lines.append("</td>")
-        cells.append("\n".join(lines))
-    count = len(data["styles"])
+    featured = {entry["slug"] for entry in data["featured"]}
+    known = {styles[members[0]["slug"]]["category"] for members in groups}
+    if known - set(CATEGORIES):
+        fail(f"unknown style.json category: {sorted(known - set(CATEGORIES))}")
+    lines = [LANGS["en"]["all_intro"].format(count=len(data["styles"]), gallery=GALLERY_URL), "", TABLE_COMMENT]
+    for category in CATEGORIES:
+        members_in = [members for members in groups if styles[members[0]["slug"]]["category"] == category]
+        if not members_in:
+            continue
+        total = sum(len(members) for members in members_in)
+        lines += ["", f"### {category}", ""]
+        # Featured styles already have a card above, so show the next newest ones here.
+        cards = [members for members in members_in if members[0]["slug"] not in featured] or members_in
+        lines += rows([style_card(members, "en", styles, anchors=False) for members in cards[:PER_CATEGORY_COUNT]])
+        lines += ["", "<details>", f"<summary>All {total} {category} styles</summary>", ""]
+        lines += [style_list_item(members, styles) for members in members_in]
+        lines += ["", "</details>"]
+    return "\n".join(lines)
+
+
+def all_styles_block(lang_code: str, lang: dict[str, str], data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
     if lang_code == "en":
-        intro = lang["all_intro"].format(count=count)
-    else:
-        intro = lang["latest_intro"].format(count=count, latest=len(groups), gallery=GALLERY_URL)
+        return all_styles_en(data, styles)
+    groups = series_groups(data)[:LATEST_COUNT]
+    cells = [style_card(members, lang_code, styles, anchors=True) for members in groups]
+    intro = lang["latest_intro"].format(count=len(data["styles"]), latest=len(groups), gallery=GALLERY_URL)
     return "\n".join([intro, "", TABLE_COMMENT, "", *rows(cells)])
 
 
@@ -271,6 +326,7 @@ def catalog_entry(slug: str, styles: dict[str, dict[str, Any]], heading: str) ->
         f" · [Copy Prompt](copy-prompts/{slug}.md)"
         f" · [16:9 preview](../styles/{slug}/preview-16x9.jpg)"
         f" · [9:16 preview](../styles/{slug}/preview-9x16.jpg)"
+        f" · [Web page]({page_url(slug)})"
         f" · [Folder](../styles/{slug})",
         "",
     ]
@@ -282,7 +338,7 @@ def write_catalog(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> No
         "",
         f"Complete descriptions and all file links for each of the {len(data['styles'])} styles."
         " Parts of a series are collapsed under the first style of the series."
-        " For a visual gallery, see the [main README](../README.md#all-styles).",
+        f" For a visual gallery with search, see the [online gallery]({GALLERY_URL}).",
         "",
         "[← Back to README](../README.md)",
         "",

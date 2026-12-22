@@ -41,6 +41,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/giant-visitors/): previews, example cases and one-click copy
 - [Open style.json](../../styles/giant-visitors/style.json)
 - [Open style folder](../../styles/giant-visitors/)
 

@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/riot-ink-screenprint-collage/): previews, example cases and one-click copy
 - [Open style.json](../../styles/riot-ink-screenprint-collage/style.json)
 - [Open style folder](../../styles/riot-ink-screenprint-collage/)
 

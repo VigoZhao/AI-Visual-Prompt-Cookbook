@@ -21,6 +21,11 @@
   --shadow: 0 22px 60px rgba(0, 0, 0, 0.45);
   --theme-transition: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
   --page-top-gap: 28px;
+  /* Lamp position inside the header: centred on wide screens, otherwise just right of the
+     title (828px), and never past the gap before the 420px side column. */
+  --shell: min(1480px, 100vw - 32px);
+  --lamp-x: min(max(var(--shell) / 2, 828px), var(--shell) - 431px);
+  --lamp-glow-x: calc((100vw - var(--shell)) / 2 + var(--lamp-x));
 }
 
 :root[data-theme="light"] {
@@ -101,14 +106,14 @@ img {
   transform: translateX(-50%);
   background:
     radial-gradient(
-      ellipse 220px 80px at 50% 0%,
+      ellipse 220px 80px at var(--lamp-glow-x) 0%,
       rgba(255, 235, 180, 0.55) 0%,
       rgba(255, 215, 150, 0.3) 30%,
       rgba(255, 200, 130, 0.1) 60%,
       transparent 90%
     ),
     radial-gradient(
-      ellipse 900px 750px at 50% -100px,
+      ellipse 900px 750px at var(--lamp-glow-x) -100px,
       rgba(255, 200, 130, 0.28) 0%,
       rgba(255, 195, 125, 0.22) 12%,
       rgba(255, 190, 120, 0.16) 25%,
@@ -118,7 +123,7 @@ img {
       transparent 85%
     ),
     radial-gradient(
-      ellipse 1800px 1100px at 50% -150px,
+      ellipse 1800px 1100px at var(--lamp-glow-x) -150px,
       rgba(255, 200, 140, 0.06) 0%,
       rgba(255, 190, 130, 0.02) 50%,
       transparent 80%
@@ -139,7 +144,7 @@ img {
   content: "";
   position: absolute;
   top: 0;
-  left: 50%;
+  left: var(--lamp-glow-x);
   width: 1200px;
   height: 700px;
   transform: translateX(-50%);
@@ -160,7 +165,7 @@ img {
 .lamp-fixture {
   position: absolute;
   top: calc(var(--page-top-gap) * -1);
-  left: 50%;
+  left: var(--lamp-x);
   z-index: 5;
   width: 70px;
   height: 45px;
@@ -201,7 +206,7 @@ img {
   --bead-offset: 0px;
   position: absolute;
   top: calc(var(--page-top-gap) * -1);
-  left: 50%;
+  left: var(--lamp-x);
   z-index: 4;
   width: 70px;
   height: 174px;
@@ -1085,7 +1090,50 @@ body.detail-open {
   opacity: 1;
 }
 
+/* In the one-column layout the lamp hangs small in the top-right corner, beside
+   the eyebrow line, so its cord and bead stay clear of the title. */
 @media (max-width: 900px) {
+  .lamp-fixture {
+    right: 6px;
+    left: auto;
+    width: 44px;
+    height: 29px;
+    transform: none;
+  }
+
+  .lamp-pull {
+    right: 6px;
+    left: auto;
+    width: 44px;
+    height: 56px;
+    transform: none;
+  }
+
+  .lamp-pull__cord {
+    top: 18px;
+    height: 20px;
+  }
+
+  .lamp-pull__bead {
+    top: 36px;
+    width: 10px;
+    height: 10px;
+  }
+
+  .lamp-glow {
+    background: radial-gradient(
+      ellipse 260px 170px at calc(100% - 38px) 0%,
+      rgba(255, 225, 165, 0.42) 0%,
+      rgba(255, 205, 135, 0.2) 35%,
+      rgba(255, 195, 125, 0.07) 65%,
+      transparent 95%
+    );
+  }
+
+  .lamp-glow::after {
+    display: none;
+  }
+
   h1 {
     font-size: 46px;
   }

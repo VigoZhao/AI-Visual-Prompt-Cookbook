@@ -21,9 +21,10 @@ from __future__ import annotations
 
 import argparse
 import io
-import struct
 import sys
 from pathlib import Path
+
+from image_size import jpeg_size
 
 ROOT = Path(__file__).resolve().parents[1]
 STYLES_DIR = ROOT / "styles"
@@ -42,6 +43,7 @@ THUMB_MAX_KB = 200
 THUMB_MAX_WIDTH = 640
 CARD_MAX_KB = 150
 CARD_MAX_WIDTH = 360
+WEBP_THUMB_MAX_KB = 120
 SAMPLE_MAX_KB = 200
 
 # Previews that were already over PREVIEW_MAX_KB when the check was added
@@ -86,29 +88,6 @@ def kb(path: Path) -> int:
     return path.stat().st_size // 1024
 
 
-def jpeg_size(path: Path) -> tuple[int, int]:
-    """Read (width, height) from a JPEG's SOF marker without Pillow."""
-    with path.open("rb") as file:
-        if file.read(2) != b"\xff\xd8":
-            raise ValueError(f"{path} is not a JPEG")
-        while True:
-            byte = file.read(1)
-            while byte and byte != b"\xff":
-                byte = file.read(1)
-            while byte == b"\xff":
-                byte = file.read(1)
-            if not byte:
-                raise ValueError(f"{path}: no SOF marker found")
-            marker = byte[0]
-            if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
-                continue
-            length = struct.unpack(">H", file.read(2))[0]
-            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
-                height, width = struct.unpack(">xHH", file.read(5))
-                return width, height
-            file.seek(length - 2, 1)
-
-
 def check() -> int:
     errors = []
     for style_dir in sorted(p for p in STYLES_DIR.iterdir() if p.is_dir()):
@@ -133,6 +112,9 @@ def check() -> int:
             errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {CARD_MAX_KB} KB)")
         if jpeg_size(path)[0] > CARD_MAX_WIDTH:
             errors.append(f"{path.relative_to(ROOT)} is wider than {CARD_MAX_WIDTH}px")
+    for path in [*sorted(THUMBS_DIR.glob("*.webp")), *sorted(CARDS_DIR.glob("*.webp"))]:
+        if kb(path) > WEBP_THUMB_MAX_KB:
+            errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {WEBP_THUMB_MAX_KB} KB)")
     for path in sorted(SAMPLES_DIR.glob("*/*.webp")):
         if kb(path) > SAMPLE_MAX_KB:
             errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {SAMPLE_MAX_KB} KB)")

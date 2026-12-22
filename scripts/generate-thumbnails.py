@@ -2,10 +2,11 @@
 """Generate gallery thumbnails.
 
 - assets/thumbs/<slug>-16x9.jpg: 640px wide q72, from preview-16x9.jpg (README gallery, gallery cards)
-- assets/cards/<slug>.jpg: 360px wide q60, from preview-9x16.jpg (9:16 cards on hub pages)
+- assets/cards/<slug>.jpg: 360px wide q60, from preview-9x16.jpg
+- a .webp next to each of them, about half the size: the website loads these
 
-Uses macOS `sips` when it is available and falls back to Pillow elsewhere
-(Linux, Windows, CI), so publishing does not require a Mac.
+JPEGs use macOS `sips` when it is available and Pillow elsewhere (Linux,
+Windows, CI). WebP always needs Pillow (pip install pillow).
 Skips thumbnails that are already newer than their source. Run after adding or
 updating any style preview, before updating the README galleries.
 """
@@ -22,10 +23,12 @@ STYLES_DIR = ROOT / "styles"
 THUMBS_DIR = ROOT / "assets" / "thumbs"
 CARDS_DIR = ROOT / "assets" / "cards"
 
-# (source preview, output path pattern, width, JPEG quality)
+# (source preview, output path pattern, width, quality)
 JOBS = (
     ("preview-16x9.jpg", THUMBS_DIR / "{slug}-16x9.jpg", 640, 72),
     ("preview-9x16.jpg", CARDS_DIR / "{slug}.jpg", 360, 60),
+    ("preview-16x9.jpg", THUMBS_DIR / "{slug}-16x9.webp", 640, 75),
+    ("preview-9x16.jpg", CARDS_DIR / "{slug}.webp", 360, 72),
 )
 
 
@@ -50,13 +53,16 @@ def resize_with_pillow(source: Path, out: Path, width: int, quality: int) -> str
     try:
         from PIL import Image
     except ImportError:
-        return "neither macOS sips nor Pillow is available (pip install pillow)"
+        return "Pillow is required (pip install pillow)"
     try:
         with Image.open(source) as im:
             im = im.convert("RGB")
             height = round(im.height * width / im.width)
             im = im.resize((width, height), Image.LANCZOS)
-            im.save(out, "JPEG", quality=quality, optimize=True)
+            if out.suffix == ".webp":
+                im.save(out, "WEBP", quality=quality, method=6)
+            else:
+                im.save(out, "JPEG", quality=quality, optimize=True)
     except OSError as error:
         return str(error)
     return None
@@ -65,7 +71,7 @@ def resize_with_pillow(source: Path, out: Path, width: int, quality: int) -> str
 def main() -> int:
     THUMBS_DIR.mkdir(parents=True, exist_ok=True)
     CARDS_DIR.mkdir(parents=True, exist_ok=True)
-    resize = resize_with_sips if shutil.which("sips") else resize_with_pillow
+    resize_jpeg = resize_with_sips if shutil.which("sips") else resize_with_pillow
     generated = skipped = failed = 0
 
     style_dirs = sorted(p for p in STYLES_DIR.iterdir() if p.is_dir())
@@ -80,6 +86,7 @@ def main() -> int:
             if thumb.exists() and thumb.stat().st_mtime >= source.stat().st_mtime:
                 skipped += 1
                 continue
+            resize = resize_with_pillow if thumb.suffix == ".webp" else resize_jpeg
             error = resize(source, thumb, width, quality)
             if error:
                 print(f"FAIL: {style_dir.name}: {error}", file=sys.stderr)

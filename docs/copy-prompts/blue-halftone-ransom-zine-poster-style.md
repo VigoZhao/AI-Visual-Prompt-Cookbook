@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/blue-halftone-ransom-zine-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/blue-halftone-ransom-zine-poster-style/style.json)
 - [Open style folder](../../styles/blue-halftone-ransom-zine-poster-style/)
 

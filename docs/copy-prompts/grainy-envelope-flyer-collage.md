@@ -44,6 +44,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/grainy-envelope-flyer-collage/): previews, example cases and one-click copy
 - [Open style.json](../../styles/grainy-envelope-flyer-collage/style.json)
 - [Open style folder](../../styles/grainy-envelope-flyer-collage/)
 

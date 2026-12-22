@@ -148,6 +148,12 @@ h1 {
   color: #111111;
 }
 
+.sp-dates {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
 .sp-previews {
   display: grid;
   grid-template-columns: minmax(0, 3.2fr) minmax(0, 1fr);
@@ -162,6 +168,7 @@ h1 {
 .sp-previews img {
   display: block;
   width: 100%;
+  height: auto;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);
@@ -456,5 +463,30 @@ h2 {
 @media (max-width: 760px) {
   .hub-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.sp-about {
+  margin-top: 48px;
+  max-width: 760px;
+}
+
+.sp-about p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (max-width: 760px) {
+  .sp-hero {
+    margin: 18px 0 16px;
+  }
+
+  .hub-hero .sp-lede {
+    margin: 10px 0 14px;
+    font-size: 1rem;
+  }
+
+  .hub-hero + .sp-related {
+    margin-top: 20px;
   }
 }

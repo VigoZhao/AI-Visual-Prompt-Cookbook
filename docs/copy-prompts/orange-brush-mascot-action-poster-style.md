@@ -46,6 +46,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/orange-brush-mascot-action-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/orange-brush-mascot-action-poster-style/style.json)
 - [Open style folder](../../styles/orange-brush-mascot-action-poster-style/)
 

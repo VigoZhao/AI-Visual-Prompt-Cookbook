@@ -50,6 +50,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/quiet-luxury-furniture-nameplate-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/quiet-luxury-furniture-nameplate-poster-style/style.json)
 - [Open style folder](../../styles/quiet-luxury-furniture-nameplate-poster-style/)
 

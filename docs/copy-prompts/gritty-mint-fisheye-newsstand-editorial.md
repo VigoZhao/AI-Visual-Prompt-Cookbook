@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/gritty-mint-fisheye-newsstand-editorial/): previews, example cases and one-click copy
 - [Open style.json](../../styles/gritty-mint-fisheye-newsstand-editorial/style.json)
 - [Open style folder](../../styles/gritty-mint-fisheye-newsstand-editorial/)
 

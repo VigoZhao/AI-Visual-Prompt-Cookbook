@@ -40,6 +40,17 @@
   💬 스타일로 만든 작품이 있다면 <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">Show and tell에 공유하세요</a> · 원하는 스타일이 없다면 <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">요청하기</a>
 </p>
 
+**하나의 JSON, 다양한 주제.** 아래 네 이미지는 모두 같은 [Giant Visitors](styles/giant-visitors) `style.json`에서 나왔으며, 변수만 바꿨습니다.
+
+<table>
+<tr>
+<td width="25%"><img src="assets/samples/giant-visitors/01-16x9.webp" alt="Giant Visitors example: Stay In"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/02-16x9.webp" alt="Giant Visitors example: Go Slow"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/03-16x9.webp" alt="Giant Visitors example: Not Today"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/04-16x9.webp" alt="Giant Visitors example: Sleep In"></td>
+</tr>
+</table>
+
 ## 빠른 링크
 
 | 카테고리 | 적합한 용도 | 먼저 볼 스타일 |
@@ -142,19 +153,19 @@ noise." as three short left-aligned lines with tight leading; put the first head
 <a href="styles/giant-visitors"><img src="assets/thumbs/giant-visitors-16x9.jpg" alt="Giant Visitors preview"></a>
 <h3>Giant Visitors</h3>
 <p>Advertising-poster images in which one gigantic flat hand-drawn animal has settled into a real documentary winter street photograph. Real snow lies on its back, people walk around its paws, and huge fluorescent yellow capitals sit behind its ears.</p>
-<p><a href="styles/giant-visitors/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/giant-visitors.md">프롬프트 복사</a> · <a href="styles/giant-visitors">폴더</a></p>
+<p><a href="styles/giant-visitors/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/giant-visitors.md">프롬프트 복사</a> · <a href="https://prompts.vigocreativeai.com/site/styles/giant-visitors/">웹페이지</a> · <a href="styles/giant-visitors">폴더</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/small-heat"><img src="assets/thumbs/small-heat-16x9.jpg" alt="Small Heat preview"></a>
 <h3>Small Heat</h3>
 <p>Photographs of hand-painted blue-and-white ceramic tile panels showing one small winter moment of a person getting warm. The whole scene is cobalt brushwork on white glaze, and the only warm colour, a small touch of orange glaze, goes to the warm thing.</p>
-<p><a href="styles/small-heat/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/small-heat.md">프롬프트 복사</a> · <a href="styles/small-heat">폴더</a></p>
+<p><a href="styles/small-heat/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/small-heat.md">프롬프트 복사</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-heat/">웹페이지</a> · <a href="styles/small-heat">폴더</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/honest-samplers"><img src="assets/thumbs/honest-samplers-16x9.jpg" alt="Honest Samplers preview"></a>
 <h3>Honest Samplers</h3>
 <p>Photographs of hand-embroidered linen samplers in the manner of an old family motto sampler, except the motto is an honest modern excuse. One small stitched motif, a two-line motto in backstitch capitals, a border of tiny crosses, four thread colours.</p>
-<p><a href="styles/honest-samplers/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/honest-samplers.md">프롬프트 복사</a> · <a href="styles/honest-samplers">폴더</a></p>
+<p><a href="styles/honest-samplers/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/honest-samplers.md">프롬프트 복사</a> · <a href="https://prompts.vigocreativeai.com/site/styles/honest-samplers/">웹페이지</a> · <a href="styles/honest-samplers">폴더</a></p>
 </td>
 </tr>
 <tr>
@@ -162,19 +173,19 @@ noise." as three short left-aligned lines with tight leading; put the first head
 <a href="styles/winter-mornings"><img src="assets/thumbs/winter-mornings-16x9.jpg" alt="Winter Mornings preview"></a>
 <h3>Winter Mornings</h3>
 <p>Three-ink risograph posters about dark winter mornings: one small sleepy person in tomato red and the single thing that rules their morning drawn as one gigantic flat cobalt object, with a tiny two-line label giving the thing and the time.</p>
-<p><a href="styles/winter-mornings/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/winter-mornings.md">프롬프트 복사</a> · <a href="styles/winter-mornings">폴더</a></p>
+<p><a href="styles/winter-mornings/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/winter-mornings.md">프롬프트 복사</a> · <a href="https://prompts.vigocreativeai.com/site/styles/winter-mornings/">웹페이지</a> · <a href="styles/winter-mornings">폴더</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/cold-hands"><img src="assets/thumbs/cold-hands-16x9.jpg" alt="Cold Hands preview"></a>
 <h3>Cold Hands</h3>
 <p>Editorial character posters about how people keep their hands warm in winter. The hands, forearms or sleeves are drawn enormous and the person stays small, in hot pink, cobalt and emerald on off-white paper, with one small black caption.</p>
-<p><a href="styles/cold-hands/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/cold-hands.md">프롬프트 복사</a> · <a href="styles/cold-hands">폴더</a></p>
+<p><a href="styles/cold-hands/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/cold-hands.md">프롬프트 복사</a> · <a href="https://prompts.vigocreativeai.com/site/styles/cold-hands/">웹페이지</a> · <a href="styles/cold-hands">폴더</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/hot-cold-figure-ground"><img src="assets/thumbs/hot-cold-figure-ground-16x9.jpg" alt="Hot Cold Figure-Ground preview"></a>
 <h3>Hot Cold Figure-Ground</h3>
 <p>One warm everyday object drawn as a flat orange-red silhouette; the pale background left inside or between its parts reads as a second, cold object. Two colours, one contradiction, nothing else.</p>
-<p><a href="styles/hot-cold-figure-ground/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">프롬프트 복사</a> · <a href="styles/hot-cold-figure-ground">폴더</a></p>
+<p><a href="styles/hot-cold-figure-ground/style.json"><strong>style.json 열기</strong></a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">프롬프트 복사</a> · <a href="https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/">웹페이지</a> · <a href="styles/hot-cold-figure-ground">폴더</a></p>
 </td>
 </tr>
 </table>
@@ -222,21 +233,21 @@ python3 scripts/validate-style-json.py .
 <a href="styles/giant-visitors"><img src="assets/thumbs/giant-visitors-16x9.jpg" alt="Giant Visitors preview"></a>
 <p><strong><a href="styles/giant-visitors">Giant Visitors</a></strong><br>
 <em>Advertising posters where one gigantic flat hand-drawn animal settles into a real documentary winter street photo, snow on its back, huge fluorescent yellow capitals behind.</em><br>
-<a href="styles/giant-visitors/style.json">style.json</a> · <a href="docs/copy-prompts/giant-visitors.md">prompt</a> · <a href="styles/giant-visitors/preview-9x16.jpg">9:16</a></p>
+<a href="styles/giant-visitors/style.json">style.json</a> · <a href="docs/copy-prompts/giant-visitors.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/giant-visitors/">웹페이지</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="small-heat"></a>
 <a href="styles/small-heat"><img src="assets/thumbs/small-heat-16x9.jpg" alt="Small Heat preview"></a>
 <p><strong><a href="styles/small-heat">Small Heat</a></strong><br>
 <em>Photographs of hand-painted blue-and-white ceramic tile panels showing small winter moments of getting warm, with one touch of orange glaze on the warm thing.</em><br>
-<a href="styles/small-heat/style.json">style.json</a> · <a href="docs/copy-prompts/small-heat.md">prompt</a> · <a href="styles/small-heat/preview-9x16.jpg">9:16</a></p>
+<a href="styles/small-heat/style.json">style.json</a> · <a href="docs/copy-prompts/small-heat.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-heat/">웹페이지</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="honest-samplers"></a>
 <a href="styles/honest-samplers"><img src="assets/thumbs/honest-samplers-16x9.jpg" alt="Honest Samplers preview"></a>
 <p><strong><a href="styles/honest-samplers">Honest Samplers</a></strong><br>
 <em>Photographs of hand-embroidered linen samplers stitching an honest modern excuse as the family motto: one small motif, backstitch capitals, a cross-stitch border, four thread colours.</em><br>
-<a href="styles/honest-samplers/style.json">style.json</a> · <a href="docs/copy-prompts/honest-samplers.md">prompt</a> · <a href="styles/honest-samplers/preview-9x16.jpg">9:16</a></p>
+<a href="styles/honest-samplers/style.json">style.json</a> · <a href="docs/copy-prompts/honest-samplers.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/honest-samplers/">웹페이지</a></p>
 </td>
 </tr>
 <tr>
@@ -245,21 +256,21 @@ python3 scripts/validate-style-json.py .
 <a href="styles/winter-mornings"><img src="assets/thumbs/winter-mornings-16x9.jpg" alt="Winter Mornings preview"></a>
 <p><strong><a href="styles/winter-mornings">Winter Mornings</a></strong><br>
 <em>Three-ink risograph posters of dark winter mornings: a small sleepy person in tomato red beside one gigantic flat cobalt object, with a tiny two-line label.</em><br>
-<a href="styles/winter-mornings/style.json">style.json</a> · <a href="docs/copy-prompts/winter-mornings.md">prompt</a> · <a href="styles/winter-mornings/preview-9x16.jpg">9:16</a></p>
+<a href="styles/winter-mornings/style.json">style.json</a> · <a href="docs/copy-prompts/winter-mornings.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/winter-mornings/">웹페이지</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="cold-hands"></a>
 <a href="styles/cold-hands"><img src="assets/thumbs/cold-hands-16x9.jpg" alt="Cold Hands preview"></a>
 <p><strong><a href="styles/cold-hands">Cold Hands</a></strong><br>
 <em>Colour-block character posters of keeping hands warm in winter: enormous hands, forearms or sleeves and a small person, in hot pink, cobalt and emerald with one small caption.</em><br>
-<a href="styles/cold-hands/style.json">style.json</a> · <a href="docs/copy-prompts/cold-hands.md">prompt</a> · <a href="styles/cold-hands/preview-9x16.jpg">9:16</a></p>
+<a href="styles/cold-hands/style.json">style.json</a> · <a href="docs/copy-prompts/cold-hands.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/cold-hands/">웹페이지</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="hot-cold-figure-ground"></a>
 <a href="styles/hot-cold-figure-ground"><img src="assets/thumbs/hot-cold-figure-ground-16x9.jpg" alt="Hot Cold Figure-Ground preview"></a>
 <p><strong><a href="styles/hot-cold-figure-ground">Hot Cold Figure-Ground</a></strong><br>
 <em>Two-colour figure-ground posters: a warm everyday object as a flat orange-red silhouette whose leftover pale space reads as a second, cold object.</em><br>
-<a href="styles/hot-cold-figure-ground/style.json">style.json</a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">prompt</a> · <a href="styles/hot-cold-figure-ground/preview-9x16.jpg">9:16</a></p>
+<a href="styles/hot-cold-figure-ground/style.json">style.json</a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/">웹페이지</a></p>
 </td>
 </tr>
 <tr>
@@ -268,21 +279,21 @@ python3 scripts/validate-style-json.py .
 <a href="styles/small-avoidances"><img src="assets/thumbs/small-avoidances-16x9.jpg" alt="I'll Reply Later preview"></a>
 <p><strong><a href="styles/small-avoidances">I'll Reply Later</a></strong><br>
 <em>Funny three-ink risograph posters of small avoidances: a deadpan person busies themselves while the thing they avoid looms as one gigantic cobalt shape.</em><br>
-<a href="styles/small-avoidances/style.json">style.json</a> · <a href="docs/copy-prompts/small-avoidances.md">prompt</a> · <a href="styles/small-avoidances/preview-9x16.jpg">9:16</a></p>
+<a href="styles/small-avoidances/style.json">style.json</a> · <a href="docs/copy-prompts/small-avoidances.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-avoidances/">웹페이지</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="pocket-worlds"></a>
 <a href="styles/pocket-worlds"><img src="assets/thumbs/pocket-worlds-16x9.jpg" alt="Pocket Worlds preview"></a>
 <p><strong><a href="styles/pocket-worlds">Pocket Worlds</a></strong><br>
 <em>Witty three-ink risograph posters: an ordinary fridge, bag, drawer or pocket drawn huge in flat teal opens onto a full-colour miniature landscape with one tiny resting person.</em><br>
-<a href="styles/pocket-worlds/style.json">style.json</a> · <a href="docs/copy-prompts/pocket-worlds.md">prompt</a> · <a href="styles/pocket-worlds/preview-9x16.jpg">9:16</a></p>
+<a href="styles/pocket-worlds/style.json">style.json</a> · <a href="docs/copy-prompts/pocket-worlds.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/pocket-worlds/">웹페이지</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="december-moods"></a>
 <a href="styles/december-moods"><img src="assets/thumbs/december-moods-16x9.jpg" alt="December Moods preview"></a>
 <p><strong><a href="styles/december-moods">December Moods</a></strong><br>
 <em>Geometric colour-block character posters of December moods: the sense organ behind each mood is drawn largest, in hot pink, cobalt and emerald with one small black caption.</em><br>
-<a href="styles/december-moods/style.json">style.json</a> · <a href="docs/copy-prompts/december-moods.md">prompt</a> · <a href="styles/december-moods/preview-9x16.jpg">9:16</a></p>
+<a href="styles/december-moods/style.json">style.json</a> · <a href="docs/copy-prompts/december-moods.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/december-moods/">웹페이지</a></p>
 </td>
 </tr>
 </table>
@@ -292,8 +303,9 @@ python3 scripts/validate-style-json.py .
 
 - 하나의 디렉터리 = 하나의 스타일
 - 새 스타일은 추천 스타일과 All Styles 갤러리에 먼저 표시하고, 전체 설명은 [docs/CATALOG.md](docs/CATALOG.md)에 추가합니다
-- main 브랜치에는 각 스타일의 `style.json` 과 두 장의 JPG 미리보기만 포함합니다
-- 전체 갤러리는 이 저장소에 포함하지 않습니다
+- 각 `styles/<slug>/` 폴더에는 `style.json`과 JPG 미리보기 두 장만 포함합니다
+- 갤러리 썸네일과 예시 이미지는 `assets/`에, 온라인 갤러리는 `site/`에 있습니다
+- 전체 기록은 용량이 크므로 빠르게 받으려면 `git clone --depth 1 https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook.git`을 사용하세요
 - 원본 레퍼런스 이미지, 워터마크, 플랫폼 식별자, QR 코드, 계정 핸들, 비공개 프롬프트, 허가되지 않은 브랜드 자산은 게시하지 않습니다
 
 ## Contributing

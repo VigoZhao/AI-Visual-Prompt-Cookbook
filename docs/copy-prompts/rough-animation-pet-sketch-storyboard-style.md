@@ -48,6 +48,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/rough-animation-pet-sketch-storyboard-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/rough-animation-pet-sketch-storyboard-style/style.json)
 - [Open style folder](../../styles/rough-animation-pet-sketch-storyboard-style/)
 

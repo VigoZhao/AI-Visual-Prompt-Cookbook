@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/acid-lime-cutout-zine-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/acid-lime-cutout-zine-poster-style/style.json)
 - [Open style folder](../../styles/acid-lime-cutout-zine-poster-style/)
 

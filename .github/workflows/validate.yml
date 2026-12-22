@@ -33,14 +33,12 @@ jobs:
           fail=0
           for d in styles/*/; do
             slug=$(basename "$d")
-            if [ ! -f "assets/thumbs/$slug-16x9.jpg" ]; then
-              echo "::error::missing assets/thumbs/$slug-16x9.jpg (run scripts/generate-thumbnails.py)"
-              fail=1
-            fi
-            if [ ! -f "assets/cards/$slug.jpg" ]; then
-              echo "::error::missing assets/cards/$slug.jpg (run scripts/generate-thumbnails.py)"
-              fail=1
-            fi
+            for f in "assets/thumbs/$slug-16x9.jpg" "assets/thumbs/$slug-16x9.webp" "assets/cards/$slug.jpg" "assets/cards/$slug.webp"; do
+              if [ ! -f "$f" ]; then
+                echo "::error::missing $f (run scripts/generate-thumbnails.py)"
+                fail=1
+              fi
+            done
           done
           exit $fail
 

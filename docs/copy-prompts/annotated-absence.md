@@ -45,6 +45,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/annotated-absence/): previews, example cases and one-click copy
 - [Open style.json](../../styles/annotated-absence/style.json)
 - [Open style folder](../../styles/annotated-absence/)
 

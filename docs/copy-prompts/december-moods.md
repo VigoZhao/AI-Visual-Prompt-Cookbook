@@ -45,6 +45,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/december-moods/): previews, example cases and one-click copy
 - [Open style.json](../../styles/december-moods/style.json)
 - [Open style folder](../../styles/december-moods/)
 

@@ -54,6 +54,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/electric-cobalt-motion-type-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/electric-cobalt-motion-type-poster-style/style.json)
 - [Open style folder](../../styles/electric-cobalt-motion-type-poster-style/)
 

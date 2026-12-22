@@ -4,11 +4,12 @@
 This is the one command a publish run needs after the style folders, preview
 JPGs and thumbnails are in place. It:
   1. checks each styles/<slug>/ has exactly style.json + the two preview JPGs,
-     and that assets/thumbs/<slug>-16x9.jpg exists, then shrinks oversized
+     and that its thumbnails (JPG and WebP) exist, then shrinks oversized
      previews with optimize-images.py;
   2. adds each style to the top of "styles" in data/catalog.json (in the order
      given, so pass a series' part 1 first), or updates its summary if it is
-     already listed;
+     already listed, and records the date ("published" or "updated"), which the
+     website shows and puts in sitemap.xml;
   3. optionally moves styles to the front of "featured" (keeping six);
   4. runs validate-style-json.py, optimize-images.py --check, generate-readme.py,
      build-pages-mvp.py and generate-copy-prompts.py.
@@ -30,11 +31,13 @@ import argparse
 import json
 import subprocess
 import sys
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STYLES_DIR = ROOT / "styles"
 THUMBS_DIR = ROOT / "assets" / "thumbs"
+CARDS_DIR = ROOT / "assets" / "cards"
 CATALOG_DATA = ROOT / "data" / "catalog.json"
 STYLE_FILES = ["preview-16x9.jpg", "preview-9x16.jpg", "style.json"]
 FEATURED_COUNT = 6
@@ -67,14 +70,15 @@ def check_style_folder(slug: str) -> None:
     files = sorted(p.name for p in folder.iterdir() if p.name != ".DS_Store")
     if files != STYLE_FILES:
         fail(f"styles/{slug}/ must contain exactly {STYLE_FILES}, found {files}")
-    if not (THUMBS_DIR / f"{slug}-16x9.jpg").exists():
-        fail(f"missing assets/thumbs/{slug}-16x9.jpg (run scripts/generate-thumbnails.py)")
-    if not (ROOT / "assets" / "cards" / f"{slug}.jpg").exists():
-        fail(f"missing assets/cards/{slug}.jpg (run scripts/generate-thumbnails.py)")
+    for suffix in ("jpg", "webp"):
+        for path in (THUMBS_DIR / f"{slug}-16x9.{suffix}", CARDS_DIR / f"{slug}.{suffix}"):
+            if not path.exists():
+                fail(f"missing {path.relative_to(ROOT)} (run scripts/generate-thumbnails.py)")
 
 
 def update_catalog(data: dict, additions: list[tuple[str, str]], featured: list[str]) -> list[str]:
     changes = []
+    today = date.today().isoformat()
     styles = data["styles"]
     listed = {entry["slug"]: entry for entry in styles}
     new_entries = []
@@ -82,9 +86,10 @@ def update_catalog(data: dict, additions: list[tuple[str, str]], featured: list[
         if slug in listed:
             if listed[slug]["summary"] != summary:
                 listed[slug]["summary"] = summary
+                listed[slug]["updated"] = today
                 changes.append(f"updated summary: {slug}")
             continue
-        new_entries.append({"slug": slug, "summary": summary})
+        new_entries.append({"slug": slug, "published": today, "summary": summary})
         changes.append(f"added to top of gallery: {slug}")
     data["styles"] = new_entries + styles
 

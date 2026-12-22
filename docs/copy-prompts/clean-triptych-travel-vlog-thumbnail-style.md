@@ -47,6 +47,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/clean-triptych-travel-vlog-thumbnail-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/clean-triptych-travel-vlog-thumbnail-style/style.json)
 - [Open style folder](../../styles/clean-triptych-travel-vlog-thumbnail-style/)
 

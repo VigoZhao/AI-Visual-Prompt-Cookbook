@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/monochrome-grid-sneaker-tech-spec/): previews, example cases and one-click copy
 - [Open style.json](../../styles/monochrome-grid-sneaker-tech-spec/style.json)
 - [Open style folder](../../styles/monochrome-grid-sneaker-tech-spec/)
 

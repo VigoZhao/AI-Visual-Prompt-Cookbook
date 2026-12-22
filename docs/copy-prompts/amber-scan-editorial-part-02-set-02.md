@@ -44,6 +44,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/amber-scan-editorial-part-02-set-02/): previews, example cases and one-click copy
 - [Open style.json](../../styles/amber-scan-editorial-part-02-set-02/style.json)
 - [Open style folder](../../styles/amber-scan-editorial-part-02-set-02/)
 

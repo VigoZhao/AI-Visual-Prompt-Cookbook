@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/sky-blue-lucky-tag-doodle-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/sky-blue-lucky-tag-doodle-poster-style/style.json)
 - [Open style folder](../../styles/sky-blue-lucky-tag-doodle-poster-style/)
 

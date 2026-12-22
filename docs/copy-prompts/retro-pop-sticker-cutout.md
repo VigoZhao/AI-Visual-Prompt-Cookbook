@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/retro-pop-sticker-cutout/): previews, example cases and one-click copy
 - [Open style.json](../../styles/retro-pop-sticker-cutout/style.json)
 - [Open style folder](../../styles/retro-pop-sticker-cutout/)
 
