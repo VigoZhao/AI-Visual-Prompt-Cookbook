@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/chromatic-fisheye-orbit-pop-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/chromatic-fisheye-orbit-pop-poster-style/style.json)
 - [Open style folder](../../styles/chromatic-fisheye-orbit-pop-poster-style/)
 

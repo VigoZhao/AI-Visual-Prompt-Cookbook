@@ -50,6 +50,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/rough-ink-music-doodle-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/rough-ink-music-doodle-poster-style/style.json)
 - [Open style folder](../../styles/rough-ink-music-doodle-poster-style/)
 

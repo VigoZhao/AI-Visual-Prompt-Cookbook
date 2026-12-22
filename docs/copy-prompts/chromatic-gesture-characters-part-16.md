@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/chromatic-gesture-characters-part-16/): previews, example cases and one-click copy
 - [Open style.json](../../styles/chromatic-gesture-characters-part-16/style.json)
 - [Open style folder](../../styles/chromatic-gesture-characters-part-16/)
 

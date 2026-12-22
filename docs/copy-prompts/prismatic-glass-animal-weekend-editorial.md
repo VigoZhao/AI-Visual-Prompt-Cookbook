@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/prismatic-glass-animal-weekend-editorial/): previews, example cases and one-click copy
 - [Open style.json](../../styles/prismatic-glass-animal-weekend-editorial/style.json)
 - [Open style folder](../../styles/prismatic-glass-animal-weekend-editorial/)
 

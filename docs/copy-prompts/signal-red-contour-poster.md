@@ -50,6 +50,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/signal-red-contour-poster/): previews, example cases and one-click copy
 - [Open style.json](../../styles/signal-red-contour-poster/style.json)
 - [Open style folder](../../styles/signal-red-contour-poster/)
 

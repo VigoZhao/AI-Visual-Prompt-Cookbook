@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/scarlet-block-cutout-doodle-book-cover-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/scarlet-block-cutout-doodle-book-cover-style/style.json)
 - [Open style folder](../../styles/scarlet-block-cutout-doodle-book-cover-style/)
 

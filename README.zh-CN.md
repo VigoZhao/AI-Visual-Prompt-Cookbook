@@ -40,6 +40,17 @@
   💬 用这里的风格做了图？<a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">来 Show and tell 晒一晒</a> · 想要还没有的风格？<a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">在这里许愿</a>
 </p>
 
+**同一个 JSON，不同主题。** 下面四张图都来自同一个 [Giant Visitors](styles/giant-visitors) `style.json`，只替换了变量。
+
+<table>
+<tr>
+<td width="25%"><img src="assets/samples/giant-visitors/01-16x9.webp" alt="Giant Visitors example: Stay In"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/02-16x9.webp" alt="Giant Visitors example: Go Slow"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/03-16x9.webp" alt="Giant Visitors example: Not Today"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/04-16x9.webp" alt="Giant Visitors example: Sleep In"></td>
+</tr>
+</table>
+
 ## 快速入口
 
 | 分类 | 适合做什么 | 先看这些 |
@@ -142,19 +153,19 @@ noise." as three short left-aligned lines with tight leading; put the first head
 <a href="styles/giant-visitors"><img src="assets/thumbs/giant-visitors-16x9.jpg" alt="Giant Visitors preview"></a>
 <h3>Giant Visitors</h3>
 <p>Advertising-poster images in which one gigantic flat hand-drawn animal has settled into a real documentary winter street photograph. Real snow lies on its back, people walk around its paws, and huge fluorescent yellow capitals sit behind its ears.</p>
-<p><a href="styles/giant-visitors/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/giant-visitors.md">复制提示词</a> · <a href="styles/giant-visitors">目录</a></p>
+<p><a href="styles/giant-visitors/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/giant-visitors.md">复制提示词</a> · <a href="https://prompts.vigocreativeai.com/site/styles/giant-visitors/">网页</a> · <a href="styles/giant-visitors">目录</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/small-heat"><img src="assets/thumbs/small-heat-16x9.jpg" alt="Small Heat preview"></a>
 <h3>Small Heat</h3>
 <p>Photographs of hand-painted blue-and-white ceramic tile panels showing one small winter moment of a person getting warm. The whole scene is cobalt brushwork on white glaze, and the only warm colour, a small touch of orange glaze, goes to the warm thing.</p>
-<p><a href="styles/small-heat/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/small-heat.md">复制提示词</a> · <a href="styles/small-heat">目录</a></p>
+<p><a href="styles/small-heat/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/small-heat.md">复制提示词</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-heat/">网页</a> · <a href="styles/small-heat">目录</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/honest-samplers"><img src="assets/thumbs/honest-samplers-16x9.jpg" alt="Honest Samplers preview"></a>
 <h3>Honest Samplers</h3>
 <p>Photographs of hand-embroidered linen samplers in the manner of an old family motto sampler, except the motto is an honest modern excuse. One small stitched motif, a two-line motto in backstitch capitals, a border of tiny crosses, four thread colours.</p>
-<p><a href="styles/honest-samplers/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/honest-samplers.md">复制提示词</a> · <a href="styles/honest-samplers">目录</a></p>
+<p><a href="styles/honest-samplers/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/honest-samplers.md">复制提示词</a> · <a href="https://prompts.vigocreativeai.com/site/styles/honest-samplers/">网页</a> · <a href="styles/honest-samplers">目录</a></p>
 </td>
 </tr>
 <tr>
@@ -162,19 +173,19 @@ noise." as three short left-aligned lines with tight leading; put the first head
 <a href="styles/winter-mornings"><img src="assets/thumbs/winter-mornings-16x9.jpg" alt="Winter Mornings preview"></a>
 <h3>Winter Mornings</h3>
 <p>Three-ink risograph posters about dark winter mornings: one small sleepy person in tomato red and the single thing that rules their morning drawn as one gigantic flat cobalt object, with a tiny two-line label giving the thing and the time.</p>
-<p><a href="styles/winter-mornings/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/winter-mornings.md">复制提示词</a> · <a href="styles/winter-mornings">目录</a></p>
+<p><a href="styles/winter-mornings/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/winter-mornings.md">复制提示词</a> · <a href="https://prompts.vigocreativeai.com/site/styles/winter-mornings/">网页</a> · <a href="styles/winter-mornings">目录</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/cold-hands"><img src="assets/thumbs/cold-hands-16x9.jpg" alt="Cold Hands preview"></a>
 <h3>Cold Hands</h3>
 <p>Editorial character posters about how people keep their hands warm in winter. The hands, forearms or sleeves are drawn enormous and the person stays small, in hot pink, cobalt and emerald on off-white paper, with one small black caption.</p>
-<p><a href="styles/cold-hands/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/cold-hands.md">复制提示词</a> · <a href="styles/cold-hands">目录</a></p>
+<p><a href="styles/cold-hands/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/cold-hands.md">复制提示词</a> · <a href="https://prompts.vigocreativeai.com/site/styles/cold-hands/">网页</a> · <a href="styles/cold-hands">目录</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/hot-cold-figure-ground"><img src="assets/thumbs/hot-cold-figure-ground-16x9.jpg" alt="Hot Cold Figure-Ground preview"></a>
 <h3>Hot Cold Figure-Ground</h3>
 <p>One warm everyday object drawn as a flat orange-red silhouette; the pale background left inside or between its parts reads as a second, cold object. Two colours, one contradiction, nothing else.</p>
-<p><a href="styles/hot-cold-figure-ground/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">复制提示词</a> · <a href="styles/hot-cold-figure-ground">目录</a></p>
+<p><a href="styles/hot-cold-figure-ground/style.json"><strong>打开 style.json</strong></a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">复制提示词</a> · <a href="https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/">网页</a> · <a href="styles/hot-cold-figure-ground">目录</a></p>
 </td>
 </tr>
 </table>
@@ -222,21 +233,21 @@ python3 scripts/validate-style-json.py .
 <a href="styles/giant-visitors"><img src="assets/thumbs/giant-visitors-16x9.jpg" alt="Giant Visitors preview"></a>
 <p><strong><a href="styles/giant-visitors">Giant Visitors</a></strong><br>
 <em>广告海报：一只巨大的扁平手绘动物住进真实的冬日街拍里，背上落着真雪，耳后是巨大的荧光黄大写字。</em><br>
-<a href="styles/giant-visitors/style.json">style.json</a> · <a href="docs/copy-prompts/giant-visitors.md">prompt</a> · <a href="styles/giant-visitors/preview-9x16.jpg">9:16</a></p>
+<a href="styles/giant-visitors/style.json">style.json</a> · <a href="docs/copy-prompts/giant-visitors.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/giant-visitors/">网页</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="small-heat"></a>
 <a href="styles/small-heat"><img src="assets/thumbs/small-heat-16x9.jpg" alt="Small Heat preview"></a>
 <p><strong><a href="styles/small-heat">Small Heat</a></strong><br>
 <em>手绘青花瓷砖画的实拍照片，描绘冬天取暖的小瞬间，只有让人暖起来的那件东西点一抹橙釉。</em><br>
-<a href="styles/small-heat/style.json">style.json</a> · <a href="docs/copy-prompts/small-heat.md">prompt</a> · <a href="styles/small-heat/preview-9x16.jpg">9:16</a></p>
+<a href="styles/small-heat/style.json">style.json</a> · <a href="docs/copy-prompts/small-heat.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-heat/">网页</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="honest-samplers"></a>
 <a href="styles/honest-samplers"><img src="assets/thumbs/honest-samplers-16x9.jpg" alt="Honest Samplers preview"></a>
 <p><strong><a href="styles/honest-samplers">Honest Samplers</a></strong><br>
 <em>手工刺绣亚麻格言布的实拍照片，把一句诚实的现代借口绣成家训：一个小图案、回针大写字、十字绣边框、四种线色。</em><br>
-<a href="styles/honest-samplers/style.json">style.json</a> · <a href="docs/copy-prompts/honest-samplers.md">prompt</a> · <a href="styles/honest-samplers/preview-9x16.jpg">9:16</a></p>
+<a href="styles/honest-samplers/style.json">style.json</a> · <a href="docs/copy-prompts/honest-samplers.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/honest-samplers/">网页</a></p>
 </td>
 </tr>
 <tr>
@@ -245,21 +256,21 @@ python3 scripts/validate-style-json.py .
 <a href="styles/winter-mornings"><img src="assets/thumbs/winter-mornings-16x9.jpg" alt="Winter Mornings preview"></a>
 <p><strong><a href="styles/winter-mornings">Winter Mornings</a></strong><br>
 <em>冬日黑暗早晨的三色孔版印刷海报，番茄红的小小困倦人物旁是一个巨大扁平的钴蓝物件，配两行小标签。</em><br>
-<a href="styles/winter-mornings/style.json">style.json</a> · <a href="docs/copy-prompts/winter-mornings.md">prompt</a> · <a href="styles/winter-mornings/preview-9x16.jpg">9:16</a></p>
+<a href="styles/winter-mornings/style.json">style.json</a> · <a href="docs/copy-prompts/winter-mornings.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/winter-mornings/">网页</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="cold-hands"></a>
 <a href="styles/cold-hands"><img src="assets/thumbs/cold-hands-16x9.jpg" alt="Cold Hands preview"></a>
 <p><strong><a href="styles/cold-hands">Cold Hands</a></strong><br>
 <em>冬天暖手主题的色块角色海报，手、前臂或袖子画得巨大而人很小，亮粉、钴蓝、翠绿配一行小黑字。</em><br>
-<a href="styles/cold-hands/style.json">style.json</a> · <a href="docs/copy-prompts/cold-hands.md">prompt</a> · <a href="styles/cold-hands/preview-9x16.jpg">9:16</a></p>
+<a href="styles/cold-hands/style.json">style.json</a> · <a href="docs/copy-prompts/cold-hands.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/cold-hands/">网页</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="hot-cold-figure-ground"></a>
 <a href="styles/hot-cold-figure-ground"><img src="assets/thumbs/hot-cold-figure-ground-16x9.jpg" alt="Hot Cold Figure-Ground preview"></a>
 <p><strong><a href="styles/hot-cold-figure-ground">Hot Cold Figure-Ground</a></strong><br>
 <em>双色图底反转海报，一件温暖的日常物品画成扁平橙红剪影，剩下的浅色空白读出另一件冰冷的东西。</em><br>
-<a href="styles/hot-cold-figure-ground/style.json">style.json</a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">prompt</a> · <a href="styles/hot-cold-figure-ground/preview-9x16.jpg">9:16</a></p>
+<a href="styles/hot-cold-figure-ground/style.json">style.json</a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/">网页</a></p>
 </td>
 </tr>
 <tr>
@@ -268,21 +279,21 @@ python3 scripts/validate-style-json.py .
 <a href="styles/small-avoidances"><img src="assets/thumbs/small-avoidances-16x9.jpg" alt="I'll Reply Later preview"></a>
 <p><strong><a href="styles/small-avoidances">I'll Reply Later</a></strong><br>
 <em>关于小小逃避的幽默三色孔版印刷海报，面无表情的小人忙着别的事，被逃避的东西化作一个巨大的钴蓝形状压在头顶。</em><br>
-<a href="styles/small-avoidances/style.json">style.json</a> · <a href="docs/copy-prompts/small-avoidances.md">prompt</a> · <a href="styles/small-avoidances/preview-9x16.jpg">9:16</a></p>
+<a href="styles/small-avoidances/style.json">style.json</a> · <a href="docs/copy-prompts/small-avoidances.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-avoidances/">网页</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="pocket-worlds"></a>
 <a href="styles/pocket-worlds"><img src="assets/thumbs/pocket-worlds-16x9.jpg" alt="Pocket Worlds preview"></a>
 <p><strong><a href="styles/pocket-worlds">Pocket Worlds</a></strong><br>
 <em>机智的三色孔版印刷海报，冰箱、包、抽屉或口袋用平涂青绿画得巨大，打开后是一整片彩色微缩风景和一个歇着的小人。</em><br>
-<a href="styles/pocket-worlds/style.json">style.json</a> · <a href="docs/copy-prompts/pocket-worlds.md">prompt</a> · <a href="styles/pocket-worlds/preview-9x16.jpg">9:16</a></p>
+<a href="styles/pocket-worlds/style.json">style.json</a> · <a href="docs/copy-prompts/pocket-worlds.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/pocket-worlds/">网页</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="december-moods"></a>
 <a href="styles/december-moods"><img src="assets/thumbs/december-moods-16x9.jpg" alt="December Moods preview"></a>
 <p><strong><a href="styles/december-moods">December Moods</a></strong><br>
 <em>十二月情绪主题的几何色块角色海报，把对应情绪的感官器官画得最大，亮粉、钴蓝、翠绿配一行小黑字。</em><br>
-<a href="styles/december-moods/style.json">style.json</a> · <a href="docs/copy-prompts/december-moods.md">prompt</a> · <a href="styles/december-moods/preview-9x16.jpg">9:16</a></p>
+<a href="styles/december-moods/style.json">style.json</a> · <a href="docs/copy-prompts/december-moods.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/december-moods/">网页</a></p>
 </td>
 </tr>
 </table>
@@ -292,8 +303,9 @@ python3 scripts/validate-style-json.py .
 
 - 一个目录 = 一种风格
 - 新风格会优先出现在精选风格和 All Styles 画廊中，完整描述同步添加到 [docs/CATALOG.md](docs/CATALOG.md)
-- main 分支只放每个风格的 `style.json` 和两张预览 JPG
-- 完整图库不放在这个仓库里
+- 每个 `styles/<slug>/` 文件夹只放 `style.json` 和两张预览 JPG
+- 画廊缩略图和示例图放在 `assets/`，在线画廊放在 `site/`
+- 完整历史体积较大，只想快速下载可以用 `git clone --depth 1 https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook.git`
 - 不发布原始参考图、水印、平台标识、二维码、账号信息、私有提示词，或未经授权的品牌素材
 
 ## Contributing

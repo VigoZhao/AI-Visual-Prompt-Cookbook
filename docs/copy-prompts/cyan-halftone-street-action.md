@@ -42,6 +42,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/cyan-halftone-street-action/): previews, example cases and one-click copy
 - [Open style.json](../../styles/cyan-halftone-street-action/style.json)
 - [Open style folder](../../styles/cyan-halftone-street-action/)
 

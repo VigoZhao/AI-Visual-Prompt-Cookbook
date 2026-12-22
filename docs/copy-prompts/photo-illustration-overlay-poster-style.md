@@ -45,6 +45,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/photo-illustration-overlay-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/photo-illustration-overlay-poster-style/style.json)
 - [Open style folder](../../styles/photo-illustration-overlay-poster-style/)
 

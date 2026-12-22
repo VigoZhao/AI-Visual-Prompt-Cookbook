@@ -47,6 +47,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/manga-dossier-blueprint-poster/): previews, example cases and one-click copy
 - [Open style.json](../../styles/manga-dossier-blueprint-poster/style.json)
 - [Open style folder](../../styles/manga-dossier-blueprint-poster/)
 

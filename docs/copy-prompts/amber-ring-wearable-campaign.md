@@ -48,6 +48,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/amber-ring-wearable-campaign/): previews, example cases and one-click copy
 - [Open style.json](../../styles/amber-ring-wearable-campaign/style.json)
 - [Open style folder](../../styles/amber-ring-wearable-campaign/)
 

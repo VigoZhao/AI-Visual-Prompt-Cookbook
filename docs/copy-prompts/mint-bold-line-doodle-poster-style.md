@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/mint-bold-line-doodle-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/mint-bold-line-doodle-poster-style/style.json)
 - [Open style folder](../../styles/mint-bold-line-doodle-poster-style/)
 

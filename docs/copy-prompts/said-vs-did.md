@@ -43,6 +43,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/said-vs-did/): previews, example cases and one-click copy
 - [Open style.json](../../styles/said-vs-did/style.json)
 - [Open style folder](../../styles/said-vs-did/)
 

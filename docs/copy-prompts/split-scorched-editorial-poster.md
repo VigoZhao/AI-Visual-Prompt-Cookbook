@@ -50,6 +50,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/split-scorched-editorial-poster/): previews, example cases and one-click copy
 - [Open style.json](../../styles/split-scorched-editorial-poster/style.json)
 - [Open style folder](../../styles/split-scorched-editorial-poster/)
 

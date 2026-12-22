@@ -41,6 +41,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/oblique-interval/): previews, example cases and one-click copy
 - [Open style.json](../../styles/oblique-interval/style.json)
 - [Open style folder](../../styles/oblique-interval/)
 

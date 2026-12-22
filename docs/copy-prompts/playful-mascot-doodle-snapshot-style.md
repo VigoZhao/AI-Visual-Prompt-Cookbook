@@ -50,6 +50,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/playful-mascot-doodle-snapshot-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/playful-mascot-doodle-snapshot-style/style.json)
 - [Open style folder](../../styles/playful-mascot-doodle-snapshot-style/)
 

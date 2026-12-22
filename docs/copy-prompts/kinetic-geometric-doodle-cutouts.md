@@ -48,6 +48,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/kinetic-geometric-doodle-cutouts/): previews, example cases and one-click copy
 - [Open style.json](../../styles/kinetic-geometric-doodle-cutouts/style.json)
 - [Open style folder](../../styles/kinetic-geometric-doodle-cutouts/)
 

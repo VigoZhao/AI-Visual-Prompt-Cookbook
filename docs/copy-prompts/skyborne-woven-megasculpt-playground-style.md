@@ -52,6 +52,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/skyborne-woven-megasculpt-playground-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/skyborne-woven-megasculpt-playground-style/style.json)
 - [Open style folder](../../styles/skyborne-woven-megasculpt-playground-style/)
 

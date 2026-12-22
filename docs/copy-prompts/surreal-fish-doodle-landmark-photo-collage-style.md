@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/surreal-fish-doodle-landmark-photo-collage-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/surreal-fish-doodle-landmark-photo-collage-style/style.json)
 - [Open style folder](../../styles/surreal-fish-doodle-landmark-photo-collage-style/)
 

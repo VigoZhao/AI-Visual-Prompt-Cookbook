@@ -45,6 +45,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/orange-type-street-editorial/): previews, example cases and one-click copy
 - [Open style.json](../../styles/orange-type-street-editorial/style.json)
 - [Open style folder](../../styles/orange-type-street-editorial/)
 

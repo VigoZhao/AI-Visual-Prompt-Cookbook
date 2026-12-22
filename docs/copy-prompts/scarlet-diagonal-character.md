@@ -39,6 +39,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/scarlet-diagonal-character/): previews, example cases and one-click copy
 - [Open style.json](../../styles/scarlet-diagonal-character/style.json)
 - [Open style folder](../../styles/scarlet-diagonal-character/)
 

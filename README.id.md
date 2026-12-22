@@ -40,6 +40,17 @@
   💬 Sudah membuat sesuatu dengan gaya ini? <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">Bagikan di Show and tell</a> · Ingin gaya yang belum ada? <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">Ajukan permintaan</a>
 </p>
 
+**Satu JSON, subjek berbeda.** Keempat gambar di bawah berasal dari `style.json` [Giant Visitors](styles/giant-visitors) yang sama; hanya variabelnya yang diganti.
+
+<table>
+<tr>
+<td width="25%"><img src="assets/samples/giant-visitors/01-16x9.webp" alt="Giant Visitors example: Stay In"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/02-16x9.webp" alt="Giant Visitors example: Go Slow"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/03-16x9.webp" alt="Giant Visitors example: Not Today"></td>
+<td width="25%"><img src="assets/samples/giant-visitors/04-16x9.webp" alt="Giant Visitors example: Sleep In"></td>
+</tr>
+</table>
+
 ## Tautan Cepat
 
 | Kategori | Cocok untuk | Mulai dari |
@@ -142,19 +153,19 @@ Enam sistem visual ini cocok untuk memulai. Setiap gaya berisi satu JSON dan dua
 <a href="styles/giant-visitors"><img src="assets/thumbs/giant-visitors-16x9.jpg" alt="Giant Visitors preview"></a>
 <h3>Giant Visitors</h3>
 <p>Advertising-poster images in which one gigantic flat hand-drawn animal has settled into a real documentary winter street photograph. Real snow lies on its back, people walk around its paws, and huge fluorescent yellow capitals sit behind its ears.</p>
-<p><a href="styles/giant-visitors/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/giant-visitors.md">Salin Prompt</a> · <a href="styles/giant-visitors">Folder</a></p>
+<p><a href="styles/giant-visitors/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/giant-visitors.md">Salin Prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/giant-visitors/">Halaman web</a> · <a href="styles/giant-visitors">Folder</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/small-heat"><img src="assets/thumbs/small-heat-16x9.jpg" alt="Small Heat preview"></a>
 <h3>Small Heat</h3>
 <p>Photographs of hand-painted blue-and-white ceramic tile panels showing one small winter moment of a person getting warm. The whole scene is cobalt brushwork on white glaze, and the only warm colour, a small touch of orange glaze, goes to the warm thing.</p>
-<p><a href="styles/small-heat/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/small-heat.md">Salin Prompt</a> · <a href="styles/small-heat">Folder</a></p>
+<p><a href="styles/small-heat/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/small-heat.md">Salin Prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-heat/">Halaman web</a> · <a href="styles/small-heat">Folder</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/honest-samplers"><img src="assets/thumbs/honest-samplers-16x9.jpg" alt="Honest Samplers preview"></a>
 <h3>Honest Samplers</h3>
 <p>Photographs of hand-embroidered linen samplers in the manner of an old family motto sampler, except the motto is an honest modern excuse. One small stitched motif, a two-line motto in backstitch capitals, a border of tiny crosses, four thread colours.</p>
-<p><a href="styles/honest-samplers/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/honest-samplers.md">Salin Prompt</a> · <a href="styles/honest-samplers">Folder</a></p>
+<p><a href="styles/honest-samplers/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/honest-samplers.md">Salin Prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/honest-samplers/">Halaman web</a> · <a href="styles/honest-samplers">Folder</a></p>
 </td>
 </tr>
 <tr>
@@ -162,19 +173,19 @@ Enam sistem visual ini cocok untuk memulai. Setiap gaya berisi satu JSON dan dua
 <a href="styles/winter-mornings"><img src="assets/thumbs/winter-mornings-16x9.jpg" alt="Winter Mornings preview"></a>
 <h3>Winter Mornings</h3>
 <p>Three-ink risograph posters about dark winter mornings: one small sleepy person in tomato red and the single thing that rules their morning drawn as one gigantic flat cobalt object, with a tiny two-line label giving the thing and the time.</p>
-<p><a href="styles/winter-mornings/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/winter-mornings.md">Salin Prompt</a> · <a href="styles/winter-mornings">Folder</a></p>
+<p><a href="styles/winter-mornings/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/winter-mornings.md">Salin Prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/winter-mornings/">Halaman web</a> · <a href="styles/winter-mornings">Folder</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/cold-hands"><img src="assets/thumbs/cold-hands-16x9.jpg" alt="Cold Hands preview"></a>
 <h3>Cold Hands</h3>
 <p>Editorial character posters about how people keep their hands warm in winter. The hands, forearms or sleeves are drawn enormous and the person stays small, in hot pink, cobalt and emerald on off-white paper, with one small black caption.</p>
-<p><a href="styles/cold-hands/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/cold-hands.md">Salin Prompt</a> · <a href="styles/cold-hands">Folder</a></p>
+<p><a href="styles/cold-hands/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/cold-hands.md">Salin Prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/cold-hands/">Halaman web</a> · <a href="styles/cold-hands">Folder</a></p>
 </td>
 <td width="33%" valign="top">
 <a href="styles/hot-cold-figure-ground"><img src="assets/thumbs/hot-cold-figure-ground-16x9.jpg" alt="Hot Cold Figure-Ground preview"></a>
 <h3>Hot Cold Figure-Ground</h3>
 <p>One warm everyday object drawn as a flat orange-red silhouette; the pale background left inside or between its parts reads as a second, cold object. Two colours, one contradiction, nothing else.</p>
-<p><a href="styles/hot-cold-figure-ground/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">Salin Prompt</a> · <a href="styles/hot-cold-figure-ground">Folder</a></p>
+<p><a href="styles/hot-cold-figure-ground/style.json"><strong>Buka style.json</strong></a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">Salin Prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/">Halaman web</a> · <a href="styles/hot-cold-figure-ground">Folder</a></p>
 </td>
 </tr>
 </table>
@@ -222,21 +233,21 @@ Berikut 9 gaya terbaru. Untuk semua 359 gaya, lihat [galeri online](https://prom
 <a href="styles/giant-visitors"><img src="assets/thumbs/giant-visitors-16x9.jpg" alt="Giant Visitors preview"></a>
 <p><strong><a href="styles/giant-visitors">Giant Visitors</a></strong><br>
 <em>Advertising posters where one gigantic flat hand-drawn animal settles into a real documentary winter street photo, snow on its back, huge fluorescent yellow capitals behind.</em><br>
-<a href="styles/giant-visitors/style.json">style.json</a> · <a href="docs/copy-prompts/giant-visitors.md">prompt</a> · <a href="styles/giant-visitors/preview-9x16.jpg">9:16</a></p>
+<a href="styles/giant-visitors/style.json">style.json</a> · <a href="docs/copy-prompts/giant-visitors.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/giant-visitors/">Halaman web</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="small-heat"></a>
 <a href="styles/small-heat"><img src="assets/thumbs/small-heat-16x9.jpg" alt="Small Heat preview"></a>
 <p><strong><a href="styles/small-heat">Small Heat</a></strong><br>
 <em>Photographs of hand-painted blue-and-white ceramic tile panels showing small winter moments of getting warm, with one touch of orange glaze on the warm thing.</em><br>
-<a href="styles/small-heat/style.json">style.json</a> · <a href="docs/copy-prompts/small-heat.md">prompt</a> · <a href="styles/small-heat/preview-9x16.jpg">9:16</a></p>
+<a href="styles/small-heat/style.json">style.json</a> · <a href="docs/copy-prompts/small-heat.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-heat/">Halaman web</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="honest-samplers"></a>
 <a href="styles/honest-samplers"><img src="assets/thumbs/honest-samplers-16x9.jpg" alt="Honest Samplers preview"></a>
 <p><strong><a href="styles/honest-samplers">Honest Samplers</a></strong><br>
 <em>Photographs of hand-embroidered linen samplers stitching an honest modern excuse as the family motto: one small motif, backstitch capitals, a cross-stitch border, four thread colours.</em><br>
-<a href="styles/honest-samplers/style.json">style.json</a> · <a href="docs/copy-prompts/honest-samplers.md">prompt</a> · <a href="styles/honest-samplers/preview-9x16.jpg">9:16</a></p>
+<a href="styles/honest-samplers/style.json">style.json</a> · <a href="docs/copy-prompts/honest-samplers.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/honest-samplers/">Halaman web</a></p>
 </td>
 </tr>
 <tr>
@@ -245,21 +256,21 @@ Berikut 9 gaya terbaru. Untuk semua 359 gaya, lihat [galeri online](https://prom
 <a href="styles/winter-mornings"><img src="assets/thumbs/winter-mornings-16x9.jpg" alt="Winter Mornings preview"></a>
 <p><strong><a href="styles/winter-mornings">Winter Mornings</a></strong><br>
 <em>Three-ink risograph posters of dark winter mornings: a small sleepy person in tomato red beside one gigantic flat cobalt object, with a tiny two-line label.</em><br>
-<a href="styles/winter-mornings/style.json">style.json</a> · <a href="docs/copy-prompts/winter-mornings.md">prompt</a> · <a href="styles/winter-mornings/preview-9x16.jpg">9:16</a></p>
+<a href="styles/winter-mornings/style.json">style.json</a> · <a href="docs/copy-prompts/winter-mornings.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/winter-mornings/">Halaman web</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="cold-hands"></a>
 <a href="styles/cold-hands"><img src="assets/thumbs/cold-hands-16x9.jpg" alt="Cold Hands preview"></a>
 <p><strong><a href="styles/cold-hands">Cold Hands</a></strong><br>
 <em>Colour-block character posters of keeping hands warm in winter: enormous hands, forearms or sleeves and a small person, in hot pink, cobalt and emerald with one small caption.</em><br>
-<a href="styles/cold-hands/style.json">style.json</a> · <a href="docs/copy-prompts/cold-hands.md">prompt</a> · <a href="styles/cold-hands/preview-9x16.jpg">9:16</a></p>
+<a href="styles/cold-hands/style.json">style.json</a> · <a href="docs/copy-prompts/cold-hands.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/cold-hands/">Halaman web</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="hot-cold-figure-ground"></a>
 <a href="styles/hot-cold-figure-ground"><img src="assets/thumbs/hot-cold-figure-ground-16x9.jpg" alt="Hot Cold Figure-Ground preview"></a>
 <p><strong><a href="styles/hot-cold-figure-ground">Hot Cold Figure-Ground</a></strong><br>
 <em>Two-colour figure-ground posters: a warm everyday object as a flat orange-red silhouette whose leftover pale space reads as a second, cold object.</em><br>
-<a href="styles/hot-cold-figure-ground/style.json">style.json</a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">prompt</a> · <a href="styles/hot-cold-figure-ground/preview-9x16.jpg">9:16</a></p>
+<a href="styles/hot-cold-figure-ground/style.json">style.json</a> · <a href="docs/copy-prompts/hot-cold-figure-ground.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/hot-cold-figure-ground/">Halaman web</a></p>
 </td>
 </tr>
 <tr>
@@ -268,21 +279,21 @@ Berikut 9 gaya terbaru. Untuk semua 359 gaya, lihat [galeri online](https://prom
 <a href="styles/small-avoidances"><img src="assets/thumbs/small-avoidances-16x9.jpg" alt="I'll Reply Later preview"></a>
 <p><strong><a href="styles/small-avoidances">I'll Reply Later</a></strong><br>
 <em>Funny three-ink risograph posters of small avoidances: a deadpan person busies themselves while the thing they avoid looms as one gigantic cobalt shape.</em><br>
-<a href="styles/small-avoidances/style.json">style.json</a> · <a href="docs/copy-prompts/small-avoidances.md">prompt</a> · <a href="styles/small-avoidances/preview-9x16.jpg">9:16</a></p>
+<a href="styles/small-avoidances/style.json">style.json</a> · <a href="docs/copy-prompts/small-avoidances.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/small-avoidances/">Halaman web</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="pocket-worlds"></a>
 <a href="styles/pocket-worlds"><img src="assets/thumbs/pocket-worlds-16x9.jpg" alt="Pocket Worlds preview"></a>
 <p><strong><a href="styles/pocket-worlds">Pocket Worlds</a></strong><br>
 <em>Witty three-ink risograph posters: an ordinary fridge, bag, drawer or pocket drawn huge in flat teal opens onto a full-colour miniature landscape with one tiny resting person.</em><br>
-<a href="styles/pocket-worlds/style.json">style.json</a> · <a href="docs/copy-prompts/pocket-worlds.md">prompt</a> · <a href="styles/pocket-worlds/preview-9x16.jpg">9:16</a></p>
+<a href="styles/pocket-worlds/style.json">style.json</a> · <a href="docs/copy-prompts/pocket-worlds.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/pocket-worlds/">Halaman web</a></p>
 </td>
 <td width="33%" valign="top">
 <a id="december-moods"></a>
 <a href="styles/december-moods"><img src="assets/thumbs/december-moods-16x9.jpg" alt="December Moods preview"></a>
 <p><strong><a href="styles/december-moods">December Moods</a></strong><br>
 <em>Geometric colour-block character posters of December moods: the sense organ behind each mood is drawn largest, in hot pink, cobalt and emerald with one small black caption.</em><br>
-<a href="styles/december-moods/style.json">style.json</a> · <a href="docs/copy-prompts/december-moods.md">prompt</a> · <a href="styles/december-moods/preview-9x16.jpg">9:16</a></p>
+<a href="styles/december-moods/style.json">style.json</a> · <a href="docs/copy-prompts/december-moods.md">prompt</a> · <a href="https://prompts.vigocreativeai.com/site/styles/december-moods/">Halaman web</a></p>
 </td>
 </tr>
 </table>
@@ -292,8 +303,9 @@ Berikut 9 gaya terbaru. Untuk semua 359 gaya, lihat [galeri online](https://prom
 
 - Satu direktori = satu gaya
 - Gaya baru muncul lebih dulu di Gaya Unggulan dan galeri All Styles, dengan deskripsi lengkap ditambahkan ke [docs/CATALOG.md](docs/CATALOG.md)
-- Branch main hanya berisi `style.json` dan dua preview JPG per gaya
-- Galeri lengkap tidak disertakan di repo ini
+- Setiap folder `styles/<slug>/` hanya berisi `style.json` dan dua preview JPG
+- Thumbnail galeri dan gambar contoh ada di `assets/`, dan galeri online ada di `site/`
+- Riwayat lengkapnya besar; untuk salinan cepat gunakan `git clone --depth 1 https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook.git`
 - Jangan memublikasikan gambar referensi asli, watermark, identitas platform, QR code, handle akun, prompt privat, atau aset brand tanpa izin
 
 ## Contributing

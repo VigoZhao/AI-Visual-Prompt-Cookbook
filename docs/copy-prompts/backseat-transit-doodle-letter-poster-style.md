@@ -48,6 +48,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/backseat-transit-doodle-letter-poster-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/backseat-transit-doodle-letter-poster-style/style.json)
 - [Open style folder](../../styles/backseat-transit-doodle-letter-poster-style/)
 

@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/electric-blue-selection-fashion-editorial/): previews, example cases and one-click copy
 - [Open style.json](../../styles/electric-blue-selection-fashion-editorial/style.json)
 - [Open style folder](../../styles/electric-blue-selection-fashion-editorial/)
 

@@ -49,6 +49,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/monumental-sport-editorial/): previews, example cases and one-click copy
 - [Open style.json](../../styles/monumental-sport-editorial/style.json)
 - [Open style folder](../../styles/monumental-sport-editorial/)
 

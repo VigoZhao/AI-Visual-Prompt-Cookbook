@@ -43,6 +43,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/jade-scarlet-panel-press/): previews, example cases and one-click copy
 - [Open style.json](../../styles/jade-scarlet-panel-press/style.json)
 - [Open style folder](../../styles/jade-scarlet-panel-press/)
 

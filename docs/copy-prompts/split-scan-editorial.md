@@ -46,6 +46,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/split-scan-editorial/): previews, example cases and one-click copy
 - [Open style.json](../../styles/split-scan-editorial/style.json)
 - [Open style folder](../../styles/split-scan-editorial/)
 

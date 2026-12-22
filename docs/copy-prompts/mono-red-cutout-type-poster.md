@@ -47,6 +47,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/mono-red-cutout-type-poster/): previews, example cases and one-click copy
 - [Open style.json](../../styles/mono-red-cutout-type-poster/style.json)
 - [Open style folder](../../styles/mono-red-cutout-type-poster/)
 

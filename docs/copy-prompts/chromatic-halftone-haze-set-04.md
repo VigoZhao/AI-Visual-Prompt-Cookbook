@@ -47,6 +47,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/chromatic-halftone-haze-set-04/): previews, example cases and one-click copy
 - [Open style.json](../../styles/chromatic-halftone-haze-set-04/style.json)
 - [Open style folder](../../styles/chromatic-halftone-haze-set-04/)
 

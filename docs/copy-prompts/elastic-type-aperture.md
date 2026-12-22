@@ -41,6 +41,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/elastic-type-aperture/): previews, example cases and one-click copy
 - [Open style.json](../../styles/elastic-type-aperture/style.json)
 - [Open style folder](../../styles/elastic-type-aperture/)
 

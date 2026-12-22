@@ -47,6 +47,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/school-grid-paper-cutout-poster/): previews, example cases and one-click copy
 - [Open style.json](../../styles/school-grid-paper-cutout-poster/style.json)
 - [Open style folder](../../styles/school-grid-paper-cutout-poster/)
 

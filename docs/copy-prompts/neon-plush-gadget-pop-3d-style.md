@@ -51,6 +51,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/neon-plush-gadget-pop-3d-style/): previews, example cases and one-click copy
 - [Open style.json](../../styles/neon-plush-gadget-pop-3d-style/style.json)
 - [Open style folder](../../styles/neon-plush-gadget-pop-3d-style/)
 

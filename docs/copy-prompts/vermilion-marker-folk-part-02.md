@@ -46,6 +46,7 @@ reference layouts. Keep the visual system, but change the subject, text, and sce
 
 ## Full Style
 
+- [Open the web page](https://prompts.vigocreativeai.com/site/styles/vermilion-marker-folk-part-02/): previews, example cases and one-click copy
 - [Open style.json](../../styles/vermilion-marker-folk-part-02/style.json)
 - [Open style folder](../../styles/vermilion-marker-folk-part-02/)
 
