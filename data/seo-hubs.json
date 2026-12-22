@@ -1,5 +1,37 @@
 {
-  "_note": "Copy for the crawlable hub pages built by scripts/seo_pages.py. 'categories' keys match style.json category; 'tags' keys match QUICK_TAGS labels in scripts/search_terms.py. Each hub lists its styles automatically.",
+  "_note": "Copy for the crawlable hub pages built by scripts/seo_pages.py. 'categories' keys match style.json category; 'tags' keys match QUICK_TAGS labels in scripts/search_terms.py. 'home' is the About and FAQ text on site/index.html; its 'start' keys match 'categories'. Each hub lists its styles automatically.",
+  "home": {
+    "about": [
+      "Most AI image prompts describe one picture. The styles here describe a way of making pictures. Each one is a single style.json that fixes the layout, palette, type, texture and finish, and leaves the subject and the words to you. Reuse the file with new subjects and the results look like one series.",
+      "Every style comes with a wide and a tall preview, worked example cases, a list of traits that must stay visible, and a list of things to keep out. Open a style to see all of it before you copy anything."
+    ],
+    "start": {
+      "Type Posters": "for headlines that carry the whole image",
+      "Editorial + Minimal": "for magazine covers, lookbooks and quiet layouts",
+      "Product + Campaign": "for launches, ads and social banners around a real product",
+      "Zine + Collage": "for cut paper, photocopy grit and layered scraps",
+      "Photo + Doodle": "for real photos with hand-drawn characters and marks on top",
+      "Travel + City": "for destination posters, trip diaries and vlog covers"
+    },
+    "faqs": [
+      [
+        "Which AI tools do these prompts work with?",
+        "Paste style.json into ChatGPT for GPT Image 2, or into Gemini for Nano Banana Pro. For Midjourney and other tools that expect plain text, use the Copy text prompt button instead: it fills in an example case and gives you a normal prompt."
+      ],
+      [
+        "How do I keep one style across several images?",
+        "Use the same style.json for the whole set and change only the values in environment_variables, such as the subject, the headline and the aspect ratio. Leave the rest of the file as it is, because that part holds the look."
+      ],
+      [
+        "Can I use my own photo or product?",
+        "Yes, in tools that accept reference images. Attach the photo, paste the style.json, and name your subject or product in the matching variable."
+      ],
+      [
+        "Are the prompts free to use in commercial work?",
+        "Yes. The style.json prompts are licensed under CC BY 4.0, which allows commercial use as long as you credit @VigoCreativeAI. The preview images are there as visual references only."
+      ]
+    ]
+  },
   "categories": {
     "Type Posters": {
       "slug": "type-posters",

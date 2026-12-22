@@ -1363,6 +1363,7 @@ details.howto[open] > summary {
   color: inherit;
   font: inherit;
   text-align: left;
+  text-decoration: none;
   cursor: pointer;
 }
 
@@ -1556,4 +1557,82 @@ details.howto[open] > summary {
 
 .index-hubs a:hover {
   border-color: var(--accent);
+}
+
+/* About and FAQ on the home page (text from data/seo-hubs.json "home"). */
+.about-section {
+  margin-top: 28px;
+  border-top: 1px solid var(--line);
+}
+
+.about-section[hidden] {
+  display: none;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 20px 40px;
+  padding-bottom: 12px;
+}
+
+.about-grid p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.about-grid h3 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.about-grid ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+}
+
+.about-grid li {
+  padding: 2px 0;
+}
+
+.about-grid li a {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.faq-section {
+  margin-top: 36px;
+  border-top: 1px solid var(--line);
+}
+
+.faq-list {
+  max-width: 760px;
+}
+
+.faq-list details {
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+}
+
+.faq-list details:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.faq-list summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.faq-list p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
 }
