@@ -42,6 +42,7 @@ THUMB_MAX_KB = 200
 THUMB_MAX_WIDTH = 640
 CARD_MAX_KB = 150
 CARD_MAX_WIDTH = 360
+WEBP_THUMB_MAX_KB = 120
 SAMPLE_MAX_KB = 200
 
 # Previews that were already over PREVIEW_MAX_KB when the check was added
@@ -133,6 +134,9 @@ def check() -> int:
             errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {CARD_MAX_KB} KB)")
         if jpeg_size(path)[0] > CARD_MAX_WIDTH:
             errors.append(f"{path.relative_to(ROOT)} is wider than {CARD_MAX_WIDTH}px")
+    for path in [*sorted(THUMBS_DIR.glob("*.webp")), *sorted(CARDS_DIR.glob("*.webp"))]:
+        if kb(path) > WEBP_THUMB_MAX_KB:
+            errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {WEBP_THUMB_MAX_KB} KB)")
     for path in sorted(SAMPLES_DIR.glob("*/*.webp")):
         if kb(path) > SAMPLE_MAX_KB:
             errors.append(f"{path.relative_to(ROOT)} is {kb(path)} KB (limit {SAMPLE_MAX_KB} KB)")

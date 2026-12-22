@@ -196,7 +196,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
     variables = "".join(f"<li><code>{esc(v)}</code> <span>{esc(label_for(v))}</span></li>" for v in style["variables"])
     related = "\n".join(
         f"""        <a class="related-card" href="../{esc(r['slug'])}/">
-          <img src="../../../assets/thumbs/{esc(r['slug'])}-16x9.jpg" alt="{esc(r['name'])} style preview" loading="lazy" width="640" height="360">
+          <img src="../../../assets/thumbs/{esc(r['slug'])}-16x9.webp" alt="{esc(r['name'])} style preview" loading="lazy" width="640" height="360">
           <span>{esc(r['name'])}</span>
         </a>"""
         for r in related_for(style, styles)
@@ -357,7 +357,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
     faqs = hub["faqs"] + [HUBS["shared_faq"]]
     cards = "\n".join(
         f"""        <a class="related-card" href="../../styles/{esc(s['slug'])}/">
-          <img src="../../../assets/cards/{esc(s['slug'])}.jpg" alt="{esc(title_case(phrase_for(s)))} — {esc(s['name'])}" loading="lazy" width="360" height="640">
+          <img src="../../../assets/cards/{esc(s['slug'])}.webp" alt="{esc(title_case(phrase_for(s)))} — {esc(s['name'])}" loading="lazy" width="360" height="640">
           <span>{esc(s['name'])}<small>{esc(phrase_for(s))}</small></span>
         </a>"""
         for s in members

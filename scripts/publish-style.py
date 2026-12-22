@@ -4,7 +4,7 @@
 This is the one command a publish run needs after the style folders, preview
 JPGs and thumbnails are in place. It:
   1. checks each styles/<slug>/ has exactly style.json + the two preview JPGs,
-     and that assets/thumbs/<slug>-16x9.jpg exists, then shrinks oversized
+     and that its thumbnails (JPG and WebP) exist, then shrinks oversized
      previews with optimize-images.py;
   2. adds each style to the top of "styles" in data/catalog.json (in the order
      given, so pass a series' part 1 first), or updates its summary if it is
@@ -35,6 +35,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STYLES_DIR = ROOT / "styles"
 THUMBS_DIR = ROOT / "assets" / "thumbs"
+CARDS_DIR = ROOT / "assets" / "cards"
 CATALOG_DATA = ROOT / "data" / "catalog.json"
 STYLE_FILES = ["preview-16x9.jpg", "preview-9x16.jpg", "style.json"]
 FEATURED_COUNT = 6
@@ -67,10 +68,10 @@ def check_style_folder(slug: str) -> None:
     files = sorted(p.name for p in folder.iterdir() if p.name != ".DS_Store")
     if files != STYLE_FILES:
         fail(f"styles/{slug}/ must contain exactly {STYLE_FILES}, found {files}")
-    if not (THUMBS_DIR / f"{slug}-16x9.jpg").exists():
-        fail(f"missing assets/thumbs/{slug}-16x9.jpg (run scripts/generate-thumbnails.py)")
-    if not (ROOT / "assets" / "cards" / f"{slug}.jpg").exists():
-        fail(f"missing assets/cards/{slug}.jpg (run scripts/generate-thumbnails.py)")
+    for suffix in ("jpg", "webp"):
+        for path in (THUMBS_DIR / f"{slug}-16x9.{suffix}", CARDS_DIR / f"{slug}.{suffix}"):
+            if not path.exists():
+                fail(f"missing {path.relative_to(ROOT)} (run scripts/generate-thumbnails.py)")
 
 
 def update_catalog(data: dict, additions: list[tuple[str, str]], featured: list[str]) -> list[str]:

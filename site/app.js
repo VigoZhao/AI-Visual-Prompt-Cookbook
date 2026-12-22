@@ -7,7 +7,7 @@ function expandStyle(style) {
   const slug = style.slug;
   style.preview16 = `../styles/${slug}/preview-16x9.jpg`;
   style.preview9 = `../styles/${slug}/preview-9x16.jpg`;
-  style.thumb16 = `../assets/thumbs/${slug}-16x9.jpg`;
+  style.thumb16 = `../assets/thumbs/${slug}-16x9.webp`;
   style.styleJson = `../styles/${slug}/style.json`;
   style.copyPromptDoc = `../docs/copy-prompts/${slug}.md`;
   style.folder = `../styles/${slug}/`;
