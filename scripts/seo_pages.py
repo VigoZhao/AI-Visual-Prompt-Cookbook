@@ -303,7 +303,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
           <button class="sp-button primary" type="button" data-copy-json>Copy style.json</button>
           <a class="sp-button" href="{REPO_URL}" title="Star the repo to get new style drops">★ Star on GitHub</a>
           <a class="sp-button" href="../../#{esc(slug)}">Open in gallery</a>
-          <a class="sp-button" href="{ARCADE_URL}" title="Walk through every style as a machine in an ink-on-paper arcade">🕹 Paper Arcade</a>
+          <a class="sp-button" href="{ARCADE_URL}#{esc(slug)}" title="See this style on its own machine in the Paper Arcade">🕹 Paper Arcade</a>
           <a class="sp-button" href="{REPO_URL}/tree/main/styles/{esc(slug)}">View on GitHub</a>
         </div>{dates}
       </header>
