@@ -37,6 +37,10 @@
 </p>
 
 <p align="center">
+  🕹️ <strong><a href="https://visualos.vigocreativeai.com/">Jelajahi Paper Arcade</a></strong> · setiap mesin adalah satu gaya. Semuanya gratis.
+</p>
+
+<p align="center">
   💬 Sudah membuat sesuatu dengan gaya ini? <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">Bagikan di Show and tell</a> · Ingin gaya yang belum ada? <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">Ajukan permintaan</a>
 </p>
 

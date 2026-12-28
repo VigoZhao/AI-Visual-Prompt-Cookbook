@@ -37,6 +37,10 @@
 </p>
 
 <p align="center">
+  🕹️ <strong><a href="https://visualos.vigocreativeai.com/">逛逛 Paper Arcade 纸上游戏厅</a></strong> · 每台机器就是一个风格，全部免费。
+</p>
+
+<p align="center">
   💬 用这里的风格做了图？<a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">来 Show and tell 晒一晒</a> · 想要还没有的风格？<a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">在这里许愿</a>
 </p>
 

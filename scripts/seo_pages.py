@@ -20,6 +20,7 @@ from image_size import jpeg_size
 
 BASE_URL = "https://prompts.vigocreativeai.com"
 REPO_URL = "https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook"
+ARCADE_URL = "https://visualos.vigocreativeai.com/"
 # style.json content is CC BY 4.0; the MIT LICENSE file covers code and docs (see README "License").
 PROMPT_LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
 AUTHOR = "Vigo Zhao"
@@ -302,6 +303,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
           <button class="sp-button primary" type="button" data-copy-json>Copy style.json</button>
           <a class="sp-button" href="{REPO_URL}" title="Star the repo to get new style drops">★ Star on GitHub</a>
           <a class="sp-button" href="../../#{esc(slug)}">Open in gallery</a>
+          <a class="sp-button" href="{ARCADE_URL}" title="Walk through every style as a machine in an ink-on-paper arcade">🕹 Paper Arcade</a>
           <a class="sp-button" href="{REPO_URL}/tree/main/styles/{esc(slug)}">View on GitHub</a>
         </div>{dates}
       </header>
@@ -358,7 +360,8 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
 
       <footer class="sp-footer">
         Curated by <a href="{AUTHOR_URL}">{AUTHOR} (@VigoCreativeAI)</a> ·
-        <a href="{REPO_URL}">AI Visual Prompt Cookbook on GitHub</a>
+        <a href="{REPO_URL}">AI Visual Prompt Cookbook on GitHub</a> ·
+        <a href="{ARCADE_URL}">Paper Arcade, the playable version</a>
       </footer>
     </main>
     <div class="sp-toast" id="toast" role="status" aria-live="polite"></div>
@@ -521,6 +524,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         <p class="sp-lede">{esc(lede)}</p>
         <div class="sp-actions">
           <a class="sp-button primary" href="../../">Browse all {len(styles)} styles</a>
+          <a class="sp-button" href="{ARCADE_URL}" title="Walk through every style as a machine in an ink-on-paper arcade">🕹 Paper Arcade</a>
           <a class="sp-button" href="{REPO_URL}" title="Star the repo to get new style drops">★ Star on GitHub</a>
         </div>
       </header>
@@ -545,7 +549,8 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
 
       <footer class="sp-footer">
         Curated by <a href="{AUTHOR_URL}">{AUTHOR} (@VigoCreativeAI)</a> ·
-        <a href="{REPO_URL}">AI Visual Prompt Cookbook on GitHub</a>
+        <a href="{REPO_URL}">AI Visual Prompt Cookbook on GitHub</a> ·
+        <a href="{ARCADE_URL}">Paper Arcade, the playable version</a>
       </footer>
     </main>
     {ANALYTICS}
@@ -626,6 +631,7 @@ def write_llms_txt(root: Path, styles: list[dict[str, Any]], categories: list[st
         "3. Replace the values in `environment_variables` (subject, headline text, aspect ratio...) and generate.",
         "",
         f"- [Online gallery]({BASE_URL}/site/): searchable previews of every style",
+        f"- [Paper Arcade]({ARCADE_URL}): the same {len(styles)} styles as an interactive ink-on-paper arcade hall, one machine per style, free to use",
         f"- [Catalog]({REPO_URL}/blob/main/docs/CATALOG.md): full list with categories",
         "",
         "## Collections",
