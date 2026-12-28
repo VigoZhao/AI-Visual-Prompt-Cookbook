@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  🖼️ <strong><a href="https://prompts.vigocreativeai.com/site/">在线画廊</a></strong> · 或浏览下方 <a href="#all-styles">All Styles 画廊</a> / <a href="docs/CATALOG.md">完整目录</a>。
+  🖼️ <strong><a href="https://prompts.vigocreativeai.com/site/zh/">中文画廊</a></strong> · <a href="https://prompts.vigocreativeai.com/site/">英文画廊（可搜索）</a> · 或浏览下方 <a href="#all-styles">All Styles 画廊</a> / <a href="docs/CATALOG.md">完整目录</a>。
 </p>
 
 <p align="center">

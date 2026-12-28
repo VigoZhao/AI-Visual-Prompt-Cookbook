@@ -280,7 +280,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=7">
+    <link rel="stylesheet" href="../../style-page.css?v=8">
     <script type="application/ld+json">
 {json_ld(style)}
     </script>
@@ -332,6 +332,7 @@ def style_page(style: dict[str, Any], styles: list[dict[str, Any]]) -> str:
         </section>
         <aside>
           <h2>How to use</h2>
+          <p class="sp-note"><a href="../../guides/json-prompts/">Full guide to JSON prompts →</a></p>
           <ol class="sp-steps">
             <li>Copy the <code>style.json</code> below.</li>
             <li>Paste it into ChatGPT, Gemini or Claude, or any LLM image workflow ({esc(MODELS)}).</li>
@@ -505,7 +506,7 @@ def hub_page(kind: str, key: str, hub: dict[str, Any], styles: list[dict[str, An
         document.documentElement.dataset.theme = "dark";
       }}
     </script>
-    <link rel="stylesheet" href="../../style-page.css?v=7">
+    <link rel="stylesheet" href="../../style-page.css?v=8">
     <script type="application/ld+json">
 {ld_text}
     </script>
@@ -597,19 +598,32 @@ def write_sitemap(root: Path, styles: list[dict[str, Any]]) -> None:
     def newest(members: list[dict[str, Any]]) -> str:
         return max((MODIFIED.get(s["slug"], "") for s in members), default="")
 
-    urls = [(f"{BASE_URL}/site/", newest(styles))]
+    urls = [
+        (f"{BASE_URL}/site/", newest(styles)),
+        (f"{BASE_URL}/site/zh/", newest(styles)),
+        (f"{BASE_URL}/site/guides/json-prompts/", ""),
+    ]
     urls += [
         (f"{BASE_URL}/site/{kind}/{hub['slug']}/", newest(hub_members(styles, kind, key)))
         for kind, key, hub in hub_list(styles)
     ]
     urls += [(page_url(s["slug"]), MODIFIED.get(s["slug"], "")) for s in styles]
+    # Both previews of each style, so image search can find them.
+    images = {
+        page_url(s["slug"]): "".join(
+            f"<image:image><image:loc>{BASE_URL}/styles/{esc(s['slug'])}/preview-{ratio}.jpg</image:loc></image:image>"
+            for ratio in ("16x9", "9x16")
+        )
+        for s in styles
+    }
     body = "\n".join(
-        f"  <url><loc>{esc(url)}</loc>{f'<lastmod>{modified}</lastmod>' if modified else ''}</url>"
+        f"  <url><loc>{esc(url)}</loc>{f'<lastmod>{modified}</lastmod>' if modified else ''}{images.get(url, '')}</url>"
         for url, modified in urls
     )
     (root / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
         f"{body}\n</urlset>\n",
         encoding="utf-8",
     )
@@ -631,6 +645,8 @@ def write_llms_txt(root: Path, styles: list[dict[str, Any]], categories: list[st
         "3. Replace the values in `environment_variables` (subject, headline text, aspect ratio...) and generate.",
         "",
         f"- [Online gallery]({BASE_URL}/site/): searchable previews of every style",
+        f"- [How to use JSON prompts]({BASE_URL}/site/guides/json-prompts/): steps for Nano Banana Pro, GPT Image 2 and Midjourney",
+        f"- [中文画廊]({BASE_URL}/site/zh/): every style with a Chinese summary",
         f"- [Paper Arcade]({ARCADE_URL}): the same {len(styles)} styles as an interactive ink-on-paper arcade hall, one machine per style, free to use",
         f"- [Catalog]({REPO_URL}/blob/main/docs/CATALOG.md): full list with categories",
         "",
@@ -797,6 +813,10 @@ def build_all(
 ) -> None:
     write_style_pages(site_dir, styles)
     write_hub_pages(site_dir, styles)
+    # Imported here because content_pages reads constants and helpers from this module.
+    import content_pages
+
+    content_pages.write_content_pages(site_dir, styles, categories, featured)
     write_sitemap(root, styles)
     write_llms_txt(root, styles, categories)
     inject_home(site_dir / "index.html", styles, categories, featured, families)
