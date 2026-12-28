@@ -37,6 +37,10 @@
 </p>
 
 <p align="center">
+  🕹️ <strong><a href="https://visualos.vigocreativeai.com/">Paper Arcade を歩く</a></strong> · 1 台のマシンが 1 つのスタイル。すべて無料です。
+</p>
+
+<p align="center">
   💬 スタイルで作品を作ったら <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">Show and tell でシェア</a> · 欲しいスタイルがなければ <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">リクエストする</a>
 </p>
 

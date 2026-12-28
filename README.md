@@ -37,6 +37,10 @@
 </p>
 
 <p align="center">
+  🕹️ <strong><a href="https://visualos.vigocreativeai.com/">Walk the Paper Arcade</a></strong> · every style as a machine in an ink-on-paper arcade hall. All on free play.
+</p>
+
+<p align="center">
   💬 Made something with a style? <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/show-and-tell">Share it in Show and tell</a> · Want a style that isn't here? <a href="https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/discussions/categories/ideas">Request it</a>
 </p>
 

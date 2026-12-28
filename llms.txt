@@ -12,6 +12,9 @@ Curated by Vigo Zhao (https://x.com/VigoCreativeAI). Source: https://github.com/
 3. Replace the values in `environment_variables` (subject, headline text, aspect ratio...) and generate.
 
 - [Online gallery](https://prompts.vigocreativeai.com/site/): searchable previews of every style
+- [How to use JSON prompts](https://prompts.vigocreativeai.com/site/guides/json-prompts/): steps for Nano Banana Pro, GPT Image 2 and Midjourney
+- [中文画廊](https://prompts.vigocreativeai.com/site/zh/): every style with a Chinese summary
+- [Paper Arcade](https://visualos.vigocreativeai.com/): the same 359 styles as an interactive ink-on-paper arcade hall, one machine per style, free to use
 - [Catalog](https://github.com/VigoZhao/AI-Visual-Prompt-Cookbook/blob/main/docs/CATALOG.md): full list with categories
 
 ## Collections
