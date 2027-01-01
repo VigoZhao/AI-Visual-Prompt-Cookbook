@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the style galleries in all six READMEs and docs/CATALOG.md.
+"""Generate the style galleries in all six READMEs, docs/STYLE-INDEX.md and docs/CATALOG.md.
 
 Single source of truth:
   - data/catalog.json    gallery order (newest first), short gallery summaries
@@ -10,14 +10,15 @@ This script rewrites, in every README*.md:
   - the "styles" and "previews" badge counts
   - the region between the BEGIN/END GENERATED: featured markers
   - the region between the BEGIN/END GENERATED: all-styles markers
-    (README.md shows the newest few of each category as cards and lists every
-    style as text; the translated READMEs get the newest few and link to the
-    full gallery. Images are kept few on purpose: GitHub loads all of them.)
-and rewrites docs/CATALOG.md completely.
+    (README.md shows one card per category and links to the style index; the
+    translated READMEs get the newest few and link to the full gallery. Images
+    are kept few on purpose: GitHub loads all of them.)
+and rewrites docs/STYLE-INDEX.md (every style by name) and docs/CATALOG.md
+(full descriptions) completely.
 
 Multi-part series (<base>-part-NN / <base>-set-NN, the same rule the online
-gallery uses) are folded: one card or list line for the series in the READMEs,
-and the parts collapsed under the base style in docs/CATALOG.md.
+gallery uses) are folded: one card or list line for the series in the READMEs
+and the index, and the parts collapsed under the base style in docs/CATALOG.md.
 
 To publish a new style, add it to the top of "styles" in data/catalog.json
 (and to "featured" if it should be featured), then run this script. Never edit
@@ -36,28 +37,29 @@ ROOT = Path(__file__).resolve().parents[1]
 STYLES_DIR = ROOT / "styles"
 CATALOG_DATA = ROOT / "data" / "catalog.json"
 CATALOG_MD = ROOT / "docs" / "CATALOG.md"
+INDEX_MD = ROOT / "docs" / "STYLE-INDEX.md"
 
 FEATURED_COUNT = 6
 COLUMNS = 3
 LATEST_COUNT = 9
-PER_CATEGORY_COUNT = 3
 # Same order as the online gallery (GALLERY_CATEGORIES in scripts/build-pages-mvp.py).
-CATEGORIES = (
-    "Photo + Doodle",
-    "Zine + Collage",
-    "Type Posters",
-    "Travel + City",
-    "Editorial + Minimal",
-    "Product + Campaign",
-)
+# Each maps to what it is good for, shown on its README card.
+CATEGORIES = {
+    "Photo + Doodle": "Social snapshots, lifestyle scenes, playful overlays",
+    "Zine + Collage": "Fashion posters, music visuals, maximalist layouts",
+    "Type Posters": "Big headlines, loud campaign graphics",
+    "Travel + City": "Destination posters, street scenes, urban diaries",
+    "Editorial + Minimal": "Cleaner compositions, quieter art direction",
+    "Product + Campaign": "Launch ads, product heroes, retail graphics",
+}
 GALLERY_URL = "https://prompts.vigocreativeai.com/site/"
 VARIANT_RE = re.compile(r"^(?P<base>.+)-(?P<kind>set|part)-(?P<number>\d+)$")
 
 LANGS: dict[str, dict[str, str]] = {
     "en": {
         "file": "README.md",
-        "featured_intro": "Six visual systems to start with. Every style ships as one JSON plus two preview images. Browse all {count} in the [online gallery]({gallery}), or by name under [All Styles](#all-styles).",
-        "all_intro": "The newest styles in each category, then every style by name. To see all {count} with previews and search, open the [online gallery]({gallery}). For full descriptions and all file links, see [docs/CATALOG.md](docs/CATALOG.md).",
+        "featured_intro": "Six styles to start with. Each one is a single JSON file with two preview images.",
+        "all_intro": "**{count} styles in six categories.** See them all with previews and search in the [online gallery]({gallery}), by name in the [style index](docs/STYLE-INDEX.md), or with full descriptions in the [catalog](docs/CATALOG.md).",
         "series": "Series: ",
         "open": "Open style.json",
         "copy": "Copy Prompt",
@@ -252,34 +254,71 @@ def style_card(members: list[dict[str, Any]], lang_code: str, styles: dict[str, 
 def style_list_item(members: list[dict[str, Any]], styles: dict[str, dict[str, Any]]) -> str:
     """One text line per series: page link, style.json link, and links to the other parts."""
     slug = members[0]["slug"]
-    # Every style keeps its #<slug> anchor, so older links into this README still land on it.
     anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in members)
-    line = f"- {anchors}[{styles[slug]['style_name']}]({page_url(slug)}) · [style.json](styles/{slug}/style.json)"
+    line = f"- {anchors}[{styles[slug]['style_name']}]({page_url(slug)}) · [style.json](../styles/{slug}/style.json)"
     if len(members) > 1:
         line += " · " + ", ".join(f"[{part_label(entry['slug'])}]({page_url(entry['slug'])})" for entry in members[1:])
     return line
 
 
-def all_styles_en(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+def groups_by_category(
+    data: dict[str, Any], styles: dict[str, dict[str, Any]]
+) -> list[tuple[str, list[list[dict[str, Any]]]]]:
     groups = series_groups(data)
-    featured = {entry["slug"] for entry in data["featured"]}
     known = {styles[members[0]["slug"]]["category"] for members in groups}
     if known - set(CATEGORIES):
         fail(f"unknown style.json category: {sorted(known - set(CATEGORIES))}")
-    lines = [LANGS["en"]["all_intro"].format(count=len(data["styles"]), gallery=GALLERY_URL), "", TABLE_COMMENT]
-    for category in CATEGORIES:
-        members_in = [members for members in groups if styles[members[0]["slug"]]["category"] == category]
-        if not members_in:
-            continue
+    by_category = [
+        (category, [members for members in groups if styles[members[0]["slug"]]["category"] == category])
+        for category in CATEGORIES
+    ]
+    return [(category, members_in) for category, members_in in by_category if members_in]
+
+
+def category_slug(category: str) -> str:
+    return category.lower().replace(" + ", "-").replace(" ", "-")
+
+
+def all_styles_en(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+    featured = {entry["slug"] for entry in data["featured"]}
+    cells = []
+    for category, members_in in groups_by_category(data, styles):
         total = sum(len(members) for members in members_in)
-        lines += ["", f"### {category}", ""]
-        # Featured styles already have a card above, so show the next newest ones here.
-        cards = [members for members in members_in if members[0]["slug"] not in featured] or members_in
-        lines += rows([style_card(members, "en", styles, anchors=False) for members in cards[:PER_CATEGORY_COUNT]])
-        lines += ["", "<details>", f"<summary>All {total} {category} styles</summary>", ""]
+        # Featured styles already have a card above, so show the next newest one here.
+        slug = next((members[0]["slug"] for members in members_in if members[0]["slug"] not in featured), members_in[0][0]["slug"])
+        url = f"{GALLERY_URL}category/{category_slug(category)}/"
+        cells.append(
+            "\n".join(
+                [
+                    '<td width="33%" valign="top">',
+                    f'<a href="{url}"><img src="assets/thumbs/{slug}-16x9.jpg" alt="{category} example: {styles[slug]["style_name"]}"></a>',
+                    f'<p><strong><a href="{url}">{category}</a></strong> · {total} styles<br>',
+                    f"{CATEGORIES[category]}</p>",
+                    "</td>",
+                ]
+            )
+        )
+    intro = LANGS["en"]["all_intro"].format(count=len(data["styles"]), gallery=GALLERY_URL)
+    # The full list used to be here. Keep every #<slug> anchor so older links into this README still land on this section.
+    anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in data["styles"])
+    return "\n".join([intro, "", TABLE_COMMENT, "", *rows(cells), "", anchors])
+
+
+def write_index(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> None:
+    lines = [
+        "# Style Index",
+        "",
+        f"All {len(data['styles'])} styles by name, newest first in each category. Parts of a series share one line."
+        f" For previews and search, open the [online gallery]({GALLERY_URL}). For full descriptions, see the [catalog](CATALOG.md).",
+        "",
+        "[← Back to README](../README.md)",
+    ]
+    for category, members_in in groups_by_category(data, styles):
+        total = sum(len(members) for members in members_in)
+        lines += ["", f"## {category}", "", f"{total} styles. {CATEGORIES[category]}.", ""]
         lines += [style_list_item(members, styles) for members in members_in]
-        lines += ["", "</details>"]
-    return "\n".join(lines)
+    lines += ["", "[← Back to README](../README.md)"]
+    INDEX_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
 def all_styles_block(lang_code: str, lang: dict[str, str], data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
@@ -365,8 +404,9 @@ def main() -> None:
     styles = load_styles()
     data = load_catalog(styles)
     write_readmes(data, styles)
+    write_index(data, styles)
     write_catalog(data, styles)
-    print(f"PASS: wrote {len(LANGS)} READMEs and docs/CATALOG.md with {len(data['styles'])} styles")
+    print(f"PASS: wrote {len(LANGS)} READMEs, docs/STYLE-INDEX.md and docs/CATALOG.md with {len(data['styles'])} styles")
 
 
 if __name__ == "__main__":
