@@ -66,6 +66,7 @@ LANGS: dict[str, dict[str, Any]] = {
     "zh-CN": {
         "file": "README.zh-CN.md",
         "gallery": "https://prompts.vigocreativeai.com/site/zh/",
+        "category_url": "https://prompts.vigocreativeai.com/site/zh/#{slug}",
         "featured_intro": "先看这 6 个风格。每个风格都是一个 JSON 文件，配两张预览图。",
         "all_intro": "**6 个分类，共 {count} 个风格**。在[在线画廊]({gallery})里看预览，在[风格目录](docs/STYLE-INDEX.md)里按名称查找，或在[完整目录](docs/CATALOG.md)里看详细描述（目录为英文）。",
         "count": "{n} 个风格",
@@ -309,7 +310,7 @@ def all_styles_block(lang_code: str, data: dict[str, Any], styles: dict[str, dic
         total = sum(len(members) for members in members_in)
         # Featured styles already have a card above, so show the next newest one here.
         slug = next((members[0]["slug"] for members in members_in if members[0]["slug"] not in featured), members_in[0][0]["slug"])
-        url = f"{GALLERY_URL}category/{category_slug(category)}/"
+        url = lang.get("category_url", GALLERY_URL + "category/{slug}/").format(slug=category_slug(category))
         cells.append(
             "\n".join(
                 [
@@ -322,8 +323,8 @@ def all_styles_block(lang_code: str, data: dict[str, Any], styles: dict[str, dic
             )
         )
     intro = lang["all_intro"].format(count=len(data["styles"]), gallery=lang["gallery"])
-    # README.md used to list every style here. Keep every #<slug> anchor so older links still land on this section.
-    anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in data["styles"]) if lang_code == "en" else ""
+    # The READMEs used to list styles here. Keep every #<slug> anchor so older links still land on this section.
+    anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in data["styles"])
     return "\n".join([anchors + intro, "", TABLE_COMMENT, "", *rows(cells)])
 
 
