@@ -7,18 +7,15 @@ Single source of truth:
   - styles/*/style.json  style names and full summaries
 
 This script rewrites, in every README*.md:
-  - the "styles" and "previews" badge counts
   - the region between the BEGIN/END GENERATED: featured markers
   - the region between the BEGIN/END GENERATED: all-styles markers
-    (README.md shows one card per category and links to the style index; the
-    translated READMEs get the newest few and link to the full gallery. Images
-    are kept few on purpose: GitHub loads all of them.)
+    (one card per category plus links to the gallery, the style index and the
+    catalog. Images are kept few on purpose: GitHub loads all of them.)
 and rewrites docs/STYLE-INDEX.md (every style by name) and docs/CATALOG.md
 (full descriptions) completely.
 
 Multi-part series (<base>-part-NN / <base>-set-NN, the same rule the online
-gallery uses) are folded: one card or list line for the series in the READMEs
-and the index, and the parts collapsed under the base style in docs/CATALOG.md.
+gallery uses) are folded: one list line for the series in the index, and the parts collapsed under the base style in docs/CATALOG.md.
 
 To publish a new style, add it to the top of "styles" in data/catalog.json
 (and to "featured" if it should be featured), then run this script. Never edit
@@ -41,7 +38,6 @@ INDEX_MD = ROOT / "docs" / "STYLE-INDEX.md"
 
 FEATURED_COUNT = 6
 COLUMNS = 3
-LATEST_COUNT = 9
 # Same order as the online gallery (GALLERY_CATEGORIES in scripts/build-pages-mvp.py).
 # Each maps to what it is good for, shown on its README card.
 CATEGORIES = {
@@ -55,12 +51,13 @@ CATEGORIES = {
 GALLERY_URL = "https://prompts.vigocreativeai.com/site/"
 VARIANT_RE = re.compile(r"^(?P<base>.+)-(?P<kind>set|part)-(?P<number>\d+)$")
 
-LANGS: dict[str, dict[str, str]] = {
+LANGS: dict[str, dict[str, Any]] = {
     "en": {
         "file": "README.md",
+        "gallery": GALLERY_URL,
         "featured_intro": "Six styles to start with. Each one is a single JSON file with two preview images.",
         "all_intro": "**{count} styles in six categories.** See them all with previews and search in the [online gallery]({gallery}), by name in the [style index](docs/STYLE-INDEX.md), or with full descriptions in the [catalog](docs/CATALOG.md).",
-        "series": "Series: ",
+        "count": "{n} styles",
         "open": "Open style.json",
         "copy": "Copy Prompt",
         "folder": "Folder",
@@ -68,53 +65,98 @@ LANGS: dict[str, dict[str, str]] = {
     },
     "zh-CN": {
         "file": "README.zh-CN.md",
-        "featured_intro": "先看这 6 个风格。每个风格都保持轻量：一个 JSON 加两张预览图。完整 {count} 个风格见[在线画廊]({gallery})或英文 README 的 [All Styles](README.md#all-styles)。",
-        "latest_intro": "下面是最新的 {latest} 个风格。全部 {count} 个风格请看[在线画廊]({gallery})、英文 README 的 [All Styles](README.md#all-styles)，或带完整描述的 [docs/CATALOG.md](docs/CATALOG.md)。",
-        "series": "系列：",
+        "gallery": "https://prompts.vigocreativeai.com/site/zh/",
+        "featured_intro": "先看这 6 个风格。每个风格都是一个 JSON 文件，配两张预览图。",
+        "all_intro": "**6 个分类，共 {count} 个风格**。在[在线画廊]({gallery})里看预览，在[风格目录](docs/STYLE-INDEX.md)里按名称查找，或在[完整目录](docs/CATALOG.md)里看详细描述（目录为英文）。",
+        "count": "{n} 个风格",
         "open": "打开 style.json",
         "copy": "复制提示词",
         "folder": "目录",
         "page": "网页",
+        "categories": (
+            "社交照片、生活场景、俏皮涂鸦",
+            "时尚海报、音乐视觉、拼贴排版",
+            "大标题、强冲击力的宣传图",
+            "目的地海报、街景、城市日记",
+            "干净构图、安静的视觉方向",
+            "新品广告、产品主图、零售物料",
+        ),
     },
     "zh-TW": {
         "file": "README.zh-TW.md",
-        "featured_intro": "先看這 6 個風格。每個風格都保持輕量：一個 JSON 加兩張預覽圖。完整 {count} 個風格見[線上畫廊]({gallery})或英文 README 的 [All Styles](README.md#all-styles)。",
-        "latest_intro": "下面是最新的 {latest} 個風格。全部 {count} 個風格請看[線上畫廊]({gallery})、英文 README 的 [All Styles](README.md#all-styles)，或帶完整描述的 [docs/CATALOG.md](docs/CATALOG.md)。",
-        "series": "系列：",
+        "gallery": "https://prompts.vigocreativeai.com/site/",
+        "featured_intro": "先看這 6 個風格。每個風格都是一個 JSON 檔案，配兩張預覽圖。",
+        "all_intro": "**6 個分類，共 {count} 個風格**。在[線上畫廊]({gallery})裡看預覽和搜尋，在[風格目錄](docs/STYLE-INDEX.md)裡按名稱查找，或在[完整目錄](docs/CATALOG.md)裡看詳細描述（目錄為英文）。",
+        "count": "{n} 個風格",
         "open": "打開 style.json",
         "copy": "複製提示詞",
         "folder": "目錄",
         "page": "網頁",
+        "categories": (
+            "社群照片、生活場景、俏皮塗鴉",
+            "時尚海報、音樂視覺、拼貼排版",
+            "大標題、強衝擊力的宣傳圖",
+            "目的地海報、街景、城市日記",
+            "乾淨構圖、安靜的視覺方向",
+            "新品廣告、產品主圖、零售物料",
+        ),
     },
     "ja": {
         "file": "README.ja.md",
-        "featured_intro": "まずこの 6 つを見ると、ライブラリの幅がわかります。すべてのスタイルは 1 つの JSON と 2 枚のプレビュー画像で構成されています。{count} 種すべては[オンラインギャラリー]({gallery})または英語版 README の [All Styles](README.md#all-styles) で確認できます。",
-        "latest_intro": "最新の {latest} スタイルを下に掲載しています。全 {count} スタイルは[オンラインギャラリー]({gallery})、英語版 README の [All Styles](README.md#all-styles)、または詳細説明付きの [docs/CATALOG.md](docs/CATALOG.md) をご覧ください。",
-        "series": "シリーズ：",
+        "gallery": "https://prompts.vigocreativeai.com/site/",
+        "featured_intro": "まずはこの 6 つから。どのスタイルも、JSON ファイル 1 つとプレビュー画像 2 枚で構成されています。",
+        "all_intro": "**6 カテゴリ、全 {count} スタイル**。プレビューと検索は[オンラインギャラリー]({gallery})、名前の一覧は[スタイル索引](docs/STYLE-INDEX.md)、詳しい説明は[カタログ](docs/CATALOG.md)にあります（いずれも英語）。",
+        "count": "{n} スタイル",
         "open": "style.json を開く",
         "copy": "プロンプトをコピー",
         "folder": "フォルダ",
         "page": "ウェブページ",
+        "categories": (
+            "SNS 写真、日常の風景、遊び心のある落書き",
+            "ファッションポスター、音楽ビジュアル、コラージュ",
+            "大きな見出し、力強いキャンペーン画像",
+            "旅先のポスター、街の風景、都市日記",
+            "すっきりした構図、静かなアートディレクション",
+            "発売広告、商品メインビジュアル、店頭販促",
+        ),
     },
     "ko": {
         "file": "README.ko.md",
-        "featured_intro": "이 6개 스타일로 시작하면 라이브러리의 범위를 빠르게 이해할 수 있습니다. 모든 스타일은 JSON 하나와 미리보기 이미지 두 장으로 구성됩니다. 전체 {count}개는 [온라인 갤러리]({gallery}) 또는 영어 README의 [All Styles](README.md#all-styles)에서 볼 수 있습니다.",
-        "latest_intro": "아래는 최신 {latest}개 스타일입니다. 전체 {count}개 스타일은 [온라인 갤러리]({gallery}), 영어 README의 [All Styles](README.md#all-styles), 또는 전체 설명이 있는 [docs/CATALOG.md](docs/CATALOG.md)에서 볼 수 있습니다.",
-        "series": "시리즈: ",
+        "gallery": "https://prompts.vigocreativeai.com/site/",
+        "featured_intro": "먼저 이 6가지 스타일을 살펴보세요. 각 스타일은 JSON 파일 하나와 미리보기 이미지 두 장으로 구성됩니다.",
+        "all_intro": "**6개 카테고리, 총 {count}개 스타일.** 미리보기와 검색은 [온라인 갤러리]({gallery}), 이름 목록은 [스타일 색인](docs/STYLE-INDEX.md), 자세한 설명은 [카탈로그](docs/CATALOG.md)에서 볼 수 있습니다(모두 영어).",
+        "count": "{n}개 스타일",
         "open": "style.json 열기",
         "copy": "프롬프트 복사",
         "folder": "폴더",
         "page": "웹페이지",
+        "categories": (
+            "소셜 사진, 일상 장면, 장난스러운 낙서",
+            "패션 포스터, 음악 비주얼, 콜라주 레이아웃",
+            "큰 헤드라인, 강렬한 캠페인 그래픽",
+            "여행지 포스터, 거리 풍경, 도시 일기",
+            "깔끔한 구도, 차분한 아트 디렉션",
+            "출시 광고, 제품 대표 이미지, 매장 홍보물",
+        ),
     },
     "id": {
         "file": "README.id.md",
-        "featured_intro": "Enam sistem visual ini cocok untuk memulai. Setiap gaya berisi satu JSON dan dua gambar preview. Jelajahi {count} gaya lengkap di [galeri online]({gallery}) atau [All Styles](README.md#all-styles) di README bahasa Inggris.",
-        "latest_intro": "Berikut {latest} gaya terbaru. Untuk semua {count} gaya, lihat [galeri online]({gallery}), [All Styles](README.md#all-styles) di README bahasa Inggris, atau [docs/CATALOG.md](docs/CATALOG.md) dengan deskripsi lengkap.",
-        "series": "Seri: ",
+        "gallery": "https://prompts.vigocreativeai.com/site/",
+        "featured_intro": "Enam gaya untuk memulai. Setiap gaya berisi satu file JSON dan dua gambar preview.",
+        "all_intro": "**{count} gaya dalam enam kategori.** Lihat semuanya dengan preview dan pencarian di [galeri online]({gallery}), menurut nama di [indeks gaya](docs/STYLE-INDEX.md), atau dengan deskripsi lengkap di [katalog](docs/CATALOG.md) (dalam bahasa Inggris).",
+        "count": "{n} gaya",
         "open": "Buka style.json",
         "copy": "Salin Prompt",
         "folder": "Folder",
         "page": "Halaman web",
+        "categories": (
+            "Foto sosial, suasana sehari-hari, coretan jenaka",
+            "Poster fesyen, visual musik, tata letak kolase",
+            "Judul besar, grafis kampanye yang lantang",
+            "Poster destinasi, suasana jalan, diari kota",
+            "Komposisi bersih, arahan visual yang tenang",
+            "Iklan peluncuran, foto utama produk, materi ritel",
+        ),
     },
 }
 
@@ -202,12 +244,14 @@ def page_url(slug: str) -> str:
     return f"{GALLERY_URL}styles/{slug}/"
 
 
-def featured_block(lang: dict[str, str], data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+def featured_block(lang_code: str, data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+    lang = LANGS[lang_code]
+    translated = {entry["slug"]: entry.get("summary_i18n", {}).get(lang_code) for entry in data["styles"]}
     cells = []
     for entry in data["featured"]:
         slug = entry["slug"]
         name = styles[slug]["style_name"]
-        description = entry.get("description") or styles[slug]["style_summary"]
+        description = translated[slug] or entry.get("description") or styles[slug]["style_summary"]
         cells.append(
             "\n".join(
                 [
@@ -224,31 +268,8 @@ def featured_block(lang: dict[str, str], data: dict[str, Any], styles: dict[str,
             )
         )
     count = len(data["styles"])
-    intro = lang["featured_intro"].format(count=count, gallery=GALLERY_URL)
+    intro = lang["featured_intro"].format(count=count, gallery=lang["gallery"])
     return "\n".join([intro, "", TABLE_COMMENT, "", *rows(cells)])
-
-
-def style_card(members: list[dict[str, Any]], lang_code: str, styles: dict[str, dict[str, Any]], anchors: bool) -> str:
-    """One gallery cell; a series shows its first style and links its other parts."""
-    lang = LANGS[lang_code]
-    slug = members[0]["slug"]
-    name = styles[slug]["style_name"]
-    summary = members[0].get("summary_i18n", {}).get(lang_code, members[0]["summary"])
-    lines = [
-        '<td width="33%" valign="top">',
-        *(f'<a id="{entry["slug"]}"></a>' for entry in members if anchors),
-        f'<a href="styles/{slug}"><img src="assets/thumbs/{slug}-16x9.jpg" alt="{name} preview"></a>',
-        f'<p><strong><a href="styles/{slug}">{name}</a></strong><br>',
-        f"<em>{summary}</em><br>",
-        f'<a href="styles/{slug}/style.json">style.json</a>'
-        f' · <a href="docs/copy-prompts/{slug}.md">prompt</a>'
-        f' · <a href="{page_url(slug)}">{lang["page"]}</a></p>',
-    ]
-    if len(members) > 1:
-        parts = " · ".join(f'<a href="styles/{entry["slug"]}">{part_label(entry["slug"])}</a>' for entry in members[1:])
-        lines.append(f'<p>{lang["series"]}{parts}</p>')
-    lines.append("</td>")
-    return "\n".join(lines)
 
 
 def style_list_item(members: list[dict[str, Any]], styles: dict[str, dict[str, Any]]) -> str:
@@ -279,7 +300,9 @@ def category_slug(category: str) -> str:
     return category.lower().replace(" + ", "-").replace(" ", "-")
 
 
-def all_styles_en(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+def all_styles_block(lang_code: str, data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
+    lang = LANGS[lang_code]
+    good_for = dict(zip(CATEGORIES, lang.get("categories", CATEGORIES.values()), strict=True))
     featured = {entry["slug"] for entry in data["featured"]}
     cells = []
     for category, members_in in groups_by_category(data, styles):
@@ -292,15 +315,15 @@ def all_styles_en(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> st
                 [
                     '<td width="33%" valign="top">',
                     f'<a href="{url}"><img src="assets/thumbs/{slug}-16x9.jpg" alt="{category} example: {styles[slug]["style_name"]}"></a>',
-                    f'<p><strong><a href="{url}">{category}</a></strong> · {total} styles<br>',
-                    f"{CATEGORIES[category]}</p>",
+                    f'<p><strong><a href="{url}">{category}</a></strong> · {lang["count"].format(n=total)}<br>',
+                    f"{good_for[category]}</p>",
                     "</td>",
                 ]
             )
         )
-    intro = LANGS["en"]["all_intro"].format(count=len(data["styles"]), gallery=GALLERY_URL)
-    # The full list used to be here. Keep every #<slug> anchor so older links into this README still land on this section.
-    anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in data["styles"])
+    intro = lang["all_intro"].format(count=len(data["styles"]), gallery=lang["gallery"])
+    # README.md used to list every style here. Keep every #<slug> anchor so older links still land on this section.
+    anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in data["styles"]) if lang_code == "en" else ""
     return "\n".join([anchors + intro, "", TABLE_COMMENT, "", *rows(cells)])
 
 
@@ -321,15 +344,6 @@ def write_index(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> None
     INDEX_MD.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def all_styles_block(lang_code: str, lang: dict[str, str], data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> str:
-    if lang_code == "en":
-        return all_styles_en(data, styles)
-    groups = series_groups(data)[:LATEST_COUNT]
-    cells = [style_card(members, lang_code, styles, anchors=True) for members in groups]
-    intro = lang["latest_intro"].format(count=len(data["styles"]), latest=len(groups), gallery=GALLERY_URL)
-    return "\n".join([intro, "", TABLE_COMMENT, "", *rows(cells)])
-
-
 def replace_region(text: str, name: str, body: str, path: Path) -> str:
     pattern = re.compile(
         rf"(<!-- BEGIN GENERATED: {name} [^\n]*-->\n).*?(\n<!-- END GENERATED: {name} -->)",
@@ -341,14 +355,11 @@ def replace_region(text: str, name: str, body: str, path: Path) -> str:
 
 
 def write_readmes(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> None:
-    count = len(data["styles"])
     for code, lang in LANGS.items():
         path = ROOT / lang["file"]
         text = path.read_text(encoding="utf-8")
-        text = re.sub(r"(badge/styles-)\d+(-)", rf"\g<1>{count}\2", text)
-        text = re.sub(r"(badge/previews-)\d+(-)", rf"\g<1>{count * 2}\2", text)
-        text = replace_region(text, "featured", featured_block(lang, data, styles), path)
-        text = replace_region(text, "all-styles", all_styles_block(code, lang, data, styles), path)
+        text = replace_region(text, "featured", featured_block(code, data, styles), path)
+        text = replace_region(text, "all-styles", all_styles_block(code, data, styles), path)
         path.write_text(text, encoding="utf-8")
 
 
