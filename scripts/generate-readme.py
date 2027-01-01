@@ -301,7 +301,7 @@ def all_styles_en(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> st
     intro = LANGS["en"]["all_intro"].format(count=len(data["styles"]), gallery=GALLERY_URL)
     # The full list used to be here. Keep every #<slug> anchor so older links into this README still land on this section.
     anchors = "".join(f'<a id="{entry["slug"]}"></a>' for entry in data["styles"])
-    return "\n".join([intro, "", TABLE_COMMENT, "", *rows(cells), "", anchors])
+    return "\n".join([anchors + intro, "", TABLE_COMMENT, "", *rows(cells)])
 
 
 def write_index(data: dict[str, Any], styles: dict[str, dict[str, Any]]) -> None:
